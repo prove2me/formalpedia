@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WilliamsonShmoys.planar_add_separated_pair_3f511b85_c912_45f3_a8e4_d03a9f62236e
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-10-27T16:06:52.602299+00:00
 -- url     : https://prove2.me/submissions/acbd4cc9-9c3c-4881-a06a-45fb69c1402c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_1d.hex_d7.Def_WilliamsonShmoys_PlanarDrawingOn

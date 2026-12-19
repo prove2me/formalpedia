@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_24.Thm_GlobalTheory_T_config_A_local_part_compare
 -- name    : GlobalTheory.T.config_A_local_part_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:06:55.095322+00:00
 -- url     : https://prove2.me/theorems/93241863-c309-5b33-bcf9-0754cded9648

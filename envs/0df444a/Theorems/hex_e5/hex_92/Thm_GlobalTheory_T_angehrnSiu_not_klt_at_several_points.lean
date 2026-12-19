@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_92.Thm_GlobalTheory_T_angehrnSiu_not_klt_at_several_points
 -- name    : GlobalTheory.T.angehrnSiu_not_klt_at_several_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T23:24:27.72232+00:00
 -- url     : https://prove2.me/theorems/e592acdc-165f-5c66-9bf0-e77bee49715b

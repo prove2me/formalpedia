@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_48.Thm_QAlgorithms_Papers_Independent_Intakenext100_P45_quantumHellinger
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P45.quantumHellinger
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T06:09:36.673989+00:00
 -- url     : https://prove2.me/theorems/6c48105b-6df6-49bd-bac9-e7f0773c11c8

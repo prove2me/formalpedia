@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_70.Thm_UpperTheory_V_Z_Sym_Al_locEig
 -- name    : UpperTheory.V.Z.Sym.Al.locEig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:53:56.065304+00:00
 -- url     : https://prove2.me/theorems/fc70153c-fb64-5bad-a09a-ebfb356b372a

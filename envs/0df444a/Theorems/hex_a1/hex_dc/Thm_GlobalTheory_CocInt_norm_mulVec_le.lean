@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_dc.Thm_GlobalTheory_CocInt_norm_mulVec_le
 -- name    : GlobalTheory.CocInt.norm_mulVec_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:25:33.357981+00:00
 -- url     : https://prove2.me/theorems/a1dc1637-0d34-54b0-b8a6-d4c6c83d68f1

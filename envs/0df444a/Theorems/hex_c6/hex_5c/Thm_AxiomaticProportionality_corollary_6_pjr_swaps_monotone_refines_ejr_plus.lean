@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_5c.Thm_AxiomaticProportionality_corollary_6_pjr_swaps_monotone_refines_ejr_plus
 -- name    : AxiomaticProportionality.corollary_6_pjr_swaps_monotone_refines_ejr_plus
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:37:14.484224+00:00
 -- url     : https://prove2.me/theorems/c65c0c7f-3679-51a5-991a-a0e4fbe564ce

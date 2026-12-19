@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_11.Thm_GlobalTheory_DRRead_pol_isHomogeneous
 -- name    : GlobalTheory.DRRead.pol_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:12:24.210783+00:00
 -- url     : https://prove2.me/theorems/1e1121d6-12fd-5e93-bdcc-b0b3a8e6381e

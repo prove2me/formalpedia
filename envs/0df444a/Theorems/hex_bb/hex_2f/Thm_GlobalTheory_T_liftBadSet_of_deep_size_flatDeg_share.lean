@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_2f.Thm_GlobalTheory_T_liftBadSet_of_deep_size_flatDeg_share
 -- name    : GlobalTheory.T.liftBadSet_of_deep_size_flatDeg_share
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T03:03:23.482028+00:00
 -- url     : https://prove2.me/theorems/bb2fca96-12a9-57cd-b9f7-bf2b76e4f304

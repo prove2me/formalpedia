@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_98.Thm_GlobalTheory_HermitianSkewAdaptation_const_pair
 -- name    : GlobalTheory.HermitianSkewAdaptation.const_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T04:21:06.185571+00:00
 -- url     : https://prove2.me/theorems/a5985c65-650d-5e8e-8dc7-b9f1bbab9e25

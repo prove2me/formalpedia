@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_09.Thm_AdDataSharing_Base_lemma_5
 -- name    : AdDataSharing.Base.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:47:00.987525+00:00
 -- url     : https://prove2.me/theorems/5e0906b9-ab64-40e6-84f6-32a365f06edc

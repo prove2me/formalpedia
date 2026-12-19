@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_de.Thm_UpperTheory_TNZ_Grp_P_Jmul_inPow_mono
 -- name    : UpperTheory.TNZ.Grp.P_Jmul.inPow_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:33:34.550115+00:00
 -- url     : https://prove2.me/theorems/b8de584f-ad4b-56e3-b5b2-88591b898835

@@ -1,0 +1,100 @@
+-- Prove2me | solution 1 for GlobalTheory.GoodCsdTwist.regAlg_twist
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-18T12:15:40.100175+00:00
+-- url     : https://prove2.me/submissions/59fa6b4b-6dfa-443a-a5d3-80565d90ca4c
+
+import Definitions.hex_c2.hex_f5.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_IsWeight
+import Definitions.hex_40.hex_6e.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_Imports
+import Definitions.hex_a3.hex_4c.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsSpanFormsNeBot_6dc011777b75f87a
+import Definitions.hex_55.hex_d5.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__IsComplementaryProductOfIsCuspidal_082c08aa1e1eebec
+import Definitions.hex_ca.hex_df.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StrongMultiplicityOne_59bf7b91776426f4
+import Definitions.hex_d8.hex_d9.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__GelfandKazhdanDual_95b1c2ca7179b087
+import Definitions.hex_93.hex_16.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__HeckeLAdicCharacterAboveIff_a748025deecfa075
+import Definitions.hex_fd.hex_be.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__AlgebraicCharacterWD_071add0eb4a887ba
+import Definitions.hex_92.hex_46.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DeRhamPotSemistable_a8a97212175ac1d0
+import Definitions.hex_39.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsPolarizedTwistAbsPow
+import Definitions.hex_66.hex_24.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsAlgebraicHeckeCharOfRegularAlgebraicPolarizedP
+import Definitions.hex_a4.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsAlgebraicHeckeCharSplitStatement
+import Definitions.hex_f9.hex_9a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SatakeParametersOfTwist
+import Definitions.hex_fd.hex_0e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsUniqueHcharOfFiniteOrder_ea3c3b0616a9bf04
+import Definitions.hex_d6.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsSphericalTwistOfContragredientConjugateStatement
+import Definitions.hex_69.hex_82.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeCharUnrAtOfSphericalAndTwistSphericalStatement
+import Definitions.hex_ac.hex_33.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeCharUnrAtUnderOfCompNormUnramifiedStatement
+import Definitions.hex_8e.hex_24.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_QuadraticHeckeCharUnramifiedOfIsUnramifiedAtStatement
+import Definitions.hex_44.hex_7c.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsGoodConjSelfDualTwistSplitUnramified
+import Theorems.hex_0c.hex_55.Thm_Formalism_FourierDecayAlt_P_CapelliAbstractCharacter_IsPol_map
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_52.hex_8d.Thm_Formalism_FourierDecayAlt_P_NFx4_NO_B1
+import Theorems.hex_08.hex_46.Thm_Formalism_FourierDecayAlt_P_Qx2_PolyFam_at
+import Theorems.hex_b6.hex_5b.Thm_Formalism_HN_twist
+import Theorems.hex_7b.hex_e8.Thm_Formalism_L2_Geo_Def_G1_IsFrame_map
+import Theorems.hex_d8.hex_ff.Thm_GlobalTheory_AbLaw_SecKernel_Computes_refine
+import Theorems.hex_e7.hex_44.Thm_GlobalTheory_AllClasses_IsIsometryTower_twist
+import Theorems.hex_a6.hex_f6.Thm_GlobalTheory_AllClasses_Occurs_twist
+import Theorems.hex_06.hex_be.Thm_GlobalTheory_ArcConst_AlgZ_map
+import Theorems.hex_20.hex_58.Thm_GlobalTheory_BiextTriv_IsNormGen_twist
+import Theorems.hex_f4.hex_67.Thm_GlobalTheory_CuspRep_CG_IsCsd_twist
+import Theorems.hex_38.hex_fa.Thm_GlobalTheory_CuspRep_InfType_expo_of_infType
+import Theorems.hex_1c.hex_c0.Thm_GlobalTheory_CuspRep_ParLaws_hasInfChar_infChar
+import Theorems.hex_f6.hex_ff.Thm_GlobalTheory_DiffVanish_map
+import Theorems.hex_dd.hex_8f.Thm_GlobalTheory_EvenTriv_Compat_twist
+import Theorems.hex_4d.hex_cc.Thm_GlobalTheory_Fc_Row_map
+import Theorems.hex_5c.hex_ce.Thm_GlobalTheory_FormalIsogeny_FiniteReduction_map
+import Theorems.hex_a8.hex_b2.Thm_GlobalTheory_HkB_LocSplit_map
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_85.hex_1c.Thm_GlobalTheory_IndefiniteRowSideFullHecke_UnusedSlot36_NoCommonZero_at
+import Theorems.hex_46.hex_48.Thm_GlobalTheory_IsBicharacter_map
+import Theorems.hex_ec.hex_67.Thm_GlobalTheory_IsSiegel_mk
+import Theorems.hex_8b.hex_67.Thm_GlobalTheory_KeyRoot_IsValAt_map
+import Theorems.hex_c2.hex_f3.Thm_GlobalTheory_KeyRoot_IsVal_map
+import Theorems.hex_e0.hex_2e.Thm_GlobalTheory_LFun_IsSatVecU_map
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_a8.hex_08.Thm_GlobalTheory_RealWeil_IsHeis_twist
+import Theorems.hex_fc.hex_7d.Thm_GlobalTheory_RestrMeas_IsHaarProd_map
+import Theorems.hex_47.hex_a9.Thm_GlobalTheory_RowPar_LocWIndep_at
+import Theorems.hex_37.hex_64.Thm_GlobalTheory_SegreCoord_RankOne_map
+import Theorems.hex_60.hex_32.Thm_GlobalTheory_Specialise_Specializes_map
+import Theorems.hex_7a.hex_f9.Thm_GlobalTheory_SqZero_IsAway_mem_map
+import Theorems.hex_9c.hex_3d.Thm_GlobalTheory_SqZero_UnitInChart_map
+import Theorems.hex_c4.hex_d4.Thm_GlobalTheory_StepData_Level_mem_map
+import Theorems.hex_3c.hex_b8.Thm_GlobalTheory_TateTop_Gen_twist
+import Theorems.hex_25.hex_bb.Thm_GlobalTheory_TateTop_IsCoc_map
+import Theorems.hex_2c.hex_d0.Thm_GlobalTheory_TorusQuotientLift_Graded_mem_map
+import Theorems.hex_2c.hex_ac.Thm_GlobalTheory_VB_IsVB_twist
+import Theorems.hex_21.hex_62.Thm_GlobalTheory_VMetric_IsCInf_map
+import Theorems.hex_cd.hex_c9.Thm_GlobalTheory_Vert_FiniteLenTwists_twist
+import Theorems.hex_29.hex_3e.Thm_GlobalTheory_ZH_TwSec_Cob_refine
+import Theorems.hex_7d.hex_e7.Thm_GroundTheory_LocalField_FormalGroup_IsTwistedLift_map
+import Theorems.hex_fa.hex_0f.Thm_P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b
+import Theorems.hex_10.hex_a4.Thm_ReciprocityTheory_L2DbarEstimates_Y_hy
+import Theorems.hex_4a.hex_68.Thm_UpperTheory_V_TR_CuspSub_HasSat_twist
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Neutral.B1 Formalism.L2.Host Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.MainNotions.N
+open GlobalTheory.CuspRep GlobalTheory.WeilDeligne GlobalTheory.Pst GlobalTheory.LocLanglands GlobalTheory.HeckeGal GlobalTheory.LocGL GlobalTheory.GalOfCusp
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+open GlobalTheory.GalCut GlobalTheory.Published
+noncomputable section
+open GlobalTheory GlobalTheory.GoodCsdTwist
+open GlobalTheory.ContraPair
+namespace GlobalTheory.GoodCsdTwist
+theorem _root_.solution {K : Type} [Field K] [NumberField K] [IsTotallyComplex K] {n : ℕ} {P : CuspSub K n}
+    (h : (CG.mk P).IsRegAlg) {κ : HChar K} {m : (K →+* ℂ) → ℤ} (hκ : κ.IsAlg m) : (CG.mk (P.twist κ)).IsRegAlg := (GlobalTheory.CuspRep.CG.isRegAlg_iff _).2 fun τ => by
+  have e := ((ParLaws.hasInfChar_infChar (CG.mk P) τ).twist κ).infChar_eq
+  rw [CG.twist_mk] at e
+  rw [e, (InfType.expo_of_infType K κ).1 m hκ τ]
+  refine ⟨(h τ).1.map (add_left_injective _), fun z hz => ?_⟩
+  obtain ⟨y, hy, rfl⟩ := Multiset.mem_map.1 hz
+  obtain ⟨k, rfl⟩ := (h τ).2 y hy
+  exact ⟨k + m τ, by push_cast; ring⟩
+end GlobalTheory.GoodCsdTwist

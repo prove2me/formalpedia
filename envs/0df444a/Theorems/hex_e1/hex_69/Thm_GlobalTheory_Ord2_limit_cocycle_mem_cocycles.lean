@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_69.Thm_GlobalTheory_Ord2_limit_cocycle_mem_cocycles
 -- name    : GlobalTheory.Ord2.limit_cocycle_mem_cocycles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:55:52.253757+00:00
 -- url     : https://prove2.me/theorems/e169fd70-7a7f-5d0b-8a06-5b69b31fe90d

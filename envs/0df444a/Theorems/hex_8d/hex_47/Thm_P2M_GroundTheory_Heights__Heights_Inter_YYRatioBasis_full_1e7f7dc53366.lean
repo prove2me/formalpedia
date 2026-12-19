@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_47.Thm_P2M_GroundTheory_Heights__Heights_Inter_YYRatioBasis_full_1e7f7dc53366
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_YYRatioBasis_full_1e7f7dc53366
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:09.658575+00:00
 -- url     : https://prove2.me/theorems/8d470c03-6229-518f-b3c1-ba9e54d8a6ac

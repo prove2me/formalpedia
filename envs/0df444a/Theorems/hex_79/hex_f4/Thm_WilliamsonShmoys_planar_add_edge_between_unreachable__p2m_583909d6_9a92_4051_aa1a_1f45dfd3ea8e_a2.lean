@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f4.Thm_WilliamsonShmoys_planar_add_edge_between_unreachable__p2m_583909d6_9a92_4051_aa1a_1f45dfd3ea8e_a2
 -- name    : WilliamsonShmoys.planar_add_edge_between_unreachable__p2m_583909d6_9a92_4051_aa1a_1f45dfd3ea8e_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T08:16:18.336112+00:00
 -- url     : https://prove2.me/theorems/79f4dc92-0a20-4aaa-bbec-b4a4e2c2e492

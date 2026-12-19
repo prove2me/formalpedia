@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_89.Thm_GlobalTheory_SmallMat_Sm_det
 -- name    : GlobalTheory.SmallMat.Sm.det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:29:14.357152+00:00
 -- url     : https://prove2.me/theorems/8b89340f-fdc6-5d6c-89e6-8806e7a6b125

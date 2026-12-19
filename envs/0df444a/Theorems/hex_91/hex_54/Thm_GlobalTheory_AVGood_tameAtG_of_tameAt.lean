@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_54.Thm_GlobalTheory_AVGood_tameAtG_of_tameAt
 -- name    : GlobalTheory.AVGood.tameAtG_of_tameAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:12:19.369486+00:00
 -- url     : https://prove2.me/theorems/91545ac8-2224-5395-85ee-5e45b7c8e7d3

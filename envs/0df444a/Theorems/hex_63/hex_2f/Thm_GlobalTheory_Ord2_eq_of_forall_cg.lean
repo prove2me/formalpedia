@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_2f.Thm_GlobalTheory_Ord2_eq_of_forall_cg
 -- name    : GlobalTheory.Ord2.eq_of_forall_cg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T10:09:13.340953+00:00
 -- url     : https://prove2.me/theorems/632fe016-250b-51dc-8c3d-84780110483b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c8.Thm_GlobalTheory_Ord2_CobConj_norm_le_one_of_memO
 -- name    : GlobalTheory.Ord2.CobConj.norm_le_one_of_memO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T10:59:59.077735+00:00
 -- url     : https://prove2.me/theorems/a2c847b1-621a-5ddc-8914-58dae04ce3d3

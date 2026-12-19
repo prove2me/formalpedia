@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_88.Thm_WilliamsonShmoys_planar_draw_one_edge_extension__p2m_8ebe9775_f6af_4eb7_9344_68ad2c5d7599_a4
 -- name    : WilliamsonShmoys.planar_draw_one_edge_extension__p2m_8ebe9775_f6af_4eb7_9344_68ad2c5d7599_a4
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T16:49:58.118842+00:00
 -- url     : https://prove2.me/theorems/428844a2-eb50-4679-aa28-45fa77ab4049

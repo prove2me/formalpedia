@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c5.Thm_P2M_UpperTheory_TNZ_Isotypic__isProj_c283be77be79
 -- name    : P2M_UpperTheory_TNZ_Isotypic__isProj_c283be77be79
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:18:46.109758+00:00
 -- url     : https://prove2.me/theorems/b9c50109-85bb-5983-bf9d-569fa6edba09

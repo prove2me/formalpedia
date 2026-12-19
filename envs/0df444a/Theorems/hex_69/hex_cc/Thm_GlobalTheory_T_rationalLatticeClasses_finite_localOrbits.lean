@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_cc.Thm_GlobalTheory_T_rationalLatticeClasses_finite_localOrbits
 -- name    : GlobalTheory.T.rationalLatticeClasses_finite_localOrbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:17:59.00995+00:00
 -- url     : https://prove2.me/theorems/69cc70a3-44b3-5e02-b91d-20294bf03460

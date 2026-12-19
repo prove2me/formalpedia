@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_86.Thm_GlobalTheory_T_inertia_le_range_of_unramified
 -- name    : GlobalTheory.T.inertia_le_range_of_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:58:38.80206+00:00
 -- url     : https://prove2.me/theorems/7086bc2b-531f-562c-aa3f-d80c198cc3e6

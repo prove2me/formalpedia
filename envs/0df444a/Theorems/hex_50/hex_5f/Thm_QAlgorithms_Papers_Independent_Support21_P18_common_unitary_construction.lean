@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_5f.Thm_QAlgorithms_Papers_Independent_Support21_P18_common_unitary_construction
 -- name    : QAlgorithms.Papers.Independent.Support21.P18.common_unitary_construction
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T04:49:39.030414+00:00
 -- url     : https://prove2.me/theorems/505f57d4-9a27-49c1-9205-1ecd984df80a

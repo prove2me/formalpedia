@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_96.Thm_UpperTheory_V_Th_thetaFin
 -- name    : UpperTheory.V.Th.thetaFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:03:01.249754+00:00
 -- url     : https://prove2.me/theorems/c196717c-a86e-57f2-adb1-2aea16a942e5

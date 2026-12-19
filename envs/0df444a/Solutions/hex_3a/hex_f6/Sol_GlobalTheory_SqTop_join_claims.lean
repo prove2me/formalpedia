@@ -1,0 +1,106 @@
+-- Prove2me | solution 1 for GlobalTheory.SqTop.join_claims
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-18T19:25:52.62048+00:00
+-- url     : https://prove2.me/submissions/359eb454-3eb7-4469-95a2-e1276cc67820
+
+import Mathlib
+import Definitions.hex_3b.hex_4f.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_SizeAt
+import Definitions.hex_a8.hex_8b.Def_Development_AbelianVarietyTheory_Definitions_Divisors_TieTest
+import Definitions.hex_82.hex_5c.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_NormSmall
+import Definitions.hex_ea.hex_c6.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_ToricSymbols
+import Definitions.hex_cf.hex_00.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique
+import Definitions.hex_07.hex_2d.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_InfClassAt
+import Definitions.hex_f1.hex_51.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_DictAt
+import Definitions.hex_bc.hex_e7.Def_Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm
+import Definitions.hex_85.hex_c5.Def_Development_AbelianVarietyTheory_Statements_HeckeThetaIntegrals_StepUnfold
+import Definitions.hex_69.hex_84.Def_Development_AbelianVarietyTheory_Statements_HeckeThetaIntegrals_ThetaIntegralsAgree
+import Definitions.hex_05.hex_20.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels
+import Definitions.hex_ef.hex_77.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_CuspAlongSmoothRows
+import Definitions.hex_a2.hex_13.Def_Development_AbelianVarietyTheory_Definitions_Divisors_MatchingOfParts
+import Definitions.hex_53.hex_69.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_VpBounds
+import Definitions.hex_6a.hex_9c.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_LatticeNormTransport
+import Definitions.hex_a4.hex_a4.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_ZetaValueIdeals
+import Definitions.hex_aa.hex_3c.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HeckeFunctionalEquationAbs_56207734e1ed91e8
+import Definitions.hex_d3.hex_31.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_LevelPlusSubgroup
+import Definitions.hex_27.hex_c3.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HoweDualityReal_e92bbcc59ed05d18
+import Definitions.hex_73.hex_0d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CompletedHeckeLBoundedInVerticalStripsStatement
+import Definitions.hex_f4.hex_5d.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_CmThetaNormBoundHypothesesSatisfiedStatement
+import Definitions.hex_61.hex_d9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BetaConjugateMeanLogAbsBoundOfTransportStatement
+import Definitions.hex_58.hex_5e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BottomConstantOfThetaStatement
+import Definitions.hex_f6.hex_43.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BottomPairsExistBaseTupleStatement
+import Definitions.hex_75.hex_6a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BottomPairsExistEveryTupleOfCmThetaHypothesesStatement
+import Definitions.hex_94.hex_25.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BottomNonvanishingFromInputsStatement
+import Definitions.hex_81.hex_24.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BetaBoundVp
+import Definitions.hex_e2.hex_15.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearCombinationLogBoundRealInequality
+import Definitions.hex_04.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NatCastMemBelow
+import Definitions.hex_b0.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeLValueUpperBoundPermutedWeightsOfFEStatement
+import Definitions.hex_42.hex_14.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SquareBottomHalfRankDiffLeHalfRank
+import Definitions.hex_a3.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormBigOfNonvanishingStatement
+import Definitions.hex_3c.hex_98.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SquareRatioValuationWithoutNormFormulaStatement
+import Definitions.hex_7c.hex_50.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LValueRatioLowerBoundGaugeStatement
+import Definitions.hex_25.hex_b9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BottomRankSumLeTwoMulTotalRank
+import Definitions.hex_9c.hex_a0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToricValueHeightBoundOfDenominatorsMeansStatement
+import Definitions.hex_a9.hex_ed.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRatRepr
+import Definitions.hex_a4.hex_bf.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TowerOfThetaMatchingStatement
+import Definitions.hex_73.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TripleExistenceOfThetaStatement
+import Definitions.hex_cc.hex_bd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SquareTopStatementsOfInputs
+import Theorems.hex_9f.hex_09.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_FBIdAd_hF
+import Theorems.hex_3e.hex_27.Thm_GlobalTheory_DenExist_denEx
+import Theorems.hex_aa.hex_3e.Thm_GlobalTheory_DenSumPf_denSum
+import Theorems.hex_05.hex_b0.Thm_GlobalTheory_FrameBiextId_hF
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_68.hex_62.Thm_GlobalTheory_SeriesTie_IsRatScalar_intro
+import Theorems.hex_1b.hex_42.Thm_GlobalTheory_SqTop_BotSmallProof_botSmall_holds
+import Theorems.hex_d5.hex_58.Thm_GlobalTheory_SqTop_fieldDat
+import Theorems.hex_47.hex_78.Thm_GlobalTheory_SqTop_lNe_of_functionalEquation
+import Theorems.hex_ca.hex_6c.Thm_GlobalTheory_T_betaConjugate_mean_logAbs_bound_of_transport
+import Theorems.hex_7a.hex_35.Thm_GlobalTheory_T_bottomPairsExistEveryTuple_of_cmThetaHypotheses
+import Theorems.hex_65.hex_bb.Thm_GlobalTheory_T_bottomPairs_exist_baseTuple
+import Theorems.hex_3b.hex_d5.Thm_GlobalTheory_T_bottom_constant_of_theta
+import Theorems.hex_28.hex_ee.Thm_GlobalTheory_T_bottom_nonvanishing_from_inputs
+import Theorems.hex_37.hex_09.Thm_GlobalTheory_T_cmThetaNormBoundHypotheses_satisfied
+import Theorems.hex_52.hex_15.Thm_GlobalTheory_T_completedHeckeL_bounded_in_vertical_strips
+import Theorems.hex_ee.hex_c5.Thm_GlobalTheory_T_heckeLValue_upperBound_permutedWeights_of_FE
+import Theorems.hex_1d.hex_a7.Thm_GlobalTheory_T_lValueRatio_lower_bound_gauge
+import Theorems.hex_3f.hex_91.Thm_GlobalTheory_T_norm_big_of_nonvanishing
+import Theorems.hex_47.hex_cb.Thm_GlobalTheory_T_square_ratio_valuation_without_norm_formula
+import Theorems.hex_ca.hex_7f.Thm_GlobalTheory_T_toricValueHeightBound_of_denominatorsMeans
+import Theorems.hex_e5.hex_df.Thm_GlobalTheory_T_tower_of_theta_matching
+import Theorems.hex_ac.hex_91.Thm_GlobalTheory_T_triple_existence_of_theta
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.SqTop
+namespace GlobalTheory.SqTop
+theorem _root_.solution : GlobalTheory.Published.HoweDualityReal → GlobalTheory.FunPr.Hypotheses₂ → GlobalTheory.Published.HeckeFunctionalEquationAbs → GlobalTheory.IndefiniteRowSideFullHecke.ClassZetaValuationBounds.ToricDenominator → GlobalTheory.IndefiniteRowSideFullHecke.LatticeNormTransport.Transport → GlobalTheory.IndefiniteRowSideFullHecke.ZetaValueIdeals.ZetaDenominators → GlobalTheory.SqTop.Refl → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching → GlobalTheory.SqTop.DenSum ∧ GlobalTheory.SqTop.ThbSt ∧ GlobalTheory.SqTop.OneSqSt ∧ GlobalTheory.SqTop.BotSmall ∧ GlobalTheory.SqTop.BotNe ∧ GlobalTheory.SqTop.FieldDat ∧ GlobalTheory.SqTop.TorEx ∧ GlobalTheory.SqTop.DenEx ∧ GlobalTheory.SqTop.BotEx ∧ GlobalTheory.SqTop.LNe ∧ GlobalTheory.SqTop.TriEx ∧ GlobalTheory.SqTop.Tower := by
+  intro hHD hPr hFE hTD hTr hZD hRefl hTI hLM
+  have hS := GlobalTheory.T.completedHeckeL_bounded_in_vertical_strips
+  have hInp := GlobalTheory.T.cmThetaNormBoundHypotheses_satisfied
+  have hF : FieldDat := GlobalTheory.SqTop.fieldDat
+  have hL : LNe := GlobalTheory.SqTop.lNe_of_functionalEquation hFE hS hF
+  have hLB : LBound := GlobalTheory.T.heckeLValue_upperBound_permutedWeights_of_FE hFE hS hF
+  have hTor : TorEx := GlobalTheory.ToricExist.torEx hTr hF hL
+  have hBA : BetaArch := GlobalTheory.T.betaConjugate_mean_logAbs_bound_of_transport hTr hF hLB hTor
+  have hDE : DenEx := GlobalTheory.DenExist.denEx hZD hF
+  have hDS : DenSum := GlobalTheory.DenSumPf.denSum hZD hF
+  have hThb : ThbSt := GlobalTheory.T.toricValueHeightBound_of_denominatorsMeans hTD hF hTor hDE hDS hBA
+  have hBS : BotSmall := GlobalTheory.SqTop.BotSmallProof.botSmall_holds
+  have hBC : BotConst := GlobalTheory.T.bottom_constant_of_theta hPr hTI hLM hInp hBS hL
+  have hBE : BotEx := GlobalTheory.T.bottomPairs_exist_baseTuple hInp
+  have hBET : BotExT := GlobalTheory.T.bottomPairsExistEveryTuple_of_cmThetaHypotheses hInp
+  have hNB : NormBig := GlobalTheory.T.norm_big_of_nonvanishing hPr hInp hL
+  have hRL : RhoLow := GlobalTheory.T.lValueRatio_lower_bound_gauge hTD hF hTor
+  have hTri : TriEx := GlobalTheory.T.triple_existence_of_theta hHD hPr hTI hLM hL
+  have hBN : BotNe := GlobalTheory.T.bottom_nonvanishing_from_inputs hPr hTI hLM hInp hL hBS hNB hTri
+  have hTw : Tower := GlobalTheory.T.tower_of_theta_matching hPr hTI hLM hL
+  have hOne : OneSqSt := GlobalTheory.T.square_ratio_valuation_without_norm_formula hInp hL hTor hBS hBET hNB hBN hTri hTw hBC hRefl hRL
+  exact ⟨hDS, hThb, hOne, hBS, hBN, hF, hTor, hDE, hBE, hL, hTri, hTw⟩
+end GlobalTheory.SqTop

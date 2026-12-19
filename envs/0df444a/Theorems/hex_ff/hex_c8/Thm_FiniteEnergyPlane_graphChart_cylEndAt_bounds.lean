@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c8.Thm_FiniteEnergyPlane_graphChart_cylEndAt_bounds
 -- name    : FiniteEnergyPlane.graphChart_cylEndAt_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-18T09:56:22.069822+00:00
 -- url     : https://prove2.me/theorems/ffc8be38-5f6e-5f6a-a509-e7c5f8128069

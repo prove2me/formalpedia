@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d7.Thm_WilliamsonShmoys_planar_component_link_exists
 -- name    : WilliamsonShmoys.planar_component_link_exists
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T05:50:18.635765+00:00
 -- url     : https://prove2.me/theorems/add762e5-35a4-4393-a063-7af1096b0bd6

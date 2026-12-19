@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_de.Thm_UpperTheory_V_Ws_Pu_cpAlg
 -- name    : UpperTheory.V.Ws.Pu.cpAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:43:53.080599+00:00
 -- url     : https://prove2.me/theorems/d0defd52-6f02-5497-a0ac-8372ae069222

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3b.Thm_GroundTheory_Automorphic_Parabolic_hasFiniteLength_jacquetRep_parabolicInd_of_isCuspidal
 -- name    : GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_parabolicInd_of_isCuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:49:58.620135+00:00
 -- url     : https://prove2.me/theorems/b13b0605-ef81-491d-878f-b8faf7131dd7

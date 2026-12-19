@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ec.Thm_UpperTheory_V_Af_slopesOf
 -- name    : UpperTheory.V.Af.slopesOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:31:57.929812+00:00
 -- url     : https://prove2.me/theorems/22ec8dc5-c5c9-56cd-8225-3d60c7d57ceb

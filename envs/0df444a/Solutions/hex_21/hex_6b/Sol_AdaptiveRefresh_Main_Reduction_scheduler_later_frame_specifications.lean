@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AdaptiveRefresh.Main.Reduction.scheduler_later_frame_specifications
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @diandian
 -- created : 2026-12-17T00:20:42.463536+00:00
 -- url     : https://prove2.me/submissions/c1d29fac-e9e5-4e0e-9b92-18d0d5400dcd
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_24.hex_69.Def_AdaptiveRefresh_Main_Reduction_SchedulerLaterFrame
 import Theorems.hex_30.hex_21.Thm_AdaptiveRefresh_Main_Reduction_scheduler_dense_boundaries_specifications

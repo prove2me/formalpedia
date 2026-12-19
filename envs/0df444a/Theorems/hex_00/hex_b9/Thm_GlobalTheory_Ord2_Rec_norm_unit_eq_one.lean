@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_b9.Thm_GlobalTheory_Ord2_Rec_norm_unit_eq_one
 -- name    : GlobalTheory.Ord2.Rec.norm_unit_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T10:21:57.114571+00:00
 -- url     : https://prove2.me/theorems/00b9ab60-1d17-5927-b824-27c14e3ef233

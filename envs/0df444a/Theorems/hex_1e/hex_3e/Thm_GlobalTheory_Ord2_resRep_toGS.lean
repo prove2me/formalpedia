@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_3e.Thm_GlobalTheory_Ord2_resRep_toGS
 -- name    : GlobalTheory.Ord2.resRep_toGS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:21:24.649648+00:00
 -- url     : https://prove2.me/theorems/1e3ed4b9-c95a-572a-9baf-c08c2499e505

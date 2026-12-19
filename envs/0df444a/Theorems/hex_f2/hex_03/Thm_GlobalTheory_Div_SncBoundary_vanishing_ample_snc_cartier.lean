@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_03.Thm_GlobalTheory_Div_SncBoundary_vanishing_ample_snc_cartier
 -- name    : GlobalTheory.Div.SncBoundary.vanishing_ample_snc_cartier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:34:39.641076+00:00
 -- url     : https://prove2.me/theorems/f203e6da-cf30-57ad-b1f4-b42f8e6095b0

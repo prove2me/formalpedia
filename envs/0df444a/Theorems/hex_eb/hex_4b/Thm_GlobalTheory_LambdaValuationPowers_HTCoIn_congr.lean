@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_4b.Thm_GlobalTheory_LambdaValuationPowers_HTCoIn_congr
 -- name    : GlobalTheory.LambdaValuationPowers.HTCoIn.congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:53:18.854491+00:00
 -- url     : https://prove2.me/theorems/eb4bc060-59c3-5e30-9694-5124ec3dcd4f

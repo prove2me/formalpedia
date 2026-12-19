@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_00.Thm_GroundTheory_Automorphic_CuspidalSpectrum_injOn_cuspToL2
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.injOn_cuspToL2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T08:08:44.999652+00:00
 -- url     : https://prove2.me/theorems/0100a7db-bccd-52d0-9b4a-e36b279f5f7f

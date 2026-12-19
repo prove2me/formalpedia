@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_7a.Thm_period_ring_base_base_fs_surj
 -- name    : period_ring_base.base_fs_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T23:02:19.916156+00:00
 -- url     : https://prove2.me/theorems/e97a75c1-96fe-515e-a1c3-02eec75c1ae0

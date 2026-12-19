@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_7a.Thm_GlobalTheory_Mem_RsCoef_read_iso
 -- name    : GlobalTheory.Mem.RsCoef.read_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:20:45.292698+00:00
 -- url     : https://prove2.me/theorems/dc7a8c26-a8ad-51c1-85fc-0644fab6ad76

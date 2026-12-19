@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_67.Thm_QAlgorithms_Papers_Independent_Support21_P18_twirling_reduction
 -- name    : QAlgorithms.Papers.Independent.Support21.P18.twirling_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T04:52:19.728765+00:00
 -- url     : https://prove2.me/theorems/c167d42f-4b27-4e98-950f-79e47368a53e

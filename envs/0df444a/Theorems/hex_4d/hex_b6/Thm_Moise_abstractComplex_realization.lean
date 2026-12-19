@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b6.Thm_Moise_abstractComplex_realization
 -- name    : Moise.abstractComplex_realization
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T20:19:17.483501+00:00
 -- url     : https://prove2.me/theorems/4db6ac3c-34ea-5ee9-94b6-fac8b7f74538

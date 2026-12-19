@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_69.Thm_UpperTheory_KN_scaled_fock_form_mem_mtLat_iff
 -- name    : UpperTheory.KN.scaled_fock_form_mem_mtLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:18:52.560481+00:00
 -- url     : https://prove2.me/theorems/83690cd6-c3e0-5b5d-852f-0ac3197e4f64

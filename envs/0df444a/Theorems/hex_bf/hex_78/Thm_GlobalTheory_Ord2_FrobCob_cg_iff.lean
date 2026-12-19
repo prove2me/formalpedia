@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_78.Thm_GlobalTheory_Ord2_FrobCob_cg_iff
 -- name    : GlobalTheory.Ord2.FrobCob.cg_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:16:13.250155+00:00
 -- url     : https://prove2.me/theorems/bf7840da-ac8c-5196-b680-6a87530c4b89

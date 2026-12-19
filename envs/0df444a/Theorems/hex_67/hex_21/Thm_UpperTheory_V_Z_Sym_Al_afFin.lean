@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_21.Thm_UpperTheory_V_Z_Sym_Al_afFin
 -- name    : UpperTheory.V.Z.Sym.Al.afFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:52:53.074371+00:00
 -- url     : https://prove2.me/theorems/67210d26-4112-5558-8024-d6b8ebde8eaa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_53.Thm_GroundTheory_ProfCoh_CompactGroupDualityHypotheses_bijective_succ
 -- name    : GroundTheory.ProfCoh.CompactGroupDualityHypotheses.bijective_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:22.013483+00:00
 -- url     : https://prove2.me/theorems/27536360-84fa-50a4-9b88-bb385fa7beb7

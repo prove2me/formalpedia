@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_67.Thm_QAlgorithms_Papers_Independent_Intakenext100_P45_quantumNeymanPearson
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P45.quantumNeymanPearson
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T05:57:31.203167+00:00
 -- url     : https://prove2.me/theorems/8d670e35-4245-46d3-98b3-055dee776678

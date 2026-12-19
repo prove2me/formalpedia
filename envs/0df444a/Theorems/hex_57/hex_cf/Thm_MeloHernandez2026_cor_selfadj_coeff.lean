@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_cf.Thm_MeloHernandez2026_cor_selfadj_coeff
 -- name    : MeloHernandez2026.cor_selfadj_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T10:35:09.411193+00:00
 -- url     : https://prove2.me/theorems/57cfabab-3a74-5b63-81a6-2ca2a3ed05be

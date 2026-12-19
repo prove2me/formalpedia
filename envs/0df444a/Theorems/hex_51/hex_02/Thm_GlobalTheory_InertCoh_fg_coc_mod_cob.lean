@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_02.Thm_GlobalTheory_InertCoh_fg_coc_mod_cob
 -- name    : GlobalTheory.InertCoh.fg_coc_mod_cob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:14:13.992091+00:00
 -- url     : https://prove2.me/theorems/5102c5bd-5bf7-59f0-a768-1fc99d458fd4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_2c.Thm_WilliamsonShmoys_planar_drawingOn_add_edge_geometry
 -- name    : WilliamsonShmoys.planar_drawingOn_add_edge_geometry
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T13:44:57.300565+00:00
 -- url     : https://prove2.me/theorems/412cb47a-76a2-44cf-8ea3-7bbffdce5ead

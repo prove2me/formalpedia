@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e7.Thm_GlobalTheory_SqTower_tower
 -- name    : GlobalTheory.SqTower.tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T04:43:20.994878+00:00
 -- url     : https://prove2.me/theorems/59e7da56-6ad5-5096-8d6d-80d11f2927f6

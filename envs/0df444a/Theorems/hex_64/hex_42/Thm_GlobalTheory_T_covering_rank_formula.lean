@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_42.Thm_GlobalTheory_T_covering_rank_formula
 -- name    : GlobalTheory.T.covering_rank_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T20:05:26.024807+00:00
 -- url     : https://prove2.me/theorems/64421ec9-2528-5043-bfd2-fbfe81914096

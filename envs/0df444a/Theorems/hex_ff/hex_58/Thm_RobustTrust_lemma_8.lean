@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_58.Thm_RobustTrust_lemma_8
 -- name    : RobustTrust.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:41:10.474532+00:00
 -- url     : https://prove2.me/theorems/ff582add-fda1-5932-9222-4961b918a4d1

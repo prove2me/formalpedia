@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a2.Thm_AxiomaticProportionality_observation_28_univ_axioms_pjr
 -- name    : AxiomaticProportionality.observation_28_univ_axioms_pjr
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:37:12.045573+00:00
 -- url     : https://prove2.me/theorems/12a2ca04-9377-5cc2-a543-9ee29fe22ea5

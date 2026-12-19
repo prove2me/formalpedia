@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_9f.Thm_GlobalTheory_UMin_KeySmall_key_unit_trait
 -- name    : GlobalTheory.UMin.KeySmall.key_unit_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:02:33.716487+00:00
 -- url     : https://prove2.me/theorems/b19f9df9-9586-503d-9cd7-d0cc7e52fbf7

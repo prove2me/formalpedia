@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b5.Thm_GlobalTheory_T_coboundary_of_orthogonal_dualCharacter_modPrimePow
 -- name    : GlobalTheory.T.coboundary_of_orthogonal_dualCharacter_modPrimePow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:09:45.025718+00:00
 -- url     : https://prove2.me/theorems/c5b5a844-9200-5348-b28e-cd336315f265

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1c.Thm_GlobalTheory_XTermLaw_law
 -- name    : GlobalTheory.XTermLaw.law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:07:41.761791+00:00
 -- url     : https://prove2.me/theorems/5c1c1694-f0f6-5992-8eba-471f7535b6c0

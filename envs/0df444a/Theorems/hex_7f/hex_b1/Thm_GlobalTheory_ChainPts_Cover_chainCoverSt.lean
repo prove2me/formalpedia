@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_b1.Thm_GlobalTheory_ChainPts_Cover_chainCoverSt
 -- name    : GlobalTheory.ChainPts.Cover.chainCoverSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:55:22.897129+00:00
 -- url     : https://prove2.me/theorems/7fb1b137-24a4-55cf-8547-080c77ad2be6

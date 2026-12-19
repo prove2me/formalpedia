@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_8a.Thm_DelegUnique_matching_pennies_unique_cce
 -- name    : DelegUnique.matching_pennies_unique_cce
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:58:12.039489+00:00
 -- url     : https://prove2.me/theorems/088a86b5-20a4-503a-aca5-4a378d06ab79

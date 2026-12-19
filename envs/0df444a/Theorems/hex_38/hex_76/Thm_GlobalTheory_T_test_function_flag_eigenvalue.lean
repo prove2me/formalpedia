@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_76.Thm_GlobalTheory_T_test_function_flag_eigenvalue
 -- name    : GlobalTheory.T.test_function_flag_eigenvalue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T03:03:10.148861+00:00
 -- url     : https://prove2.me/theorems/3876d574-992c-5bee-b3a7-9bfcab3bf6bc

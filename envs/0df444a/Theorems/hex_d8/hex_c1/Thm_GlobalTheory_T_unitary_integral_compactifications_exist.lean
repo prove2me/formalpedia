@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c1.Thm_GlobalTheory_T_unitary_integral_compactifications_exist
 -- name    : GlobalTheory.T.unitary_integral_compactifications_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T03:15:20.06549+00:00
 -- url     : https://prove2.me/theorems/d8c1f142-19a4-5300-b3d8-a1ba432fa99a

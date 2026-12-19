@@ -1,0 +1,72 @@
+-- Prove2me | solution 1 for GlobalTheory.BundleChernComparison.chainWSt
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-18T16:50:03.401496+00:00
+-- url     : https://prove2.me/submissions/4c314f0f-0b2a-442d-b011-29c5620039df
+
+import Mathlib
+import Definitions.hex_44.hex_5a.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsX
+import Definitions.hex_1d.hex_49.Def_Development_AbelianVarietyTheory_Definitions_Divisors_HypothesesX
+import Definitions.hex_96.hex_b9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasChainW
+import Definitions.hex_11.hex_17.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__PrismaticDieudonnePerfd_e5b6444a9195bfaf
+import Definitions.hex_52.hex_e7.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ScholzeWeinsteinB_b46feb887be11d09
+import Definitions.hex_4e.hex_39.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__RegularAlteration_b78583d90351b40e
+import Definitions.hex_63.hex_94.Def_Development_AbelianVarietyTheory_Definitions_Divisors_GrNormCompCast
+import Definitions.hex_e2.hex_bb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EquivariantChainPointsHypStatement
+import Definitions.hex_21.hex_aa.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GroupStructureOfPublishedInputsStatement
+import Definitions.hex_8b.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemOpnOfSpecializes
+import Definitions.hex_a1.hex_0a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChainPointsReadLieStatement
+import Definitions.hex_d5.hex_89.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChainPointsOmegaStableStatement
+import Definitions.hex_af.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChainPtsWStOfEqChainSt
+import Definitions.hex_dd.hex_72.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChainStatementOfPublishedInputs
+import Theorems.hex_57.hex_27.Thm_GlobalTheory_BundleChernComparison_hasChainW_of_pts
+import Theorems.hex_b5.hex_6c.Thm_Formalism_L2_Geo_FormsPkg_MjSat_all
+import Theorems.hex_42.hex_f8.Thm_Formalism_ThetaLiftIndependence_FiniteFieldPlancherel_orth
+import Theorems.hex_9a.hex_8d.Thm_GlobalTheory_AbLaw_FromCube_cube
+import Theorems.hex_7e.hex_0d.Thm_GlobalTheory_ArInt_Model_IsConst_dual
+import Theorems.hex_09.hex_b9.Thm_GlobalTheory_ChainPts_Forget_chainPtsWSt_of_eqChainSt
+import Theorems.hex_c0.hex_b0.Thm_GlobalTheory_GroupBplus_GroupSt_all
+import Theorems.hex_61.hex_a3.Thm_GlobalTheory_GroupBplus_genericSt
+import Theorems.hex_13.hex_66.Thm_GlobalTheory_HermFrame_IsHermFrame_dual
+import Theorems.hex_0b.hex_75.Thm_GlobalTheory_LieVB_IsEigenProj_dual
+import Theorems.hex_3e.hex_00.Thm_GlobalTheory_PairingLevels_Rep_cube
+import Theorems.hex_03.hex_44.Thm_GlobalTheory_PsiSpread_Extends_cube
+import Theorems.hex_c0.hex_5d.Thm_GlobalTheory_T_chain_points_omega_stable
+import Theorems.hex_75.hex_89.Thm_GlobalTheory_T_chain_points_read_lie
+import Theorems.hex_bb.hex_ba.Thm_GlobalTheory_T_equivariant_chain_points_hyp
+import Theorems.hex_2d.hex_fd.Thm_GlobalTheory_T_group_structure_of_published_inputs
+import Theorems.hex_43.hex_8b.Thm_GlobalTheory_VB_ActsThrough_dual
+import Theorems.hex_e5.hex_db.Thm_GlobalTheory_VB_IsEquivariant_dual
+import Theorems.hex_83.hex_0e.Thm_GlobalTheory_Weight_IsConj_dual
+import Theorems.hex_16.hex_58.Thm_GlobalTheory_Weight_IsSmooth_dual
+import Theorems.hex_ac.hex_f2.Thm_ReciprocityTheory_ChartRestriction_G_FD_FundamentalDomainTranslate_orth
+import Theorems.hex_99.hex_b8.Thm_ReciprocityTheory_L2DbarEstimates_I_dual
+import Theorems.hex_b5.hex_f6.Thm_ReciprocityTheory_PGsh_L2_h2
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry IsLocalRing MvPolynomial
+open ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor Formalism.BasicNotions Formalism.MainNotions Formalism.BasicNotions.DV Formalism.DegreeFormula Formalism.MainNotions.LatticeTransfer Formalism.MainNotions.WeightThresholdDefs
+open GlobalTheory GlobalTheory.QCoh GlobalTheory.CechPic GlobalTheory.Vert GlobalTheory.ShFam GlobalTheory.ShFam.Pad GlobalTheory.Mean4O GlobalTheory.MixedLocalChains GlobalTheory.BundleChernComparison
+open GlobalTheory.ChainPts
+open GlobalTheory GlobalTheory.BundleChernComparison
+namespace GlobalTheory.BundleChernComparison
+theorem _root_.solution : GlobalTheory.CovTop.HypothesesXH → GlobalTheory.CovTop.Hypotheses2 → GlobalTheory.CovHt.HypothesesH → GlobalTheory.Published.RegularAlteration →
+    GlobalTheory.Published.ScholzeWeinsteinB → GlobalTheory.Published.PrismaticDieudonnePerfd → ChainWSt :=
+  fun hx h2 hH _ _ hP D O hO p _ W hW jc hpin z =>
+    hasChainW_of_pts z jc
+      (GlobalTheory.ChainPts.Forget.chainPtsWSt_of_eqChainSt
+        (GlobalTheory.T.equivariant_chain_points_hyp h2 hH hP
+          (GlobalTheory.GroupBplus.GroupSt.all (GlobalTheory.T.group_structure_of_published_inputs hx.ray hx.orth hx.dual hx.cube) GlobalTheory.GroupBplus.genericSt))
+        D O hO p W hW jc hpin z)
+      (GlobalTheory.T.chain_points_read_lie D O hO p W hW jc hpin z) (GlobalTheory.T.chain_points_omega_stable D O hO p W hW jc hpin z)
+end GlobalTheory.BundleChernComparison

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_cb.Thm_GlobalTheory_T_covers_badAt_of_deep_good_size_flat_degree
 -- name    : GlobalTheory.T.covers_badAt_of_deep_good_size_flat_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T02:05:25.525133+00:00
 -- url     : https://prove2.me/theorems/b9cb4e1f-1e67-5a96-bacf-1b2d85797c17

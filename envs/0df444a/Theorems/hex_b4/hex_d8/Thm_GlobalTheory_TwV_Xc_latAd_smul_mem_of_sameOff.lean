@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d8.Thm_GlobalTheory_TwV_Xc_latAd_smul_mem_of_sameOff
 -- name    : GlobalTheory.TwV.Xc.latAd_smul_mem_of_sameOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:50:39.986478+00:00
 -- url     : https://prove2.me/theorems/b4d8e28e-15e8-5469-a592-68907cdeb0fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_37.Thm_GlobalTheory_T_eqOffPrime_kernelLattices_of_agreeAway
 -- name    : GlobalTheory.T.eqOffPrime_kernelLattices_of_agreeAway
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T00:11:16.784895+00:00
 -- url     : https://prove2.me/theorems/d7370d22-2a28-54e1-bff8-49e547741012

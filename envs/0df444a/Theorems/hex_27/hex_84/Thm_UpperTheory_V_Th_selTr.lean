@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_84.Thm_UpperTheory_V_Th_selTr
 -- name    : UpperTheory.V.Th.selTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:20:10.8544+00:00
 -- url     : https://prove2.me/theorems/27842d40-e824-5933-ab3b-ce8c23bb9340

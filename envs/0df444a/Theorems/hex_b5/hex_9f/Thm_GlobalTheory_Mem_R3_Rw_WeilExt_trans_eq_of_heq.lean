@@ -1,0 +1,91 @@
+-- Prove2me | Theorems.hex_b5.hex_9f.Thm_GlobalTheory_Mem_R3_Rw_WeilExt_trans_eq_of_heq
+-- name    : GlobalTheory.Mem.R3.Rw.WeilExt.trans_eq_of_heq
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-12-18T23:50:36.690379+00:00
+-- url     : https://prove2.me/theorems/b59ff21f-9bf0-55a8-b297-daf010998e31
+-- title:
+--   Weil Ext: trans eq of heq
+-- statement:
+--   The Weil Ext construction uses the trans eq of heq property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsCharacterisedDataWeilEnlargedBase.lean#L54-L60
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsCharacterisedDataWeilEnlargedBase.lean#L54-L60
+
+import Mathlib
+import Definitions.hex_ee.hex_b2.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsBaseEnlargementFixedCoefFieldOfCoeffEnlargemen
+import Definitions.hex_77.hex_c7.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_Forms
+import Definitions.hex_5f.hex_86.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CoefAEqOfHeq
+import Definitions.hex_62.hex_a6.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam
+import Definitions.hex_8d.hex_47.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn
+import Definitions.hex_b0.hex_44.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b
+import Definitions.hex_da.hex_d8.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__GreenCuspidalIff_7e75138a724f7143
+import Definitions.hex_88.hex_6f.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ExistsIsBIffCoreB
+import Definitions.hex_bb.hex_19.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__WeilRepresentationUnitaryPair_ea616377c41c0a47
+import Definitions.hex_59.hex_46.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DsExistsOfDiscreteSeriesExists_0140fb83f6ff0c4c
+import Definitions.hex_be.hex_77.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e
+import Definitions.hex_d7.hex_51.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63
+import Definitions.hex_cb.hex_aa.Def_Formalism_LocalToGlobal_IndefiniteReal_LinksStage
+import Definitions.hex_22.hex_ed.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CrdOver
+import Definitions.hex_c3.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqCjOneSmul
+import Definitions.hex_26.hex_2c.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LinksAnalyticHypothesesOfWeilRepHarishChandraStatement
+import Definitions.hex_a5.hex_b9.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntertwinersAndLiftsExistAtChoices
+import Definitions.hex_3a.hex_12.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StandardLatticesDiagonal
+import Definitions.hex_9b.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EventuallyDefiniteSpacesStandardAndLarge
+import Definitions.hex_a0.hex_f5.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LiftCharactersAgreeOverEnlargedBaseStatement
+import Definitions.hex_5f.hex_4f.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GoodIdempotentCoefficientsAgreeEnlargedBaseStatement
+import Definitions.hex_13.hex_30.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FormGroupsModelsActionsMeasuresBasesCharacterise
+import Definitions.hex_a8.hex_26.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ReferenceTupleWeilDatumVectorPolynomialMapEnlarg
+import Definitions.hex_76.hex_bc.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ReferenceTupleHilbertModelDefiniteFormsEnlarged
+import Definitions.hex_9c.hex_25.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ThetaLiftAtReferenceTupleOverEnlargedBaseStatement
+import Definitions.hex_ac.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FiniteGroupCharacterEqProductResidualCharactersEStatement
+import Definitions.hex_23.hex_eb.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_RationalDefiniteFormsLargerFieldCombinationSmall
+import Definitions.hex_86.hex_24.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ReferenceTupleRationalFormLiftsAlgebraicEnlarged
+import Definitions.hex_a6.hex_e4.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCopiesReferenceObjectsOverEnlargedBase
+import Definitions.hex_36.hex_6a.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCharacterisedDataWeilEnlargedBase
+import Theorems.hex_0f.hex_1a.Thm_Formalism_L2_Col_SameAt_trans
+import Theorems.hex_94.hex_b9.Thm_Formalism_L2_NG_AlgWt_Iso_trans
+import Theorems.hex_a1.hex_50.Thm_Formalism_L2_NG_IsoRep_trans
+import Theorems.hex_e1.hex_30.Thm_Formalism_L2_Pj_IsCoreIso_trans
+import Theorems.hex_22.hex_b5.Thm_GlobalTheory_ArcQ_ThMul_trans
+import Theorems.hex_95.hex_22.Thm_GlobalTheory_CoverDS_UnitEquiv_trans
+import Theorems.hex_03.hex_2c.Thm_GlobalTheory_FibreFrame_Rep_trans
+import Theorems.hex_a7.hex_33.Thm_GlobalTheory_FrameGen_Rel_trans
+import Theorems.hex_ab.hex_c7.Thm_GlobalTheory_FramedBaseChange_trans
+import Theorems.hex_47.hex_a2.Thm_GlobalTheory_GalTheta_IsTr_trans
+import Theorems.hex_10.hex_54.Thm_GlobalTheory_GenericFreeness_HasBasisAway_trans
+import Theorems.hex_a6.hex_8d.Thm_GlobalTheory_IsoDesc_IsQuot_trans
+import Theorems.hex_44.hex_31.Thm_GlobalTheory_KeyLine_IsLinePt_trans
+import Theorems.hex_60.hex_54.Thm_GlobalTheory_LocalQuad_HermClass_Congr_trans
+import Theorems.hex_8d.hex_b9.Thm_GlobalTheory_Mem_Top_Bl_StepW_trans
+import Theorems.hex_c5.hex_6e.Thm_GlobalTheory_Mem_Top_GroupRetwisting_Step_trans
+import Theorems.hex_70.hex_2c.Thm_GlobalTheory_QuadSymbol_NormBaseChange_NormsEscape_trans
+import Theorems.hex_31.hex_a5.Thm_GlobalTheory_Reg_Reframe_trans
+import Theorems.hex_86.hex_fb.Thm_GlobalTheory_SS_ArcInf_Rel_trans
+import Theorems.hex_35.hex_8f.Thm_GlobalTheory_SS_Smoothening_Cov_trans
+import Theorems.hex_cb.hex_c2.Thm_GlobalTheory_SmGL_IsSubquotient_trans
+import Theorems.hex_6a.hex_cf.Thm_GlobalTheory_UU_TorusCompat_trans
+import Theorems.hex_d3.hex_07.Thm_ReciprocityTheory_AnForm_R_WData_trans
+import Theorems.hex_1b.hex_8a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_trans
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.MainNotions.S MeasureTheory IsDedekindDomain NumberField
+open Formalism.L2.Theta Formalism.L2.DIV Formalism.L2.Indef Formalism.L2.Rows Formalism.IndefR Formalism.IndefR.Links Formalism.IndefR.Lev Formalism.IndefR.Cx Formalism.IndefR.RecTie
+open scoped TensorProduct InnerProductSpace ComplexOrder
+attribute [local instance] Formalism.BasicNotions.Host.cmStar Formalism.IndefR.principalLevelFrame.instCMHostI
+open GlobalTheory.Mem GlobalTheory.Mem.Col2 GlobalTheory.Mem.Top GlobalTheory.Mem.Top.GroupRetwisting GlobalTheory.Mem.Top.Bl GlobalTheory.Mem.R3 GlobalTheory.Mem.R3.Rw GlobalTheory.Mem.R3.Tr
+open GlobalTheory.Mem.KeepRef GlobalTheory.Mem.R3.Rw.WeilExt
+noncomputable section
+open GlobalTheory GlobalTheory.Mem GlobalTheory.Mem.R3 GlobalTheory.Mem.R3.Rw GlobalTheory.Mem.R3.Rw.WeilExt
+
+theorem GlobalTheory.Mem.R3.Rw.WeilExt.trans_eq_of_heq (X : Stages) {px : PreX X.B.toPre} {Pg Pg' : Finset (Pl X.toD7.host.E)} (e : Gc X.B px ≃* G0 Pg X.toD7.R.r)
+    (e' : Gc X.B px ≃* G0 Pg' X.toD7.R.r) (c : G0 Pg X.toD7.R.r ≃* G0g X.toD7.nd) (c' : G0 Pg' X.toD7.R.r ≃* G0g X.toD7.nd)
+    (hP : Pg = Pg') (h : HEq e e') (hc : HEq c c') : e.trans c = e'.trans c' := by sorry

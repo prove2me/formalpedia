@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_90.Thm_DecompCommonAgency_proposition_13
 -- name    : DecompCommonAgency.proposition_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:45:00.812002+00:00
 -- url     : https://prove2.me/theorems/53909f15-282e-55ee-8b49-980d7177f65d

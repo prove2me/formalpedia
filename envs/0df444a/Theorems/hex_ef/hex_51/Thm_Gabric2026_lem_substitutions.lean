@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_51.Thm_Gabric2026_lem_substitutions
 -- name    : Gabric2026.lem_substitutions
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T20:28:21.116889+00:00
 -- url     : https://prove2.me/theorems/ef51be36-4355-5a3d-b1b1-2a020f5cc794

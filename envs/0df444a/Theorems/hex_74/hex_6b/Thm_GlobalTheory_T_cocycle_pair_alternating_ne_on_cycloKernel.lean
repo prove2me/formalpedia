@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_6b.Thm_GlobalTheory_T_cocycle_pair_alternating_ne_on_cycloKernel
 -- name    : GlobalTheory.T.cocycle_pair_alternating_ne_on_cycloKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:14:50.515487+00:00
 -- url     : https://prove2.me/theorems/746b3a19-bc6b-5d2a-82d4-880037675ff4

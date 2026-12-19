@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a2.Thm_Gabric2026_lem_boundary_branching
 -- name    : Gabric2026.lem_boundary_branching
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T21:02:03.091408+00:00
 -- url     : https://prove2.me/theorems/a9a2c432-2b19-51f6-b11f-42db241ded6e

@@ -27795,10 +27795,6 @@
 {"parent": "OAI.NumberTheory.Beal.Mordell.piece639_q852", "child": "OAIQ852BL006", "via": ["solution"]}
 {"parent": "OAI.NumberTheory.Beal.Mordell.piece639_q852", "child": "OAI.NumberTheory.Beal.Mordell.Check.fast_eq_q852", "via": ["solution"]}
 {"parent": "OAI.NumberTheory.Beal.Mordell.piece639_q852", "child": "OAI.NumberTheory.Beal.Mordell.Check.sound_q852", "via": ["solution"]}
-{"parent": "ReputationExit.proposition_3", "child": "ReputationExit.reveal_equilibrium", "via": ["solution"]}
-{"parent": "ReputationExit.proposition_3", "child": "ReputationExit.proposition_3_design", "via": ["solution"]}
-{"parent": "ReputationExit.proposition_3", "child": "ReputationExit.nash_nonempty", "via": ["solution"]}
-{"parent": "ReputationExit.proposition_3", "child": "ReputationExit.pooling_equilibrium", "via": ["solution"]}
 {"parent": "GlobalTheory.T.charpoly_deRhamHomology_endomorphism_eq_map_ladic", "child": "GlobalTheory.DeRham.charpoly_push_eq", "via": ["solution"]}
 {"parent": "GlobalTheory.T.charpoly_deRhamHomology_endomorphism_eq_map_ladic", "child": "GlobalTheory.IndefiniteRowSideFullHecke.ClassZetaValuationBounds.ToricDenominatorLevel.exact", "via": ["solution"]}
 {"parent": "GlobalTheory.MovedAlg.moved_translate_algComb", "child": "Formalism.FourierDecayAlt.P.Qx8.IsLin.map_smul", "via": ["solution"]}

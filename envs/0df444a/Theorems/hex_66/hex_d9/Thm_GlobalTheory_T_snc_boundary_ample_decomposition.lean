@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d9.Thm_GlobalTheory_T_snc_boundary_ample_decomposition
 -- name    : GlobalTheory.T.snc_boundary_ample_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:08:34.735255+00:00
 -- url     : https://prove2.me/theorems/66d9071b-4409-5e74-97ba-90fc3517d1b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_54.Thm_UpperTheory_V_Sd_algCyc
 -- name    : UpperTheory.V.Sd.algCyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:29:36.258474+00:00
 -- url     : https://prove2.me/theorems/ed543e0e-7763-50ac-95ee-84a04086313d

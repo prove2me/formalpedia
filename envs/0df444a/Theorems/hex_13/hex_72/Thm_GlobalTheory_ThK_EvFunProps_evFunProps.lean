@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_72.Thm_GlobalTheory_ThK_EvFunProps_evFunProps
 -- name    : GlobalTheory.ThK.EvFunProps.evFunProps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:21:01.971113+00:00
 -- url     : https://prove2.me/theorems/1372544b-d15e-5880-a853-751062eb9dfa

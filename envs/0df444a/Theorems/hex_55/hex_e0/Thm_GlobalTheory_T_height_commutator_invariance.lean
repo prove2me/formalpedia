@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e0.Thm_GlobalTheory_T_height_commutator_invariance
 -- name    : GlobalTheory.T.height_commutator_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:54:49.770955+00:00
 -- url     : https://prove2.me/theorems/55e0935c-ef54-5a61-b22c-6ee8688c095b

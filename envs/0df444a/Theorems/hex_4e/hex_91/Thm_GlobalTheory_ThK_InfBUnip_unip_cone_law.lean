@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_91.Thm_GlobalTheory_ThK_InfBUnip_unip_cone_law
 -- name    : GlobalTheory.ThK.InfBUnip.unip_cone_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:11:17.982541+00:00
 -- url     : https://prove2.me/theorems/4e91f165-d64d-59dd-b5e8-5d9768245e35

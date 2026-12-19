@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_18.Thm_GlobalTheory_HeightCounting_Up_GridLg_exists_grid
 -- name    : GlobalTheory.HeightCounting.Up.GridLg.exists_grid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:01:04.714062+00:00
 -- url     : https://prove2.me/theorems/5f185d23-9f7c-514a-b472-0c63fbc155b7

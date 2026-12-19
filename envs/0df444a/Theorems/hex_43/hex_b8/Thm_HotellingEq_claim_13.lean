@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_b8.Thm_HotellingEq_claim_13
 -- name    : HotellingEq.claim_13
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:13:17.62539+00:00
 -- url     : https://prove2.me/theorems/43b8ab6a-9c5a-5954-aa4d-1d091d5f6d13

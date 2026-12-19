@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f3.Thm_WilliamsonShmoys_planar_drawing_join_unreachable_vertices__p2m_a5eabcd9_06a0_40fd_b7d2_c42404f6d529_a1
 -- name    : WilliamsonShmoys.planar_drawing_join_unreachable_vertices__p2m_a5eabcd9_06a0_40fd_b7d2_c42404f6d529_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T00:57:09.873718+00:00
 -- url     : https://prove2.me/theorems/2bf3c0fa-9c68-4a9d-aeed-15f64450a5fb

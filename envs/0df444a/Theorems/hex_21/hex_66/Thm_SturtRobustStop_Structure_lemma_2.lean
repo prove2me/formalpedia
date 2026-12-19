@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_66.Thm_SturtRobustStop_Structure_lemma_2
 -- name    : SturtRobustStop.Structure.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T01:12:47.218815+00:00
 -- url     : https://prove2.me/theorems/21666d82-e7c9-422a-a697-b3d1bbb5f3a6

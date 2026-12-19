@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f1.Thm_GlobalTheory_T_unif_pullback_of_canonical_on
 -- name    : GlobalTheory.T.unif_pullback_of_canonical_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T05:11:36.170758+00:00
 -- url     : https://prove2.me/theorems/b9f10fba-68f8-58c3-8e04-2e3f7b1aa635

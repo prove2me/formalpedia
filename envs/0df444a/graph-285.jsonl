@@ -1517,11 +1517,11 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToricTorsionSectionOfSpreadThroughLatticeMap", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorusPointSectionAlongSpreadingTraitStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToricTorsionSectionOfSpreadThroughLatticeMap", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EndOnId", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToricTorsionSectionOfSpreadThroughLatticeMap", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToricTorsionSectionEqTorusPointAtClosedPointFielStatement", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_T_transfer_of_rule4__b8c142f0b37b", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KeyRuleConstantAlongDeformationOfClausesStatement", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_T_transfer_of_rule4__b8c142f0b37b", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_T_transfer_of_rule4__b8c142f0b37b", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffTopMonEqZero", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_T_transfer_of_rule4__b8c142f0b37b", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KeyRuleConstantAlongDeformationOfClauses", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_T_transfer_of_rule4__b8c142f0b37b", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_KeyPBIff", "via": ["statement"]}
+{"parent": "P2M_GlobalTheory_T_transfer_of_rule4__b8c142f0b37b", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KeyRuleConstantAlongDeformationOfClausesStatement", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_T_transfer_of_rule4__b8c142f0b37b", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_T_transfer_of_rule4__b8c142f0b37b", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffTopMonEqZero", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_T_transfer_of_rule4__b8c142f0b37b", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KeyRuleConstantAlongDeformationOfClauses", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_T_transfer_of_rule4__b8c142f0b37b", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_KeyPBIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftTrans.isLift_trans", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsLocCompAndIsLocLoc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftTrans.isLift_trans", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_CyclicStrongAtCusp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftTrans.isLift_trans", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsNormVEqNormVUnderPow", "via": ["solution", "statement"]}

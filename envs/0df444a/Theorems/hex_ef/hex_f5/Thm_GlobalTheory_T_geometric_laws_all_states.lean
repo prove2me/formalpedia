@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f5.Thm_GlobalTheory_T_geometric_laws_all_states
 -- name    : GlobalTheory.T.geometric_laws_all_states
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T10:24:38.781901+00:00
 -- url     : https://prove2.me/theorems/eff52a1c-84ce-58f7-9e58-9bfab6ea89f5

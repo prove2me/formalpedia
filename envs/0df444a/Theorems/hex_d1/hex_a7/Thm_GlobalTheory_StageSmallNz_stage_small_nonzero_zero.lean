@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a7.Thm_GlobalTheory_StageSmallNz_stage_small_nonzero_zero
 -- name    : GlobalTheory.StageSmallNz.stage_small_nonzero_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T01:50:38.269737+00:00
 -- url     : https://prove2.me/theorems/d1a78163-5e3d-5f21-ae1b-48af7b97bfd1

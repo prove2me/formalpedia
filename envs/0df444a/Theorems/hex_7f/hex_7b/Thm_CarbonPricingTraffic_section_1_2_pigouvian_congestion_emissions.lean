@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_7b.Thm_CarbonPricingTraffic_section_1_2_pigouvian_congestion_emissions
 -- name    : CarbonPricingTraffic.section_1_2_pigouvian_congestion_emissions
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T12:14:57.741439+00:00
 -- url     : https://prove2.me/theorems/7f7b480c-5a11-56d8-9f0f-e575e7fed4d9

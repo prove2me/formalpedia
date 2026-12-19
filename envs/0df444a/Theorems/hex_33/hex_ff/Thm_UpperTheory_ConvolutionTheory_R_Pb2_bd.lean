@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ff.Thm_UpperTheory_ConvolutionTheory_R_Pb2_bd
 -- name    : UpperTheory.ConvolutionTheory.R.Pb2.bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:23:58.378904+00:00
 -- url     : https://prove2.me/theorems/33ff928f-e29f-530a-94a3-5d8320ac88d5

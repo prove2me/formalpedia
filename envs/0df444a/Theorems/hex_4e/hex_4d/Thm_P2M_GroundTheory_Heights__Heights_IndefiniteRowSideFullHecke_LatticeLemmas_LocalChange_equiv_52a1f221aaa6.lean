@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_4d.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_LatticeLemmas_LocalChange_equiv_52a1f221aaa6
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_LatticeLemmas_LocalChange_equiv_52a1f221aaa6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T13:24:34.609967+00:00
 -- url     : https://prove2.me/theorems/4e4dafd0-639b-5523-8ecc-45c56d51c5ec

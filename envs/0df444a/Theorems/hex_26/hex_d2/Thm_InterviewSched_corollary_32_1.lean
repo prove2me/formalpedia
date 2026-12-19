@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d2.Thm_InterviewSched_corollary_32_1
 -- name    : InterviewSched.corollary_32_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:12:33.923673+00:00
 -- url     : https://prove2.me/theorems/26d26cfa-79b3-56de-9ed1-5c9587b7d505

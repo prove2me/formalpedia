@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_84.Thm_GlobalTheory_T_mem_parahoric_of_scalar_action_on_ramifiedParahoricForm
 -- name    : GlobalTheory.T.mem_parahoric_of_scalar_action_on_ramifiedParahoricForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:18:32.40405+00:00
 -- url     : https://prove2.me/theorems/4b84a51e-529e-5023-b18a-a5c463be3174

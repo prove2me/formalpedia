@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_3d.Thm_Gabric2026_lem_join
 -- name    : Gabric2026.lem_join
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T20:30:23.898586+00:00
 -- url     : https://prove2.me/theorems/893da154-e5d1-5a7b-8f60-f215a5ae5db6

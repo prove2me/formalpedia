@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for UpperTheory.HilbertEisensteinWeightOne.FourierExpansionEisenstein.absolute_convergence_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-18T19:34:45.994959+00:00
+-- url     : https://prove2.me/submissions/a683cced-3edd-45c1-ab69-b1d52c84abb3
+
+import Definitions.hex_60.hex_0e.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_P5meas
+import Definitions.hex_70.hex_ac.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_GaussianWeightRealNonneg
+import Definitions.hex_16.hex_f2.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_KernelMeasureBoundAndMeasurability
+import Definitions.hex_f8.hex_f2.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_AbsoluteConvergenceHolds
+import Theorems.hex_06.hex_d1.Thm_UpperTheory_HilbertEisensteinWeightOne_FourierExpansionEisenstein_sAbs_of
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_52.hex_8d.Thm_Formalism_FourierDecayAlt_P_NFx4_NO_B1
+import Theorems.hex_42.hex_b1.Thm_UpperTheory_HilbertEisensteinWeightOne_FourierExpansionEisenstein_dominating_function_holds
+import Theorems.hex_7b.hex_44.Thm_UpperTheory_HilbertEisensteinWeightOne_FourierExpansionEisenstein_measurability_holds
+import Theorems.hex_ba.hex_bb.Thm_UpperTheory_HilbertEisensteinWeightOne_FourierExpansionEisenstein_measure_bound_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Neutral.B1 Formalism.L2.Host Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.BasicNotions Formalism.MainNotions.N Polynomial
+open GlobalTheory.CuspRep GlobalTheory.HeckeGal GlobalTheory.GalOfCusp UpperTheory.V.Af UpperTheory.V.Base
+open scoped Matrix SchwartzMap
+open MeasureTheory GroundTheory.Global GroundTheory.Global.IdeleGroup UpperTheory.V.Sd UpperTheory.V.Published
+open NumberField.mixedEmbedding
+open scoped Classical nonZeroDivisors
+open UpperTheory UpperTheory.HilbertEisensteinWeightOne UpperTheory.HilbertEisensteinWeightOne.FourierExpansionEisenstein
+open L5
+namespace UpperTheory.HilbertEisensteinWeightOne.FourierExpansionEisenstein
+theorem _root_.solution : SFin → SKern → SAbs :=
+  sAbs_of dominating_function_holds measure_bound_holds measurability_holds
+end UpperTheory.HilbertEisensteinWeightOne.FourierExpansionEisenstein

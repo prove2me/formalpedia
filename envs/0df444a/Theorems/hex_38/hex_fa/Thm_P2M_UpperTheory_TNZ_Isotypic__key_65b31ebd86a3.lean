@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fa.Thm_P2M_UpperTheory_TNZ_Isotypic__key_65b31ebd86a3
 -- name    : P2M_UpperTheory_TNZ_Isotypic__key_65b31ebd86a3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:34:03.61382+00:00
 -- url     : https://prove2.me/theorems/38faa114-1c44-5a83-ada0-c37298de65f4

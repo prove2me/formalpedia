@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_02.Thm_GlobalTheory_StageFactor_factor_stage
 -- name    : GlobalTheory.StageFactor.factor_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T03:44:01.07524+00:00
 -- url     : https://prove2.me/theorems/3002f30f-1c69-5a25-a16c-79283df9c932

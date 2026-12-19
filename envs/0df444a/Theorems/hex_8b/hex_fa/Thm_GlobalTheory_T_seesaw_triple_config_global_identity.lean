@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_fa.Thm_GlobalTheory_T_seesaw_triple_config_global_identity
 -- name    : GlobalTheory.T.seesaw_triple_config_global_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:07:02.807481+00:00
 -- url     : https://prove2.me/theorems/8bfaa59a-1174-5cae-8ec7-1cfc50f3800a

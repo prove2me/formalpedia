@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_88.Thm_QAlgorithms_Papers_Independent_Advance50_P29_haarEntryMoments
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.haarEntryMoments
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:26:28.384283+00:00
 -- url     : https://prove2.me/theorems/d8885452-7825-493e-a718-6d28fae32ffb

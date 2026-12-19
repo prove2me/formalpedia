@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7f.Thm_NetTraffic_PoissonFBM_lemma_2_fast
 -- name    : NetTraffic.PoissonFBM.lemma_2_fast
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T02:14:39.3041+00:00
 -- url     : https://prove2.me/theorems/3f7fa198-4c9a-4ed8-a383-dc1cfcab4e73

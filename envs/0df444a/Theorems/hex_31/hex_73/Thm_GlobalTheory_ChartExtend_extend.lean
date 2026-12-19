@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_73.Thm_GlobalTheory_ChartExtend_extend
 -- name    : GlobalTheory.ChartExtend.extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:42:45.475836+00:00
 -- url     : https://prove2.me/theorems/3173dbd1-a573-541b-b081-0cd0ecf14abb

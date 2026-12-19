@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_21.Thm_GlobalTheory_T_exists_sections_prescribed_reduction_finite_ext
 -- name    : GlobalTheory.T.exists_sections_prescribed_reduction_finite_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T03:17:38.638025+00:00
 -- url     : https://prove2.me/theorems/8821bb8a-b6ba-5720-988f-6b37c48b4576

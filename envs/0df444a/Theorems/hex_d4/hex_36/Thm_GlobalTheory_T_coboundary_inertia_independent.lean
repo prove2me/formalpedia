@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_36.Thm_GlobalTheory_T_coboundary_inertia_independent
 -- name    : GlobalTheory.T.coboundary_inertia_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:10:58.664758+00:00
 -- url     : https://prove2.me/theorems/d436fc15-5484-5cbe-b1b0-e7fb5114dfb0

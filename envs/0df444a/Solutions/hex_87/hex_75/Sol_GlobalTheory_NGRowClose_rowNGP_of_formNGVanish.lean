@@ -1,0 +1,53 @@
+-- Prove2me | solution 1 for GlobalTheory.NGRowClose.rowNGP_of_formNGVanish
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-18T23:22:41.131478+00:00
+-- url     : https://prove2.me/submissions/6ec6b4b9-dda4-4ac0-b788-7cfe5afb3e10
+
+import Mathlib
+import Definitions.hex_39.hex_f1.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FamDefs
+import Definitions.hex_a0.hex_03.Def_Development_AbelianVarietyTheory_Statements_CuspFrameWeights_FamilyGroupSumFactorsWeightAmplitude
+import Definitions.hex_b6.hex_ad.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NGAnalytic
+import Definitions.hex_e5.hex_46.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_DataInst
+import Definitions.hex_d7.hex_58.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_InVolumesAtOfSWS
+import Definitions.hex_47.hex_78.Def_Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GlobSet
+import Definitions.hex_dd.hex_d4.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NGVanish
+import Definitions.hex_bb.hex_83.Def_Development_AbelianVarietyTheory_Statements_CuspFrameWeights_StepAnalyticConstantsP
+import Definitions.hex_5e.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_CorankOnePairsNonGenericRowBoundOfRemainingPremiStatement
+import Definitions.hex_fe.hex_a0.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_NongenericRowStatementsOfFamilyStatementsStatement
+import Definitions.hex_ec.hex_b8.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyRowWeightSumUnfoldingIdentityProofStatement
+import Definitions.hex_69.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyGenericMassPositiveBoundedProofStatement
+import Definitions.hex_2d.hex_5a.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyGroupSumFactorsRowWeightAmplitudeProofStatement
+import Definitions.hex_ab.hex_06.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyLocalObjectsExistAtTermsProofStatement
+import Definitions.hex_3d.hex_79.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_NonGenericCorankOneTermsFamilyCutByDefectStatement
+import Definitions.hex_50.hex_1e.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_CorankOneNonGenericRowBoundClosed
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_a8.hex_f7.Thm_Formalism_MainNotions_Lnk_Mod_he
+import Theorems.hex_dc.hex_4a.Thm_GlobalTheory_T_corankOnePairsNonGenericRowBound_of_remaining_premises
+import Theorems.hex_de.hex_f6.Thm_GlobalTheory_T_familyGenericMassPositiveBounded_proof
+import Theorems.hex_a4.hex_af.Thm_GlobalTheory_T_familyGroupSumFactorsRowWeightAmplitude_proof
+import Theorems.hex_76.hex_ec.Thm_GlobalTheory_T_familyLocalObjectsExistAtTerms_proof
+import Theorems.hex_c2.hex_ed.Thm_GlobalTheory_T_familyRowWeightSumUnfoldingIdentity
+import Theorems.hex_89.hex_63.Thm_GlobalTheory_T_non_generic_corank_one_terms_family_cut_by_defect
+import Theorems.hex_f6.hex_50.Thm_GlobalTheory_T_nongeneric_row_statements_of_family_statements
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.L2.SG.NGCut Formalism.L2.SG.NGAnalytic GlobalTheory.NGRow
+open GlobalTheory GlobalTheory.NGRowClose
+namespace GlobalTheory.NGRowClose
+theorem _root_.solution (hSW : PI.VolStabS.MassDataS.SWXS) (hC : StepChoiceConstantsC)
+    (hP : StepPinExists) (hF : Formalism.L2.SG.NGVanish.FormNGC) (hB : StepThmBPinnedP) :
+    RowNGP := by
+  obtain ⟨h5, hw, h4, he⟩ := GlobalTheory.T.nongeneric_row_statements_of_family_statements GlobalTheory.T.non_generic_corank_one_terms_family_cut_by_defect
+  exact GlobalTheory.T.corankOnePairsNonGenericRowBound_of_remaining_premises hC hP hF hB (h5 GlobalTheory.T.familyRowWeightSumUnfoldingIdentity) (hw (GlobalTheory.T.familyGenericMassPositiveBounded_proof hSW))
+    (h4 GlobalTheory.T.familyGroupSumFactorsRowWeightAmplitude_proof) (he GlobalTheory.T.familyLocalObjectsExistAtTerms_proof)
+end GlobalTheory.NGRowClose

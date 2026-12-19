@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_9b.Thm_P2M_GroundTheory_Heights__Heights_Inter_VerticalDegree_full_30226b1c8e0b
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_VerticalDegree_full_30226b1c8e0b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:09.348087+00:00
 -- url     : https://prove2.me/theorems/a49b01af-ea38-5eed-a230-16baa7afa420

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_90.Thm_IdentifyControl_khot_regev_gap
 -- name    : IdentifyControl.khot_regev_gap
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T09:32:31.187895+00:00
 -- url     : https://prove2.me/theorems/6c90f28d-b2e4-5fcf-88a4-02c79bfc2ed4

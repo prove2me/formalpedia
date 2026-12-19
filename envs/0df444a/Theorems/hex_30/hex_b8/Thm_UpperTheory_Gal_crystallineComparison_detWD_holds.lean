@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_30.hex_b8.Thm_UpperTheory_Gal_crystallineComparison_detWD_holds
+-- name    : UpperTheory.Gal.crystallineComparison.detWD_holds
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-12-18T16:02:39.419007+00:00
+-- url     : https://prove2.me/theorems/30b856a2-c205-5a0a-b939-8085c9859997
+-- title:
+--   crystalline Comparison: det WD holds
+-- statement:
+--   The crystalline Comparison construction uses the det WD holds property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/AnnihilatorModels/PDetWD.lean#L48-L51
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/AnnihilatorModels/PDetWD.lean#L48-L51
+
+import Mathlib
+import Definitions.hex_f3.hex_f0.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_CommonModel
+import Definitions.hex_01.hex_fb.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_PWdModel
+import Definitions.hex_75.hex_d9.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_PDetCo
+import Definitions.hex_d5.hex_74.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_PDetRingS
+import Definitions.hex_49.hex_02.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_PDetUnit
+import Definitions.hex_e2.hex_3c.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_PDetBasis
+import Definitions.hex_50.hex_10.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_PDetCore
+import Definitions.hex_74.hex_5a.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_PDetWdLift
+import Definitions.hex_2e.hex_51.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_PDetMem
+import Definitions.hex_c6.hex_db.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_PDetWeil
+import Definitions.hex_de.hex_bc.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_PDetSpan
+import Definitions.hex_28.hex_d3.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_PDetCoLift
+import Definitions.hex_e2.hex_42.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_PDetOne
+import Definitions.hex_27.hex_02.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_PDetCommon
+import Definitions.hex_4d.hex_12.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_PDetWD
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.MainNotions.N Formalism.WeaklyAdmissibleFiltrations
+open GlobalTheory.WeilDeligne GlobalTheory.Pst GlobalTheory.GalOfCusp TensorProduct Module
+open UpperTheory.Gal.crystallineComparison
+open UpperTheory UpperTheory.Gal UpperTheory.Gal.crystallineComparison
+
+theorem UpperTheory.Gal.crystallineComparison.detWD_holds : DetWD := by sorry

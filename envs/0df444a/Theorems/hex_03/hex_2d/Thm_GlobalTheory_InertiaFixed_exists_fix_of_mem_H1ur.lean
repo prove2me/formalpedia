@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_2d.Thm_GlobalTheory_InertiaFixed_exists_fix_of_mem_H1ur
 -- name    : GlobalTheory.InertiaFixed.exists_fix_of_mem_H1ur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:02:24.298645+00:00
 -- url     : https://prove2.me/theorems/032d6391-bbb1-50c9-b4b2-1cc4ad81a97b

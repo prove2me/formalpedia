@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_4b.Thm_GlobalTheory_T_cell_weight_of_admissible_twist
 -- name    : GlobalTheory.T.cell_weight_of_admissible_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:17:39.182933+00:00
 -- url     : https://prove2.me/theorems/5b4b01c4-2c47-50d0-8905-6b63d5032c61

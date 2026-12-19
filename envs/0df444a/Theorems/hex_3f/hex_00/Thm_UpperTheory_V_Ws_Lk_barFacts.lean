@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_00.Thm_UpperTheory_V_Ws_Lk_barFacts
 -- name    : UpperTheory.V.Ws.Lk.barFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:00:29.515115+00:00
 -- url     : https://prove2.me/theorems/3f005ca8-d2fc-5630-8049-42a9a9a9bd11

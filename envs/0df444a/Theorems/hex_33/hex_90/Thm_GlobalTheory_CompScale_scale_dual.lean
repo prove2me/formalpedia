@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_90.Thm_GlobalTheory_CompScale_scale_dual
 -- name    : GlobalTheory.CompScale.scale_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:38:25.246979+00:00
 -- url     : https://prove2.me/theorems/33903ce6-ce10-5708-ac67-b4670efb1c36

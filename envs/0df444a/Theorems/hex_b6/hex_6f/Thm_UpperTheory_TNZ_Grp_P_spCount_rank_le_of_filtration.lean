@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_6f.Thm_UpperTheory_TNZ_Grp_P_spCount_rank_le_of_filtration
 -- name    : UpperTheory.TNZ.Grp.P_spCount.rank_le_of_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:40:01.741771+00:00
 -- url     : https://prove2.me/theorems/b66f409e-bec6-5d17-a4f8-eab4ab29049a

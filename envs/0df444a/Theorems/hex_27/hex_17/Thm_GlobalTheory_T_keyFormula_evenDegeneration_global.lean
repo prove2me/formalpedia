@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_17.Thm_GlobalTheory_T_keyFormula_evenDegeneration_global
 -- name    : GlobalTheory.T.keyFormula_evenDegeneration_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:18:36.793268+00:00
 -- url     : https://prove2.me/theorems/27177d17-2066-593c-8db1-e6d91cd34233

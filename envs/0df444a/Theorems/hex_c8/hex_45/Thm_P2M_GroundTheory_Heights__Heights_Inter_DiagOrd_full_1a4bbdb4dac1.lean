@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_45.Thm_P2M_GroundTheory_Heights__Heights_Inter_DiagOrd_full_1a4bbdb4dac1
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_DiagOrd_full_1a4bbdb4dac1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:35:10.552478+00:00
 -- url     : https://prove2.me/theorems/c8456343-f13e-5466-affe-3637cd5298e7

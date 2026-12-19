@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f0.Thm_GlobalTheory_ThK_SigmaVal_coneInfInt_sigma
 -- name    : GlobalTheory.ThK.SigmaVal.coneInfInt_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:14:38.704779+00:00
 -- url     : https://prove2.me/theorems/eff07379-35ca-58cb-bc06-8059b7662654

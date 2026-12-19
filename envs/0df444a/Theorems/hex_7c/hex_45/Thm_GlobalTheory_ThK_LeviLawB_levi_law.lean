@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_45.Thm_GlobalTheory_ThK_LeviLawB_levi_law
 -- name    : GlobalTheory.ThK.LeviLawB.levi_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:44:24.668598+00:00
 -- url     : https://prove2.me/theorems/7c454b6a-2741-55e8-988c-f82014f1c6e3

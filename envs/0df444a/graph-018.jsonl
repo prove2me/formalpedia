@@ -38982,8 +38982,8 @@
 {"parent": "InterdepSOS.KHL.display_6_7", "child": "InterdepSOS_KHL_Setting", "via": ["solution", "statement"]}
 {"parent": "InterdepSOS.KHL.lemma_6_2", "child": "InterdepSOS_KHL_Mechanisms", "via": ["statement"]}
 {"parent": "InterdepSOS.KHL.lemma_6_2", "child": "InterdepSOS_KHL_Setting", "via": ["statement"]}
-{"parent": "InterdepSOS.KHL.lemma_6_3", "child": "InterdepSOS_KHL_Mechanisms", "via": ["statement"]}
-{"parent": "InterdepSOS.KHL.lemma_6_3", "child": "InterdepSOS_KHL_Setting", "via": ["statement"]}
+{"parent": "InterdepSOS.KHL.lemma_6_3", "child": "InterdepSOS_KHL_Mechanisms", "via": ["solution", "statement"]}
+{"parent": "InterdepSOS.KHL.lemma_6_3", "child": "InterdepSOS_KHL_Setting", "via": ["solution", "statement"]}
 {"parent": "InterdepSOS.KHL.rs_ic_ir", "child": "InterdepSOS_KHL_Mechanisms", "via": ["solution", "statement"]}
 {"parent": "InterdepSOS.KHL.rs_ic_ir", "child": "InterdepSOS_KHL_Setting", "via": ["solution", "statement"]}
 {"parent": "InterdepSOS.KHL.rt_ic_ir", "child": "InterdepSOS_KHL_Mechanisms", "via": ["solution", "statement"]}
@@ -40040,8 +40040,8 @@
 {"parent": "InvMarketMaking.LOB.lemma_B_1", "child": "InvMarketMaking_LOB_J", "via": ["statement"]}
 {"parent": "InvMarketMaking.LOB.lemma_B_1", "child": "InvMarketMaking_LOB_goodEvent", "via": ["statement"]}
 {"parent": "InvMarketMaking.LOB.lemma_B_1", "child": "InvMarketMaking_LOB_lobRound", "via": ["statement"]}
-{"parent": "InvMarketMaking.LOB.proposition_4_3", "child": "InvMarketMaking_LOB_J", "via": ["statement"]}
-{"parent": "InvMarketMaking.LOB.proposition_4_3", "child": "InvMarketMaking_LOB_grid", "via": ["statement"]}
+{"parent": "InvMarketMaking.LOB.proposition_4_3", "child": "InvMarketMaking_LOB_J", "via": ["solution", "statement"]}
+{"parent": "InvMarketMaking.LOB.proposition_4_3", "child": "InvMarketMaking_LOB_grid", "via": ["solution", "statement"]}
 {"parent": "InvMarketMaking.LOB.proposition_6_11", "child": "InvMarketMaking_LOB_lobRound", "via": ["statement"]}
 {"parent": "InvMarketMaking.LOB.proposition_6_12", "child": "InvMarketMaking_LOB_IsRoundModel", "via": ["statement"]}
 {"parent": "InvMarketMaking.LOB.proposition_6_12", "child": "InvMarketMaking_LOB_lobRound", "via": ["statement"]}

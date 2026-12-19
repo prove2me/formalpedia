@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_96.Thm_GlobalTheory_ThK_LemF_coneFin_unipB
 -- name    : GlobalTheory.ThK.LemF.coneFin_unipB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:08:10.582435+00:00
 -- url     : https://prove2.me/theorems/63966c08-b35f-5de3-9f0a-aba1bf68b36a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_6c.Thm_GlobalTheory_FrameInt_main
 -- name    : GlobalTheory.FrameInt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T09:40:11.993471+00:00
 -- url     : https://prove2.me/theorems/336ccc42-7f25-512d-9643-976f5fdad757

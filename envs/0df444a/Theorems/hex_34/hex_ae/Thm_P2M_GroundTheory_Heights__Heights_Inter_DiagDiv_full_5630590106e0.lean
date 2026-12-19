@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ae.Thm_P2M_GroundTheory_Heights__Heights_Inter_DiagDiv_full_5630590106e0
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_DiagDiv_full_5630590106e0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:35:12.13848+00:00
 -- url     : https://prove2.me/theorems/34ae1250-ea9c-5ce4-989b-b36baa2b1554

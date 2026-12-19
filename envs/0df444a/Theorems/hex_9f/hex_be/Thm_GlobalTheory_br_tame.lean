@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_be.Thm_GlobalTheory_br_tame
 -- name    : GlobalTheory.br_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:45:57.425899+00:00
 -- url     : https://prove2.me/theorems/9fbeeb42-bb0a-51b8-84e5-740eefc3ef31

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ed.Thm_UpperTheory_V_Th_Coc_rel
 -- name    : UpperTheory.V.Th.Coc.rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:31:55.394298+00:00
 -- url     : https://prove2.me/theorems/b2eda473-4d79-5902-bc8f-b87fc53b447d

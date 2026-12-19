@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_4b.Thm_GlobalTheory_Ord2_LocW_normV_eq
 -- name    : GlobalTheory.Ord2.LocW.normV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:29:28.072471+00:00
 -- url     : https://prove2.me/theorems/134bf4b9-1b6c-50f0-b6ce-b34f10387cf0

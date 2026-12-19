@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_52.Thm_GlobalTheory_T_exists_annihilatorDepth_of_not_coboundary
 -- name    : GlobalTheory.T.exists_annihilatorDepth_of_not_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:03:05.018635+00:00
 -- url     : https://prove2.me/theorems/05527ad1-f614-5918-9635-82f025eb3326

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_78.Thm_GlobalTheory_T_toroidal_system_of_siegel
 -- name    : GlobalTheory.T.toroidal_system_of_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T02:48:14.979148+00:00
 -- url     : https://prove2.me/theorems/a0786c1c-2c2f-5333-afe2-7f7a0ae7fb2f

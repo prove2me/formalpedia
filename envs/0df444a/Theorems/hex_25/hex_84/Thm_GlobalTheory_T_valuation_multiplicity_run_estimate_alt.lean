@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_84.Thm_GlobalTheory_T_valuation_multiplicity_run_estimate_alt
 -- name    : GlobalTheory.T.valuation_multiplicity_run_estimate_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:04:42.881505+00:00
 -- url     : https://prove2.me/theorems/25848759-599e-50fe-baf0-b69cf725b831

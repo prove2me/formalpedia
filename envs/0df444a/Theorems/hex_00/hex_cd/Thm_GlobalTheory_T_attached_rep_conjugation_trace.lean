@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_cd.Thm_GlobalTheory_T_attached_rep_conjugation_trace
 -- name    : GlobalTheory.T.attached_rep_conjugation_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:14:54.667787+00:00
 -- url     : https://prove2.me/theorems/00cd467d-dfd7-5c9f-9d1b-2755060e913b

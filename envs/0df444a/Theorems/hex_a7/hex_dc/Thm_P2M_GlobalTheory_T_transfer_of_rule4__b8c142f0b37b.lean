@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_dc.Thm_P2M_GlobalTheory_T_transfer_of_rule4__b8c142f0b37b
 -- name    : P2M_GlobalTheory_T_transfer_of_rule4__b8c142f0b37b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:19:33.407483+00:00
 -- url     : https://prove2.me/theorems/a7dc254b-2aee-5be0-8d93-392a2072f37f

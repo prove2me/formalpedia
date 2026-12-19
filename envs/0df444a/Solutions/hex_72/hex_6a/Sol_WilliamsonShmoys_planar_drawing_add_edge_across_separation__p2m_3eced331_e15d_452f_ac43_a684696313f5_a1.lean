@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WilliamsonShmoys.planar_drawing_add_edge_across_separation__p2m_3eced331_e15d_452f_ac43_a684696313f5_a1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-10-31T21:15:43.357145+00:00
 -- url     : https://prove2.me/submissions/d979e91b-e916-4bba-ab93-716cd987a013
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_1d.hex_d7.Def_WilliamsonShmoys_PlanarDrawingOn
 import Theorems.hex_89.hex_33.Thm_WilliamsonShmoys_planar_drawing_add_edge_between_components__p2m_726a076b_6e45_45f6_9bfc_717031618dd6_a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ff.Thm_UpperTheory_TNZ_Grp_JacquetKernel_eventually_conj_deep
 -- name    : UpperTheory.TNZ.Grp.JacquetKernel.eventually_conj_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:32:01.695757+00:00
 -- url     : https://prove2.me/theorems/2fffd513-fc4b-5303-968a-26364a73bc36

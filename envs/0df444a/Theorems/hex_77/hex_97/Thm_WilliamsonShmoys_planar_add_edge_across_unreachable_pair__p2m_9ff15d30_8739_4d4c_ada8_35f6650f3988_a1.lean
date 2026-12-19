@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_97.Thm_WilliamsonShmoys_planar_add_edge_across_unreachable_pair__p2m_9ff15d30_8739_4d4c_ada8_35f6650f3988_a1
 -- name    : WilliamsonShmoys.planar_add_edge_across_unreachable_pair__p2m_9ff15d30_8739_4d4c_ada8_35f6650f3988_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T06:03:52.35399+00:00
 -- url     : https://prove2.me/theorems/779780b0-8268-4623-9635-e5c1e4db3c9e

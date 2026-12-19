@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_f9.Thm_PositivityTheory_Rg_BcB_F_MatchAll_matchLMB2
 -- name    : PositivityTheory.Rg.BcB.F.MatchAll.matchLMB2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T00:51:57.117567+00:00
 -- url     : https://prove2.me/theorems/38f9b954-e27c-5ac2-84b0-4de6e1832246

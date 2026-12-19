@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c4.Thm_GlobalTheory_T_multiplier_vanishing_nef_twist_ample
 -- name    : GlobalTheory.T.multiplier_vanishing_nef_twist_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:41.785542+00:00
 -- url     : https://prove2.me/theorems/a9c48c8f-0082-5d97-b9f6-930ebd44a566

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c3.Thm_GlobalTheory_T_frames_tilde_gamma_values
 -- name    : GlobalTheory.T.frames_tilde_gamma_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:02:13.856919+00:00
 -- url     : https://prove2.me/theorems/b2c3b7a3-998c-5e65-9d88-6f0fe28f13a5

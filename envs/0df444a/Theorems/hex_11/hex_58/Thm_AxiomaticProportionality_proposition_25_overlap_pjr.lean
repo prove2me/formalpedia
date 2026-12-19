@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_58.Thm_AxiomaticProportionality_proposition_25_overlap_pjr
 -- name    : AxiomaticProportionality.proposition_25_overlap_pjr
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:39:09.589865+00:00
 -- url     : https://prove2.me/theorems/1158afe9-91da-5d07-af2c-f49efb8d9dde

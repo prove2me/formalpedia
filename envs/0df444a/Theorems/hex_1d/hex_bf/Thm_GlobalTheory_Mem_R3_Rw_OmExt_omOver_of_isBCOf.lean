@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_bf.Thm_GlobalTheory_Mem_R3_Rw_OmExt_omOver_of_isBCOf
 -- name    : GlobalTheory.Mem.R3.Rw.OmExt.omOver_of_isBCOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:18:46.153127+00:00
 -- url     : https://prove2.me/theorems/1dbf2089-a85e-5211-896c-528494d430de

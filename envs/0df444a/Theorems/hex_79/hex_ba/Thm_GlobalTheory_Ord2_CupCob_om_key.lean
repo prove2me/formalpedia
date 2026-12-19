@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ba.Thm_GlobalTheory_Ord2_CupCob_om_key
 -- name    : GlobalTheory.Ord2.CupCob.om_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:17:31.426483+00:00
 -- url     : https://prove2.me/theorems/79bae339-2748-588a-88b5-a739168fa066

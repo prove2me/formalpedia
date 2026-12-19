@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Monodromy.ReversibleCompilation.step_reaches
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @nonlocally
 -- created : 2026-11-05T23:18:10.203513+00:00
 -- url     : https://prove2.me/submissions/45438576-4c6f-4ac0-84f2-e86459b49984
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 module
 public import Definitions.hex_5b.hex_3c.Def_Monodromy_Counter

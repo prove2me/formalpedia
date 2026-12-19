@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_3a.Thm_GlobalTheory_T_system_cover_of_chains
 -- name    : GlobalTheory.T.system_cover_of_chains
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:19:58.393861+00:00
 -- url     : https://prove2.me/theorems/b83abd94-aa22-5491-bb8b-200631c703a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_22.Thm_P2M_UpperTheory_TNZ_Isotypic__proj_self_of_mem_f86f2d5ddbc4
 -- name    : P2M_UpperTheory_TNZ_Isotypic__proj_self_of_mem_f86f2d5ddbc4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:28:48.395179+00:00
 -- url     : https://prove2.me/theorems/f322b04e-83ee-54d7-af9b-035ab3229ad5

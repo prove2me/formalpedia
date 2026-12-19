@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_2d.Thm_GlobalTheory_Sl2Ad_augmentation_contains_one
 -- name    : GlobalTheory.Sl2Ad.augmentation_contains_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:26:12.323035+00:00
 -- url     : https://prove2.me/theorems/222d0bad-9c23-5b28-9140-2314f54873ed

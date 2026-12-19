@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_50.Thm_GlobalTheory_Ord2_Kill_mem_of_memE
 -- name    : GlobalTheory.Ord2.Kill.mem_of_memE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:23:34.311898+00:00
 -- url     : https://prove2.me/theorems/d450e5da-1a1c-5d13-b9b2-9fb5cbd4ccff

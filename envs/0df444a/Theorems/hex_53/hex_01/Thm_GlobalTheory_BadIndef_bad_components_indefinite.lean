@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_01.Thm_GlobalTheory_BadIndef_bad_components_indefinite
 -- name    : GlobalTheory.BadIndef.bad_components_indefinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T01:22:05.581229+00:00
 -- url     : https://prove2.me/theorems/53017f42-f2df-5820-911d-30929b489843

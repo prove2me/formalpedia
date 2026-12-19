@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e8.Thm_GlobalTheory_TwV_away_of_dict
 -- name    : GlobalTheory.TwV.away_of_dict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T02:36:50.144584+00:00
 -- url     : https://prove2.me/theorems/26e8469d-cebd-58f0-9099-82483241d11f

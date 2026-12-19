@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_42.Thm_GlobalTheory_T_inertiaTorsionQuotient_conj_invariant_decomposition
 -- name    : GlobalTheory.T.inertiaTorsionQuotient_conj_invariant_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:25:55.849889+00:00
 -- url     : https://prove2.me/theorems/7a42537f-0085-56fa-a20b-b97d51da53db

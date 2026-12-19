@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_6a.Thm_UpperTheory_V_Sd_selfTwGal
 -- name    : UpperTheory.V.Sd.selfTwGal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:26:22.469675+00:00
 -- url     : https://prove2.me/theorems/906af223-1644-5d3a-8602-958a095720d2

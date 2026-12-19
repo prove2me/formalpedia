@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_a8.Thm_GaussMixGated_ExactReal_proposition_4_1
 -- name    : GaussMixGated.ExactReal.proposition_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T15:27:00.111211+00:00
 -- url     : https://prove2.me/theorems/99a81e2d-cac3-45ee-8a42-b960bb119346

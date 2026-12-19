@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_7b.Thm_QAlgorithms_Papers_Independent_Support21_P18_complemented_outputs_pairwise_separable
 -- name    : QAlgorithms.Papers.Independent.Support21.P18.complemented_outputs_pairwise_separable
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T04:51:04.60303+00:00
 -- url     : https://prove2.me/theorems/2c7b1b78-4623-459f-ae6f-02ed57b5a640

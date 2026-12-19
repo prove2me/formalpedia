@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_9d.Thm_DecompCommonAgency_lemma_4
 -- name    : DecompCommonAgency.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:43:43.071553+00:00
 -- url     : https://prove2.me/theorems/f99d2dda-9965-5df5-8251-2eccb0638e2d

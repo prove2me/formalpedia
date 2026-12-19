@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_fd.Thm_cap_set_bound
 -- name    : cap_set_bound
--- status  : Open
+-- status  : Proved
 -- author  : @tianyipeng
 -- created : 2026-06-01T01:59:25.853575+00:00
 -- url     : https://prove2.me/theorems/f0fd7615-b07c-4d4f-8791-397e176112db

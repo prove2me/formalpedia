@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_14.Thm_GlobalTheory_ConeSmall_coneI_levi
 -- name    : GlobalTheory.ConeSmall.coneI_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:57:55.281071+00:00
 -- url     : https://prove2.me/theorems/e8141b34-ac3d-5da2-b7e1-84c043c5e258

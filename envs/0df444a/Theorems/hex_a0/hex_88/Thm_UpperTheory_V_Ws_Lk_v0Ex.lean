@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_88.Thm_UpperTheory_V_Ws_Lk_v0Ex
 -- name    : UpperTheory.V.Ws.Lk.v0Ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:59:20.449548+00:00
 -- url     : https://prove2.me/theorems/a0888b53-cc56-59d8-9446-2734bbd74907

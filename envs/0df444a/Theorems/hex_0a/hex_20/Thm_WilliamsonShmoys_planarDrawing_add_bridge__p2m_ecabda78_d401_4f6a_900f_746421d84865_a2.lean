@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_20.Thm_WilliamsonShmoys_planarDrawing_add_bridge__p2m_ecabda78_d401_4f6a_900f_746421d84865_a2
 -- name    : WilliamsonShmoys.planarDrawing_add_bridge__p2m_ecabda78_d401_4f6a_900f_746421d84865_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T10:22:08.920771+00:00
 -- url     : https://prove2.me/theorems/0a2052a6-a955-4e0d-9ed7-811dd0966187

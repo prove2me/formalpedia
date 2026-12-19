@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_91.Thm_GlobalTheory_Ord2_Unbounded_mulVec_mem
 -- name    : GlobalTheory.Ord2.Unbounded.mulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:26:39.820644+00:00
 -- url     : https://prove2.me/theorems/839195bb-122f-5bd8-8df6-896f034ff3aa

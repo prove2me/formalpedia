@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_5a.Thm_GlobalTheory_ConeRearr_thX_rat_right
 -- name    : GlobalTheory.ConeRearr.thX_rat_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:26:44.191643+00:00
 -- url     : https://prove2.me/theorems/e75a887d-35fc-5b09-ae02-ec94d2436356

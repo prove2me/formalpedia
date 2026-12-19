@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_89.Thm_Gabric2026_lem_binary
 -- name    : Gabric2026.lem_binary
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T20:27:04.831908+00:00
 -- url     : https://prove2.me/theorems/37891cb2-c8e6-593a-9055-57f0012ed09a

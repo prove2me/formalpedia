@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_3e.Thm_GlobalTheory_T_cohomologyKernel_modPrimePower_killed_by_fixed_pow
 -- name    : GlobalTheory.T.cohomologyKernel_modPrimePower_killed_by_fixed_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:45:06.992176+00:00
 -- url     : https://prove2.me/theorems/013e9459-3bc4-579c-80bb-a16311c44c78

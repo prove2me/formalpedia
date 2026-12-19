@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_6c.Thm_Aird2026_thm_rank_M
 -- name    : Aird2026.thm_rank_M
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T18:44:23.510549+00:00
 -- url     : https://prove2.me/theorems/f46c3cbb-fbd3-5785-8cb9-63a8570b457f

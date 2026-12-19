@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_08.Thm_UpperTheory_V_Z_Sym_Al_regUnl
 -- name    : UpperTheory.V.Z.Sym.Al.regUnl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:30:17.32098+00:00
 -- url     : https://prove2.me/theorems/97088464-3a4c-5b90-85d2-c2ab9bf3984b

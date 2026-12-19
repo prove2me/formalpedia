@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_81.Thm_GlobalTheory_T_config_a_local_eigen_triples
 -- name    : GlobalTheory.T.config_a_local_eigen_triples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:07:04.279606+00:00
 -- url     : https://prove2.me/theorems/d781a827-6614-588a-982e-1debfee5abc6

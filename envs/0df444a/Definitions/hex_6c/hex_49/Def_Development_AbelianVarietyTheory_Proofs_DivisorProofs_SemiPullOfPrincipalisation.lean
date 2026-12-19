@@ -1,0 +1,45 @@
+-- Prove2me | Definitions.hex_6c.hex_49.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SemiPullOfPrincipalisation
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_SemiPullOfPrincipalisation
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-12-18T17:21:15.673707+00:00
+-- url     : https://prove2.me/theorems/6c49abeb-1bd0-54a2-9720-efdb0579915d
+-- title:
+--   Semi Pull Of Principalisation
+-- statement:
+--   Definitions and structural lemmas for Semi Pull Of Principalisation, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SemiPullOfPrincipalisation.lean
+
+import Mathlib
+import Definitions.hex_a4.hex_56.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GeometricallyConnectedOfIsIsoRestrict_f3ea578707b0384e
+import Definitions.hex_2f.hex_a2.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SmallFam
+import Definitions.hex_10.hex_a2.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__SmallSecTensTriv_0eb743cfefdcebfb
+import Definitions.hex_dd.hex_e0.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsAlgClosedBaseChange_f3cff642965d7767
+import Definitions.hex_1d.hex_0a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ResidueDegreeOfIsClosedImmersion_506cfde0f956a738
+import Definitions.hex_ab.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NontrivialIsomClassInt
+import Definitions.hex_cf.hex_c8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ResidueDegreeEqOneOfComp
+import Definitions.hex_fa.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArCalcOfPrincipalisation
+import Definitions.hex_46.hex_81.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianLineBundlePositivityPreservedIsometricStatement
+import Definitions.hex_e5.hex_8d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SemiPosOfPullbackGenericallyEtaleStatement
+import Definitions.hex_06.hex_22.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SemiPosPullOfGenericallySmoothStatement
+import Definitions.hex_91.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsOpensEtaleGenericallyFiniteDominantStatement
+import Definitions.hex_b0.hex_d9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsArithmeticCoverOverModificationStatement
+import Definitions.hex_43.hex_73.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SemiPositivePullbackGenericallyEtaleStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory AlgebraicGeometry TopologicalSpace Filter Topology
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.ArInt GlobalTheory.CxPts GlobalTheory.Cartier GlobalTheory.VolBr GlobalTheory.HSNef
+namespace GlobalTheory.SemiPullAll
+end GlobalTheory.SemiPullAll
+
+

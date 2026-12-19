@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_4c.Thm_GlobalTheory_Mum_CanonFam_exists_unif_refines
 -- name    : GlobalTheory.Mum.CanonFam.exists_unif_refines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T05:02:13.566105+00:00
 -- url     : https://prove2.me/theorems/224c00c7-2cee-5d90-a713-d1c864be34b8

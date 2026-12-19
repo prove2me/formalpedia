@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_cb.Thm_UpperTheory_Gal_crystallineComparison_Mod_uKerW_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.uKerW_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:25:57.524098+00:00
 -- url     : https://prove2.me/theorems/49cb6713-3445-5613-99b8-f5c6639af7a7

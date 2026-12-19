@@ -96483,15 +96483,15 @@
 {"parent": "GlobalTheory.PointMap.goodPoint_oGt", "child": "Development_AbelianVarietyTheory_Definitions_CMLattices_IsDiffOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PointMap.goodPoint_oGt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SumBLieMemHtLatIffOfPointOver", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PointMap.goodPoint_oGt", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_RosatiAdjIffLamEq", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.matchedFamily_mass_law_base_situation", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_InVolumesAtOfSWS", "via": ["statement"]}
-{"parent": "GlobalTheory.T.matchedFamily_mass_law_base_situation", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_FamilyGroupSumFactorsWeightAmplitude", "via": ["statement"]}
-{"parent": "GlobalTheory.T.matchedFamily_mass_law_base_situation", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NGAnalytic", "via": ["statement"]}
-{"parent": "GlobalTheory.T.matchedFamily_mass_law_base_situation", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FamDefs", "via": ["statement"]}
-{"parent": "GlobalTheory.T.matchedFamily_mass_law_base_situation", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MatchedFamilyMassLawBaseSituation", "via": ["statement"]}
-{"parent": "GlobalTheory.T.matchedFamily_mass_law_base_situation", "child": "Formalism.NormUnitaryCountingLemmas.Final.cb", "via": ["statement"]}
-{"parent": "GlobalTheory.T.matchedFamily_mass_law_base_situation", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GlobSet", "via": ["statement"]}
-{"parent": "GlobalTheory.T.matchedFamily_mass_law_base_situation", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MatchedFamilyMassLawBaseSituationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.matchedFamily_mass_law_base_situation", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_DataInst", "via": ["statement"]}
+{"parent": "GlobalTheory.T.matchedFamily_mass_law_base_situation", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_InVolumesAtOfSWS", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.matchedFamily_mass_law_base_situation", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_FamilyGroupSumFactorsWeightAmplitude", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.matchedFamily_mass_law_base_situation", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NGAnalytic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.matchedFamily_mass_law_base_situation", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FamDefs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.matchedFamily_mass_law_base_situation", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MatchedFamilyMassLawBaseSituation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.matchedFamily_mass_law_base_situation", "child": "Formalism.NormUnitaryCountingLemmas.Final.cb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.matchedFamily_mass_law_base_situation", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GlobSet", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.matchedFamily_mass_law_base_situation", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MatchedFamilyMassLawBaseSituationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.matchedFamily_mass_law_base_situation", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_DataInst", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoublingIntegralNegligibleOrbitsEqZeroCuspFormStatement", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoublingIntegralNegligibleOrbitsEqZeroCuspForm", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoublingIntegralNegligibleOrbitsEqZeroCuspFormStatement", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IntegrandSZero", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConnectionBlocksHermitianFrame", "child": "GlobalTheory.SheafLES.map_zero_hom", "via": ["statement"]}

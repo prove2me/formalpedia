@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_9f.Thm_GlobalTheory_T_main_theorem_from_published_results_alt
 -- name    : GlobalTheory.T.main_theorem_from_published_results_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T08:51:24.342268+00:00
 -- url     : https://prove2.me/theorems/be9fed7e-eec9-51ae-bbd1-f17653c3988c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_3f.Thm_GlobalTheory_T_based_flag_pair_lattice_containment
 -- name    : GlobalTheory.T.based_flag_pair_lattice_containment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:26:24.20619+00:00
 -- url     : https://prove2.me/theorems/2d3f7c8e-8420-56a7-a0dc-11e5d4710963

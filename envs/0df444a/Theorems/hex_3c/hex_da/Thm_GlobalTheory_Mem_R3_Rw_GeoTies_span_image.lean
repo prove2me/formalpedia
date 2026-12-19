@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_da.Thm_GlobalTheory_Mem_R3_Rw_GeoTies_span_image
 -- name    : GlobalTheory.Mem.R3.Rw.GeoTies.span_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:30:02.349969+00:00
 -- url     : https://prove2.me/theorems/3cdac91f-8171-5828-8477-d146deca01dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_91.Thm_GlobalTheory_FieldPair_klt_of_klt_restrict
 -- name    : GlobalTheory.FieldPair.klt_of_klt_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:10:03.529738+00:00
 -- url     : https://prove2.me/theorems/1891401f-b3fa-50e5-9846-45687cfaffd8

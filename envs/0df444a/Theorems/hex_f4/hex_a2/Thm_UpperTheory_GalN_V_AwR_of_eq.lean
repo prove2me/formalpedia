@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a2.Thm_UpperTheory_GalN_V_AwR_of_eq
 -- name    : UpperTheory.GalN.V.AwR.of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:55:51.451497+00:00
 -- url     : https://prove2.me/theorems/f4a27824-c079-50d6-aefe-d1d739f08da0

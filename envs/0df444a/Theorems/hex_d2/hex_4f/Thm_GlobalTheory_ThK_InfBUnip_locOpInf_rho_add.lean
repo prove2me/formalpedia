@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_4f.Thm_GlobalTheory_ThK_InfBUnip_locOpInf_rho_add
 -- name    : GlobalTheory.ThK.InfBUnip.locOpInf_rho_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:19:27.117338+00:00
 -- url     : https://prove2.me/theorems/d24f18bf-e45e-5134-8ee2-e02aced4cc49

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e0.Thm_GlobalTheory_Ord2_PairSpan_alt_left_nondeg
 -- name    : GlobalTheory.Ord2.PairSpan.alt_left_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:22:58.369684+00:00
 -- url     : https://prove2.me/theorems/45e00d98-f3d7-59c9-b55a-1f92a7266250

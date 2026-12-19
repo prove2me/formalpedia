@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_30.Thm_WilliamsonShmoys_exists_drawable_strict_supergraph_of_unreachable_pair
 -- name    : WilliamsonShmoys.exists_drawable_strict_supergraph_of_unreachable_pair
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T16:33:08.388824+00:00
 -- url     : https://prove2.me/theorems/ba304637-c9f1-44fe-8544-a78216d3e472

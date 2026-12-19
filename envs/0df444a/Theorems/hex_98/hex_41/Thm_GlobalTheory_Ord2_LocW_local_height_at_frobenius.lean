@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_41.Thm_GlobalTheory_Ord2_LocW_local_height_at_frobenius
 -- name    : GlobalTheory.Ord2.LocW.local_height_at_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:28:17.630021+00:00
 -- url     : https://prove2.me/theorems/9841f3a3-4cd5-5acf-bfdc-94e4c9f0fd8e

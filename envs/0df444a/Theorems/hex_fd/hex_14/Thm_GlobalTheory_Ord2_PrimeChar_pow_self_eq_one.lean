@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_14.Thm_GlobalTheory_Ord2_PrimeChar_pow_self_eq_one
 -- name    : GlobalTheory.Ord2.PrimeChar.pow_self_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T10:27:53.265192+00:00
 -- url     : https://prove2.me/theorems/fd14ea08-a1b6-5a90-938c-9e9af18a5b74

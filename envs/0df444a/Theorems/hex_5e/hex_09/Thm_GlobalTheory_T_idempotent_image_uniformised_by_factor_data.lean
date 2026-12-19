@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_09.Thm_GlobalTheory_T_idempotent_image_uniformised_by_factor_data
 -- name    : GlobalTheory.T.idempotent_image_uniformised_by_factor_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T04:59:40.746282+00:00
 -- url     : https://prove2.me/theorems/5e091f95-0030-55cf-880b-5c615748744a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_80.Thm_GlobalTheory_Ord2_norm_l_pow_anti
 -- name    : GlobalTheory.Ord2.norm_l_pow_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:42:33.7837+00:00
 -- url     : https://prove2.me/theorems/a0809ffe-0925-5ea8-aad9-14f7aac3bbef

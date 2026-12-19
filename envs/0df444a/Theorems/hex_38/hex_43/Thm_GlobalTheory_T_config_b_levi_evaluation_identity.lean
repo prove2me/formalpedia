@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_43.Thm_GlobalTheory_T_config_b_levi_evaluation_identity
 -- name    : GlobalTheory.T.config_b_levi_evaluation_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:57:33.6453+00:00
 -- url     : https://prove2.me/theorems/38432303-dbf4-5020-8125-21203349d3cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_90.Thm_PersuasionStopping_lemma_8
 -- name    : PersuasionStopping.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:51:21.638548+00:00
 -- url     : https://prove2.me/theorems/9890bfc4-9e11-5760-936d-866755a104c8

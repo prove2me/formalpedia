@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_e7.Thm_GlobalTheory_T_kernelLattice_eq_away_from_prime_of_agree_off_place
 -- name    : GlobalTheory.T.kernelLattice_eq_away_from_prime_of_agree_off_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:10.409292+00:00
 -- url     : https://prove2.me/theorems/67e7803b-4e7a-50aa-94e8-4a45402e438a

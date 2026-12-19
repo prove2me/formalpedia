@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_44.Thm_UpperTheory_TNZ_step_isotypic
 -- name    : UpperTheory.TNZ.step_isotypic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:16:46.879325+00:00
 -- url     : https://prove2.me/theorems/df44bd25-6f91-5ae7-bea0-0445a83d8350

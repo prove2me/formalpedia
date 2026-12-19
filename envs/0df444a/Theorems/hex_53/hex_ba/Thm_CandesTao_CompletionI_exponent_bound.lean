@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ba.Thm_CandesTao_CompletionI_exponent_bound
 -- name    : CandesTao.CompletionI.exponent_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-26T19:41:42.09507+00:00
 -- url     : https://prove2.me/theorems/53baeece-bb6e-4645-bf57-ab9bc3c4e42f

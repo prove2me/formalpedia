@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ba.Thm_GlobalTheory_T_exists_level_form_along_dvr
 -- name    : GlobalTheory.T.exists_level_form_along_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:41:56.120804+00:00
 -- url     : https://prove2.me/theorems/31ba8ae0-e112-59ec-a050-d0d3c6346c17

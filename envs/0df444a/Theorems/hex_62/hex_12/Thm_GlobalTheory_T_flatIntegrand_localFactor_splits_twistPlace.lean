@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_12.Thm_GlobalTheory_T_flatIntegrand_localFactor_splits_twistPlace
 -- name    : GlobalTheory.T.flatIntegrand_localFactor_splits_twistPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:56:30.384387+00:00
 -- url     : https://prove2.me/theorems/62122794-c225-51ce-9255-78d45e9a3ca3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_86.Thm_UpperTheory_V_Hi_partUR2Mem
 -- name    : UpperTheory.V.Hi.partUR2Mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:46:49.821806+00:00
 -- url     : https://prove2.me/theorems/2286d424-a04d-59bf-8b46-3cec136796ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d1.Thm_GlobalTheory_CompanionTheory_CuspidalCompact_isCompactOperator_repOp_Rcusp
 -- name    : GlobalTheory.CompanionTheory.CuspidalCompact.isCompactOperator_repOp_Rcusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T18:47:09.248737+00:00
 -- url     : https://prove2.me/theorems/cad1cdbb-49cf-5bba-ad33-9b97a53d4a20

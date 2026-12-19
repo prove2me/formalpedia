@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b0.Thm_GlobalTheory_CompanionTheory_Relay_intersection_degree_upper
 -- name    : GlobalTheory.CompanionTheory.Relay.intersection_degree_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:28:53.930523+00:00
 -- url     : https://prove2.me/theorems/efb09ef3-cc8f-5def-84eb-b3adfa57de24

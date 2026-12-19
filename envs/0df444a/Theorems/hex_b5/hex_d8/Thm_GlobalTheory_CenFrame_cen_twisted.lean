@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_d8.Thm_GlobalTheory_CenFrame_cen_twisted
 -- name    : GlobalTheory.CenFrame.cen_twisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T09:47:41.067504+00:00
 -- url     : https://prove2.me/theorems/b5d800fc-85b4-5ab2-84ea-4866cf0350d0

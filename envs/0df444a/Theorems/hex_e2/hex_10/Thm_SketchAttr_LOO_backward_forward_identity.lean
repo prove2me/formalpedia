@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_10.Thm_SketchAttr_LOO_backward_forward_identity
 -- name    : SketchAttr.LOO.backward_forward_identity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T15:28:27.418377+00:00
 -- url     : https://prove2.me/theorems/e21089fa-c86b-40c2-b827-bf5f04c6d01f

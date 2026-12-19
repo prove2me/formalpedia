@@ -28102,13 +28102,13 @@
 {"parent": "WeilConjectures.TraceFormula.Glue.Native.levelWD_eq_body", "child": "WeilConjectures_projectiveSpace", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.TraceFormula.Glue.Native.levelWD_eq_body", "child": "WeilConjectures_CurveTrace_DerivedResolution", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.TraceFormula.Glue.Native.levelWD_eq_body", "child": "WeilConjectures_CurveTrace_PerfectFiniteTorComplexCoefficients", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TupExt.core_ext", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.TupExt.core_ext", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMeasY", "via": ["statement"]}
-{"parent": "GlobalTheory.TupExt.core_ext", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsModelsExt", "via": ["statement"]}
-{"parent": "GlobalTheory.TupExt.core_ext", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfExt", "via": ["statement"]}
-{"parent": "GlobalTheory.TupExt.core_ext", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ModelsWith", "via": ["statement"]}
-{"parent": "GlobalTheory.TupExt.core_ext", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["statement"]}
-{"parent": "GlobalTheory.TupExt.core_ext", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["statement"]}
+{"parent": "GlobalTheory.TupExt.core_ext", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TupExt.core_ext", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMeasY", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TupExt.core_ext", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsModelsExt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TupExt.core_ext", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfExt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TupExt.core_ext", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ModelsWith", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TupExt.core_ext", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TupExt.core_ext", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.WildA.parBd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HighestWeightBelow", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.WildA.parBd", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.WildA.parBd", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_JetKapIff", "via": ["solution", "statement"]}

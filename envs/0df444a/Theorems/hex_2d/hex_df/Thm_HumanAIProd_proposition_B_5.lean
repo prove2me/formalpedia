@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_df.Thm_HumanAIProd_proposition_B_5
 -- name    : HumanAIProd.proposition_B_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T20:49:52.416181+00:00
 -- url     : https://prove2.me/theorems/2ddf9beb-9167-5070-a2a5-fa2defc7c2a1

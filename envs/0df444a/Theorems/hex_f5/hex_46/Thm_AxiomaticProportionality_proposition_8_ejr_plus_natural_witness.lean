@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_46.Thm_AxiomaticProportionality_proposition_8_ejr_plus_natural_witness
 -- name    : AxiomaticProportionality.proposition_8_ejr_plus_natural_witness
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:37:58.471237+00:00
 -- url     : https://prove2.me/theorems/f5460dd8-8f73-58df-bd75-c2b4586a8e8c

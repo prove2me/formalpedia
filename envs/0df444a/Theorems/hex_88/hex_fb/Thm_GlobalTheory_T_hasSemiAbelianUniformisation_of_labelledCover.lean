@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_fb.Thm_GlobalTheory_T_hasSemiAbelianUniformisation_of_labelledCover
 -- name    : GlobalTheory.T.hasSemiAbelianUniformisation_of_labelledCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T03:49:21.846052+00:00
 -- url     : https://prove2.me/theorems/88fbcfbd-c594-5228-850e-067e67a27593

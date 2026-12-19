@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e1.Thm_WilliamsonShmoys_planar_drawing_glue_across_edge_free_cut__p2m_41ac2ad2_1442_40d5_933f_adb24d67ad24_a3
 -- name    : WilliamsonShmoys.planar_drawing_glue_across_edge_free_cut__p2m_41ac2ad2_1442_40d5_933f_adb24d67ad24_a3
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T19:08:25.671239+00:00
 -- url     : https://prove2.me/theorems/4ee156d7-cbac-4467-a134-5894bac4651f

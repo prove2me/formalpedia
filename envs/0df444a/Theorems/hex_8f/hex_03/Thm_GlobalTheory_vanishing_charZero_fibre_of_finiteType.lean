@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_03.Thm_GlobalTheory_vanishing_charZero_fibre_of_finiteType
 -- name    : GlobalTheory.vanishing_charZero_fibre_of_finiteType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:36:45.009606+00:00
 -- url     : https://prove2.me/theorems/8f0377a6-320e-56bc-8869-cc6bc0cc5587

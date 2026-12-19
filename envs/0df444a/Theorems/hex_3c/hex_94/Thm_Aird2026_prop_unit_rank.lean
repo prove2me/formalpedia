@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_94.Thm_Aird2026_prop_unit_rank
 -- name    : Aird2026.prop_unit_rank
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T19:55:58.270412+00:00
 -- url     : https://prove2.me/theorems/3c94c1d3-d67e-5476-a5fc-405c9c047c5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_3b.Thm_QAlgorithms_Papers_Independent_Advance50_P29_mixedInputAchievable
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.mixedInputAchievable
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:21:35.034612+00:00
 -- url     : https://prove2.me/theorems/233bba83-0f21-4529-9755-8b1b4c360fef

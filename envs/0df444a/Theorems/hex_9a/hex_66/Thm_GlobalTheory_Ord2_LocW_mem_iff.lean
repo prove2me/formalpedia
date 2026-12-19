@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_66.Thm_GlobalTheory_Ord2_LocW_mem_iff
 -- name    : GlobalTheory.Ord2.LocW.mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:29:09.630009+00:00
 -- url     : https://prove2.me/theorems/9a669171-407d-5d5c-b51e-8b1f79265031

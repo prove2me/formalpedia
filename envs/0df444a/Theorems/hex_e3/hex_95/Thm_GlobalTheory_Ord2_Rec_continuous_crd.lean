@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_95.Thm_GlobalTheory_Ord2_Rec_continuous_crd
 -- name    : GlobalTheory.Ord2.Rec.continuous_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:37:22.741651+00:00
 -- url     : https://prove2.me/theorems/e39599b9-4171-56fa-a718-1ef06ab10c6a

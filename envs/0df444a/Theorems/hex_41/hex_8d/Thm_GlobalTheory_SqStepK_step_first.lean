@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_8d.Thm_GlobalTheory_SqStepK_step_first
 -- name    : GlobalTheory.SqStepK.step_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T04:27:29.310437+00:00
 -- url     : https://prove2.me/theorems/418d805f-0c36-5900-a2a9-51c6cb0f385a

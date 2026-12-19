@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_02.Thm_P2M_GroundTheory_Heights__Heights_Inter_WWRatioBasis_full_dda4d82e2b30
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_WWRatioBasis_full_dda4d82e2b30
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:54.491348+00:00
 -- url     : https://prove2.me/theorems/9502913b-2c63-52b8-ae2f-4a11de774879

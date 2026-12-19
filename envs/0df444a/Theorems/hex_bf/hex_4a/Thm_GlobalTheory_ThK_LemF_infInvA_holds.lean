@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_4a.Thm_GlobalTheory_ThK_LemF_infInvA_holds
 -- name    : GlobalTheory.ThK.LemF.infInvA_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:20:03.106243+00:00
 -- url     : https://prove2.me/theorems/bf4ae630-7b60-54c7-8433-c4b3ba55916e

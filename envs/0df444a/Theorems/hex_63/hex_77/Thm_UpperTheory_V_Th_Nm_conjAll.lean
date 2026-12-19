@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_77.Thm_UpperTheory_V_Th_Nm_conjAll
 -- name    : UpperTheory.V.Th.Nm.conjAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:26:09.037918+00:00
 -- url     : https://prove2.me/theorems/6377b291-b7fc-5cd4-93d3-434dba3c3432

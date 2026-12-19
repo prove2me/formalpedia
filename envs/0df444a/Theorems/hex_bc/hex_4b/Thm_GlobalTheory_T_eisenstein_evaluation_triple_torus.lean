@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_4b.Thm_GlobalTheory_T_eisenstein_evaluation_triple_torus
 -- name    : GlobalTheory.T.eisenstein_evaluation_triple_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:52:15.004291+00:00
 -- url     : https://prove2.me/theorems/bc4bd384-ca80-506e-a509-f7eb252d3092

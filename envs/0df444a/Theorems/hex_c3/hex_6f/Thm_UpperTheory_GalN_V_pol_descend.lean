@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_6f.Thm_UpperTheory_GalN_V_pol_descend
 -- name    : UpperTheory.GalN.V.pol_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:20:28.513142+00:00
 -- url     : https://prove2.me/theorems/c36f8816-15d9-5c7a-be58-29642f426a01

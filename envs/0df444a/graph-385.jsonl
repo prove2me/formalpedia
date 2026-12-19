@@ -45718,9 +45718,6 @@
 {"parent": "GlobalTheory.ThetaFacIrrSmall.le_ker_of_ne", "child": "Formalism.L2.Col.HiRel.symm", "via": ["solution"]}
 {"parent": "GlobalTheory.ThetaFacIrrSmall.le_ker_of_ne", "child": "GlobalTheory.WeylGL.cartan", "via": ["solution"]}
 {"parent": "GlobalTheory.T.arithHeight_projectionFormula_every_point", "child": "GlobalTheory.MixHt.heightProj", "via": ["solution"]}
-{"parent": "SelectiveDisclosure.proposition_2", "child": "SelectiveDisclosure_Environment", "via": ["solution"]}
-{"parent": "SelectiveDisclosure.proposition_2", "child": "SelectiveDisclosure_ExampleRegions", "via": ["solution"]}
-{"parent": "SelectiveDisclosure.proposition_2", "child": "SelectiveDisclosure_SenderStrategy", "via": ["solution"]}
 {"parent": "GlobalTheory.HtAdd.SumLines.valAt_mul_of_unitAt", "child": "GlobalTheory.ShFam.Pad.HTBound.Rep.map_mul", "via": ["solution"]}
 {"parent": "GlobalTheory.HtAdd.SumLines.valAt_mul_of_unitAt", "child": "GlobalTheory.FlagBundle.Mat.map_mul", "via": ["solution"]}
 {"parent": "GlobalTheory.HtAdd.SumLines.valAt_mul_of_unitAt", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution"]}
@@ -53585,7 +53582,6 @@
 {"parent": "UniformKIV.relative_bias_under_table_two", "child": "UniformKIV_Spectral", "via": ["solution"]}
 {"parent": "UniformKIV.relative_bias_under_table_two", "child": "UniformKIV_Gaussian", "via": ["solution"]}
 {"parent": "UniformKIV.relative_bias_under_table_two", "child": "UniformKIV_Rates", "via": ["solution"]}
-{"parent": "UniformKIV.relative_bias_under_table_two", "child": "UniformKIV.proposition_1", "via": ["solution"]}
 {"parent": "UniformKIV.relative_bias_under_table_two", "child": "UniformKIV_Estimator", "via": ["solution"]}
 {"parent": "GlobalTheory.HilbFam.sz_jet_conj", "child": "Reformulated.AutPerF.OCK.coe_ofInteger", "via": ["solution"]}
 {"parent": "GlobalTheory.HilbFam.sz_jet_conj", "child": "GlobalTheory.realExtBilin_tmul", "via": ["solution"]}

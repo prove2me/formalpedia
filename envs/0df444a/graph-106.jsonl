@@ -89968,8 +89968,8 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_Swap_of_remaining_3c6ee8fab40b", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_NotIsHorizontalOfDimOne", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_Swap_of_remaining_3c6ee8fab40b", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagConeTrdeg", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_k3583", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.ProfCoh.CompactGroupDualityHypotheses.bijective_compactDualityMap", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_Natural", "via": ["statement"]}
-{"parent": "GroundTheory.ProfCoh.CompactGroupDualityHypotheses.bijective_compactDualityMap", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_Devissage", "via": ["statement"]}
+{"parent": "GroundTheory.ProfCoh.CompactGroupDualityHypotheses.bijective_compactDualityMap", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_Natural", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.ProfCoh.CompactGroupDualityHypotheses.bijective_compactDualityMap", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_Devissage", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeTateFreeFlagLatticeUpperStatement", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IntegralClosureHeightEqOneOfLiesOver", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeTateFreeFlagLatticeUpperStatement", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_IsPolLatticePlane", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeTateFreeFlagLatticeUpperStatement", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_Birational", "via": ["statement"]}

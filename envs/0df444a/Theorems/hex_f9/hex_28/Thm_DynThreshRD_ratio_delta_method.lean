@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_28.Thm_DynThreshRD_ratio_delta_method
 -- name    : DynThreshRD.ratio_delta_method
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:44:52.579816+00:00
 -- url     : https://prove2.me/theorems/f928f0ae-8458-55d6-8f65-cc4002cbec36

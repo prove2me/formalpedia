@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_dd.Thm_GlobalTheory_T_config_A_local_part_theta
 -- name    : GlobalTheory.T.config_A_local_part_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:02:59.264104+00:00
 -- url     : https://prove2.me/theorems/d0dd13ac-7dca-52ad-ba53-60845e04141b

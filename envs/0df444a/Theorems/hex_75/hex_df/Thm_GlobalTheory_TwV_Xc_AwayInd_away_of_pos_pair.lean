@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_df.Thm_GlobalTheory_TwV_Xc_AwayInd_away_of_pos_pair
 -- name    : GlobalTheory.TwV.Xc.AwayInd.away_of_pos_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T01:51:53.295209+00:00
 -- url     : https://prove2.me/theorems/75dfb680-8882-510a-b34c-8f391f3e3e4c

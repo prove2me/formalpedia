@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_80.Thm_GlobalTheory_T_exists_stage_constant_triangle
 -- name    : GlobalTheory.T.exists_stage_constant_triangle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T04:23:03.85895+00:00
 -- url     : https://prove2.me/theorems/4280c21e-fa6b-58d6-baa9-b6fbc6e34667

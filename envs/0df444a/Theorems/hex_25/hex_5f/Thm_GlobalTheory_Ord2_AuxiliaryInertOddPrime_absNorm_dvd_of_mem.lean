@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_5f.Thm_GlobalTheory_Ord2_AuxiliaryInertOddPrime_absNorm_dvd_of_mem
 -- name    : GlobalTheory.Ord2.AuxiliaryInertOddPrime.absNorm_dvd_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:52:55.04567+00:00
 -- url     : https://prove2.me/theorems/255fb17a-3763-54ff-964f-523f1d0dad29

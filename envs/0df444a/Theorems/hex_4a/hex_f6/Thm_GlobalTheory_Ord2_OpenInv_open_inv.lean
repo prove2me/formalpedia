@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f6.Thm_GlobalTheory_Ord2_OpenInv_open_inv
 -- name    : GlobalTheory.Ord2.OpenInv.open_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:48:49.365028+00:00
 -- url     : https://prove2.me/theorems/4af66a23-ae7b-5ee6-82e5-c360b2e3f1d5

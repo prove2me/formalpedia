@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d9.Thm_GlobalTheory_Mem_R3_Rw_LiftUnit_exists_root_reading
 -- name    : GlobalTheory.Mem.R3.Rw.LiftUnit.exists_root_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:16:55.050715+00:00
 -- url     : https://prove2.me/theorems/f5d97a76-f2ba-5231-b7c5-bdf9a58e06f1

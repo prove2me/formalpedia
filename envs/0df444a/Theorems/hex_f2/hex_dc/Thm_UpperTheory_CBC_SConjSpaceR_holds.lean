@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_dc.Thm_UpperTheory_CBC_SConjSpaceR_holds
 -- name    : UpperTheory.CBC.SConjSpaceR_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:29:56.202665+00:00
 -- url     : https://prove2.me/theorems/f2dcdc16-536c-5dab-8d03-a463674c449a

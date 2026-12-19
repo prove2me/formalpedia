@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_de.Thm_IdentifyControl_vertex_cover_inapprox
 -- name    : IdentifyControl.vertex_cover_inapprox
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T09:11:21.881938+00:00
 -- url     : https://prove2.me/theorems/2cde5817-7fbd-5cc1-9435-cbc3f2f263a1

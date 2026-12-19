@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_54.Thm_GlobalTheory_Asc_ascent_of_depFixed
 -- name    : GlobalTheory.Asc.ascent_of_depFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T04:19:23.8463+00:00
 -- url     : https://prove2.me/theorems/555412e8-4468-5e5a-9eba-5722d530928e

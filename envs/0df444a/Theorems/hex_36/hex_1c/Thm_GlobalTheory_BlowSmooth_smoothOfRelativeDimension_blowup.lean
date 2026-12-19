@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_1c.Thm_GlobalTheory_BlowSmooth_smoothOfRelativeDimension_blowup
 -- name    : GlobalTheory.BlowSmooth.smoothOfRelativeDimension_blowup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T05:40:42.103176+00:00
 -- url     : https://prove2.me/theorems/361c4243-4ac4-5fce-93af-af1280c75735

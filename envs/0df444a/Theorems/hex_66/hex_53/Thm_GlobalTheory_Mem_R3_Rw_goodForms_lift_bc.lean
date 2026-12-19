@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_53.Thm_GlobalTheory_Mem_R3_Rw_goodForms_lift_bc
 -- name    : GlobalTheory.Mem.R3.Rw.goodForms_lift_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:12:23.667578+00:00
 -- url     : https://prove2.me/theorems/66532d05-8e05-5f33-86e0-c463fead89d1

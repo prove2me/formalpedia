@@ -44422,7 +44422,7 @@
 {"parent": "GlobalTheory.T.unramifiedDoublingIntegral_twisted_place_eigenvector", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnramifiedDoublingIntegralTwistedPlaceEigenvectoStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.unramifiedDoublingIntegral_twisted_place_eigenvector", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsCoType", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.unramifiedDoublingIntegral_twisted_place_eigenvector", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnramifiedDoublingIntegralTwistedPlaceEigenvecto", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.unramifiedDoublingIntegral_twisted_place_eigenvector", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["statement"]}
+{"parent": "GlobalTheory.T.unramifiedDoublingIntegral_twisted_place_eigenvector", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_LevelCohomology_KatoBkMap", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_PublishedTheorems_QuotRepMk", "via": ["statement"]}
 {"parent": "PositivityTheory.ThKR.gram_adMat", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKR.gram_adMat", "child": "Development_WeilBound_ThetaLifts_Reductions_SiegelMod", "via": ["solution", "statement"]}
@@ -51633,7 +51633,7 @@
 {"parent": "GlobalTheory.ThetaMove.Step.IsTransv.finsum_eq", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IntegralDensEqZero", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.RelSerre.exists_vanishing_finite", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_RelSerreLocal", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.RelSerre.exists_vanishing_finite", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_RelSerreAffine", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.RelSerre.exists_vanishing_finite", "child": "GroundTheory.Arith.SchemeCoh.IsBasisOn.restrict", "via": ["statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.RelSerre.exists_vanishing_finite", "child": "GroundTheory.Arith.SchemeCoh.IsBasisOn.restrict", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_k0474", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.finite_dimensional_invariant_subspace", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FiniteDimensionalInvariantSubspace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.finite_dimensional_invariant_subspace", "child": "Formalism_PeriodIntegrals_DSInfCharCap", "via": ["solution", "statement"]}
@@ -56352,114 +56352,114 @@
 {"parent": "GlobalTheory.T.orbitSum_kernel_ballMeasure_le_integral", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PoinStatementPfI", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.orbitSum_kernel_ballMeasure_le_integral", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KronHolPsiStatementHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.orbitSum_kernel_ballMeasure_le_integral", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OrbitSumKernelBallMeasureLeIntegral", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedGraphImage", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PGraphIsometric", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PVertPointMultChart", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualTopStacked", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLogCardLength", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualTopSimpleStacked", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_DualStackedExceptionalBaseStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedExcLinear", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedExcResidueExists", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_DualStackedExceptionalChartStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_LineOfLargeDegreeOfMoriwaki", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_KernelsLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedExcGeoSecond", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGrassFibreDegree", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PVertPointLength", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_GenericDegreeOfArithSystemStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_DualStackedExceptionalCoordsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PIntCoordGeoNum", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_AgreementIffGuarded", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_DualStackedExceptionalLeadingFormStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PVertPointInj", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PVertPointChart", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_HsLinksOfMoriwaki", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualTopSimpleSub", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedExcCycle", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartMassInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CoordinateProjectionOfArithSystemStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartEnergyInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdImageBot", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PCurveCharts", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartHessCompare", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartCutoffEnergy", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualTopBasisChange", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualMetricEnergy", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_POneBlockPointDeg", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PIntCoordChange", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinPrimeBase", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGenFibreModelTransport", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartEnergyDiagonal", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PIsomInvariance", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartIbpCutoff", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FibreDim", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLocallyPrincipalCoprime", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PHermFormCompare", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PVertPointNagata", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterOsgood", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartDiffEnergy", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedExcGeoFirst", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_PointsIntegrableOfResolutionStatementStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedGraphFibre", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdFibreRatios", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PLineOfLargeDegreeX", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSectionIndexNorm", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartEnergySwap", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ChangeOfModel", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PClosedPointUnitSection", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_MetricsProjectionFormulaNef", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_POrderIdealIndexExtension", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PConsequences", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGrassGeomDegChart", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualGeomDegCharts", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdBasePtFree", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ExistsUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PVertPointResidue", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartIbpSymm", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdModelTransc", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsPushDown", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PIntCoordArInt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBridge", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IntersectionExistsOfArithSystemStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdGenDeg", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualCotangentKer", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinPrimeCut", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_DualStackedGraphBihomogeneousStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedGraphHorizontal", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PInvertibleIdealIndex", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdMetricPull", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGrassLinesProj", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_GraphStatementHoldsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedExcBaseLe", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ResolutionExistsOfResolutionStatementStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartEnergy", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_MoriwakiSt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_DegreeOfIsIntersectionSystem", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedExcReduced", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualLatticeModPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualLatticeIndex", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartEnergyCocycle", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdModelRank", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdGraphModel", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartEnergySymm", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdBaseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSheet", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSectionQuotLocal", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PVertRIndex", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualEnergyCharts", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedExcLinPrimeLe", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSectionQuotFinite", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PVertPointSurj", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedDegree", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PClosedPointChart", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartDensityIntegrable", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartEnergyIntegrable", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedGraphImage", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PGraphIsometric", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PVertPointMultChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualTopStacked", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLogCardLength", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualTopSimpleStacked", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_DualStackedExceptionalBaseStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedExcLinear", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedExcResidueExists", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_DualStackedExceptionalChartStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_LineOfLargeDegreeOfMoriwaki", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_KernelsLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedExcGeoSecond", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGrassFibreDegree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PVertPointLength", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_GenericDegreeOfArithSystemStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_DualStackedExceptionalCoordsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PIntCoordGeoNum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_AgreementIffGuarded", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_DualStackedExceptionalLeadingFormStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PVertPointInj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PVertPointChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_HsLinksOfMoriwaki", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualTopSimpleSub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedExcCycle", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartMassInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CoordinateProjectionOfArithSystemStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartEnergyInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdImageBot", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PCurveCharts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartHessCompare", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartCutoffEnergy", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualTopBasisChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualMetricEnergy", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_POneBlockPointDeg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PIntCoordChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinPrimeBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGenFibreModelTransport", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartEnergyDiagonal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PIsomInvariance", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartIbpCutoff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FibreDim", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLocallyPrincipalCoprime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PHermFormCompare", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PVertPointNagata", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterOsgood", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartDiffEnergy", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedExcGeoFirst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_PointsIntegrableOfResolutionStatementStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedGraphFibre", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdFibreRatios", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PLineOfLargeDegreeX", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSectionIndexNorm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartEnergySwap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ChangeOfModel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PClosedPointUnitSection", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_MetricsProjectionFormulaNef", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_POrderIdealIndexExtension", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PConsequences", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGrassGeomDegChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualGeomDegCharts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdBasePtFree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ExistsUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PVertPointResidue", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartIbpSymm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdModelTransc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsPushDown", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PIntCoordArInt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBridge", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IntersectionExistsOfArithSystemStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdGenDeg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualCotangentKer", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinPrimeCut", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_DualStackedGraphBihomogeneousStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedGraphHorizontal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PInvertibleIdealIndex", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdMetricPull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGrassLinesProj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_GraphStatementHoldsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedExcBaseLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ResolutionExistsOfResolutionStatementStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartEnergy", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_MoriwakiSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_DegreeOfIsIntersectionSystem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedExcReduced", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualLatticeModPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualLatticeIndex", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartEnergyCocycle", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdModelRank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdGraphModel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartEnergySymm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdBaseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSheet", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSectionQuotLocal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PVertRIndex", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualEnergyCharts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedExcLinPrimeLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSectionQuotFinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PVertPointSurj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStackedDegree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PClosedPointChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartDensityIntegrable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PChartEnergyIntegrable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SmulMemOfSpan.exists_smul_mem_of_span", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ExistsSmulMemLattice", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SmulMemOfSpan.exists_smul_mem_of_span", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LocalUnfoldBStatementHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SmulMemOfSpan.exists_smul_mem_of_span", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_LiftIndexPowFourLeDegree", "via": ["solution", "statement"]}
@@ -71102,13 +71102,13 @@
 {"parent": "RootFieldNumerics.RF.range_sub_iff", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemCompactPartCentralizerIffLocal", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RelIndexNeZeroOfSubsetCpt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemCompactPartCentralizerIffLocal", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SimpleTwistedTraceFormulaStable", "via": ["statement"]}
-{"parent": "GlobalTheory.T.based_flag_pair_lattice_containment", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_NGData", "via": ["statement"]}
-{"parent": "GlobalTheory.T.based_flag_pair_lattice_containment", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_BasedFlagPairLatticeContainmentStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.based_flag_pair_lattice_containment", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.T.based_flag_pair_lattice_containment", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_TermLoc", "via": ["statement"]}
-{"parent": "GlobalTheory.T.based_flag_pair_lattice_containment", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LocClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.T.based_flag_pair_lattice_containment", "child": "Formalism.ThetaLiftIndependence.FiniteFieldPlancherel.orth", "via": ["statement"]}
-{"parent": "GlobalTheory.T.based_flag_pair_lattice_containment", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_BasedFlagPairLatticeContainment", "via": ["statement"]}
+{"parent": "GlobalTheory.T.based_flag_pair_lattice_containment", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_NGData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.based_flag_pair_lattice_containment", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_BasedFlagPairLatticeContainmentStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.based_flag_pair_lattice_containment", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.based_flag_pair_lattice_containment", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_TermLoc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.based_flag_pair_lattice_containment", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LocClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.based_flag_pair_lattice_containment", "child": "Formalism.ThetaLiftIndependence.FiniteFieldPlancherel.orth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.based_flag_pair_lattice_containment", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_BasedFlagPairLatticeContainment", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_monodromy_frobenius_solution_fil", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocCoh", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_monodromy_frobenius_solution_fil", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_TwistStep", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_monodromy_frobenius_solution_fil", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsMonodromyFrobeniusSolutionFilStatement", "via": ["solution", "statement"]}
@@ -82252,16 +82252,16 @@
 {"parent": "GlobalTheory.CompanionTheory.ModelS.FFin.mul_single_entry", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_ComplexMatrixCalculus_DeterminantPowerSmoothness_DetPowSmooth", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ModelS.FFin.mul_single_entry", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LowIrreducibleKStable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ModelS.FFin.mul_single_entry", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DetOneAddSingle", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_NGData", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_BasedFlagPairLatticeContainmentStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FiniteClassesLatticesFixedFramePartBoundedScaleStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_TermLoc", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LocClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RationalLatticeClassesFiniteLocalOrbits", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LocalOrbitLatticesInfFrameSpanEqStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FiniteIsometriesFixingBothFramesStabilizingLattiStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TotallyPositiveOrthogonalOfTwoFlagExtendedSpacesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_OrbitLatticeBetweenFrameAndComplementPartsStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_NGData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_BasedFlagPairLatticeContainmentStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FiniteClassesLatticesFixedFramePartBoundedScaleStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_TermLoc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LocClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RationalLatticeClassesFiniteLocalOrbits", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LocalOrbitLatticesInfFrameSpanEqStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FiniteIsometriesFixingBothFramesStabilizingLattiStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TotallyPositiveOrthogonalOfTwoFlagExtendedSpacesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.ClFin.classes_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_OrbitLatticeBetweenFrameAndComplementPartsStatement", "via": ["solution", "statement"]}
 {"parent": "HeightCancellation.stSing", "child": "Development_WeilBound_CoreStatements_MultihomogeneousSquares_SameOrbitTrans", "via": ["solution", "statement"]}
 {"parent": "HeightCancellation.stSing", "child": "Development_WeilBound_CoreStatements_MultihomogeneousSquares_IsValueAtValAtOfRegAt", "via": ["solution", "statement"]}
 {"parent": "HeightCancellation.stSing", "child": "Development_WeilBound_CoreStatements_JacobiBlockDeterminants_ValDetFac", "via": ["solution", "statement"]}
@@ -84055,21 +84055,21 @@
 {"parent": "GlobalTheory.CompanionTheory.LocalParam.charpoly_coeff_zero_ne", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RelationsOfExistenceOfSubgroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LocalParam.charpoly_coeff_zero_ne", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EsymmMemVirtualCharactersOfPowerSumEigenvalues", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LocalParam.charpoly_coeff_zero_ne", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LocalGlobalCompatibility_TemperedLocalGlobal_LocalGlobalOfIwahori", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_NGData", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FrameFixingIsometryExtPreservesCompletionsAeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MemH0sub", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsComplementUnitaryMulActionLocalInnerDatumStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_TermLoc", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LocClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MassGenusLocalDataProductLocalWeights", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LocalLatticeStabilisersCommensurableAlmostEverywStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FiniteDoubleCosetsRationalLocalLatticeStabilizerStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FiniteRationalIsometriesFixingFramesConjStabilizStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsGlobalLatticeOverLocalInnerDataStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MassGenusRestrictedProductStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GenusMassEqSumOverRationalGroupOrbitsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FrameFixingIsometriesEmbedProdLocalUnitaryStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_NGData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FrameFixingIsometryExtPreservesCompletionsAeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MemH0sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsComplementUnitaryMulActionLocalInnerDatumStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_TermLoc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LocClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MassGenusLocalDataProductLocalWeights", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LocalLatticeStabilisersCommensurableAlmostEverywStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FiniteDoubleCosetsRationalLocalLatticeStabilizerStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FiniteRationalIsometriesFixingFramesConjStabilizStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsGlobalLatticeOverLocalInnerDataStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MassGenusRestrictedProductStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GenusMassEqSumOverRationalGroupOrbitsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.mass_genus_local_weights", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FrameFixingIsometriesEmbedProdLocalUnitaryStatement", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKEst.Sq.square_integrable_orthogonal_case", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKEst.Sq.square_integrable_orthogonal_case", "child": "Development_WeilBound_ThetaLifts_FrameEstimates_InitialPairs_SquareIntegrableIntegralHolds", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKEst.Sq.square_integrable_orthogonal_case", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFactorPureTensorComponentAtPlace", "via": ["solution", "statement"]}
@@ -85805,13 +85805,13 @@
 {"parent": "GlobalTheory.RootExch.ExStruct.mulVec_comb", "child": "GlobalTheory.BesselCompare.hA_vec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RootExch.ExStruct.mulVec_comb", "child": "GlobalTheory.BesselCompare.mt_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RootExch.ExStruct.mulVec_comb", "child": "GlobalTheory.BesselCompare.mt_one", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.finite_doubleCosets_rational_localLatticeStabilizers", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_NGData", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finite_doubleCosets_rational_localLatticeStabilizers", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MemH0sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finite_doubleCosets_rational_localLatticeStabilizers", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_TermLoc", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finite_doubleCosets_rational_localLatticeStabilizers", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finite_doubleCosets_rational_localLatticeStabilizers", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LocClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finite_doubleCosets_rational_localLatticeStabilizers", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FiniteDoubleCosetsRationalLocalLatticeStabilizerStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finite_doubleCosets_rational_localLatticeStabilizers", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FiniteDoubleCosetsRationalLocalLatticeStabilizer", "via": ["statement"]}
+{"parent": "GlobalTheory.T.finite_doubleCosets_rational_localLatticeStabilizers", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_NGData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finite_doubleCosets_rational_localLatticeStabilizers", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MemH0sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finite_doubleCosets_rational_localLatticeStabilizers", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_TermLoc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finite_doubleCosets_rational_localLatticeStabilizers", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finite_doubleCosets_rational_localLatticeStabilizers", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LocClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finite_doubleCosets_rational_localLatticeStabilizers", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FiniteDoubleCosetsRationalLocalLatticeStabilizerStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finite_doubleCosets_rational_localLatticeStabilizers", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FiniteDoubleCosetsRationalLocalLatticeStabilizer", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Gaps.Loc.fr_lat_LbOf", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_LocIdFr", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Gaps.Loc.fr_lat_LbOf", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_LevGapLoc", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Gaps.Loc.fr_lat_LbOf", "child": "Formalism_LocalToGlobal_GroupLattices_LevelGatherings_CompletionIntegersIff", "via": ["solution", "statement"]}

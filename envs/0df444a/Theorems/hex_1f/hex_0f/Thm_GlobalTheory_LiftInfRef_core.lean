@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_0f.Thm_GlobalTheory_LiftInfRef_core
 -- name    : GlobalTheory.LiftInfRef.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T09:21:34.357739+00:00
 -- url     : https://prove2.me/theorems/1f0f082c-4640-51bd-a07e-663596fbc23d

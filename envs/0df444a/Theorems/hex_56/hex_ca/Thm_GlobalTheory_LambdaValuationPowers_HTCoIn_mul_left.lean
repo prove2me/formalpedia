@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ca.Thm_GlobalTheory_LambdaValuationPowers_HTCoIn_mul_left
 -- name    : GlobalTheory.LambdaValuationPowers.HTCoIn.mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:56:16.194717+00:00
 -- url     : https://prove2.me/theorems/56ca1a2e-c42c-5639-ab6f-ec859bc56c50

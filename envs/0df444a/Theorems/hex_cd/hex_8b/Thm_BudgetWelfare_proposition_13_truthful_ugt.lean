@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8b.Thm_BudgetWelfare_proposition_13_truthful_ugt
 -- name    : BudgetWelfare.proposition_13_truthful_ugt
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:25:20.330559+00:00
 -- url     : https://prove2.me/theorems/cd8bfe61-4eae-5d82-be48-6fc400702802

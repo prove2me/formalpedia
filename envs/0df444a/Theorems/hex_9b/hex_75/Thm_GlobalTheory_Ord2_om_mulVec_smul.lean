@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_75.Thm_GlobalTheory_Ord2_om_mulVec_smul
 -- name    : GlobalTheory.Ord2.om_mulVec_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:29:52.163506+00:00
 -- url     : https://prove2.me/theorems/9b756c14-1a8a-58b4-86b8-7ae7445d593a

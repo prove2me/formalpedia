@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_26.Thm_UpperTheory_V_Hi_goodScalB
 -- name    : UpperTheory.V.Hi.goodScalB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:20:49.82617+00:00
 -- url     : https://prove2.me/theorems/5826feaf-7a40-59af-9b82-dfc76b4571e5

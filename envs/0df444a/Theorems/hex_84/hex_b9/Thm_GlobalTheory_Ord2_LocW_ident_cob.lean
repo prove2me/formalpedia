@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b9.Thm_GlobalTheory_Ord2_LocW_ident_cob
 -- name    : GlobalTheory.Ord2.LocW.ident_cob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:27:05.657256+00:00
 -- url     : https://prove2.me/theorems/84b9d89d-c4cb-5392-a11d-93f0eaad7697

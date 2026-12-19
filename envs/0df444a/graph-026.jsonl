@@ -56322,9 +56322,9 @@
 {"parent": "OAI.HadwigerCounterexample.Template.shade_calendar", "child": "OAI.HadwigerCounterexample.poUse", "via": ["solution"]}
 {"parent": "OAI.HadwigerCounterexample.Template.shade_calendar", "child": "OAI.HadwigerCounterexample.pooled_batch", "via": ["solution"]}
 {"parent": "OAI.HadwigerCounterexample.Template.shade_calendar", "child": "OAIQ430Hc000", "via": ["solution", "statement"]}
-{"parent": "OAI.HadwigerCounterexample.corollary_1_2", "child": "HadwigerCounterexample_Fractional", "via": ["statement"]}
-{"parent": "OAI.HadwigerCounterexample.corollary_1_2", "child": "HadwigerMatching_Defs", "via": ["statement"]}
-{"parent": "OAI.HadwigerCounterexample.corollary_1_2", "child": "ListHadwiger", "via": ["statement"]}
+{"parent": "OAI.HadwigerCounterexample.corollary_1_2", "child": "HadwigerCounterexample_Fractional", "via": ["solution", "statement"]}
+{"parent": "OAI.HadwigerCounterexample.corollary_1_2", "child": "HadwigerMatching_Defs", "via": ["solution", "statement"]}
+{"parent": "OAI.HadwigerCounterexample.corollary_1_2", "child": "ListHadwiger", "via": ["solution", "statement"]}
 {"parent": "OAI.HadwigerCounterexample.eventual_conflict_lower_bound", "child": "OAI.HadwigerCounterexample.PreparationParameters.outlook_to_dose", "via": ["solution"]}
 {"parent": "OAI.HadwigerCounterexample.eventual_conflict_lower_bound", "child": "OAI.HadwigerCounterexample.PreparationParameters.phaseAbsent", "via": ["solution"]}
 {"parent": "OAI.HadwigerCounterexample.eventual_conflict_lower_bound", "child": "OAI.HadwigerCounterexample.PreparationParameters.phaseSplit", "via": ["solution"]}

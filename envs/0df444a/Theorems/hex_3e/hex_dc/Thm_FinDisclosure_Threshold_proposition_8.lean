@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_dc.Thm_FinDisclosure_Threshold_proposition_8
 -- name    : FinDisclosure.Threshold.proposition_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T22:20:22.834222+00:00
 -- url     : https://prove2.me/theorems/3edcdcf3-6c1c-473a-b1d9-9a68819a8349

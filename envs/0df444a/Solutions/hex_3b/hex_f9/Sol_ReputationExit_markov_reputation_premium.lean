@@ -1,0 +1,1384 @@
+-- Prove2me | solution 1 for ReputationExit.markov_reputation_premium
+-- status  : ACCEPTED   (prove)
+-- author  : @Shuze Chen
+-- created : 2026-12-18T19:30:08.162185+00:00
+-- url     : https://prove2.me/submissions/0680145c-d277-40be-adb6-a04e6329bec7
+
+import Definitions.hex_79.hex_27.Def_ReputationExit_Model
+import Theorems.hex_28.hex_dd.Thm_AGT_nash_existence
+import Theorems.hex_bb.hex_be.Thm_ReputationExit_theorem_1_forward
+import Theorems.hex_8c.hex_a9.Thm_ReputationExit_proposition_2_v2
+import Theorems.hex_be.hex_ad.Thm_ReputationExit_commitment_benefit
+
+set_option autoImplicit false
+
+
+
+namespace ReputationExit.ValueAux
+
+open Filter Topology Finset
+
+lemma pmf_summable {C : Type*} (τ : PMF C) : Summable (fun c => (τ c).toReal) :=
+  ENNReal.summable_toReal (by simp [PMF.tsum_coe])
+
+lemma pmf_tsum_toReal {C : Type*} (τ : PMF C) : ∑' c, (τ c).toReal = 1 := by
+  rw [← ENNReal.tsum_toReal_eq (fun c => PMF.apply_ne_top τ c), PMF.tsum_coe]; simp
+
+lemma w_summable {C : Type*} (τ : PMF C) (g : C → ℝ) (K : ℝ) (hg : ∀ c, |g c| ≤ K) :
+    Summable (fun c => (τ c).toReal * g c) :=
+  Summable.of_norm_bounded ((pmf_summable τ).mul_right K) (fun c => by
+    rw [Real.norm_eq_abs, abs_mul, abs_of_nonneg ENNReal.toReal_nonneg]
+    exact mul_le_mul_of_nonneg_left (hg c) ENNReal.toReal_nonneg)
+
+lemma w_const {C : Type*} (τ : PMF C) (k : ℝ) : ∑' c, (τ c).toReal * k = k := by
+  rw [(pmf_summable τ).tsum_mul_right, pmf_tsum_toReal, one_mul]
+
+lemma w_mono {C : Type*} (τ : PMF C) (g g' : C → ℝ) (K K' : ℝ) (hg : ∀ c, |g c| ≤ K)
+    (hg' : ∀ c, |g' c| ≤ K') (hle : ∀ c, g c ≤ g' c) :
+    ∑' c, (τ c).toReal * g c ≤ ∑' c, (τ c).toReal * g' c :=
+  Summable.tsum_le_tsum (fun c => mul_le_mul_of_nonneg_left (hle c) ENNReal.toReal_nonneg)
+    (w_summable τ g K hg) (w_summable τ g' K' hg')
+
+lemma w_le_const {C : Type*} (τ : PMF C) (g : C → ℝ) (K k : ℝ) (hg : ∀ c, |g c| ≤ K)
+    (hle : ∀ c, g c ≤ k) : ∑' c, (τ c).toReal * g c ≤ k := by
+  calc _ ≤ ∑' c, (τ c).toReal * k := w_mono τ g (fun _ => k) K |k| hg (fun _ => le_refl _) hle
+    _ = k := w_const τ k
+
+lemma const_le_w {C : Type*} (τ : PMF C) (g : C → ℝ) (K k : ℝ) (hg : ∀ c, |g c| ≤ K)
+    (hle : ∀ c, k ≤ g c) : k ≤ ∑' c, (τ c).toReal * g c := by
+  calc k = ∑' c, (τ c).toReal * k := (w_const τ k).symm
+    _ ≤ _ := w_mono τ (fun _ => k) g |k| K (fun _ => le_refl _) hg hle
+
+lemma w_abs_le {C : Type*} (τ : PMF C) (g : C → ℝ) (K : ℝ) (hg : ∀ c, |g c| ≤ K) :
+    |∑' c, (τ c).toReal * g c| ≤ K := by
+  rw [abs_le]; constructor
+  · exact const_le_w τ g K (-K) hg (fun c => (abs_le.mp (hg c)).1)
+  · exact w_le_const τ g K K hg (fun c => (abs_le.mp (hg c)).2)
+
+lemma w_add {C : Type*} (τ : PMF C) (g g' : C → ℝ) (K K' : ℝ) (hg : ∀ c, |g c| ≤ K)
+    (hg' : ∀ c, |g' c| ≤ K') :
+    ∑' c, (τ c).toReal * (g c + g' c) = ∑' c, (τ c).toReal * g c + ∑' c, (τ c).toReal * g' c := by
+  simp_rw [mul_add]; exact (w_summable τ g K hg).tsum_add (w_summable τ g' K' hg')
+
+lemma w_pure {C : Type*} (c0 : C) (g : C → ℝ) : ∑' c, ((PMF.pure c0) c).toReal * g c = g c0 := by
+  rw [tsum_eq_single c0]
+  · simp
+  · intro c hc; simp [PMF.pure_apply, hc]
+
+variable {R Y : Type*} [Fintype Y] (E : Env R Y)
+
+/-- Standing bounds on an environment used by the value estimates. -/
+structure Bounds (δ q B : ℝ) : Prop where
+  hδ : 0 ≤ δ
+  hq : 0 ≤ q
+  hB : 0 ≤ B
+  hss : ∀ r c y, 0 ≤ E.survSig r c y
+  hsum : ∀ r c, ∑ y, E.survSig r c y ≤ q
+  hpay : ∀ r c, |E.pay r c| ≤ B
+
+lemma depth_succ (δ : ℝ) (τ : E.History → PMF E.C) (σS : E.History → R) (t : ℕ)
+    (h : E.History) :
+    E.depthValue δ τ σS (t + 1) h = δ * ∑' c, (τ h c).toReal *
+      ∑ y, E.survSig (σS h) c y * E.depthValue δ τ σS t (h ++ [(y, c)]) := by
+  simp only [Env.depthValue, Finset.mul_sum, mul_assoc]
+
+lemma sum_ss_abs {δ q B : ℝ} (hb : Bounds E δ q B) (r : R) (c : E.C) (g : Y → ℝ) (K : ℝ)
+    (hK : 0 ≤ K) (hg : ∀ y, |g y| ≤ K) : |∑ y, E.survSig r c y * g y| ≤ q * K := by
+  calc |∑ y, E.survSig r c y * g y| ≤ ∑ y, |E.survSig r c y * g y| := Finset.abs_sum_le_sum_abs _ _
+    _ ≤ ∑ y, E.survSig r c y * K := by
+        apply Finset.sum_le_sum; intro y _
+        rw [abs_mul, abs_of_nonneg (hb.hss r c y)]
+        exact mul_le_mul_of_nonneg_left (hg y) (hb.hss r c y)
+    _ = (∑ y, E.survSig r c y) * K := by rw [Finset.sum_mul]
+    _ ≤ q * K := mul_le_mul_of_nonneg_right (hb.hsum r c) hK
+
+lemma depth_abs_le {δ q B : ℝ} (hb : Bounds E δ q B) (τ : E.History → PMF E.C)
+    (σS : E.History → R) : ∀ t h, |E.depthValue δ τ σS t h| ≤ B * (δ * q) ^ t := by
+  intro t
+  induction t with
+  | zero =>
+    intro h
+    simp only [Env.depthValue, Env.stageValue, pow_zero, mul_one]
+    exact w_abs_le (τ h) _ B (fun c => hb.hpay _ c)
+  | succ t ih =>
+    intro h
+    rw [depth_succ, abs_mul, abs_of_nonneg hb.hδ]
+    have hK : 0 ≤ B * (δ * q) ^ t := mul_nonneg hb.hB (pow_nonneg (mul_nonneg hb.hδ hb.hq) _)
+    have := w_abs_le (τ h)
+      (fun c => ∑ y, E.survSig (σS h) c y * E.depthValue δ τ σS t (h ++ [(y, c)]))
+      (q * (B * (δ * q) ^ t))
+      (fun c => sum_ss_abs E hb (σS h) c (fun y => E.depthValue δ τ σS t (h ++ [(y, c)])) _ hK
+        (fun y => ih _))
+    calc δ * |_| ≤ δ * (q * (B * (δ * q) ^ t)) := mul_le_mul_of_nonneg_left this hb.hδ
+      _ = B * (δ * q) ^ (t + 1) := by ring
+
+/-- Partial sums of the continuation value. -/
+noncomputable def psum (δ : ℝ) (τ : E.History → PMF E.C) (σS : E.History → R) (T : ℕ)
+    (h : E.History) : ℝ :=
+  ∑ t ∈ Finset.range T, E.depthValue δ τ σS t h
+
+lemma psum_abs_le {δ q B : ℝ} (hb : Bounds E δ q B) (τ : E.History → PMF E.C)
+    (σS : E.History → R) (T : ℕ) (h : E.History) :
+    |psum E δ τ σS T h| ≤ ∑ t ∈ Finset.range T, B * (δ * q) ^ t :=
+  (Finset.abs_sum_le_sum_abs _ _).trans (Finset.sum_le_sum fun t _ => depth_abs_le E hb τ σS t h)
+
+lemma psum_succ {δ q B : ℝ} (hb : Bounds E δ q B) (τ : E.History → PMF E.C)
+    (σS : E.History → R) (T : ℕ) (h : E.History) :
+    psum E δ τ σS (T + 1) h = ∑' c, (τ h c).toReal * (E.pay (σS h) c +
+      δ * ∑ y, E.survSig (σS h) c y * psum E δ τ σS T (h ++ [(y, c)])) := by
+  set M : ℝ := ∑ t ∈ Finset.range T, B * (δ * q) ^ t
+  have hM : 0 ≤ M := Finset.sum_nonneg fun t _ =>
+    mul_nonneg hb.hB (pow_nonneg (mul_nonneg hb.hδ hb.hq) _)
+  have hpb : ∀ c, |E.pay (σS h) c| ≤ B := fun c => hb.hpay _ c
+  have hrest : ∀ c, |δ * ∑ y, E.survSig (σS h) c y * psum E δ τ σS T (h ++ [(y, c)])|
+      ≤ δ * (q * M) := fun c => by
+    rw [abs_mul, abs_of_nonneg hb.hδ]
+    exact mul_le_mul_of_nonneg_left (sum_ss_abs E hb _ c
+      (fun y => psum E δ τ σS T (h ++ [(y, c)])) M hM
+      (fun y => psum_abs_le E hb τ σS T _)) hb.hδ
+  rw [w_add (τ h) _ _ B (δ * (q * M)) hpb hrest]
+  unfold psum
+  rw [Finset.sum_range_succ']
+  simp only [depth_succ]
+  rw [add_comm]
+  congr 1
+  have hsum : ∀ x ∈ Finset.range T, Summable (fun c => (τ h c).toReal *
+      ∑ y, E.survSig (σS h) c y * E.depthValue δ τ σS x (h ++ [(y, c)])) := fun x _ =>
+    w_summable (τ h) _ (q * (B * (δ * q) ^ x)) (fun c => sum_ss_abs E hb (σS h) c
+      (fun y => E.depthValue δ τ σS x (h ++ [(y, c)])) _
+      (mul_nonneg hb.hB (pow_nonneg (mul_nonneg hb.hδ hb.hq) _))
+      (fun y => depth_abs_le E hb τ σS x _))
+  rw [← Finset.mul_sum, ← Summable.tsum_finsetSum hsum, ← tsum_mul_left]
+  congr 1; funext c
+  rw [← Finset.mul_sum]
+  have : ∑ y, E.survSig (σS h) c y * ∑ t ∈ range T, E.depthValue δ τ σS t (h ++ [(y, c)]) =
+      ∑ x ∈ range T, ∑ y, E.survSig (σS h) c y * E.depthValue δ τ σS x (h ++ [(y, c)]) := by
+    simp_rw [Finset.mul_sum]; exact Finset.sum_comm
+  rw [this]; ring
+
+lemma bell_abs {δ q B : ℝ} (hb : Bounds E δ q B) (r : R) (W : E.History → ℝ) (h : E.History)
+    (K : ℝ) (hK : 0 ≤ K) (hW : ∀ h', |W h'| ≤ K) (c : E.C) :
+    |E.pay r c + δ * ∑ y, E.survSig r c y * W (h ++ [(y, c)])| ≤ B + δ * (q * K) := by
+  refine (abs_add_le _ _).trans (add_le_add (hb.hpay r c) ?_)
+  rw [abs_mul, abs_of_nonneg hb.hδ]
+  exact mul_le_mul_of_nonneg_left (sum_ss_abs E hb r c _ K hK (fun y => hW _)) hb.hδ
+
+lemma psum_le_V {δ q B : ℝ} (hb : Bounds E δ q B) (τ : E.History → PMF E.C)
+    (σS : E.History → R) (V : E.History → ℝ) (K : ℝ) (hK : 0 ≤ K) (hV : ∀ h, |V h| ≤ K)
+    (hbell : ∀ h, ∑' c, (τ h c).toReal * (E.pay (σS h) c +
+      δ * ∑ y, E.survSig (σS h) c y * V (h ++ [(y, c)])) ≤ V h) :
+    ∀ T h, psum E δ τ σS T h ≤ V h + K * (δ * q) ^ T := by
+  have hdq : 0 ≤ δ * q := mul_nonneg hb.hδ hb.hq
+  intro T
+  induction T with
+  | zero => intro h; simp [psum]; linarith [(abs_le.mp (hV h)).1]
+  | succ T ih =>
+    intro h
+    rw [psum_succ E hb]
+    set k := K * (δ * q) ^ T
+    have hk : 0 ≤ k := mul_nonneg hK (pow_nonneg hdq _)
+    set M : ℝ := ∑ t ∈ Finset.range T, B * (δ * q) ^ t
+    have hM : 0 ≤ M := Finset.sum_nonneg fun t _ => mul_nonneg hb.hB (pow_nonneg hdq _)
+    have hVk : ∀ h', |V h' + k| ≤ K + k := fun h' =>
+      (abs_add_le _ _).trans (add_le_add (hV h') (abs_of_nonneg hk).le)
+    have h1 := w_mono (τ h) _ _ (B + δ * (q * M)) (B + δ * (q * (K + k)))
+      (bell_abs E hb (σS h) (psum E δ τ σS T) h M hM (fun h' => psum_abs_le E hb τ σS T h'))
+      (bell_abs E hb (σS h) (fun h' => V h' + k) h (K + k) (add_nonneg hK hk) hVk)
+      (fun c => by
+        gcongr with y _
+        · exact hb.hδ
+        · exact hb.hss _ _ _
+        · exact ih _)
+    refine h1.trans ?_
+    have hsplit : ∀ c, E.pay (σS h) c + δ * ∑ y, E.survSig (σS h) c y * (V (h ++ [(y, c)]) + k)
+        = (E.pay (σS h) c + δ * ∑ y, E.survSig (σS h) c y * V (h ++ [(y, c)])) +
+          δ * ((∑ y, E.survSig (σS h) c y) * k) := fun c => by
+      simp only [mul_add, Finset.sum_add_distrib, Finset.sum_mul]; ring
+    simp_rw [hsplit]
+    have hkb : ∀ c, |δ * ((∑ y, E.survSig (σS h) c y) * k)| ≤ δ * (q * k) := fun c => by
+      rw [abs_mul, abs_of_nonneg hb.hδ, abs_mul, abs_of_nonneg hk,
+        abs_of_nonneg (Finset.sum_nonneg fun y _ => hb.hss _ _ _)]
+      exact mul_le_mul_of_nonneg_left (mul_le_mul_of_nonneg_right (hb.hsum _ _) hk) hb.hδ
+    rw [w_add (τ h) _ _ (B + δ * (q * K)) (δ * (q * k))
+      (bell_abs E hb (σS h) V h K hK hV) hkb]
+    have h2 := w_le_const (τ h) _ (δ * (q * k)) (δ * (q * k)) hkb
+      (fun c => le_trans (le_abs_self _) (hkb c))
+    have h3 := hbell h
+    have : δ * (q * k) = K * (δ * q) ^ (T + 1) := by simp only [k]; ring
+    linarith
+
+lemma V_le_psum {δ q B : ℝ} (hb : Bounds E δ q B) (τ : E.History → PMF E.C)
+    (σS : E.History → R) (V : E.History → ℝ) (K : ℝ) (hK : 0 ≤ K) (hV : ∀ h, |V h| ≤ K)
+    (hbell : ∀ h, V h ≤ ∑' c, (τ h c).toReal * (E.pay (σS h) c +
+      δ * ∑ y, E.survSig (σS h) c y * V (h ++ [(y, c)]))) :
+    ∀ T h, V h - K * (δ * q) ^ T ≤ psum E δ τ σS T h := by
+  have hdq : 0 ≤ δ * q := mul_nonneg hb.hδ hb.hq
+  intro T
+  induction T with
+  | zero => intro h; simp [psum]; linarith [(abs_le.mp (hV h)).2]
+  | succ T ih =>
+    intro h
+    rw [psum_succ E hb]
+    set k := K * (δ * q) ^ T
+    have hk : 0 ≤ k := mul_nonneg hK (pow_nonneg hdq _)
+    set M : ℝ := ∑ t ∈ Finset.range T, B * (δ * q) ^ t
+    have hM : 0 ≤ M := Finset.sum_nonneg fun t _ => mul_nonneg hb.hB (pow_nonneg hdq _)
+    have hVk : ∀ h', |V h' - k| ≤ K + k := fun h' =>
+      (abs_sub _ _).trans (add_le_add (hV h') (abs_of_nonneg hk).le)
+    have h1 := w_mono (τ h) _ _ (B + δ * (q * (K + k))) (B + δ * (q * M))
+      (bell_abs E hb (σS h) (fun h' => V h' - k) h (K + k) (add_nonneg hK hk) hVk)
+      (bell_abs E hb (σS h) (psum E δ τ σS T) h M hM (fun h' => psum_abs_le E hb τ σS T h'))
+      (fun c => by
+        gcongr with y _
+        · exact hb.hδ
+        · exact hb.hss _ _ _
+        · exact ih _)
+    refine le_trans ?_ h1
+    have hsplit : ∀ c, E.pay (σS h) c + δ * ∑ y, E.survSig (σS h) c y * (V (h ++ [(y, c)]) - k)
+        = (E.pay (σS h) c + δ * ∑ y, E.survSig (σS h) c y * V (h ++ [(y, c)])) +
+          (-(δ * ((∑ y, E.survSig (σS h) c y) * k))) := fun c => by
+      simp only [mul_sub, Finset.sum_sub_distrib, Finset.sum_mul]; ring
+    simp_rw [hsplit]
+    have hkb : ∀ c, |-(δ * ((∑ y, E.survSig (σS h) c y) * k))| ≤ δ * (q * k) := fun c => by
+      rw [abs_neg, abs_mul, abs_of_nonneg hb.hδ, abs_mul, abs_of_nonneg hk,
+        abs_of_nonneg (Finset.sum_nonneg fun y _ => hb.hss _ _ _)]
+      exact mul_le_mul_of_nonneg_left (mul_le_mul_of_nonneg_right (hb.hsum _ _) hk) hb.hδ
+    rw [w_add (τ h) _ _ (B + δ * (q * K)) (δ * (q * k))
+      (bell_abs E hb (σS h) V h K hK hV) hkb]
+    have h2 := const_le_w (τ h) _ (δ * (q * k)) (-(δ * (q * k))) hkb
+      (fun c => by have := hkb c; rw [abs_le] at this; exact this.1)
+    have h3 := hbell h
+    have : δ * (q * k) = K * (δ * q) ^ (T + 1) := by simp only [k]; ring
+    linarith
+
+lemma depth_summable {δ q B : ℝ} (hb : Bounds E δ q B) (hdq : δ * q < 1)
+    (τ : E.History → PMF E.C) (σS : E.History → R) (h : E.History) :
+    Summable (fun t => E.depthValue δ τ σS t h) :=
+  Summable.of_norm_bounded
+    ((summable_geometric_of_lt_one (mul_nonneg hb.hδ hb.hq) hdq).mul_left B)
+    (fun t => by rw [Real.norm_eq_abs]; exact depth_abs_le E hb τ σS t h)
+
+lemma psum_tendsto {δ q B : ℝ} (hb : Bounds E δ q B) (hdq : δ * q < 1)
+    (τ : E.History → PMF E.C) (σS : E.History → R) (h : E.History) :
+    Tendsto (fun T => psum E δ τ σS T h) atTop (𝓝 (E.contValue δ τ σS h)) :=
+  (depth_summable E hb hdq τ σS h).hasSum.tendsto_sum_nat
+
+/-- Verification theorem (upper bound): a bounded supersolution of the Bellman equation bounds
+the continuation value. -/
+theorem cont_le_V {δ q B : ℝ} (hb : Bounds E δ q B) (hdq : δ * q < 1)
+    (τ : E.History → PMF E.C) (σS : E.History → R) (V : E.History → ℝ) (K : ℝ) (hK : 0 ≤ K)
+    (hV : ∀ h, |V h| ≤ K)
+    (hbell : ∀ h, ∑' c, (τ h c).toReal * (E.pay (σS h) c +
+      δ * ∑ y, E.survSig (σS h) c y * V (h ++ [(y, c)])) ≤ V h) (h : E.History) :
+    E.contValue δ τ σS h ≤ V h := by
+  have hlim : Tendsto (fun T : ℕ => V h + K * (δ * q) ^ T) atTop (𝓝 (V h + K * 0)) :=
+    tendsto_const_nhds.add ((tendsto_pow_atTop_nhds_zero_of_lt_one
+      (mul_nonneg hb.hδ hb.hq) hdq).const_mul K)
+  rw [mul_zero, add_zero] at hlim
+  exact le_of_tendsto_of_tendsto' (psum_tendsto E hb hdq τ σS h) hlim
+    (fun T => psum_le_V E hb τ σS V K hK hV hbell T h)
+
+/-- Verification theorem (lower bound). -/
+theorem V_le_cont {δ q B : ℝ} (hb : Bounds E δ q B) (hdq : δ * q < 1)
+    (τ : E.History → PMF E.C) (σS : E.History → R) (V : E.History → ℝ) (K : ℝ) (hK : 0 ≤ K)
+    (hV : ∀ h, |V h| ≤ K)
+    (hbell : ∀ h, V h ≤ ∑' c, (τ h c).toReal * (E.pay (σS h) c +
+      δ * ∑ y, E.survSig (σS h) c y * V (h ++ [(y, c)]))) (h : E.History) :
+    V h ≤ E.contValue δ τ σS h := by
+  have hlim : Tendsto (fun T : ℕ => V h - K * (δ * q) ^ T) atTop (𝓝 (V h - K * 0)) :=
+    tendsto_const_nhds.sub ((tendsto_pow_atTop_nhds_zero_of_lt_one
+      (mul_nonneg hb.hδ hb.hq) hdq).const_mul K)
+  rw [mul_zero, sub_zero] at hlim
+  exact le_of_tendsto_of_tendsto' hlim (psum_tendsto E hb hdq τ σS h)
+    (fun T => V_le_psum E hb τ σS V K hK hV hbell T h)
+
+lemma psum_abs_le' {δ q B : ℝ} (hb : Bounds E δ q B) (hdq : δ * q < 1)
+    (τ : E.History → PMF E.C) (σS : E.History → R) (T : ℕ) (h : E.History) :
+    |psum E δ τ σS T h| ≤ ∑' t : ℕ, B * (δ * q) ^ t := by
+  refine (psum_abs_le E hb τ σS T h).trans ?_
+  exact Summable.sum_le_tsum _ (fun t _ => mul_nonneg hb.hB (pow_nonneg (mul_nonneg hb.hδ hb.hq) _))
+    ((summable_geometric_of_lt_one (mul_nonneg hb.hδ hb.hq) hdq).mul_left B)
+
+lemma cont_abs_le {δ q B : ℝ} (hb : Bounds E δ q B) (hdq : δ * q < 1)
+    (τ : E.History → PMF E.C) (σS : E.History → R) (h : E.History) :
+    |E.contValue δ τ σS h| ≤ ∑' t : ℕ, B * (δ * q) ^ t := by
+  have hlim := psum_tendsto E hb hdq τ σS h
+  have := (continuous_abs.tendsto _).comp hlim
+  exact le_of_tendsto' this (fun T => psum_abs_le' E hb hdq τ σS T h)
+
+/-- Bellman decomposition of the continuation value. -/
+theorem cont_eq {δ q B : ℝ} (hb : Bounds E δ q B) (hdq : δ * q < 1)
+    (τ : E.History → PMF E.C) (σS : E.History → R) (h : E.History) :
+    E.contValue δ τ σS h = ∑' c, (τ h c).toReal * (E.pay (σS h) c +
+      δ * ∑ y, E.survSig (σS h) c y * E.contValue δ τ σS (h ++ [(y, c)])) := by
+  set M := ∑' t : ℕ, B * (δ * q) ^ t
+  have hM : 0 ≤ M := tsum_nonneg fun t => mul_nonneg hb.hB (pow_nonneg (mul_nonneg hb.hδ hb.hq) _)
+  have h1 : Tendsto (fun T => psum E δ τ σS (T + 1) h) atTop (𝓝 (E.contValue δ τ σS h)) :=
+    (psum_tendsto E hb hdq τ σS h).comp (tendsto_add_atTop_nat 1)
+  have h2 : Tendsto (fun T => psum E δ τ σS (T + 1) h) atTop (𝓝 (∑' c, (τ h c).toReal *
+      (E.pay (σS h) c + δ * ∑ y, E.survSig (σS h) c y * E.contValue δ τ σS (h ++ [(y, c)])))) := by
+    simp_rw [psum_succ E hb]
+    apply tendsto_tsum_of_dominated_convergence (bound := fun c => (τ h c).toReal * (B + δ * (q * M)))
+      ((pmf_summable (τ h)).mul_right _)
+    · intro c
+      apply Tendsto.const_mul
+      apply Tendsto.const_add
+      apply Tendsto.const_mul
+      apply tendsto_finsetSum
+      intro y _
+      exact (psum_tendsto E hb hdq τ σS _).const_mul _
+    · apply Eventually.of_forall
+      intro T c
+      rw [Real.norm_eq_abs, abs_mul, abs_of_nonneg ENNReal.toReal_nonneg]
+      exact mul_le_mul_of_nonneg_left (bell_abs E hb (σS h) (psum E δ τ σS T) h M hM
+        (fun h' => psum_abs_le' E hb hdq τ σS T h') c) ENNReal.toReal_nonneg
+  exact tendsto_nhds_unique h1 h2
+
+
+
+lemma depth_congr_ext (δ : ℝ) (τ τ' : E.History → PMF E.C) (σS : E.History → R) (h : E.History)
+    (hτ : ∀ g, τ (h ++ g) = τ' (h ++ g)) :
+    ∀ t g, E.depthValue δ τ σS t (h ++ g) = E.depthValue δ τ' σS t (h ++ g) := by
+  intro t
+  induction t with
+  | zero => intro g; simp only [Env.depthValue, Env.stageValue, hτ g]
+  | succ t ih =>
+    intro g
+    simp only [Env.depthValue, hτ g]
+    congr 1; congr 1; funext c; congr 1; funext y
+    rw [List.append_assoc, ih]
+
+lemma cont_congr_ext (δ : ℝ) (τ τ' : E.History → PMF E.C) (σS : E.History → R) (h : E.History)
+    (hτ : ∀ g, τ (h ++ g) = τ' (h ++ g)) :
+    E.contValue δ τ σS h = E.contValue δ τ' σS h := by
+  unfold Env.contValue
+  have := depth_congr_ext E δ τ τ' σS h hτ
+  congr 1; funext t; simpa using this t []
+
+/-- Lemma 1: consistency forces the belief `1` after any action other than `cstar`. -/
+lemma belief_one (cstar : E.C) (p : ℝ) (hp : 0 < p) (σ : E.Strategy) (μ : E.History → ℝ)
+    (hc : E.IsConsistent cstar p σ μ) (h : E.History) (hh : ∃ yc ∈ h, yc.2 ≠ cstar) :
+    μ h = 1 := by
+  obtain ⟨yc, hyc, hne⟩ := hh
+  obtain ⟨τn, hpos, -, hlim⟩ := hc
+  have hcom : E.actionLik (Env.committed cstar) h = 0 := by
+    obtain ⟨s, hs⟩ := List.mem_iff_get.mp hyc
+    unfold Env.actionLik
+    apply Finset.prod_eq_zero (Finset.mem_univ s)
+    simp only [Env.committed, hs]
+    rw [PMF.pure_apply, if_neg hne]
+    simp
+  have hL : ∀ k, 0 < E.actionLik (τn k) h := by
+    intro k
+    unfold Env.actionLik
+    apply Finset.prod_pos
+    intro s _
+    exact ENNReal.toReal_pos (hpos k _ _).ne' (PMF.apply_ne_top _ _)
+  have hconst : ∀ k, E.actionPosterior p (τn k) cstar h = 1 := by
+    intro k
+    unfold Env.actionPosterior
+    rw [hcom, mul_zero, add_zero]
+    exact div_self (mul_pos hp (hL k)).ne'
+  have := hlim h
+  simp only [hconst] at this
+  exact (tendsto_nhds_unique this tendsto_const_nhds)
+
+lemma cont_nonneg {δ q B : ℝ} (hb : Bounds E δ q B) (hdq : δ * q < 1)
+    (hpay : ∀ r c, 0 ≤ E.pay r c) (τ : E.History → PMF E.C) (σS : E.History → R)
+    (h : E.History) : 0 ≤ E.contValue δ τ σS h := by
+  have := V_le_cont E hb hdq τ σS (fun _ => 0) 0 le_rfl (fun _ => by simp)
+    (fun h => by
+      simp only [mul_zero, Finset.sum_const_zero, add_zero]
+      exact const_le_w (τ h) _ B 0 (fun c => hb.hpay _ c) (fun c => hpay _ c)) h
+  simpa using this
+
+
+lemma depth_shift (δ : ℝ) (τ τ' : E.History → PMF E.C) (σS σS' : E.History → R)
+    (h h' : E.History) (hτ : ∀ g, τ (h ++ g) = τ' (h' ++ g))
+    (hs : ∀ g, σS (h ++ g) = σS' (h' ++ g)) :
+    ∀ t g, E.depthValue δ τ σS t (h ++ g) = E.depthValue δ τ' σS' t (h' ++ g) := by
+  intro t
+  induction t with
+  | zero => intro g; simp only [Env.depthValue, Env.stageValue, hτ g, hs g]
+  | succ t ih =>
+    intro g
+    simp only [Env.depthValue, hτ g, hs g]
+    congr 1; congr 1; funext c; congr 1; funext y
+    rw [List.append_assoc, List.append_assoc, ih]
+
+lemma cont_shift (δ : ℝ) (τ τ' : E.History → PMF E.C) (σS σS' : E.History → R)
+    (h h' : E.History) (hτ : ∀ g, τ (h ++ g) = τ' (h' ++ g))
+    (hs : ∀ g, σS (h ++ g) = σS' (h' ++ g)) :
+    E.contValue δ τ σS h = E.contValue δ τ' σS' h' := by
+  unfold Env.contValue
+  have := depth_shift E δ τ τ' σS σS' h h' hτ hs
+  congr 1; funext t; simpa using this t []
+
+
+end ReputationExit.ValueAux
+
+
+
+namespace ReputationExit.ValueAux
+
+open Filter Topology
+
+noncomputable section
+
+variable {R Y : Type*} [Fintype Y] (E : Env R Y)
+
+/-- Equilibrium continuation value (`δ = 1`). -/
+def Wg (σ : E.Strategy) (h : E.History) : ℝ := E.contValue 1 σ.long σ.short h
+
+/-- Value of taking `c` at `h` and then following `σ`. -/
+def Qg (σ : E.Strategy) (h : E.History) (c : E.C) : ℝ :=
+  E.pay (σ.short h) c + 1 * ∑ y, E.survSig (σ.short h) c y * Wg E σ (h ++ [(y, c)])
+
+/-- Histories containing an action other than `cstar`. -/
+def Rev (cstar : E.C) (h : E.History) : Prop := ∃ x ∈ h, x.2 ≠ cstar
+
+variable {E}
+
+lemma Rev_ext {cstar : E.C} {h : E.History} (hr : Rev E cstar h) (g : E.History) :
+    Rev E cstar (h ++ g) := by
+  obtain ⟨x, hx, hne⟩ := hr; exact ⟨x, List.mem_append_left _ hx, hne⟩
+
+lemma Rev_snoc {cstar : E.C} (h : E.History) (y : Y) {c : E.C} (hc : c ≠ cstar) :
+    Rev E cstar (h ++ [(y, c)]) := ⟨(y, c), by simp, hc⟩
+
+section Bounded
+
+variable {q B : ℝ} (hb : Bounds E 1 q B) (hq : 1 * q < 1)
+
+include hb hq
+
+lemma Wg_abs (σ : E.Strategy) (h : E.History) :
+    |Wg E σ h| ≤ ∑' t : ℕ, B * (1 * q) ^ t := cont_abs_le E hb hq _ _ h
+
+lemma bound_nonneg : 0 ≤ ∑' t : ℕ, B * (1 * q) ^ t :=
+  tsum_nonneg (fun t => mul_nonneg hb.hB (pow_nonneg (mul_nonneg zero_le_one hb.hq) _))
+
+lemma Qg_abs (σ : E.Strategy) (h : E.History) (c : E.C) :
+    |Qg E σ h c| ≤ B + 1 * (q * ∑' t : ℕ, B * (1 * q) ^ t) :=
+  bell_abs E hb (σ.short h) (Wg E σ) h _ (bound_nonneg hb hq) (Wg_abs hb hq σ) c
+
+lemma bellman_gen (σ : E.Strategy) (h : E.History) :
+    Wg E σ h = ∑' c, (σ.long h c).toReal * Qg E σ h c :=
+  cont_eq E hb hq σ.long σ.short h
+
+lemma one_shot_gen (σ : E.Strategy)
+    (hseq : ∀ h (τ : E.History → PMF E.C),
+      E.contValue 1 τ σ.short h ≤ E.contValue 1 σ.long σ.short h)
+    (h : E.History) (c : E.C) : Qg E σ h c ≤ Wg E σ h := by
+  classical
+  let τ : E.History → PMF E.C := fun g => if g = h then PMF.pure c else σ.long g
+  have hext : ∀ y, E.contValue 1 τ σ.short (h ++ [(y, c)]) = Wg E σ (h ++ [(y, c)]) := by
+    intro y
+    unfold Wg
+    apply cont_congr_ext
+    intro g
+    have : h ++ [(y, c)] ++ g ≠ h := by
+      intro e; have := congrArg List.length e; simp at this
+    simp [τ, this]
+  have h1 := hseq h τ
+  rw [cont_eq E hb hq τ σ.short h] at h1
+  have hτ : τ h = PMF.pure c := by simp [τ]
+  rw [hτ, w_pure] at h1
+  unfold Qg
+  have e : ∑ y, E.survSig (σ.short h) c y * E.contValue 1 τ σ.short (h ++ [(y, c)]) =
+      ∑ y, E.survSig (σ.short h) c y * Wg E σ (h ++ [(y, c)]) :=
+    Finset.sum_congr rfl (fun y _ => by rw [hext y])
+  rw [e] at h1
+  exact h1
+
+lemma pos_eq (σ : E.Strategy)
+    (hseq : ∀ h (τ : E.History → PMF E.C),
+      E.contValue 1 τ σ.short h ≤ E.contValue 1 σ.long σ.short h)
+    (h : E.History) (c : E.C) (hpos : 0 < (σ.long h c).toReal) : Qg E σ h c = Wg E σ h := by
+  set K := B + 1 * (q * ∑' t : ℕ, B * (1 * q) ^ t)
+  have hQ := Qg_abs hb hq σ h
+  have hW := Wg_abs hb hq σ h
+  have hK0 : 0 ≤ K := (abs_nonneg _).trans (hQ c)
+  set Wh := Wg E σ h
+  have hs : Summable (fun c' => (σ.long h c').toReal * (Wh - Qg E σ h c')) :=
+    w_summable _ _ (|Wh| + K) (fun c' => (abs_sub _ _).trans (by linarith [hQ c']))
+  have hsum : ∑' c', (σ.long h c').toReal * (Wh - Qg E σ h c') = 0 := by
+    have e1 : ∀ c', (σ.long h c').toReal * (Wh - Qg E σ h c') =
+        (σ.long h c').toReal * Wh - (σ.long h c').toReal * Qg E σ h c' := fun c' => by ring
+    rw [tsum_congr e1, Summable.tsum_sub (w_summable _ _ |Wh| (fun _ => le_rfl))
+      (w_summable _ _ K hQ), w_const, ← bellman_gen hb hq σ h]
+    ring
+  have hnn : ∀ c', 0 ≤ (σ.long h c').toReal * (Wh - Qg E σ h c') := fun c' =>
+    mul_nonneg ENNReal.toReal_nonneg (sub_nonneg.2 (one_shot_gen hb hq σ hseq h c'))
+  have hz := (hasSum_zero_iff_of_nonneg hnn).1 (hsum ▸ hs.hasSum)
+  have := congrFun hz c
+  simp only [Pi.zero_apply] at this
+  rcases mul_eq_zero.1 this with h0 | h0
+  · linarith
+  · linarith
+
+end Bounded
+
+section Markov
+
+variable {cstar : E.C} {p : ℝ} {σ : E.Strategy} {μ : E.History → ℝ}
+
+lemma mu_rev (hp : 0 < p) (hm : E.IsMarkovPerfect cstar 1 p σ μ) {h : E.History}
+    (hr : Rev E cstar h) : μ h = 1 :=
+  belief_one E cstar p hp σ μ hm.1.2.2.2.2 h hr
+
+lemma strat_rev (hp : 0 < p) (hm : E.IsMarkovPerfect cstar 1 p σ μ) {g g' : E.History}
+    (hg : Rev E cstar g) (hg' : Rev E cstar g') :
+    σ.long g = σ.long g' ∧ σ.short g = σ.short g' :=
+  hm.2 _ _ (by rw [mu_rev hp hm hg, mu_rev hp hm hg'])
+
+lemma W_rev_const (hp : 0 < p) (hm : E.IsMarkovPerfect cstar 1 p σ μ) {g g' : E.History}
+    (hg : Rev E cstar g) (hg' : Rev E cstar g') : Wg E σ g = Wg E σ g' := by
+  unfold Wg
+  exact cont_shift E 1 _ _ _ _ g g'
+    (fun k => (strat_rev hp hm (Rev_ext hg k) (Rev_ext hg' k)).1)
+    (fun k => (strat_rev hp hm (Rev_ext hg k) (Rev_ext hg' k)).2)
+
+end Markov
+
+end
+
+end ReputationExit.ValueAux
+
+
+
+namespace ReputationExit.TopAux
+
+open MeasureTheory Filter Topology
+
+noncomputable section
+
+lemma int_of_cont {X : Type*} [TopologicalSpace X] [CompactSpace X] [MeasurableSpace X]
+    [OpensMeasurableSpace X] (g : X → ℝ) (hg : Continuous g) (μ : Measure X)
+    [IsFiniteMeasure μ] : Integrable g μ :=
+  (BoundedContinuousFunction.mkOfCompact ⟨g, hg⟩).integrable μ
+
+/-- Joint continuity of `z ↦ ∫ F z d(m z)` for a continuous family of integrands on a compact
+space and a weakly continuous family of probability measures. -/
+lemma cont_int {Z X : Type*} [TopologicalSpace Z]
+    [TopologicalSpace X] [CompactSpace X] [MeasurableSpace X] [OpensMeasurableSpace X]
+    (m : Z → ProbabilityMeasure X) (hm : Continuous m) (F : Z → X → ℝ)
+    (hF : Continuous (Function.uncurry F)) :
+    Continuous (fun z => ∫ x, F z x ∂(m z : Measure X)) := by
+  have hFz : ∀ z, Continuous (F z) := fun z => hF.comp (Continuous.prodMk_right z)
+  rw [continuous_iff_continuousAt]
+  intro z0
+  rw [ContinuousAt, Metric.tendsto_nhds]
+  intro ε hε
+  let Fc : C(Z, C(X, ℝ)) := ContinuousMap.curry ⟨Function.uncurry F, hF⟩
+  have hu := (ContinuousMap.tendsto_iff_tendstoUniformly).1 (Fc.continuous.tendsto z0)
+  rw [Metric.tendstoUniformly_iff] at hu
+  have h1 := hu (ε / 2) (by linarith)
+  let g : BoundedContinuousFunction X ℝ := BoundedContinuousFunction.mkOfCompact ⟨F z0, hFz z0⟩
+  have hw : Continuous (fun z => ∫ x, g x ∂(m z : Measure X)) :=
+    (ProbabilityMeasure.continuous_integral_boundedContinuousFunction g).comp hm
+  have h2 := Metric.tendsto_nhds.1 (hw.tendsto z0) (ε / 2) (by linarith)
+  filter_upwards [h1, h2] with z hz1 hz2
+  simp only [Fc, ContinuousMap.curry_apply, ContinuousMap.coe_mk, Function.uncurry_apply_pair]
+    at hz1
+  have hg : ∀ x, g x = F z0 x := fun x => rfl
+  simp only [hg] at hz2
+  rw [Real.dist_eq] at hz2 ⊢
+  have hint : ∀ z', Integrable (F z') (m z : Measure X) := fun z' =>
+    int_of_cont _ (hFz z') _
+  have hdiff : |∫ x, F z x ∂(m z : Measure X) - ∫ x, F z0 x ∂(m z : Measure X)| ≤ ε / 2 := by
+    rw [← integral_sub (hint z) (hint z0)]
+    have := norm_integral_le_of_norm_le_const (μ := (m z : Measure X))
+      (f := fun x => F z x - F z0 x) (C := ε / 2)
+      (Filter.Eventually.of_forall (fun x => by
+        have := hz1 x
+        rw [Real.dist_eq] at this
+        rw [Real.norm_eq_abs, abs_sub_comm]; exact this.le))
+    simpa using this
+  calc |∫ x, F z x ∂(m z : Measure X) - ∫ x, F z0 x ∂(m z0 : Measure X)|
+      ≤ |∫ x, F z x ∂(m z : Measure X) - ∫ x, F z0 x ∂(m z : Measure X)| +
+        |∫ x, F z0 x ∂(m z : Measure X) - ∫ x, F z0 x ∂(m z0 : Measure X)| := abs_sub_le _ _ _
+    _ < ε / 2 + ε / 2 := by linarith
+    _ = ε := by ring
+
+end
+
+end ReputationExit.TopAux
+
+
+
+namespace ReputationExit.L3
+
+open MeasureTheory Filter Topology ReputationExit.ValueAux ReputationExit.TopAux
+
+noncomputable section
+
+variable {n : ℕ} {A : Fin n → Type*} {Y : Type*} [∀ i, MeasurableSpace (A i)]
+    [∀ i, TopologicalSpace (A i)] [∀ i, CompactSpace (A i)]
+    [∀ i, TopologicalSpace.MetrizableSpace (A i)] [∀ i, BorelSpace (A i)] [Fintype Y]
+
+/-- The product law as a probability measure. -/
+def pm (α : MixedProfile A) : ProbabilityMeasure (∀ i, A i) := ProbabilityMeasure.pi α
+
+omit [∀ i, CompactSpace (A i)] [∀ i, TopologicalSpace.MetrizableSpace (A i)]
+  [∀ i, BorelSpace (A i)] in
+lemma pm_coe (α : MixedProfile A) : (pm α : Measure (∀ i, A i)) = profileMeasure α := rfl
+
+lemma pm_cont : Continuous (pm (A := A)) := ProbabilityMeasure.continuous_pi
+
+instance (α : MixedProfile A) : IsProbabilityMeasure (profileMeasure α) := by
+  rw [← pm_coe]; infer_instance
+
+lemma expect_cont (g : (∀ i, A i) → ℝ) (hg : Continuous g) :
+    Continuous (fun α : MixedProfile A => StageGame.expect α g) := by
+  have := cont_int (Z := MixedProfile A) pm pm_cont (fun _ a => g a)
+    (hg.comp continuous_snd)
+  simpa [StageGame.expect, pm_coe] using this
+
+lemma int_cont (α : MixedProfile A) (g : (∀ i, A i) → ℝ) (hg : Continuous g) :
+    Integrable g (profileMeasure α) := int_of_cont g hg _
+
+lemma int_pos (α : MixedProfile A) (g : (∀ i, A i) → ℝ) (hg : Continuous g)
+    (hpos : ∀ a, 0 < g a) : 0 < StageGame.expect α g := by
+  have hne : Nonempty (∀ i, A i) := by
+    by_contra hc; rw [not_nonempty_iff] at hc
+    have := measure_univ (μ := profileMeasure α)
+    rw [Set.univ_eq_empty_iff.2 hc, measure_empty] at this
+    exact zero_ne_one this
+  obtain ⟨a0, -, ha0⟩ := isCompact_univ.exists_isMinOn Set.univ_nonempty hg.continuousOn
+  have : StageGame.expect α (fun _ => g a0) ≤ StageGame.expect α g :=
+    integral_mono (integrable_const _) (int_cont α g hg) (fun a => ha0 (Set.mem_univ a))
+  have e : StageGame.expect α (fun _ => g a0) = g a0 := by simp [StageGame.expect]
+  rw [e] at this; linarith [hpos a0]
+
+lemma int_lt (α : MixedProfile A) (g₁ g₂ : (∀ i, A i) → ℝ) (h₁ : Continuous g₁)
+    (h₂ : Continuous g₂) (hlt : ∀ a, g₁ a < g₂ a) :
+    StageGame.expect α g₁ < StageGame.expect α g₂ := by
+  have := int_pos α (fun a => g₂ a - g₁ a) (h₂.sub h₁) (fun a => sub_pos.2 (hlt a))
+  unfold StageGame.expect at this ⊢
+  rw [integral_sub (int_cont α _ h₂) (int_cont α _ h₁)] at this
+  linarith
+
+/-- Unpacked standing assumptions. -/
+structure SA (G : StageGame n A Y) (ξ Bv : ℝ) : Prop where
+  hξ : 0 < ξ
+  hξ1 : ξ < 1
+  hBv : 0 ≤ Bv
+  hu : ∀ i, Continuous fun x : (∀ j, A j) × G.C => G.u i x.1 x.2
+  hv : Continuous fun x : (∀ j, A j) × G.C => G.v x.1 x.2
+  hvb : ∀ a, ∀ c ∈ G.C, |G.v a c| ≤ Bv
+  hv0 : ∀ a, ∀ c ∈ G.C, 0 ≤ G.v a c
+  hρ0 : ∀ a, ∀ c ∈ G.C, ∀ y, 0 ≤ G.ρ a c y
+  hρm : ∀ c ∈ G.C, ∀ y, Measurable fun a => G.ρ a c y
+  hρ1 : ∀ a, ∀ c ∈ G.C, ∑ y, G.ρ a c y = 1
+  hf : Continuous fun x : (∀ j, A j) × G.C => G.f x.1 x.2
+  hfpos : ∀ a, ∀ c ∈ G.C, 0 < G.f a c
+  hfle : ∀ a, ∀ c ∈ G.C, G.f a c ≤ 1 - ξ
+
+lemma sa_of (G : StageGame n A Y) (hG : G.Standing) [Nonempty (∀ i, A i)] :
+    ∃ ξ Bv, SA G ξ Bv := by
+  obtain ⟨⟨-, hu, -, hv, ⟨Bv, hvb⟩, hv0, hρ0, hρm⟩, hρ1, ξ, hξ, hf, hfb⟩ := hG
+  have a0 : ∀ i, A i := Classical.arbitrary _
+  have hξ1 : ξ < 1 := by
+    have := hfb a0 0 G.zero_mem; linarith [this.1, this.2]
+  exact ⟨ξ, Bv, ⟨hξ, hξ1, (abs_nonneg _).trans (hvb a0 0 G.zero_mem), hu, hv, hvb, hv0, hρ0,
+    hρm, hρ1, hf, fun a c hc => (hfb a c hc).1, fun a c hc => (hfb a c hc).2⟩⟩
+
+variable {G : StageGame n A Y} {ξ Bv : ℝ}
+
+lemma f_cont (h : SA G ξ Bv) (c : G.C) : Continuous fun a : (∀ i, A i) => G.f a c :=
+  h.hf.comp (Continuous.prodMk_left c)
+
+lemma v_cont (h : SA G ξ Bv) (c : G.C) : Continuous fun a : (∀ i, A i) => G.v a c :=
+  h.hv.comp (Continuous.prodMk_left c)
+
+lemma fρ_int (h : SA G ξ Bv) (α : MixedProfile A) (c : G.C) (y : Y) :
+    Integrable (fun a => G.f a c * G.ρ a c y) (profileMeasure α) := by
+  refine Integrable.of_bound (((f_cont h c).measurable.mul (h.hρm c c.2 y)).aestronglyMeasurable)
+    1 (Filter.Eventually.of_forall (fun a => ?_))
+  have h1 := h.hfpos a c c.2; have h2 := h.hfle a c c.2
+  have h3 := h.hρ0 a c c.2 y
+  have h4 : G.ρ a c y ≤ 1 := by
+    have := h.hρ1 a c c.2
+    rw [← this]
+    exact Finset.single_le_sum (fun y' _ => h.hρ0 a c c.2 y') (Finset.mem_univ y)
+  rw [Real.norm_eq_abs, abs_of_nonneg (mul_nonneg h1.le h3)]
+  nlinarith [h.hξ]
+
+lemma surv_eq_sum (h : SA G ξ Bv) (α : MixedProfile A) (c : G.toEnv.C) :
+    G.toEnv.surv α c = ∑ y, G.toEnv.survSig α c y := by
+  show StageGame.expect α (fun a => G.f a c) = ∑ y, StageGame.expect α (fun a => G.f a c * G.ρ a c y)
+  unfold StageGame.expect
+  rw [← integral_finsetSum _ (fun y _ => fρ_int h α c y)]
+  congr 1; funext a
+  rw [← Finset.mul_sum, h.hρ1 a c c.2, mul_one]
+
+lemma surv_le (h : SA G ξ Bv) (α : MixedProfile A) (c : G.toEnv.C) :
+    G.toEnv.surv α c ≤ 1 - ξ := by
+  show StageGame.expect α (fun a => G.f a c) ≤ 1 - ξ
+  have := integral_mono (μ := profileMeasure α) (int_cont α _ (f_cont h c))
+    (integrable_const (1 - ξ)) (fun a => h.hfle a c c.2)
+  simpa [StageGame.expect] using this
+
+lemma surv_pos (h : SA G ξ Bv) (α : MixedProfile A) (c : G.toEnv.C) :
+    0 < G.toEnv.surv α c :=
+  int_pos α _ (f_cont h c) (fun a => h.hfpos a c c.2)
+
+lemma pay_nonneg (h : SA G ξ Bv) (α : MixedProfile A) (c : G.toEnv.C) :
+    0 ≤ G.toEnv.pay α c :=
+  integral_nonneg (fun a => mul_nonneg (h.hfpos a c c.2).le (h.hv0 a c c.2))
+
+lemma pay_abs (h : SA G ξ Bv) (α : MixedProfile A) (c : G.toEnv.C) :
+    |G.toEnv.pay α c| ≤ Bv := by
+  show |∫ a, G.f a c * G.v a c ∂(profileMeasure α)| ≤ Bv
+  have := norm_integral_le_of_norm_le_const (μ := profileMeasure α)
+    (f := fun a => G.f a c * G.v a c) (C := Bv) (Filter.Eventually.of_forall (fun a => by
+      rw [Real.norm_eq_abs, abs_mul, abs_of_pos (h.hfpos a c c.2)]
+      have := h.hvb a c c.2
+      have := h.hfle a c c.2
+      have := h.hξ
+      nlinarith [abs_nonneg (G.v a c), h.hfpos a c c.2]))
+  simpa using this
+
+lemma bounds (h : SA G ξ Bv) : Bounds G.toEnv 1 (1 - ξ) Bv where
+  hδ := zero_le_one
+  hq := by linarith [h.hξ1]
+  hB := h.hBv
+  hss r c y := integral_nonneg (fun a => mul_nonneg (h.hfpos a c c.2).le (h.hρ0 a c c.2 y))
+  hsum r c := by rw [← surv_eq_sum h]; exact surv_le h r c
+  hpay r c := pay_abs h r c
+
+lemma hdq (h : SA G ξ Bv) : 1 * (1 - ξ) < 1 := by linarith [h.hξ]
+
+lemma surv_lt_one (h : SA G ξ Bv) (α : MixedProfile A) (c : G.toEnv.C) :
+    G.toEnv.surv α c < 1 := by linarith [surv_le h α c, h.hξ]
+
+end
+
+end ReputationExit.L3
+
+
+
+namespace ReputationExit.L3
+
+open MeasureTheory Filter Topology ReputationExit.ValueAux ReputationExit.TopAux
+
+noncomputable section
+
+lemma mixBelief_apply' {C : Set ℝ} (μ : ℝ) (τ : PMF C) (c x : C) :
+    (mixBelief μ τ c x) = ENNReal.ofReal (clip01 μ) * τ x +
+      ENNReal.ofReal (1 - clip01 μ) * (PMF.pure c x) := by
+  unfold mixBelief
+  rw [PMF.bind_apply, tsum_fintype, Fintype.sum_bool]
+  simp [coin]
+
+lemma mixBelief_one {C : Set ℝ} (τ : PMF C) (c : C) : mixBelief 1 τ c = τ := by
+  ext x; rw [mixBelief_apply']; simp [clip01]
+
+lemma supp_single {C : Type*} (τ : PMF C) (c0 : C) (h : ∀ c, c ≠ c0 → τ c = 0) :
+    τ.support = {c0} := by
+  apply Set.Subset.antisymm
+  · intro c hc; by_contra hne; exact hc (h c hne)
+  · intro c hc
+    rw [Set.mem_singleton_iff] at hc; subst hc
+    obtain ⟨d, hd⟩ := τ.support_nonempty
+    by_contra hne
+    have : d = c := by by_contra hdc; exact hd (h d hdc)
+    exact hne (this ▸ hd)
+
+variable {n : ℕ} {A : Fin n → Type*} {Y : Type*} [∀ i, MeasurableSpace (A i)]
+    [∀ i, TopologicalSpace (A i)] [∀ i, CompactSpace (A i)]
+    [∀ i, TopologicalSpace.MetrizableSpace (A i)] [∀ i, BorelSpace (A i)] [Fintype Y]
+    {G : StageGame n A Y} {ξ Bv : ℝ}
+
+/-- `Q` at a history whose children all have value `w`. -/
+lemma Q_const (h : SA G ξ Bv) (σ : G.toEnv.Strategy) (g : G.toEnv.History) (c : G.toEnv.C)
+    (w : ℝ) (hw : ∀ y, Wg G.toEnv σ (g ++ [(y, c)]) = w) :
+    Qg G.toEnv σ g c = StageGame.expect (σ.short g) (fun a => G.f a c * (G.v a c + w)) := by
+  unfold Qg
+  simp only [hw, one_mul]
+  rw [← Finset.sum_mul, ← surv_eq_sum h]
+  show StageGame.expect (σ.short g) (fun a => G.f a c * G.v a c) +
+    StageGame.expect (σ.short g) (fun a => G.f a c) * w = _
+  unfold StageGame.expect
+  have e : (fun a => G.f a c * (G.v a c + w)) = fun a => G.f a c * G.v a c + G.f a c * w := by
+    funext a; ring
+  rw [e, integral_add (f := fun a => G.f a c * G.v a c) (g := fun a => G.f a c * w)
+    (int_cont _ _ ((f_cont h c).mul (v_cont h c)))
+    ((int_cont _ _ (f_cont h c)).mul_const w), integral_mul_const]
+
+lemma A1_strict (hA1 : G.Assumption1) (a : ∀ i, A i) (m : ℝ) (hm : 0 ≤ m) (c : G.C)
+    (hc : (c : ℝ) ≠ 0) :
+    G.f a c * (G.v a c + m) < G.f a 0 * (G.v a 0 + m) := by
+  have h1 := (hA1 a m hm).1
+  have h0 : (0 : ℝ) ∈ {c ∈ G.C | ∀ d ∈ G.C, G.f a d * (G.v a d + m) ≤ G.f a c * (G.v a c + m)} := by
+    rw [h1]; rfl
+  have hcn : (c : ℝ) ∉ {c ∈ G.C | ∀ d ∈ G.C, G.f a d * (G.v a d + m) ≤ G.f a c * (G.v a c + m)} := by
+    rw [h1]; exact hc
+  simp only [Set.mem_setOf_eq, not_and, not_forall, not_le] at hcn h0
+  obtain ⟨d, hd, hlt⟩ := hcn c.2
+  exact lt_of_lt_of_le hlt (h0.2 d hd)
+
+variable {cstar : G.toEnv.C} {p : ℝ} {σ : G.toEnv.Strategy} {μ : G.toEnv.History → ℝ}
+
+lemma W_nonneg (h : SA G ξ Bv) (σ : G.toEnv.Strategy) (g : G.toEnv.History) :
+    0 ≤ Wg G.toEnv σ g :=
+  cont_nonneg G.toEnv (bounds h) (hdq h) (pay_nonneg h) _ _ _
+
+/-- After a revealing history the rational type plays `0`. -/
+lemma long_rev (h : SA G ξ Bv) (hA1 : G.Assumption1) (hp : 0 < p)
+    (hm : G.toEnv.IsMarkovPerfect cstar 1 p σ μ) {g : G.toEnv.History}
+    (hg : Rev G.toEnv cstar g) (c : G.toEnv.C) (hc : c ≠ G.toEnv.zero) : σ.long g c = 0 := by
+  have hseq := hm.1.2.1
+  have hw : ∀ (d : G.toEnv.C) y, Wg G.toEnv σ (g ++ [(y, d)]) = Wg G.toEnv σ g :=
+    fun d y => W_rev_const hp hm (Rev_ext hg _) hg
+  by_contra hne
+  have hpos : 0 < (σ.long g c).toReal :=
+    ENNReal.toReal_pos hne (PMF.apply_ne_top _ _)
+  have e1 := pos_eq (bounds h) (hdq h) σ hseq g c hpos
+  have e2 := one_shot_gen (bounds h) (hdq h) σ hseq g G.toEnv.zero
+  rw [Q_const h σ g c _ (hw c)] at e1
+  rw [Q_const h σ g _ _ (hw _)] at e2
+  have hc' : (c : ℝ) ≠ 0 := fun e => hc (Subtype.ext e)
+  have hlt := int_lt (σ.short g) (fun a => G.f a c * (G.v a c + Wg G.toEnv σ g))
+    (fun a => G.f a G.toEnv.zero * (G.v a G.toEnv.zero + Wg G.toEnv σ g))
+    ((f_cont h c).mul ((v_cont h c).add continuous_const))
+    ((f_cont h G.toEnv.zero).mul ((v_cont h G.toEnv.zero).add continuous_const))
+    (fun a => A1_strict hA1 a _ (W_nonneg h σ g) c hc')
+  have : (G.toEnv.zero : ℝ) = 0 := rfl
+  simp only [this] at hlt e2
+  linarith
+
+lemma nash_rev (hp : 0 < p) (hm : G.toEnv.IsMarkovPerfect cstar 1 p σ μ)
+    {g : G.toEnv.History} (hg : Rev G.toEnv cstar g) (hl : σ.long g = PMF.pure G.toEnv.zero) :
+    σ.short g ∈ G.toEnv.resp (PMF.pure G.toEnv.zero) := by
+  have := hm.1.2.2.1 g
+  rwa [mu_rev hp hm hg, mixBelief_one, hl] at this
+
+lemma long_rev_pure (h : SA G ξ Bv) (hA1 : G.Assumption1) (hp : 0 < p)
+    (hm : G.toEnv.IsMarkovPerfect cstar 1 p σ μ) {g : G.toEnv.History}
+    (hg : Rev G.toEnv cstar g) : σ.long g = PMF.pure G.toEnv.zero := by
+  ext c
+  by_cases hc : c = G.toEnv.zero
+  · subst hc
+    rw [PMF.pure_apply, if_pos rfl]
+    have hs := supp_single (σ.long g) G.toEnv.zero (long_rev h hA1 hp hm hg)
+    have := (σ.long g).tsum_coe
+    rw [tsum_eq_single G.toEnv.zero (fun c hc => long_rev h hA1 hp hm hg c hc)] at this
+    exact this
+  · rw [long_rev h hA1 hp hm hg c hc, PMF.pure_apply, if_neg hc]
+
+/-- Repeated value bound. -/
+lemma rv_le (h : SA G ξ Bv) (α : MixedProfile A) (c : G.toEnv.C) :
+    G.toEnv.repeatedValue 1 α c ≤ Bv / ξ := by
+  unfold Env.repeatedValue
+  have h1 := surv_le h α c
+  have h2 := pay_abs h α c
+  have hξ := h.hξ
+  rw [div_le_div_iff₀ (by linarith) hξ]
+  have := (abs_le.1 h2).2
+  nlinarith [pay_nonneg h α c]
+
+lemma rv_nonneg (h : SA G ξ Bv) (α : MixedProfile A) (c : G.toEnv.C) :
+    0 ≤ G.toEnv.repeatedValue 1 α c := by
+  unfold Env.repeatedValue
+  exact div_nonneg (pay_nonneg h α c) (by linarith [surv_lt_one h α c])
+
+lemma rv_bdd_above (h : SA G ξ Bv) (c : G.toEnv.C) (S : Set (MixedProfile A)) :
+    BddAbove ((fun r => G.toEnv.repeatedValue 1 r c) '' S) :=
+  ⟨Bv / ξ, by rintro _ ⟨r, -, rfl⟩; exact rv_le h r c⟩
+
+lemma rv_bdd_below (h : SA G ξ Bv) (c : G.toEnv.C) (S : Set (MixedProfile A)) :
+    BddBelow ((fun r => G.toEnv.repeatedValue 1 r c) '' S) :=
+  ⟨0, by rintro _ ⟨r, -, rfl⟩; exact rv_nonneg h r c⟩
+
+/-- The value after a revealing history is at most `\bar V_0`. -/
+lemma W_rev_le (h : SA G ξ Bv) (hA1 : G.Assumption1) (hp : 0 < p)
+    (hm : G.toEnv.IsMarkovPerfect cstar 1 p σ μ) {g : G.toEnv.History}
+    (hg : Rev G.toEnv cstar g) : Wg G.toEnv σ g ≤ G.toEnv.upperStatic 1 := by
+  have hseq := hm.1.2.1
+  have hl := long_rev_pure h hA1 hp hm hg
+  have hw : ∀ (d : G.toEnv.C) y, Wg G.toEnv σ (g ++ [(y, d)]) = Wg G.toEnv σ g :=
+    fun d y => W_rev_const hp hm (Rev_ext hg _) hg
+  have e := bellman_gen (bounds h) (hdq h) σ g
+  rw [hl, w_pure] at e
+  unfold Qg at e
+  simp only [hw, one_mul] at e
+  rw [← Finset.sum_mul, ← surv_eq_sum h] at e
+  have hrv : G.toEnv.repeatedValue 1 (σ.short g) G.toEnv.zero = Wg G.toEnv σ g := by
+    unfold Env.repeatedValue
+    have := surv_lt_one h (σ.short g) G.toEnv.zero
+    rw [div_eq_iff (by linarith)]; linarith
+  rw [← hrv]
+  exact le_csSup (rv_bdd_above h _ _) ⟨σ.short g, nash_rev hp hm hg hl, rfl⟩
+
+end
+
+end ReputationExit.L3
+
+
+
+namespace ReputationExit.NE
+
+open MeasureTheory Filter Topology ReputationExit.ValueAux ReputationExit.TopAux ReputationExit.L3
+
+noncomputable section
+
+variable {n : ℕ} {A : Fin n → Type*} {Y : Type*} [∀ i, MeasurableSpace (A i)]
+    [∀ i, TopologicalSpace (A i)] [∀ i, CompactSpace (A i)]
+    [∀ i, TopologicalSpace.MetrizableSpace (A i)] [∀ i, BorelSpace (A i)]
+    {G : StageGame n A Y}
+
+/-- `∫ u_i(b, a_{-i}, c) dα`. -/
+def Ic (G : StageGame n A Y) (i : Fin n) (c : ℝ) (r : MixedProfile A) (b : A i) : ℝ :=
+  ∫ a, G.u i (Function.update a i b) c ∂(profileMeasure r)
+
+lemma Ic_cont (hu : ∀ i, Continuous fun x : (∀ j, A j) × G.C => G.u i x.1 x.2)
+    (i : Fin n) (c : G.C) :
+    Continuous (fun z : MixedProfile A × A i => Ic G i c z.1 z.2) := by
+  have h1 : Continuous (fun x : (MixedProfile A × A i) × (∀ j, A j) =>
+      ((Function.update x.2 i x.1.2, c) : (∀ j, A j) × G.C)) :=
+    ((continuous_update i).comp (continuous_snd.prodMk (continuous_snd.comp continuous_fst))).prodMk
+      continuous_const
+  have hF : Continuous (Function.uncurry (fun (z : MixedProfile A × A i) (a : ∀ j, A j) =>
+      G.u i (Function.update a i z.2) c)) := (hu i).comp h1
+  have := cont_int (fun z : MixedProfile A × A i => pm z.1) (pm_cont.comp continuous_fst) _ hF
+  simpa [Ic, pm_coe] using this
+
+lemma Ic_abs {B : ℝ} (hb : ∀ i a, ∀ c ∈ G.C, |G.u i a c| ≤ B) (i : Fin n) (c : G.C)
+    (r : MixedProfile A) (b : A i) : |Ic G i c r b| ≤ B := by
+  unfold Ic
+  have := norm_integral_le_of_norm_le_const (μ := profileMeasure r) (C := B)
+    (f := fun a => G.u i (Function.update a i b) c)
+    (Filter.Eventually.of_forall (fun a => by rw [Real.norm_eq_abs]; exact hb i _ c c.2))
+  simpa [Real.norm_eq_abs] using this
+
+lemma dev_eq (γ : PMF G.C) (i : Fin n) (r : MixedProfile A) (b : A i) :
+    G.devPayoff i r γ b = ∑' c : G.C, (γ c).toReal * Ic G i c r b := rfl
+
+lemma dev_cont (hu : ∀ i, Continuous fun x : (∀ j, A j) × G.C => G.u i x.1 x.2) {B : ℝ}
+    (hb : ∀ i a, ∀ c ∈ G.C, |G.u i a c| ≤ B) (γ : PMF G.C) (i : Fin n) :
+    Continuous (fun z : MixedProfile A × A i => G.devPayoff i z.1 γ z.2) := by
+  simp only [dev_eq]
+  refine continuous_tsum (fun c => continuous_const.mul (Ic_cont hu i c))
+    ((pmf_summable γ).mul_right B) (fun c z => ?_)
+  rw [Real.norm_eq_abs, abs_mul, abs_of_nonneg ENNReal.toReal_nonneg]
+  exact mul_le_mul_of_nonneg_left (Ic_abs hb i c z.1 z.2) ENNReal.toReal_nonneg
+
+lemma dev_cont_b (hu : ∀ i, Continuous fun x : (∀ j, A j) × G.C => G.u i x.1 x.2) {B : ℝ}
+    (hb : ∀ i a, ∀ c ∈ G.C, |G.u i a c| ≤ B) (γ : PMF G.C) (i : Fin n) (r : MixedProfile A) :
+    Continuous (fun b : A i => G.devPayoff i r γ b) :=
+  (dev_cont hu hb γ i).comp (Continuous.prodMk_right r)
+
+/-- The expected deviation payoff `∫ D(α, b) dα_i(b)`. -/
+def Rv (G : StageGame n A Y) (γ : PMF G.C) (i : Fin n) (r : MixedProfile A) : ℝ :=
+  ∫ b, G.devPayoff i r γ b ∂(r i : Measure (A i))
+
+lemma Rv_cont (hu : ∀ i, Continuous fun x : (∀ j, A j) × G.C => G.u i x.1 x.2) {B : ℝ}
+    (hb : ∀ i a, ∀ c ∈ G.C, |G.u i a c| ≤ B) (γ : PMF G.C) (i : Fin n) :
+    Continuous (Rv G γ i) := by
+  have hm : Continuous (fun r : MixedProfile A => r i) := continuous_apply i
+  exact cont_int (fun r : MixedProfile A => r i) hm _ (dev_cont hu hb γ i)
+
+/-- If no pure deviation beats the expected deviation payoff, `α` is a Nash profile. -/
+lemma nash_of_le (hu : ∀ i, Continuous fun x : (∀ j, A j) × G.C => G.u i x.1 x.2) {B : ℝ}
+    (hb : ∀ i a, ∀ c ∈ G.C, |G.u i a c| ≤ B) (γ : PMF G.C) (r : MixedProfile A)
+    (hle : ∀ i b, G.devPayoff i r γ b ≤ Rv G γ i r) : r ∈ G.nash γ := by
+  intro i
+  set D : A i → ℝ := fun b => G.devPayoff i r γ b
+  have hDc : Continuous D := dev_cont_b hu hb γ i r
+  have hne : Nonempty (A i) := ProbabilityMeasure.nonempty (r i)
+  set M := sSup (D '' Set.univ)
+  have hbdd : BddAbove (D '' Set.univ) := (isCompact_univ.image hDc).bddAbove
+  have hDM : ∀ b, D b ≤ M := fun b => le_csSup hbdd ⟨b, trivial, rfl⟩
+  have hMR : M ≤ Rv G γ i r :=
+    csSup_le (Set.image_nonempty.2 Set.univ_nonempty) (by rintro _ ⟨b, -, rfl⟩; exact hle i b)
+  set ψ : A i → ℝ := fun b => M - D b
+  have hψc : Continuous ψ := continuous_const.sub hDc
+  have hψ0 : 0 ≤ ψ := fun b => sub_nonneg.2 (hDM b)
+  have hint : Integrable ψ (r i : Measure (A i)) := int_of_cont ψ hψc _
+  have hIψ : ∫ b, ψ b ∂(r i : Measure (A i)) = M - Rv G γ i r := by
+    simp only [ψ, Rv]
+    rw [integral_sub (integrable_const _) (int_of_cont D hDc _)]
+    simp [D]
+  have hz : ∫ b, ψ b ∂(r i : Measure (A i)) = 0 :=
+    le_antisymm (by rw [hIψ]; linarith) (integral_nonneg hψ0)
+  have hae := (integral_eq_zero_iff_of_nonneg hψ0 hint).1 hz
+  have hcl : IsClosed {b | ψ b = 0} := isClosed_eq hψc continuous_const
+  have hsub := Measure.support_subset_of_isClosed hcl hae
+  intro b hb
+  have hψb : ψ b = 0 := hsub hb
+  intro b'
+  have := hDM b'
+  simp only [ψ] at hψb
+  show D b' ≤ D b
+  linarith
+
+end
+
+end ReputationExit.NE
+
+
+
+namespace ReputationExit.NE
+
+open MeasureTheory Filter Topology Finset
+
+noncomputable section
+
+open Classical in
+/-- The degenerate lottery on `t`. -/
+def delta {T : Type*} [Fintype T] (t : T) : T → ℝ := fun t' => if t' = t then 1 else 0
+
+lemma delta_lottery {T : Type*} [Fintype T] (t : T) : AGT.IsLottery (delta t) := by
+  classical
+  refine ⟨fun t' => by unfold delta; split_ifs <;> norm_num, ?_⟩
+  unfold delta; simp
+
+variable {n : ℕ} {S : Fin n → Type*} [∀ i, Fintype (S i)]
+
+lemma pp_update (σ : ∀ j, S j → ℝ) (i : Fin n) (τ : S i → ℝ) (s : ∀ j, S j) :
+    AGT.profileProb (Function.update σ i τ) s = τ (s i) * ∏ j ∈ univ.erase i, σ j (s j) := by
+  unfold AGT.profileProb
+  rw [← Finset.mul_prod_erase univ _ (mem_univ i), Function.update_self]
+  congr 1
+  refine Finset.prod_congr rfl (fun j hj => ?_)
+  rw [Function.update_of_ne (Finset.ne_of_mem_erase hj)]
+
+lemma pp_eq (σ : ∀ j, S j → ℝ) (i : Fin n) (s : ∀ j, S j) :
+    AGT.profileProb σ s = σ i (s i) * ∏ j ∈ univ.erase i, σ j (s j) := by
+  unfold AGT.profileProb
+  rw [← Finset.mul_prod_erase univ _ (mem_univ i)]
+
+lemma rest_update (σ : ∀ j, S j → ℝ) (i : Fin n) (s : ∀ j, S j) (t : S i) :
+    ∏ j ∈ univ.erase i, σ j (Function.update s i t j) = ∏ j ∈ univ.erase i, σ j (s j) :=
+  Finset.prod_congr rfl (fun j hj => by rw [Function.update_of_ne (Finset.ne_of_mem_erase hj)])
+
+/-- Linearity of the expected payoff in player `i`'s lottery. -/
+lemma sum_split (σ : ∀ j, S j → ℝ) (i : Fin n) (g : (∀ j, S j) → ℝ) :
+    ∑ s, AGT.profileProb σ s * g s =
+      ∑ t, σ i t * ∑ s, AGT.profileProb (Function.update σ i (delta t)) s * g s := by
+  classical
+  simp_rw [pp_update, Finset.mul_sum]
+  rw [Finset.sum_comm]
+  refine Finset.sum_congr rfl (fun s _ => ?_)
+  rw [pp_eq σ i s]
+  simp only [delta, ite_mul, one_mul, zero_mul, mul_ite, mul_zero]
+  rw [Finset.sum_ite_eq]
+  simp [mul_assoc]
+
+/-- A pure deviation to `t`, as a reindexing. -/
+lemma sum_dev (σ : ∀ j, S j → ℝ) (i : Fin n) (hσ : ∑ t, σ i t = 1) (t : S i)
+    (g : (∀ j, S j) → ℝ) :
+    ∑ s, AGT.profileProb (Function.update σ i (delta t)) s * g s =
+      ∑ s, AGT.profileProb σ s * g (Function.update s i t) := by
+  classical
+  set H : (∀ j, S j) → ℝ := fun s => (∏ j ∈ univ.erase i, σ j (s j)) * g s
+  have hL : ∑ s, AGT.profileProb (Function.update σ i (delta t)) s * g s =
+      ∑ s ∈ univ.filter (fun s => s i = t), H s := by
+    rw [Finset.sum_filter]
+    refine Finset.sum_congr rfl (fun s _ => ?_)
+    rw [pp_update]
+    simp only [delta, H]
+    split_ifs <;> ring
+  have hfib : ∀ x : S i, ∑ s ∈ univ.filter (fun s => s i = x), H (Function.update s i t) =
+      ∑ s ∈ univ.filter (fun s => s i = t), H s := by
+    intro x
+    refine Finset.sum_nbij' (fun s => Function.update s i t) (fun s => Function.update s i x)
+      ?_ ?_ ?_ ?_ ?_
+    · intro s _; simp
+    · intro s _; simp
+    · intro s hs
+      have hs' : s i = x := by simpa using hs
+      simp only [Function.update_idem]
+      rw [← hs', Function.update_eq_self]
+    · intro s hs
+      have hs' : s i = t := by simpa using hs
+      simp only [Function.update_idem]
+      rw [← hs', Function.update_eq_self]
+    · intro s _; rfl
+  have hR : ∑ s, AGT.profileProb σ s * g (Function.update s i t) =
+      ∑ x, σ i x * ∑ s ∈ univ.filter (fun s => s i = x), H (Function.update s i t) := by
+    rw [← Finset.sum_fiberwise univ (fun s => s i)]
+    refine Finset.sum_congr rfl (fun x _ => ?_)
+    rw [Finset.mul_sum]
+    refine Finset.sum_congr rfl (fun s hs => ?_)
+    simp only [Finset.mem_filter, Finset.mem_univ, true_and] at hs
+    rw [pp_eq σ i s, hs]
+    simp only [H, rest_update]
+    ring
+  rw [hL, hR]
+  simp_rw [hfib]
+  rw [← Finset.sum_mul, hσ, one_mul]
+
+end
+
+end ReputationExit.NE
+
+
+
+namespace ReputationExit.NE
+
+open MeasureTheory Filter Topology Finset ReputationExit.L3
+
+noncomputable section
+
+variable {n : ℕ} {A : Fin n → Type*} [∀ i, MeasurableSpace (A i)]
+    [∀ i, TopologicalSpace (A i)] [∀ i, CompactSpace (A i)]
+    [∀ i, TopologicalSpace.MetrizableSpace (A i)] [∀ i, BorelSpace (A i)]
+
+/-- The discrete law with weights `w` on the finite set `F`. -/
+def nu {B : Type*} [MeasurableSpace B] (F : Finset B) (w : F → ℝ) : Measure F :=
+  ∑ t, ENNReal.ofReal (w t) • Measure.dirac t
+
+lemma nu_single {B : Type*} [MeasurableSpace B] [MeasurableSingletonClass B] (F : Finset B)
+    (w : F → ℝ) (t : F) : nu F w {t} = ENNReal.ofReal (w t) := by
+  classical
+  unfold nu
+  rw [Measure.coe_finset_sum, Finset.sum_apply]
+  simp only [Measure.smul_apply, smul_eq_mul]
+  rw [Finset.sum_eq_single t]
+  · rw [Measure.dirac_apply' _ (measurableSet_singleton t)]; simp
+  · intro b _ hb
+    rw [Measure.dirac_apply' _ (measurableSet_singleton t)]
+    simp [hb]
+  · simp
+
+lemma nu_univ {B : Type*} [MeasurableSpace B] (F : Finset B) (w : F → ℝ)
+    (hw : AGT.IsLottery w) : nu F w Set.univ = 1 := by
+  unfold nu
+  rw [Measure.coe_finset_sum, Finset.sum_apply]
+  simp only [Measure.smul_apply, smul_eq_mul, measure_univ, mul_one]
+  rw [← ENNReal.ofReal_sum_of_nonneg (fun t _ => hw.1 t), hw.2, ENNReal.ofReal_one]
+
+lemma nu_prob {B : Type*} [MeasurableSpace B] (F : Finset B) (w : F → ℝ)
+    (hw : AGT.IsLottery w) : IsProbabilityMeasure (nu F w) := ⟨nu_univ F w hw⟩
+
+/-- The mixed profile induced by a finite lottery profile. -/
+def alphaOf (F : ∀ j, Finset (A j)) (σ : ∀ j, F j → ℝ) (hσ : AGT.IsMixedProfile σ) :
+    MixedProfile A := fun j =>
+  ⟨(nu (F j) (σ j)).map Subtype.val, by
+    haveI := nu_prob (F j) (σ j) (hσ j)
+    exact Measure.isProbabilityMeasure_map measurable_subtype_coe.aemeasurable⟩
+
+lemma alphaOf_coe (F : ∀ j, Finset (A j)) (σ : ∀ j, F j → ℝ) (hσ : AGT.IsMixedProfile σ)
+    (j : Fin n) : ((alphaOf F σ hσ j : ProbabilityMeasure (A j)) : Measure (A j)) =
+      (nu (F j) (σ j)).map Subtype.val := rfl
+
+lemma int_single (F : ∀ j, Finset (A j)) (σ : ∀ j, F j → ℝ) (hσ : AGT.IsMixedProfile σ)
+    (i : Fin n) (h : A i → ℝ) (hh : Continuous h) :
+    ∫ b, h b ∂((alphaOf F σ hσ i : ProbabilityMeasure (A i)) : Measure (A i)) =
+      ∑ t, σ i t * h t := by
+  haveI := nu_prob (F i) (σ i) (hσ i)
+  rw [alphaOf_coe, integral_map measurable_subtype_coe.aemeasurable
+    hh.measurable.aestronglyMeasurable]
+  rw [integral_fintype (hf := Integrable.of_finite)]
+  refine Finset.sum_congr rfl (fun t _ => ?_)
+  rw [Measure.real, nu_single, ENNReal.toReal_ofReal ((hσ i).1 t), smul_eq_mul]
+
+lemma int_prof (F : ∀ j, Finset (A j)) (σ : ∀ j, F j → ℝ) (hσ : AGT.IsMixedProfile σ)
+    (g : (∀ j, A j) → ℝ) (hg : Continuous g) :
+    ∫ a, g a ∂(profileMeasure (alphaOf F σ hσ)) =
+      ∑ s, AGT.profileProb σ s * g (fun j => (s j : A j)) := by
+  haveI : ∀ j, IsProbabilityMeasure (nu (F j) (σ j)) := fun j => nu_prob (F j) (σ j) (hσ j)
+  haveI : ∀ j, IsProbabilityMeasure ((nu (F j) (σ j)).map (Subtype.val : F j → A j)) :=
+    fun j => Measure.isProbabilityMeasure_map measurable_subtype_coe.aemeasurable
+  have e : profileMeasure (alphaOf F σ hσ) =
+      (Measure.pi (fun j => nu (F j) (σ j))).map (fun x j => (x j : A j)) := by
+    unfold profileMeasure
+    simp only [alphaOf_coe]
+    haveI : ∀ j, SigmaFinite ((nu (F j) (σ j)).map (Subtype.val : F j → A j)) :=
+      fun j => inferInstance
+    exact (Measure.pi_map_pi (X := fun j => (F j : Type _)) (Y := A)
+      (μ := fun j => nu (F j) (σ j)) (f := fun j => (Subtype.val : F j → A j))
+      (fun j => measurable_subtype_coe.aemeasurable)).symm
+  have hφ : Measurable (fun (x : ∀ j, F j) (j : Fin n) => (x j : A j)) :=
+    measurable_pi_lambda _ (fun j => measurable_subtype_coe.comp (measurable_pi_apply j))
+  rw [e, integral_map hφ.aemeasurable hg.measurable.aestronglyMeasurable]
+  rw [integral_fintype (hf := Integrable.of_finite)]
+  refine Finset.sum_congr rfl (fun s _ => ?_)
+  rw [Measure.real, Measure.pi_singleton, smul_eq_mul]
+  congr 1
+  unfold AGT.profileProb
+  rw [ENNReal.toReal_prod]
+  refine Finset.prod_congr rfl (fun j _ => ?_)
+  rw [nu_single, ENNReal.toReal_ofReal ((hσ j).1 _)]
+
+end
+
+end ReputationExit.NE
+
+
+
+namespace ReputationExit.NE
+
+open MeasureTheory Filter Topology Finset ReputationExit.L3 ReputationExit.ValueAux
+
+noncomputable section
+
+variable {n : ℕ} {A : Fin n → Type*} {Y : Type*} [∀ i, MeasurableSpace (A i)]
+    [∀ i, TopologicalSpace (A i)] [∀ i, CompactSpace (A i)]
+    [∀ i, TopologicalSpace.MetrizableSpace (A i)] [∀ i, BorelSpace (A i)]
+    {G : StageGame n A Y}
+
+lemma coe_update (F : ∀ j, Finset (A j)) (s : ∀ j, F j) (i : Fin n) (t : F i) :
+    (fun j => ((Function.update s i t j : F j) : A j)) =
+      Function.update (fun j => (s j : A j)) i (t : A i) := by
+  funext j
+  by_cases h : j = i
+  · subst h; simp
+  · simp [Function.update_of_ne h]
+
+/-- The finite game's payoff: the expected stage payoff against `γ`. -/
+def Ufin (G : StageGame n A Y) (γ : PMF G.C) (F : ∀ j, Finset (A j)) :
+    Fin n → (∀ j, F j) → ℝ := fun i s =>
+  ∑' c : G.C, (γ c).toReal * G.u i (fun j => (s j : A j)) c
+
+lemma dev_fin (hu : ∀ i, Continuous fun x : (∀ j, A j) × G.C => G.u i x.1 x.2) {B : ℝ}
+    (hb : ∀ i a, ∀ c ∈ G.C, |G.u i a c| ≤ B) (γ : PMF G.C)
+    (F : ∀ j, Finset (A j)) (σ : ∀ j, F j → ℝ) (hσ : AGT.IsMixedProfile σ) (i : Fin n)
+    (t : F i) :
+    G.devPayoff i (alphaOf F σ hσ) γ t =
+      ∑ s, AGT.profileProb σ s * Ufin G γ F i (Function.update s i t) := by
+  rw [dev_eq]
+  have hI : ∀ c : G.C, Ic G i c (alphaOf F σ hσ) t =
+      ∑ s, AGT.profileProb σ s * G.u i (fun j => ((Function.update s i t j : F j) : A j)) c := by
+    intro c
+    unfold Ic
+    have hg : Continuous (fun a : (∀ j, A j) => G.u i (Function.update a i (t : A i)) c) :=
+      (hu i).comp (((continuous_update i).comp (continuous_id.prodMk continuous_const)).prodMk
+        continuous_const :
+        Continuous fun a : (∀ j, A j) => ((Function.update a i (t : A i), c) : (∀ j, A j) × G.C))
+    rw [int_prof F σ hσ _ hg]
+    refine Finset.sum_congr rfl (fun s _ => ?_)
+    rw [coe_update]
+  simp_rw [hI, Finset.mul_sum]
+  rw [Summable.tsum_finsetSum]
+  · refine Finset.sum_congr rfl (fun s _ => ?_)
+    unfold Ufin
+    rw [← (w_summable γ _ B (fun c => hb i _ c c.2)).tsum_mul_left]
+    refine tsum_congr (fun c => ?_)
+    ring
+  · intro s _
+    have := (w_summable γ (fun c => G.u i (fun j => ((Function.update s i t j : F j) : A j)) c) B
+      (fun c => hb i _ c c.2)).mul_left (AGT.profileProb σ s)
+    refine this.congr (fun c => ?_)
+    ring
+
+lemma nash_fin_le (hu : ∀ i, Continuous fun x : (∀ j, A j) × G.C => G.u i x.1 x.2) {B : ℝ}
+    (hb : ∀ i a, ∀ c ∈ G.C, |G.u i a c| ≤ B) (γ : PMF G.C)
+    (F : ∀ j, Finset (A j)) (σ : ∀ j, F j → ℝ) (hN : AGT.IsMixedNash (Ufin G γ F) σ)
+    (i : Fin n) (t : F i) :
+    G.devPayoff i (alphaOf F σ hN.1) γ t ≤ Rv G γ i (alphaOf F σ hN.1) := by
+  have hdev : ∀ t' : F i, G.devPayoff i (alphaOf F σ hN.1) γ t' =
+      AGT.expectedPayoff (Ufin G γ F) (Function.update σ i (delta t')) i := by
+    intro t'
+    rw [dev_fin hu hb γ F σ hN.1 i t']
+    unfold AGT.expectedPayoff
+    rw [sum_dev σ i (hN.1 i).2 t']
+  have hR : Rv G γ i (alphaOf F σ hN.1) = AGT.expectedPayoff (Ufin G γ F) σ i := by
+    unfold Rv
+    rw [int_single F σ hN.1 i _ (dev_cont_b hu hb γ i _)]
+    unfold AGT.expectedPayoff
+    rw [sum_split σ i]
+    refine Finset.sum_congr rfl (fun t' _ => ?_)
+    rw [hdev t']
+    rfl
+  rw [hdev t, hR]
+  exact hN.2 i (delta t) (delta_lottery t)
+
+/-- **Existence of Nash equilibrium** of the short-run game: under the standing continuity and
+boundedness assumptions, `N(γ)` is nonempty for every long-run mixed action `γ`. -/
+theorem nash_nonempty [∀ i, Nonempty (A i)]
+    (hu : ∀ i, Continuous fun x : (∀ j, A j) × G.C => G.u i x.1 x.2)
+    (hB : ∃ B : ℝ, ∀ i a, ∀ c ∈ G.C, |G.u i a c| ≤ B) (γ : PMF G.C) :
+    (G.nash γ).Nonempty := by
+  classical
+  obtain ⟨B, hb⟩ := hB
+  have hd : ∀ j, ∃ d : ℕ → A j, DenseRange d := fun j => TopologicalSpace.exists_dense_seq (A j)
+  choose d hdense using hd
+  let F : ℕ → ∀ j, Finset (A j) := fun k j => (Finset.range (k + 1)).image (d j)
+  have hmem : ∀ k j m, m ≤ k → d j m ∈ F k j := fun k j m hm =>
+    Finset.mem_image.2 ⟨m, Finset.mem_range.2 (Nat.lt_succ_of_le hm), rfl⟩
+  haveI hne : ∀ k j, Nonempty (F k j) := fun k j => ⟨⟨d j 0, hmem k j 0 (Nat.zero_le k)⟩⟩
+  have hex : ∀ k, ∃ σ : ∀ j, F k j → ℝ, AGT.IsMixedNash (Ufin G γ (F k)) σ :=
+    fun k => AGT.nash_existence (fun j => (F k j : Type _)) (Ufin G γ (F k))
+  choose σ hσ using hex
+  let α : ℕ → MixedProfile A := fun k => alphaOf (F k) (σ k) (hσ k).1
+  obtain ⟨x, hx⟩ := exists_clusterPt_of_compactSpace (Filter.map α atTop)
+  let K : ℕ → Set (MixedProfile A) := fun m =>
+    {r | ∀ i, G.devPayoff i r γ (d i m) ≤ Rv G γ i r}
+  have hKc : ∀ m, IsClosed (K m) := by
+    intro m
+    simp only [K, Set.ofPred_forall]
+    exact isClosed_iInter (fun i => isClosed_le
+      ((dev_cont hu hb γ i).comp (continuous_id.prodMk continuous_const)) (Rv_cont hu hb γ i))
+  have hKe : ∀ m, K m ∈ Filter.map α atTop := by
+    intro m
+    rw [Filter.mem_map, Filter.mem_atTop_sets]
+    refine ⟨m, fun k hk => ?_⟩
+    intro i
+    exact nash_fin_le hu hb γ (F k) (σ k) (hσ k) i ⟨d i m, hmem k i m hk⟩
+  have hxK : ∀ m, x ∈ K m := by
+    intro m
+    have : x ∈ closure (K m) :=
+      mem_closure_iff_clusterPt.2 (hx.mono (Filter.le_principal_iff.2 (hKe m)))
+    rwa [(hKc m).closure_eq] at this
+  refine ⟨x, nash_of_le hu hb γ x (fun i b => ?_)⟩
+  have hcl : IsClosed {b : A i | G.devPayoff i x γ b ≤ Rv G γ i x} :=
+    isClosed_le (dev_cont_b hu hb γ i x) continuous_const
+  have hsub : Set.range (d i) ⊆ {b : A i | G.devPayoff i x γ b ≤ Rv G γ i x} := by
+    rintro _ ⟨m, rfl⟩; exact hxK m i
+  have := closure_minimal hsub hcl
+  rw [(hdense i).closure_range] at this
+  exact this (Set.mem_univ b)
+
+end
+
+end ReputationExit.NE
+
+
+
+namespace ReputationExit.MKGAux
+
+open MeasureTheory Filter Topology Set ReputationExit.ValueAux ReputationExit.TopAux ReputationExit.L3
+
+theorem gain_main {n : ℕ} {A : Fin n → Type*} {Y : Type*} [∀ i, MeasurableSpace (A i)]
+    [∀ i, TopologicalSpace (A i)] [∀ i, CompactSpace (A i)]
+    [∀ i, TopologicalSpace.MetrizableSpace (A i)] [∀ i, BorelSpace (A i)] [∀ i, Nonempty (A i)]
+    [Fintype Y]
+    (G : StageGame n A Y) (hG : G.Standing) (hA1 : G.Assumption1) (cstar : G.toEnv.C)
+    (hcstar : G.toEnv.IsLowerStackelbergAction 1 cstar) (hIC : G.toEnv.StrictIC 1 cstar)
+    (p : ℝ) (hp : p ∈ Set.Ioo (0 : ℝ) 1) :
+    G.toEnv.upperMarkov cstar 1 1 = G.toEnv.upperStatic 1 ∧
+    G.toEnv.lowerMarkov cstar 1 p = G.toEnv.lowerStackelberg 1 ∧
+    G.toEnv.upperMarkov cstar 1 1 < G.toEnv.lowerMarkov cstar 1 p := by
+  obtain ⟨-, -, hlow⟩ := ReputationExit.theorem_1_forward G hG hA1 cstar hcstar hIC p hp
+  obtain ⟨-, hIcc⟩ := ReputationExit.proposition_2_v2 G hG hA1 cstar
+  have hgap := ReputationExit.commitment_benefit G hG hA1 1 ⟨one_pos, le_rfl⟩ cstar hcstar hIC
+  obtain ⟨ξ, Bv, hS⟩ := sa_of G hG
+  obtain ⟨α, hα⟩ := NE.nash_nonempty hG.1.2.1 hG.1.2.2.1 (PMF.pure G.toEnv.zero)
+  have hV : G.toEnv.lowerStatic 1 ≤ G.toEnv.upperStatic 1 :=
+    (csInf_le (rv_bdd_below hS _ _) ⟨α, hα, rfl⟩).trans (le_csSup (rv_bdd_above hS _ _) ⟨α, hα, rfl⟩)
+  have hne : (Icc (G.toEnv.lowerStatic 1) (G.toEnv.upperStatic 1)).Nonempty := nonempty_Icc.2 hV
+  rw [← hIcc] at hne
+  have hEq := (Icc_eq_Icc_iff (nonempty_Icc.1 hne)).1 hIcc
+  refine ⟨hEq.2, hlow, ?_⟩
+  rw [hEq.2, hlow]
+  exact hgap
+
+end ReputationExit.MKGAux
+
+
+open Set ReputationExit in
+theorem solution {n : ℕ} {A : Fin n → Type*} {Y : Type*} [∀ i, MeasurableSpace (A i)]
+    [∀ i, TopologicalSpace (A i)] [∀ i, CompactSpace (A i)]
+    [∀ i, TopologicalSpace.MetrizableSpace (A i)] [∀ i, BorelSpace (A i)] [∀ i, Nonempty (A i)]
+    [Fintype Y]
+    (G : StageGame n A Y) (hG : G.Standing) (hA1 : G.Assumption1) (cstar : G.toEnv.C)
+    (hcstar : G.toEnv.IsLowerStackelbergAction 1 cstar) (hIC : G.toEnv.StrictIC 1 cstar)
+    (p : ℝ) (hp : p ∈ Set.Ioo (0 : ℝ) 1) :
+    G.toEnv.upperMarkov cstar 1 1 = G.toEnv.upperStatic 1 ∧
+    G.toEnv.lowerMarkov cstar 1 p = G.toEnv.lowerStackelberg 1 ∧
+    G.toEnv.upperMarkov cstar 1 1 < G.toEnv.lowerMarkov cstar 1 p :=
+  ReputationExit.MKGAux.gain_main G hG hA1 cstar hcstar hIC p hp

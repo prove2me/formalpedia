@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_3a.Thm_GlobalTheory_T_linked_bundles_good_of_local_langlands
 -- name    : GlobalTheory.T.linked_bundles_good_of_local_langlands
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:07:37.958703+00:00
 -- url     : https://prove2.me/theorems/5c3a5aed-5398-5378-bf89-0a596ff6d498

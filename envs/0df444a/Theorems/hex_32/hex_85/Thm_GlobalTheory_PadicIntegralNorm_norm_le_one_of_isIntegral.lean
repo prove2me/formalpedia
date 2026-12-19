@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_85.Thm_GlobalTheory_PadicIntegralNorm_norm_le_one_of_isIntegral
 -- name    : GlobalTheory.PadicIntegralNorm.norm_le_one_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:48:41.581462+00:00
 -- url     : https://prove2.me/theorems/3285e932-1444-5972-b576-be7a33d6a3fa

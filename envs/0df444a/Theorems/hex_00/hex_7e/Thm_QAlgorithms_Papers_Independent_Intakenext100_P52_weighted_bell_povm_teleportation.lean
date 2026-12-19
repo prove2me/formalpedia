@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_7e.Thm_QAlgorithms_Papers_Independent_Intakenext100_P52_weighted_bell_povm_teleportation
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P52.weighted_bell_povm_teleportation
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T23:36:14.266251+00:00
 -- url     : https://prove2.me/theorems/007eefdb-98cb-48b4-a922-f6c989862e60

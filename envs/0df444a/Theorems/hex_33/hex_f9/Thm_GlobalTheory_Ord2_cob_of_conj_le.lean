@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f9.Thm_GlobalTheory_Ord2_cob_of_conj_le
 -- name    : GlobalTheory.Ord2.cob_of_conj_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:35:40.826187+00:00
 -- url     : https://prove2.me/theorems/33f9bcf2-d2f0-5c22-adaa-ec44b3838f0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_0c.Thm_UpperTheory_TNZ_Grp_step_spUniq
 -- name    : UpperTheory.TNZ.Grp.step_spUniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T10:55:08.202312+00:00
 -- url     : https://prove2.me/theorems/3d0c889f-e4dc-577d-b3b1-3e4b4a0d1c6c

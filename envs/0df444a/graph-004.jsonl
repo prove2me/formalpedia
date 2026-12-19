@@ -17319,7 +17319,7 @@
 {"parent": "CommittedLiquidity.BreakEven.eq_23", "child": "CommittedLiquidity_BreakEven_Model", "via": ["solution", "statement"]}
 {"parent": "CommittedLiquidity.BreakEven.lemma_3_price_order", "child": "CommittedLiquidity_BreakEven_Model", "via": ["solution", "statement"]}
 {"parent": "CommittedLiquidity.BreakEven.market_price_signs", "child": "CommittedLiquidity_BreakEven_Model", "via": ["solution", "statement"]}
-{"parent": "CommittedLiquidity.BreakEven.market_prices_unique", "child": "CommittedLiquidity_BreakEven_Model", "via": ["statement"]}
+{"parent": "CommittedLiquidity.BreakEven.market_prices_unique", "child": "CommittedLiquidity_BreakEven_Model", "via": ["solution", "statement"]}
 {"parent": "CommittedLiquidity.BreakEven.proposition_3", "child": "CommittedLiquidity_BreakEven_Model", "via": ["solution", "statement"]}
 {"parent": "CommitteeVoting.ExpConv.Supplement.theorem_2", "child": "CommitteeVoting_ExpConv_Supplement_Formula", "via": ["solution", "statement"]}
 {"parent": "CommitteeVoting.ExpConv.Supplement.theorem_2", "child": "CommitteeVoting_ExpConv_Supplement_RandomTypes", "via": ["solution", "statement"]}
@@ -20191,8 +20191,8 @@
 {"parent": "CompOT.Metric.prop_2_2_pos", "child": "CompOT_Metric_Defs", "via": ["solution", "statement"]}
 {"parent": "CompOT.Metric.prop_2_2_symm", "child": "CompOT_Metric_Defs", "via": ["solution", "statement"]}
 {"parent": "CompOT.Metric.proposition_2_2", "child": "CompOT_Metric_Defs", "via": ["solution", "statement"]}
-{"parent": "CompOT.NotHilbertian.prop_8_2_centering", "child": "CompOT_NotHilbertian_Defs", "via": ["statement"]}
-{"parent": "CompOT.NotHilbertian.prop_8_2_centering", "child": "WassersteinDRO_Duality_wassersteinDistance", "via": ["statement"]}
+{"parent": "CompOT.NotHilbertian.prop_8_2_centering", "child": "CompOT_NotHilbertian_Defs", "via": ["solution", "statement"]}
+{"parent": "CompOT.NotHilbertian.prop_8_2_centering", "child": "WassersteinDRO_Duality_wassersteinDistance", "via": ["solution", "statement"]}
 {"parent": "CompOT.NotHilbertian.prop_8_2_grid", "child": "CompOT_NotHilbertian_Defs", "via": ["statement"]}
 {"parent": "CompOT.NotHilbertian.prop_8_2_grid", "child": "WassersteinDRO_Duality_wassersteinDistance", "via": ["statement"]}
 {"parent": "CompOT.NotHilbertian.prop_8_2_not_negdef", "child": "CompOT_NotHilbertian_Defs", "via": ["statement"]}
@@ -36235,8 +36235,8 @@
 {"parent": "ContractionLemma.lemma_A_5_properties_of_Phi", "child": "ContractionLemma_BipNet", "via": ["solution", "statement"]}
 {"parent": "ContractionLemma.lemma_A_5_properties_of_Phi", "child": "ContractionLemma_BipNet_Phi", "via": ["solution", "statement"]}
 {"parent": "ContractionLemma.lemma_A_5_properties_of_Phi", "child": "ContractionLemma_Net", "via": ["solution", "statement"]}
-{"parent": "ContractionLemma.lemma_A_7_shift_curve", "child": "ContractionLemma_Placement", "via": ["statement"]}
-{"parent": "ContractionLemma.lemma_A_7_shift_curve", "child": "ContractionLemma_kernel", "via": ["statement"]}
+{"parent": "ContractionLemma.lemma_A_7_shift_curve", "child": "ContractionLemma_Placement", "via": ["solution", "statement"]}
+{"parent": "ContractionLemma.lemma_A_7_shift_curve", "child": "ContractionLemma_kernel", "via": ["solution", "statement"]}
 {"parent": "ContractionLemma.lemma_A_9_packing", "child": "ContractionLemma_Packing", "via": ["statement"]}
 {"parent": "ContractionLemma.lemma_A_9_packing", "child": "ContractionLemma_Placement", "via": ["statement"]}
 {"parent": "ContractionLemma.lemma_A_9_packing", "child": "ContractionLemma_RunsWithin", "via": ["statement"]}
@@ -80550,7 +80550,7 @@
 {"parent": "CrowdfundRM.Triangular.proposition_5_b", "child": "CrowdfundRM_Triangular_Setting", "via": ["statement"]}
 {"parent": "CrowdfundRM.Triangular.proposition_7", "child": "CrowdfundRM_Triangular_Setting", "via": ["solution", "statement"]}
 {"parent": "CrowdfundRM_Identical_Setting", "child": "CrowdfundRM_Triangular_Setting", "via": ["statement"]}
-{"parent": "CrowdfundVC.Effects.corollary1", "child": "CrowdfundVC_Effects_Model", "via": ["statement"]}
+{"parent": "CrowdfundVC.Effects.corollary1", "child": "CrowdfundVC_Effects_Model", "via": ["solution", "statement"]}
 {"parent": "CrowdfundVC.Effects.corollary2", "child": "CrowdfundVC_Effects_Model", "via": ["statement"]}
 {"parent": "CrowdfundVC.Effects.investment_level_cf", "child": "CrowdfundVC_Effects_Model", "via": ["statement"]}
 {"parent": "CrowdfundVC.Effects.proposition1", "child": "CrowdfundVC_Effects_Model", "via": ["statement"]}

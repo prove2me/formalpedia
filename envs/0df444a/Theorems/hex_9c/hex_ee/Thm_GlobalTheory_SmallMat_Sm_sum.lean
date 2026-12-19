@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ee.Thm_GlobalTheory_SmallMat_Sm_sum
 -- name    : GlobalTheory.SmallMat.Sm.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:28:36.539355+00:00
 -- url     : https://prove2.me/theorems/9cee386b-32ea-59c3-8460-87ca48262159

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_44.Thm_RobustTrust_lemma_7
 -- name    : RobustTrust.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:41:15.576789+00:00
 -- url     : https://prove2.me/theorems/7944b7c5-379c-54cc-9d6b-a9a21d7cf429

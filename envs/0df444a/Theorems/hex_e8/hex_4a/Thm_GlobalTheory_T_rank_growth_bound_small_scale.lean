@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_4a.Thm_GlobalTheory_T_rank_growth_bound_small_scale
 -- name    : GlobalTheory.T.rank_growth_bound_small_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:45:55.880423+00:00
 -- url     : https://prove2.me/theorems/e84a28aa-84f3-5b81-99a2-5bb2a019791d

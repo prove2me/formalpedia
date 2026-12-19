@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_5e.Thm_InterviewSched_lemma_21
 -- name    : InterviewSched.lemma_21
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:09:30.601821+00:00
 -- url     : https://prove2.me/theorems/f15e9dbc-4751-5625-bf31-63ede476cab5

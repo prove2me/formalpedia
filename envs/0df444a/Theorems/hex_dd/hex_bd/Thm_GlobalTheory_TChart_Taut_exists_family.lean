@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_bd.Thm_GlobalTheory_TChart_Taut_exists_family
 -- name    : GlobalTheory.TChart.Taut.exists_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T05:26:23.351643+00:00
 -- url     : https://prove2.me/theorems/ddbd1d65-1d1d-5328-b1fb-64ed68045d3c

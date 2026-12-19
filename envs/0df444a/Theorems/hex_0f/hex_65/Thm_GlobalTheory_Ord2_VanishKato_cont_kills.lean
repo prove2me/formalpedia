@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_65.Thm_GlobalTheory_Ord2_VanishKato_cont_kills
 -- name    : GlobalTheory.Ord2.VanishKato.cont_kills
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:37:17.226022+00:00
 -- url     : https://prove2.me/theorems/0f6556ce-aa9e-5e65-8edb-0a1baa4b94af

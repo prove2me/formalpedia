@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_6d.Thm_GlobalTheory_InertCoh_fg_map_mkQ_of_ev
 -- name    : GlobalTheory.InertCoh.fg_map_mkQ_of_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:18:50.500981+00:00
 -- url     : https://prove2.me/theorems/a96d4711-5906-598a-8a9c-6b989f117b91

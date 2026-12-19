@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_48.Thm_UpperTheory_TNZ_Grp_CharacterConductor_step_ccBasic_of_cond
 -- name    : UpperTheory.TNZ.Grp.CharacterConductor.step_ccBasic_of_cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:25:17.091496+00:00
 -- url     : https://prove2.me/theorems/f548be3c-dcd8-5c75-b3af-126e709f85f6

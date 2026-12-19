@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1f.Thm_GlobalTheory_KA_spec_approx_cocycle
 -- name    : GlobalTheory.KA.spec_approx_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:34:47.402597+00:00
 -- url     : https://prove2.me/theorems/131f6846-7812-5e54-9d04-8cfb6f494604

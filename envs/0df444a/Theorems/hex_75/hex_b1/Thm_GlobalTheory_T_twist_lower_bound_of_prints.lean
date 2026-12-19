@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b1.Thm_GlobalTheory_T_twist_lower_bound_of_prints
 -- name    : GlobalTheory.T.twist_lower_bound_of_prints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:05:19.457536+00:00
 -- url     : https://prove2.me/theorems/75b1db3e-621b-5b11-9a46-524ae63c68d9

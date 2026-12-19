@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_93.Thm_GlobalTheory_T_flag_bundle_pullback_height_compare
 -- name    : GlobalTheory.T.flag_bundle_pullback_height_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T00:39:18.885976+00:00
 -- url     : https://prove2.me/theorems/a79376ea-38e8-59e1-a2b4-718a974dc6c7

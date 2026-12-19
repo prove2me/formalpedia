@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_c0.Thm_DecompCommonAgency_proposition_4
 -- name    : DecompCommonAgency.proposition_4
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:43:43.075257+00:00
 -- url     : https://prove2.me/theorems/07c0c40e-f363-5611-a5fe-eb1c296f3aae

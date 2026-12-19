@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_29.Thm_GlobalTheory_BadEmb_regular_embeddings_cover_bad_embedding_locus
 -- name    : GlobalTheory.BadEmb.regular_embeddings_cover_bad_embedding_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-17T23:28:35.734771+00:00
 -- url     : https://prove2.me/theorems/682955c2-f859-5169-97ff-4e84c967d1a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_8d.Thm_GlobalTheory_T_row_local_all
 -- name    : GlobalTheory.T.row_local_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T10:33:08.687684+00:00
 -- url     : https://prove2.me/theorems/588d45c6-75e2-5cb0-8d1d-fab33e24033a

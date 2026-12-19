@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_98.Thm_GlobalTheory_AntiFinite_main
 -- name    : GlobalTheory.AntiFinite.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T07:12:34.524087+00:00
 -- url     : https://prove2.me/theorems/6d98acb0-2686-5de4-ac21-ce57e8223ef9

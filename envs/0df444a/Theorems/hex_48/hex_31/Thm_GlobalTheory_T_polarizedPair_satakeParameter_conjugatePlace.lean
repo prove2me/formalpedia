@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_31.Thm_GlobalTheory_T_polarizedPair_satakeParameter_conjugatePlace
 -- name    : GlobalTheory.T.polarizedPair_satakeParameter_conjugatePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:18:08.837093+00:00
 -- url     : https://prove2.me/theorems/48314730-942f-58d1-aa34-a925d94c434e

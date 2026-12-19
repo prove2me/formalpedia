@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_6e.Thm_GlobalTheory_Core_Rk_ScalarsRow_scalars
 -- name    : GlobalTheory.Core.Rk.ScalarsRow.scalars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T20:30:05.73502+00:00
 -- url     : https://prove2.me/theorems/fe6e981d-3712-56c2-ac32-5349af5fe977

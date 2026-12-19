@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_70.Thm_UpperTheory_ConvolutionTheory_R_Pb2_val_pow
 -- name    : UpperTheory.ConvolutionTheory.R.Pb2.val_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:31:20.907667+00:00
 -- url     : https://prove2.me/theorems/c270fca0-8094-522f-a345-ad39bd6f3c8b

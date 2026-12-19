@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_fc.Thm_UpperTheory_GalN_V_exRN
 -- name    : UpperTheory.GalN.V.exRN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:15:21.792651+00:00
 -- url     : https://prove2.me/theorems/37fcae90-7df2-5c9a-88fe-564c7b283a22

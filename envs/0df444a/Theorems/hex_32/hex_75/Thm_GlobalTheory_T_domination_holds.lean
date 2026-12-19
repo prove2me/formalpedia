@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_75.Thm_GlobalTheory_T_domination_holds
 -- name    : GlobalTheory.T.domination_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:51:17.968589+00:00
 -- url     : https://prove2.me/theorems/327502d4-3cf8-52de-9de7-f535d78b3324

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_d7.Thm_GlobalTheory_T_joint_eta_of_admissible_twist
 -- name    : GlobalTheory.T.joint_eta_of_admissible_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T10:14:17.023479+00:00
 -- url     : https://prove2.me/theorems/1ed7f50f-78fd-5a3d-bd8e-10276ed6738e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_d4.Thm_InterviewSched_corollary_39_4
 -- name    : InterviewSched.corollary_39_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:16:28.860409+00:00
 -- url     : https://prove2.me/theorems/01d4c91f-efa1-56e1-b732-9213b5daac22

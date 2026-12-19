@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_fb.Thm_GlobalTheory_Ord2_XiCoc_norm_le_one
 -- name    : GlobalTheory.Ord2.XiCoc.norm_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:00:54.505895+00:00
 -- url     : https://prove2.me/theorems/65fb88c6-7015-51ff-8014-d92b27be492c

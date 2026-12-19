@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_8d.Thm_UpperTheory_V_Ws_Pu_repKill
 -- name    : UpperTheory.V.Ws.Pu.repKill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:30:53.203844+00:00
 -- url     : https://prove2.me/theorems/d78dbb7c-41d2-51a6-9a82-8daa9385519e

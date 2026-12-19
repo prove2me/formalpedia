@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_6b.Thm_GlobalTheory_T_exists_character_grid_data
 -- name    : GlobalTheory.T.exists_character_grid_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:17:29.230586+00:00
 -- url     : https://prove2.me/theorems/416b803b-921f-5ccf-975d-8103f260882d

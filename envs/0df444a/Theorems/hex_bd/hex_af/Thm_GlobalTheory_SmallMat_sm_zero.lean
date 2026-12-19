@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_af.Thm_GlobalTheory_SmallMat_sm_zero
 -- name    : GlobalTheory.SmallMat.sm_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:05:33.109698+00:00
 -- url     : https://prove2.me/theorems/bdaf4bbd-6a93-5dee-be6a-f7319470a832

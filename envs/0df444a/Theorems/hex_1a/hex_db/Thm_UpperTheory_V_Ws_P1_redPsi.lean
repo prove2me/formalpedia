@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_db.Thm_UpperTheory_V_Ws_P1_redPsi
 -- name    : UpperTheory.V.Ws.P1.redPsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:30:58.703535+00:00
 -- url     : https://prove2.me/theorems/1adb9820-1351-555e-8b89-05e1607f82db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_43.Thm_UpperTheory_V_Th_Nm_cj_apply
 -- name    : UpperTheory.V.Th.Nm.cj_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:04:50.128633+00:00
 -- url     : https://prove2.me/theorems/a2430a39-e05d-5248-a340-6367238c416b

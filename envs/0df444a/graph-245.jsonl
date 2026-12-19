@@ -43641,23 +43641,23 @@
 {"parent": "GRHReadableT134", "child": "GRHReadableT114", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k3456", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k3041", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MatchedFamilyMassLawBaseSituationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FlagNormsCongrModLevelSqStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyGenericMassPositiveBoundedProof", "via": ["statement"]}
-{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GlobSet", "via": ["statement"]}
-{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FamDefs", "via": ["statement"]}
-{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GramInvariantPowLeHaarWeightStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NormsInvariantsGenericRationalFramePairStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_DataInst", "via": ["statement"]}
-{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_DifferentLocalIdentityFamiliesLemmaHStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_InVolumesAtOfSWS", "via": ["statement"]}
-{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GluedLatticeWeightedCountLeExplicitStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_FamilyGroupSumFactorsWeightAmplitude", "via": ["statement"]}
-{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MeanCountConstantEqUnscaledMainConstantStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NGAnalytic", "via": ["statement"]}
-{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GenericMassLeHeightPowMulGluedCountStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MatchedFamilyMassLawBaseSituationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FlagNormsCongrModLevelSqStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyGenericMassPositiveBoundedProof", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GlobSet", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FamDefs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GramInvariantPowLeHaarWeightStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NormsInvariantsGenericRationalFramePairStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_DataInst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_DifferentLocalIdentityFamiliesLemmaHStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_InVolumesAtOfSWS", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GluedLatticeWeightedCountLeExplicitStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_FamilyGroupSumFactorsWeightAmplitude", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MeanCountConstantEqUnscaledMainConstantStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NGAnalytic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeightsFamPf.weightsFam_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GenericMassLeHeightPowMulGluedCountStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k3494", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RelDimPreservedOfEqualLocalRelDims", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_DimSplitPf", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RelDimPreservedOfEqualLocalRelDims", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsCrystalPairing_2ad229ba9dec169c", "via": ["statement"]}
@@ -73612,17 +73612,17 @@
 {"parent": "Formalism.L2.Col.clXQ_chrOk_holds", "child": "Formalism_LocalToGlobal_Columns_ChainLawXiQF", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.clXQ_chrOk_holds", "child": "Formalism_LocalToGlobal_Columns_ClXQSrcEvHolds", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k2725", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_EqualWordsNonGenericEstimatesChainStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RowsPos", "via": ["statement"]}
-{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Formalism_UnipotentAdelicQuotients_SiegelWeilUnitaryConvergent", "via": ["statement"]}
-{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_BDataOf", "via": ["statement"]}
-{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_OneOnSingletonOfRows", "via": ["statement"]}
-{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_NormalCountLineIntegralitySeparationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_SwxsOfSiegelWeil", "via": ["statement"]}
-{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_OneOnSingletonOfSiegelWeil", "via": ["statement"]}
-{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RowGen1POfConstantsAndPoints", "via": ["statement"]}
+{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_EqualWordsNonGenericEstimatesChainStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RowsPos", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Formalism_UnipotentAdelicQuotients_SiegelWeilUnitaryConvergent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_BDataOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_OneOnSingletonOfRows", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_NormalCountLineIntegralitySeparationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_SwxsOfSiegelWeil", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_OneOnSingletonOfSiegelWeil", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RowGen1POfConstantsAndPoints", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolarizedFibreRigidModelJets", "child": "GlobalTheory.WeierstrassCurve.originMap_originW", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolarizedFibreRigidModelJets", "child": "GlobalTheory.AlgChart.restr_source", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolarizedFibreRigidModelJets", "child": "Formalism.L2.Host.Frame.iso_coe", "via": ["statement"]}

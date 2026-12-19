@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_57.Thm_DecompCommonAgency_corollary_5
 -- name    : DecompCommonAgency.corollary_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:44:28.289889+00:00
 -- url     : https://prove2.me/theorems/5857c274-9c9a-58d2-8c0f-cfaa0c6ad3ae

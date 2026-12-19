@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_0c.Thm_GlobalTheory_GoodCsdTwist_unrAt_inv
 -- name    : GlobalTheory.GoodCsdTwist.unrAt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:21:48.172483+00:00
 -- url     : https://prove2.me/theorems/a40c6531-60e5-58ea-8417-9134ff35da68

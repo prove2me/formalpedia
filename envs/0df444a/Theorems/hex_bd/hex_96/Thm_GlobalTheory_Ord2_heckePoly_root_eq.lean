@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_96.Thm_GlobalTheory_Ord2_heckePoly_root_eq
 -- name    : GlobalTheory.Ord2.heckePoly_root_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:04:22.270687+00:00
 -- url     : https://prove2.me/theorems/bd96431f-1ed4-5e54-8793-e610ee857283

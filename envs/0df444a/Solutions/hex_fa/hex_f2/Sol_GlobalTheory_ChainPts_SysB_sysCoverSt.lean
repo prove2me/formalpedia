@@ -1,0 +1,62 @@
+-- Prove2me | solution 1 for GlobalTheory.ChainPts.SysB.sysCoverSt
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-18T12:34:09.832837+00:00
+-- url     : https://prove2.me/submissions/bce76825-66c1-46fa-af7e-bfe5aa89e1cc
+
+import Mathlib
+import Definitions.hex_14.hex_cb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsLocallyNoetherianBase
+import Definitions.hex_f2.hex_5c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NonemptyRChainOfIsUnit
+import Definitions.hex_79.hex_bc.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OmegaMapPolBCBijective
+import Definitions.hex_27.hex_cc.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BarSmulDualVec
+import Definitions.hex_b9.hex_3f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DvdIffOfCompletion
+import Definitions.hex_21.hex_88.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OmegaMapHodgeTate
+import Definitions.hex_b9.hex_b8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLinearExtendPi
+import Definitions.hex_b9.hex_ee.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDualFamily
+import Definitions.hex_fd.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCombInt
+import Definitions.hex_f7.hex_eb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGlobalRoots
+import Definitions.hex_61.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LiftBaseChangeDualBijective
+import Definitions.hex_3e.hex_3f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MapOmegaMapTanForm
+import Definitions.hex_e4.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PullbackCompHomApp
+import Definitions.hex_dc.hex_91.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ValFCrdResM
+import Definitions.hex_80.hex_a8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpMapEpsMulOne
+import Definitions.hex_57.hex_ee.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDualBasis
+import Definitions.hex_c9.hex_7b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SystemCoverOfChains
+import Theorems.hex_84.hex_2f.Thm_GlobalTheory_ChainPts_DualAct_actSt
+import Theorems.hex_f5.hex_59.Thm_GlobalTheory_ChainPts_SecPair_pairSt
+import Theorems.hex_7e.hex_31.Thm_GlobalTheory_ChainPts_SysB_FormAct_formActSt
+import Theorems.hex_7a.hex_48.Thm_GlobalTheory_ChainPts_SysB_FormRes_formResSt
+import Theorems.hex_9d.hex_17.Thm_GlobalTheory_ChainPts_SysB_Form_formSt
+import Theorems.hex_b7.hex_cc.Thm_GlobalTheory_ChainPts_SysB_HT_htSt
+import Theorems.hex_9a.hex_69.Thm_GlobalTheory_ChainPts_SysB_KerRho_ker_rho
+import Theorems.hex_de.hex_76.Thm_GlobalTheory_ChainPts_SysB_OmegaRes_omegaResSt
+import Theorems.hex_f6.hex_0d.Thm_GlobalTheory_ChainPts_SysB_RingAct_ringAct
+import Theorems.hex_96.hex_5b.Thm_GlobalTheory_ChainPts_SysB_RingEx_ringExSt_of_existsSt
+import Theorems.hex_dd.hex_e5.Thm_GlobalTheory_ChainPts_SysB_RingJ_ringJSt
+import Theorems.hex_b1.hex_1c.Thm_GlobalTheory_ChainPts_SysB_RingRes_ringRes
+import Theorems.hex_19.hex_39.Thm_GlobalTheory_ChainPts_SysB_TanDual_tanSt
+import Theorems.hex_ad.hex_e5.Thm_GlobalTheory_ChainPts_SysB_exists_global_roots
+import Theorems.hex_7d.hex_5d.Thm_GlobalTheory_ChainPts_SysB_kerRSt
+import Theorems.hex_d1.hex_4b.Thm_GlobalTheory_ChainPts_SysB_sysCoverSt_of_steps
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.ChainPts GlobalTheory.ChainPts.SysB
+namespace GlobalTheory.ChainPts.SysB
+theorem _root_.solution : GlobalTheory.CovTop.Hypotheses2 → GlobalTheory.CovHt.HypothesesH → GlobalTheory.Published.PrismaticDieudonnePerfd →
+    GlobalTheory.GroupBplus.GroupAllSt → GlobalTheory.RingChain.ExistsSt → GlobalTheory.RingChain.MapSt → GlobalTheory.ChainPts.SysCoverSt :=
+  fun _ _ hD hG hE hM => sysCoverSt_of_steps (GlobalTheory.ChainPts.SysB.RingEx.ringExSt_of_existsSt hE) (GlobalTheory.ChainPts.SysB.RingRes.ringRes hM)
+    (GlobalTheory.ChainPts.SysB.RingAct.ringAct hM) GlobalTheory.ChainPts.SysB.RingJ.ringJSt GlobalTheory.ChainPts.SysB.KerRho.ker_rho
+    GlobalTheory.ChainPts.SysB.kerRSt GlobalTheory.ChainPts.SysB.OmegaRes.omegaResSt GlobalTheory.ChainPts.SysB.HT.htSt
+    GlobalTheory.ChainPts.SysB.exists_global_roots GlobalTheory.ChainPts.SecPair.pairSt GlobalTheory.ChainPts.DualAct.actSt
+    GlobalTheory.ChainPts.SysB.Form.formSt GlobalTheory.ChainPts.SysB.FormRes.formResSt GlobalTheory.ChainPts.SysB.FormAct.formActSt
+    GlobalTheory.ChainPts.SysB.TanDual.tanSt hD hG
+end GlobalTheory.ChainPts.SysB

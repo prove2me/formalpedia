@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_69.Thm_GlobalTheory_StageSmall_small_stage
 -- name    : GlobalTheory.StageSmall.small_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T02:47:43.133483+00:00
 -- url     : https://prove2.me/theorems/df692b85-ec9c-5bf8-97f1-5e43ce491765

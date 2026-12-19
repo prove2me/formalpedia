@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_80.Thm_GlobalTheory_Ord2_Rec_zc_mem
 -- name    : GlobalTheory.Ord2.Rec.zc_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T10:01:44.289417+00:00
 -- url     : https://prove2.me/theorems/3280d015-78f5-580f-8496-22db0b2c4697

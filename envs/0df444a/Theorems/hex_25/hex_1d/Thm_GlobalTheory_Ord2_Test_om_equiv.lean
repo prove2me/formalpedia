@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_1d.Thm_GlobalTheory_Ord2_Test_om_equiv
 -- name    : GlobalTheory.Ord2.Test.om_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:40:32.46788+00:00
 -- url     : https://prove2.me/theorems/251d4733-d65f-503e-83ce-64ced8a75ff2

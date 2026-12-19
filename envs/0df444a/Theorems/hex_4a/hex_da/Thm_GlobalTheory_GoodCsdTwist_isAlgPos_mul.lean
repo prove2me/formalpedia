@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_da.Thm_GlobalTheory_GoodCsdTwist_isAlgPos_mul
 -- name    : GlobalTheory.GoodCsdTwist.isAlgPos_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:29:55.546704+00:00
 -- url     : https://prove2.me/theorems/4ada46d0-6f92-5f7d-ae1c-46c8de5a70b6

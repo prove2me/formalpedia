@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_24.Thm_GlobalTheory_CocInt_coc_one
 -- name    : GlobalTheory.CocInt.coc_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:35:18.504623+00:00
 -- url     : https://prove2.me/theorems/a82458f5-1359-5bbd-8d9b-65345bc7ba2d

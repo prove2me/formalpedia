@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_62.Thm_WilliamsonShmoys_planar_drawing_survives_component_bridge__p2m_900e7e40_4ceb_4ae8_a941_0f4c07ea09ea_a1
 -- name    : WilliamsonShmoys.planar_drawing_survives_component_bridge__p2m_900e7e40_4ceb_4ae8_a941_0f4c07ea09ea_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T00:02:42.986376+00:00
 -- url     : https://prove2.me/theorems/d262dc00-1efa-4b7e-beb6-2cda02069a0d

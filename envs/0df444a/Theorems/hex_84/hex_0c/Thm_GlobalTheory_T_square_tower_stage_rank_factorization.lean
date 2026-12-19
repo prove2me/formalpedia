@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_0c.Thm_GlobalTheory_T_square_tower_stage_rank_factorization
 -- name    : GlobalTheory.T.square_tower_stage_rank_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T04:34:55.15837+00:00
 -- url     : https://prove2.me/theorems/840cef1e-9cb1-5ed5-bccb-cbdcffc06295

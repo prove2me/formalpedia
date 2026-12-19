@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_dc.Thm_GlobalTheory_T_exists_section_bounded_by_bergman_kernel
 -- name    : GlobalTheory.T.exists_section_bounded_by_bergman_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:03:23.6159+00:00
 -- url     : https://prove2.me/theorems/a0dcc1ba-3e8a-573c-bdcd-eb5fa98bbc5d

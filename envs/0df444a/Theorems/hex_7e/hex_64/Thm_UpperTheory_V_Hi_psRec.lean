@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_64.Thm_UpperTheory_V_Hi_psRec
 -- name    : UpperTheory.V.Hi.psRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T09:52:23.610421+00:00
 -- url     : https://prove2.me/theorems/7e64c356-f764-556e-a0cd-8b2ed425c5d7

@@ -1,0 +1,63 @@
+-- Prove2me | solution 1 for GlobalTheory.ThK.LemF.lemF
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-18T17:43:00.415115+00:00
+-- url     : https://prove2.me/submissions/8370fb23-a0f2-458d-844b-cc9789caf066
+
+import Mathlib
+import Definitions.hex_52.hex_3c.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian
+import Definitions.hex_03.hex_e3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone
+import Definitions.hex_c3.hex_44.Def_Development_AbelianVarietyTheory_Definitions_Divisors_PairsOfSquareTriple
+import Definitions.hex_91.hex_c9.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsCompactIsOpenUnitsAt
+import Definitions.hex_be.hex_03.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaActionExistsStatement
+import Definitions.hex_7d.hex_c9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLocPart
+import Definitions.hex_12.hex_f3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalOperatorMulOfPrintsStatement
+import Definitions.hex_92.hex_db.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EvalZeroLocalLawOfPrintsStatement
+import Definitions.hex_b5.hex_7c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EvalZeroInfiniteLawOfPrintsStatement
+import Definitions.hex_0c.hex_7d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConeLawSecondOfPrintsStatement
+import Definitions.hex_d7.hex_be.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConeLawFirstOfPrintsStatement
+import Definitions.hex_82.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConeInvarianceSecondOfPrintsStatement
+import Definitions.hex_df.hex_89.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConeInvarianceFirstOfPrintsStatement
+import Definitions.hex_37.hex_c3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EvalInvarianceSecondOfPrintsStatement
+import Definitions.hex_57.hex_69.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EvalInvarianceFirstOfPrintsStatement
+import Definitions.hex_86.hex_76.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_InfiniteInvarianceSecondOfPrintsStatement
+import Definitions.hex_af.hex_7f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_InfiniteInvarianceFirstOfPrintsStatement
+import Definitions.hex_38.hex_50.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ProdCommOne
+import Theorems.hex_f5.hex_3d.Thm_GlobalTheory_ThK_LemF_lemFZero_of
+import Theorems.hex_5e.hex_0c.Thm_GlobalTheory_ThK_LemF_lemFConeB_of
+import Theorems.hex_12.hex_02.Thm_GlobalTheory_ThK_LemF_lemFConeA_of
+import Theorems.hex_77.hex_49.Thm_GlobalTheory_T_cone_invariance_first_of_hypotheses
+import Theorems.hex_22.hex_03.Thm_GlobalTheory_T_cone_invariance_second_of_hypotheses
+import Theorems.hex_ef.hex_e1.Thm_GlobalTheory_T_cone_law_first_of_hypotheses
+import Theorems.hex_42.hex_3c.Thm_GlobalTheory_T_cone_law_second_of_hypotheses
+import Theorems.hex_94.hex_e9.Thm_GlobalTheory_T_eval_invariance_first_of_hypotheses
+import Theorems.hex_66.hex_eb.Thm_GlobalTheory_T_eval_invariance_second_of_hypotheses
+import Theorems.hex_8c.hex_c2.Thm_GlobalTheory_T_eval_zero_infinite_law_of_hypotheses
+import Theorems.hex_85.hex_06.Thm_GlobalTheory_T_eval_zero_local_law_of_hypotheses
+import Theorems.hex_67.hex_12.Thm_GlobalTheory_T_infinite_invariance_first_of_hypotheses
+import Theorems.hex_1e.hex_b9.Thm_GlobalTheory_T_infinite_invariance_second_of_hypotheses
+import Theorems.hex_4a.hex_07.Thm_GlobalTheory_T_local_operator_mul_of_classicalTheorems
+import Theorems.hex_92.hex_d0.Thm_GlobalTheory_T_theta_action_exists
+import Theorems.hex_63.hex_6c.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_hA
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.ThK GlobalTheory.ThK.LemF
+namespace GlobalTheory.ThK.LemF
+theorem _root_.solution : GlobalTheory.FunPr.Hypotheses₂ → LocOpMul ∧ EvZeroLocLaw ∧ EvZeroInfLaw ∧ ConeLawB ∧ ConeLawA ∧ ConeInvB ∧ ConeInvA ∧
+    EvInvB ∧ EvInvA ∧ InfInvB ∧ InfInvA ∧ LemFZero ∧ LemFConeB ∧ LemFConeA := fun hPr =>
+  have hA : ActsEx := GlobalTheory.T.theta_action_exists hPr
+  ⟨GlobalTheory.T.local_operator_mul_of_classicalTheorems hPr, GlobalTheory.T.eval_zero_local_law_of_hypotheses hPr, GlobalTheory.T.eval_zero_infinite_law_of_hypotheses hPr, GlobalTheory.T.cone_law_second_of_hypotheses hPr, GlobalTheory.T.cone_law_first_of_hypotheses hPr, GlobalTheory.T.cone_invariance_second_of_hypotheses hPr,
+    GlobalTheory.T.cone_invariance_first_of_hypotheses hPr, GlobalTheory.T.eval_invariance_second_of_hypotheses hPr, GlobalTheory.T.eval_invariance_first_of_hypotheses hPr, GlobalTheory.T.infinite_invariance_second_of_hypotheses hPr, GlobalTheory.T.infinite_invariance_first_of_hypotheses hPr,
+    lemFZero_of hA (GlobalTheory.T.local_operator_mul_of_classicalTheorems hPr) (GlobalTheory.T.eval_zero_local_law_of_hypotheses hPr),
+    lemFConeB_of hA (GlobalTheory.T.local_operator_mul_of_classicalTheorems hPr) (GlobalTheory.T.cone_law_second_of_hypotheses hPr) (GlobalTheory.T.cone_invariance_second_of_hypotheses hPr),
+    lemFConeA_of hA (GlobalTheory.T.local_operator_mul_of_classicalTheorems hPr) (GlobalTheory.T.cone_law_first_of_hypotheses hPr) (GlobalTheory.T.cone_invariance_first_of_hypotheses hPr)⟩
+end GlobalTheory.ThK.LemF

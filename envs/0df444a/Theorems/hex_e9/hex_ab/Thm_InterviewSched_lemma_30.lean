@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ab.Thm_InterviewSched_lemma_30
 -- name    : InterviewSched.lemma_30
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:12:29.132483+00:00
 -- url     : https://prove2.me/theorems/e9ab9f0f-fcfe-5081-bf18-e86619287e94

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_92.Thm_GlobalTheory_ThK_coneInf_bump_ne_zero
 -- name    : GlobalTheory.ThK.coneInf_bump_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:25:06.542579+00:00
 -- url     : https://prove2.me/theorems/00929cca-220e-5ed2-a6bd-b2bc653af8bf

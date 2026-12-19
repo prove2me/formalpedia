@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_49.Thm_GlobalTheory_ChainTw_scalars_of_given_all
 -- name    : GlobalTheory.ChainTw.scalars_of_given_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:30.178484+00:00
 -- url     : https://prove2.me/theorems/b3499cd0-0459-5f3e-a170-4420ca1eb474

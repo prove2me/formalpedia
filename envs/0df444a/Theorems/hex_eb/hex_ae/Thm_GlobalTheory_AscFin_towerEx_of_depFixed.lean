@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ae.Thm_GlobalTheory_AscFin_towerEx_of_depFixed
 -- name    : GlobalTheory.AscFin.towerEx_of_depFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T04:01:06.6578+00:00
 -- url     : https://prove2.me/theorems/ebae1836-1adc-56c8-a333-48c2bd1b3a55

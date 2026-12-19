@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_00.Thm_GlobalTheory_RealGal_exists_infinite_qcm_split_ram
 -- name    : GlobalTheory.RealGal.exists_infinite_qcm_split_ram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:23:44.796417+00:00
 -- url     : https://prove2.me/theorems/8d006d97-0566-56b9-bbc5-023a54d36a10

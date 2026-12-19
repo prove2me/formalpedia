@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_79.Thm_GlobalTheory_LiftRef_liftAll_of_parIn
 -- name    : GlobalTheory.LiftRef.liftAll_of_parIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:06:21.108742+00:00
 -- url     : https://prove2.me/theorems/1879c413-132d-573c-bfbe-63f49ce38ae8

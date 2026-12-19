@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_5d.Thm_GlobalTheory_rowMainEqP_of_siegelWeil_of_stepChoice
 -- name    : GlobalTheory.rowMainEqP_of_siegelWeil_of_stepChoice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:16:39.225509+00:00
 -- url     : https://prove2.me/theorems/e85dd3f8-368b-50e1-aef6-f8b827c93b08

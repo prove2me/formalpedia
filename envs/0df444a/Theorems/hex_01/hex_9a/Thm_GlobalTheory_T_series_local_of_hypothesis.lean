@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_9a.Thm_GlobalTheory_T_series_local_of_hypothesis
 -- name    : GlobalTheory.T.series_local_of_hypothesis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:17:53.161973+00:00
 -- url     : https://prove2.me/theorems/019af11c-7dca-54cf-9515-dd6e5e2eadeb

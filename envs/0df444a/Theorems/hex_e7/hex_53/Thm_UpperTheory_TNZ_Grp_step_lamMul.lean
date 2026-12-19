@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_53.Thm_UpperTheory_TNZ_Grp_step_lamMul
 -- name    : UpperTheory.TNZ.Grp.step_lamMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:53:19.557488+00:00
 -- url     : https://prove2.me/theorems/e7530600-c02b-5791-852f-f8d1b44fe336

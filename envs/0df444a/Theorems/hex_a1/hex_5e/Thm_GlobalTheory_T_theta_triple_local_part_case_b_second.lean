@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_5e.Thm_GlobalTheory_T_theta_triple_local_part_case_b_second
 -- name    : GlobalTheory.T.theta_triple_local_part_case_b_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:21:51.304016+00:00
 -- url     : https://prove2.me/theorems/a15e820b-5969-59bc-9fb3-8d73f5ad273c

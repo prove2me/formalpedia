@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_02.Thm_GlobalTheory_CocInt_values_finExt
 -- name    : GlobalTheory.CocInt.values_finExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:42:29.464513+00:00
 -- url     : https://prove2.me/theorems/8702db8c-e832-5763-8d0e-01207027e05e

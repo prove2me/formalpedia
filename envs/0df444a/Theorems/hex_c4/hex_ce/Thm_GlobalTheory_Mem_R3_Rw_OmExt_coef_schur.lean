@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ce.Thm_GlobalTheory_Mem_R3_Rw_OmExt_coef_schur
 -- name    : GlobalTheory.Mem.R3.Rw.OmExt.coef_schur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:15:18.188216+00:00
 -- url     : https://prove2.me/theorems/c4ce7fc9-99c5-5f40-87f2-68394fe7a548

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_42.Thm_UpperTheory_V_Th_Nm_trZero
 -- name    : UpperTheory.V.Th.Nm.trZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:23:21.592192+00:00
 -- url     : https://prove2.me/theorems/2f42f517-be40-58ac-b380-f3d79f41fbb9

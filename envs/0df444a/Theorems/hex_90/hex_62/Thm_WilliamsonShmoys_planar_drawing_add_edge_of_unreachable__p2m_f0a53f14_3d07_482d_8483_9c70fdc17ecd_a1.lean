@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_62.Thm_WilliamsonShmoys_planar_drawing_add_edge_of_unreachable__p2m_f0a53f14_3d07_482d_8483_9c70fdc17ecd_a1
 -- name    : WilliamsonShmoys.planar_drawing_add_edge_of_unreachable__p2m_f0a53f14_3d07_482d_8483_9c70fdc17ecd_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T12:58:53.669728+00:00
 -- url     : https://prove2.me/theorems/90627124-2dd4-4ea1-9905-2d4c2094ab7c

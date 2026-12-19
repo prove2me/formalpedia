@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f3.Thm_Aird2026_rem_even_proj
 -- name    : Aird2026.rem_even_proj
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T20:06:51.88802+00:00
 -- url     : https://prove2.me/theorems/a0f3e2c9-e6b7-5bcc-84a3-607df3f56e77

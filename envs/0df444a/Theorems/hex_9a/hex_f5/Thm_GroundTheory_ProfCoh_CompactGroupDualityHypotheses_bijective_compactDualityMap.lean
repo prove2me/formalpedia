@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_f5.Thm_GroundTheory_ProfCoh_CompactGroupDualityHypotheses_bijective_compactDualityMap
 -- name    : GroundTheory.ProfCoh.CompactGroupDualityHypotheses.bijective_compactDualityMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:25:24.784593+00:00
 -- url     : https://prove2.me/theorems/9af506bf-8ea9-510f-8def-5ffc907db173

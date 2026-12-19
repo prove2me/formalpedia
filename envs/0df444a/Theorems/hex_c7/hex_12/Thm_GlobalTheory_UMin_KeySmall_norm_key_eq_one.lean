@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_12.Thm_GlobalTheory_UMin_KeySmall_norm_key_eq_one
 -- name    : GlobalTheory.UMin.KeySmall.norm_key_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:59:37.207528+00:00
 -- url     : https://prove2.me/theorems/c71234b9-f228-591c-bc62-81033fc37698

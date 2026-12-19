@@ -14591,7 +14591,6 @@
 {"parent": "GlobalTheory.DetHT.FlagNorm.log_quot", "child": "GlobalTheory.FrameFinite.Det.mul", "via": ["solution"]}
 {"parent": "GlobalTheory.DetHT.FlagNorm.log_quot", "child": "GlobalTheory.RelExp.HolAt.inv", "via": ["solution"]}
 {"parent": "GlobalTheory.DetHT.FlagNorm.log_quot", "child": "GlobalTheory.SS.FrobSub.Raises.mul", "via": ["solution"]}
-{"parent": "UnstructuredDemand.case1_bias_corrected_limit", "child": "UnstructuredDemand_Case2", "via": ["solution"]}
 {"parent": "GlobalTheory.FlatDetModel.lin_elim", "child": "Formalism.MainNotions.PlaneGram.letE_apply", "via": ["solution"]}
 {"parent": "GlobalTheory.FlatDetModel.lin_elim", "child": "GlobalTheory.LocM.Loc.pi_Xn", "via": ["solution"]}
 {"parent": "GlobalTheory.FlatDetModel.lin_elim", "child": "GlobalTheory.LocM.Loc.pi_abAt", "via": ["solution"]}

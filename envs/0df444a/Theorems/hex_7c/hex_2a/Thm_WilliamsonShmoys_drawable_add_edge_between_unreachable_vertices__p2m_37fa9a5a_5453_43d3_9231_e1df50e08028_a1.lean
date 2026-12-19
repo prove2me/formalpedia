@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_2a.Thm_WilliamsonShmoys_drawable_add_edge_between_unreachable_vertices__p2m_37fa9a5a_5453_43d3_9231_e1df50e08028_a1
 -- name    : WilliamsonShmoys.drawable_add_edge_between_unreachable_vertices__p2m_37fa9a5a_5453_43d3_9231_e1df50e08028_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T07:13:16.9004+00:00
 -- url     : https://prove2.me/theorems/7c2a912c-92cb-4df8-9259-c8c4b4cf6ccd

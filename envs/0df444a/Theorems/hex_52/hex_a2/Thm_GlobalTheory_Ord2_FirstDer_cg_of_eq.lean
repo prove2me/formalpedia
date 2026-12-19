@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a2.Thm_GlobalTheory_Ord2_FirstDer_cg_of_eq
 -- name    : GlobalTheory.Ord2.FirstDer.cg_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:44:45.689926+00:00
 -- url     : https://prove2.me/theorems/52a2630f-3a3f-5ba3-9dc2-d21b484399bb

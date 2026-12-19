@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_df.Thm_GlobalTheory_T_tower_of_theta_matching
 -- name    : GlobalTheory.T.tower_of_theta_matching
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T04:44:38.327179+00:00
 -- url     : https://prove2.me/theorems/e5dfc592-30d0-5514-9474-31e5b9bb0386

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_98.Thm_GlobalTheory_T_matchedFamily_mass_law_base_situation
 -- name    : GlobalTheory.T.matchedFamily_mass_law_base_situation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:07:08.75391+00:00
 -- url     : https://prove2.me/theorems/4098453c-befc-529a-af89-a0889aa30fb4

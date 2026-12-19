@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5c.Thm_WilliamsonShmoys_planar_add_edge_between_nonreachable_vertices_geometric_extension__p2m_61c492cb_f898_4cbe_b4f0_23e57d6c2689_a3
 -- name    : WilliamsonShmoys.planar_add_edge_between_nonreachable_vertices_geometric_extension__p2m_61c492cb_f898_4cbe_b4f0_23e57d6c2689_a3
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T17:27:50.364836+00:00
 -- url     : https://prove2.me/theorems/495cac58-7490-446f-8100-da61c3d7cced

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_34.Thm_GlobalTheory_ParAsm_goodRowCuspParam_of_lift
 -- name    : GlobalTheory.ParAsm.goodRowCuspParam_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:20:53.462421+00:00
 -- url     : https://prove2.me/theorems/a734e5aa-5ec1-5c56-912a-05ddf3d4c357

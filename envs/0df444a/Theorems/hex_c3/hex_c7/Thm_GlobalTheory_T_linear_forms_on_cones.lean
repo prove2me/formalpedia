@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c7.Thm_GlobalTheory_T_linear_forms_on_cones
 -- name    : GlobalTheory.T.linear_forms_on_cones
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:28:41.07309+00:00
 -- url     : https://prove2.me/theorems/c3c741ec-5962-5259-87a9-7650f7932eec

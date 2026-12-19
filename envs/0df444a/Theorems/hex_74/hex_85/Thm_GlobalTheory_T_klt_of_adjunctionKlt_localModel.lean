@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_85.Thm_GlobalTheory_T_klt_of_adjunctionKlt_localModel
 -- name    : GlobalTheory.T.klt_of_adjunctionKlt_localModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:36:48.754239+00:00
 -- url     : https://prove2.me/theorems/7485e97e-0439-575e-a2a6-a927f70605a2

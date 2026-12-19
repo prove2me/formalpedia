@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_6a.Thm_GlobalTheory_Ord2_ht_commutator
 -- name    : GlobalTheory.Ord2.ht_commutator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:06:28.021675+00:00
 -- url     : https://prove2.me/theorems/b06ac1f7-47d0-5192-8dd5-9d3388047bc3

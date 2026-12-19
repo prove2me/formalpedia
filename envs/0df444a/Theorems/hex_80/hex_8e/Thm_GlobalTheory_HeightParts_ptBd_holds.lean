@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8e.Thm_GlobalTheory_HeightParts_ptBd_holds
 -- name    : GlobalTheory.HeightParts.ptBd_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T06:52:37.257804+00:00
 -- url     : https://prove2.me/theorems/808e7eba-7ee2-5ce0-9a47-64d5bb9a8314

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_67.Thm_GlobalTheory_T_central_frame_split_place_nontrivial
 -- name    : GlobalTheory.T.central_frame_split_place_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:20:54.137535+00:00
 -- url     : https://prove2.me/theorems/cc67cbde-ae94-51d6-b626-a84b5d0eb2b2

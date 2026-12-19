@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_07.Thm_GlobalTheory_Ord2_CupCob_norm_le_one_of_int
 -- name    : GlobalTheory.Ord2.CupCob.norm_le_one_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:22:55.290487+00:00
 -- url     : https://prove2.me/theorems/83072599-436d-5a25-b19d-81a07272d5d3

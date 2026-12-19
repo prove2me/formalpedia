@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_7f.Thm_GlobalTheory_Ord2_galoisRepRankTwoTateDual_exists_no_eigenvalue_one_alt
 -- name    : GlobalTheory.Ord2.galoisRepRankTwoTateDual_exists_no_eigenvalue_one_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:24:10.623219+00:00
 -- url     : https://prove2.me/theorems/897f56bd-f37b-55b4-b27f-7c6e10499e0a

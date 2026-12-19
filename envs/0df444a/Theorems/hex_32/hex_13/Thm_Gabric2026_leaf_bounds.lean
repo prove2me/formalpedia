@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_13.Thm_Gabric2026_leaf_bounds
 -- name    : Gabric2026.leaf_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T20:56:31.155728+00:00
 -- url     : https://prove2.me/theorems/3213e00f-2c0c-503a-81a0-f65e60955402

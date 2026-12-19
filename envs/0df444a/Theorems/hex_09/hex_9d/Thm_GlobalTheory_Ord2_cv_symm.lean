@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9d.Thm_GlobalTheory_Ord2_cv_symm
 -- name    : GlobalTheory.Ord2.cv_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:04:33.347093+00:00
 -- url     : https://prove2.me/theorems/099d5f2d-9625-581c-93bb-1e8362920559

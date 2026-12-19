@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_7f.Thm_GlobalTheory_T_heq_rational_data_of_eigen
 -- name    : GlobalTheory.T.heq_rational_data_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:31:33.165461+00:00
 -- url     : https://prove2.me/theorems/f17f221b-623a-560c-a663-8556374e1c72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_4b.Thm_GlobalTheory_T_config_b_levi_torus_evaluation
 -- name    : GlobalTheory.T.config_b_levi_torus_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:58:45.703292+00:00
 -- url     : https://prove2.me/theorems/4e4b9a85-2cfc-502a-ac03-20ae33c5782c

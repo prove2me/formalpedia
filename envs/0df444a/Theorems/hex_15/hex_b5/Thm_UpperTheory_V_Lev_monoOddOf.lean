@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b5.Thm_UpperTheory_V_Lev_monoOddOf
 -- name    : UpperTheory.V.Lev.monoOddOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:17:28.020868+00:00
 -- url     : https://prove2.me/theorems/15b5f721-55a9-5011-93f9-7d1c987aa563

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_88.Thm_GlobalTheory_SerThird_main
 -- name    : GlobalTheory.SerThird.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:52:22.276526+00:00
 -- url     : https://prove2.me/theorems/d088ee85-3d08-5092-b8bf-2f8912ca8fa7

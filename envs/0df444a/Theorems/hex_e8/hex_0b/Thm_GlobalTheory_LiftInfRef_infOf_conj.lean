@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_0b.Thm_GlobalTheory_LiftInfRef_infOf_conj
 -- name    : GlobalTheory.LiftInfRef.infOf_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T09:26:13.561586+00:00
 -- url     : https://prove2.me/theorems/e80bad26-f2f4-5760-b793-e1d6383711b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_15.Thm_GlobalTheory_T_isSpherical_twist_of_contragredient_conjugate
 -- name    : GlobalTheory.T.isSpherical_twist_of_contragredient_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:25:12.385201+00:00
 -- url     : https://prove2.me/theorems/7e155bac-0c21-5c17-8328-e5c8328edd67

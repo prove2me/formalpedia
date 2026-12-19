@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_28.Thm_UpperTheory_TNZ_Grp_step_Tpow
 -- name    : UpperTheory.TNZ.Grp.step_Tpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T09:58:27.880465+00:00
 -- url     : https://prove2.me/theorems/d028e512-3331-5e4f-89b3-b43c81fe24fd

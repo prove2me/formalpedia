@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_20.Thm_WilliamsonShmoys_add_edge_between_nonreachable_vertices
 -- name    : WilliamsonShmoys.add_edge_between_nonreachable_vertices
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T01:54:09.28945+00:00
 -- url     : https://prove2.me/theorems/c120fd8c-414b-476e-be4d-920f04d8313e

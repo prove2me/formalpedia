@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_71.Thm_DistPrefMarket_proposition_2
 -- name    : DistPrefMarket.proposition_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:36:17.619756+00:00
 -- url     : https://prove2.me/theorems/4f7107b6-2029-5b9c-a5c9-0573c761f4d5

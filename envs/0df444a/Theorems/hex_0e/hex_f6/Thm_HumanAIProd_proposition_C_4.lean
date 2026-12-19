@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f6.Thm_HumanAIProd_proposition_C_4
 -- name    : HumanAIProd.proposition_C_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T20:53:26.054014+00:00
 -- url     : https://prove2.me/theorems/0ef64e33-c95b-54e0-ba98-0f6d47b71b8c

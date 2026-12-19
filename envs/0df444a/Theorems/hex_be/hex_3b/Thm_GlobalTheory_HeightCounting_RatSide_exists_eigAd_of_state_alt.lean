@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_3b.Thm_GlobalTheory_HeightCounting_RatSide_exists_eigAd_of_state_alt
 -- name    : GlobalTheory.HeightCounting.RatSide.exists_eigAd_of_state_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:08:19.922944+00:00
 -- url     : https://prove2.me/theorems/be3b66a6-7b56-54ea-9adf-d56ffad1c4a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c4.Thm_GlobalTheory_AVGood_compAt_eq_one_of_tameAt
 -- name    : GlobalTheory.AVGood.compAt_eq_one_of_tameAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:03:35.358658+00:00
 -- url     : https://prove2.me/theorems/b9c4b00e-221e-55cf-89a8-01bea7eacee6

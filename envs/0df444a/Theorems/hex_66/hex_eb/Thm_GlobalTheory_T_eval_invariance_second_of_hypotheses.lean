@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_eb.Thm_GlobalTheory_T_eval_invariance_second_of_hypotheses
 -- name    : GlobalTheory.T.eval_invariance_second_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:18:01.910979+00:00
 -- url     : https://prove2.me/theorems/66ebff1c-211b-5de9-8c28-f56093ae4adc

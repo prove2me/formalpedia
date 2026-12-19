@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_74.Thm_RobustTrust_rr_optimal
 -- name    : RobustTrust.rr_optimal
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:40:28.483481+00:00
 -- url     : https://prove2.me/theorems/e274f4a4-83a8-5c59-ae7e-3361ad1d24f1

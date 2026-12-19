@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_21.Thm_GlobalTheory_SphTwistUnr_unrAt_of_isSpherical_twist
 -- name    : GlobalTheory.SphTwistUnr.unrAt_of_isSpherical_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:32:34.147898+00:00
 -- url     : https://prove2.me/theorems/a521a610-3dd6-51db-a845-31c1d4137ca7

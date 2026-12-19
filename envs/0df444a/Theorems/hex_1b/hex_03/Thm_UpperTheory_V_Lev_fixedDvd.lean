@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_03.Thm_UpperTheory_V_Lev_fixedDvd
 -- name    : UpperTheory.V.Lev.fixedDvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:29:38.956224+00:00
 -- url     : https://prove2.me/theorems/1b034315-a364-5725-a7cd-3d5dec623458

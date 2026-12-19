@@ -6142,8 +6142,8 @@
 {"parent": "LateralTheory.E.E4.GeomPf.isFinite_sigmaDesc", "child": "Development_EtaleCohomology_EtaleSheaves_LeafCompPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.E.E4.GeomPf.isFinite_sigmaDesc", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LineBundleGlobalSectionsDimCongrPicardClass", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.E.E4.GeomPf.isFinite_sigmaDesc", "child": "Development_EtaleCohomology_EtaleSheaves_LeafCompGeomPf", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.ProfCoh.CompactGroupDualityHypotheses.bijective_succ", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_Devissage", "via": ["statement"]}
-{"parent": "GroundTheory.ProfCoh.CompactGroupDualityHypotheses.bijective_succ", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_Natural", "via": ["statement"]}
+{"parent": "GroundTheory.ProfCoh.CompactGroupDualityHypotheses.bijective_succ", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_Devissage", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.ProfCoh.CompactGroupDualityHypotheses.bijective_succ", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_Natural", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocCompSplit.exists_isLocS", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RingSpecNormalisedCharacterEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocCompSplit.exists_isLocS", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsLocCompAndIsLocLoc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocCompSplit.exists_isLocS", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_FiniteCosetsHeckeSetAtSplitPlaceOutsideLevel", "via": ["solution", "statement"]}
@@ -23952,8 +23952,8 @@
 {"parent": "GlobalTheory.ConjModelTr.der_iff", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DiscreteSeriesModelConjugateTransfer", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConjModelTr.der_iff", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DiscreteSeriesModelOfDualParameter", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConjModelTr.der_iff", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CartFrSgn", "via": ["solution", "statement"]}
-{"parent": "P2M_GroundTheory_ProfCoh_compactRes_exact__1c5b357bc386", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_Devissage", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_ProfCoh_compactRes_exact__1c5b357bc386", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_Natural", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_ProfCoh_compactRes_exact__1c5b357bc386", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_Devissage", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_ProfCoh_compactRes_exact__1c5b357bc386", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_Natural", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FormDict.RecTLaws.recProd_recT", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RingSpecNormalisedCharacterEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FormDict.RecTLaws.recProd_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalLanglandsSpehProductStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FormDict.RecTLaws.recProd_recT", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
@@ -34220,7 +34220,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_Closed_ReciprocityTheory_ChartRestriction_G_AI_I2_Conservation_db2196293363", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterFib", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_Closed_ReciprocityTheory_ChartRestriction_G_AI_I2_Conservation_db2196293363", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PullWMemFibre", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_Closed_ReciprocityTheory_ChartRestriction_G_AI_I2_Conservation_db2196293363", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagFibre", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_Closed_ReciprocityTheory_ChartRestriction_G_AI_I2_Conservation_db2196293363", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_Closed_ReciprocityTheory_ChartRestriction_G_AI_I2_Conservation_db2196293363", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_Closed_ReciprocityTheory_ChartRestriction_G_AI_I2_Conservation_db2196293363", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSheetHessPSD", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_Closed_ReciprocityTheory_ChartRestriction_G_AI_I2_Conservation_db2196293363", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PLinEmbed", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_Closed_ReciprocityTheory_ChartRestriction_G_AI_I2_Conservation_db2196293363", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PLinearQuotient", "via": ["statement"]}
@@ -99246,8 +99246,8 @@
 {"parent": "GroundTheory.PAdicHodge.WAEval.tildeMap_mem_tildeDom", "child": "GroundTheory_PAdicHodge_BStPeriod", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PMon.AdmDR.resK", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AdmSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PMon.AdmDR.resK", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_FiltrationZeroMembership", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.ProfCoh.CompactGroupDualityHypotheses.surjective_succ", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_Devissage", "via": ["statement"]}
-{"parent": "GroundTheory.ProfCoh.CompactGroupDualityHypotheses.surjective_succ", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_Natural", "via": ["statement"]}
+{"parent": "GroundTheory.ProfCoh.CompactGroupDualityHypotheses.surjective_succ", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_Devissage", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.ProfCoh.CompactGroupDualityHypotheses.surjective_succ", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_Natural", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_k3573", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_FLam_____609491750281", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_EqZeroOfForallPowDvd", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_FLam_____609491750281", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAinfFrameLiftTwistedFrobenius", "via": ["solution", "statement"]}

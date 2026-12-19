@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f5.Thm_GlobalTheory_Ord2_PairSpan_exists_pair_ne
 -- name    : GlobalTheory.Ord2.PairSpan.exists_pair_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T10:03:07.865305+00:00
 -- url     : https://prove2.me/theorems/8df5887e-eca1-51d4-938d-497346287e38

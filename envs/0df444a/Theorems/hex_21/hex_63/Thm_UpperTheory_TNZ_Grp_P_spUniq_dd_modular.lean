@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_63.Thm_UpperTheory_TNZ_Grp_P_spUniq_dd_modular
 -- name    : UpperTheory.TNZ.Grp.P_spUniq.dd_modular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:26:47.379174+00:00
 -- url     : https://prove2.me/theorems/216304ef-9fec-5522-9855-2456d1d1935d

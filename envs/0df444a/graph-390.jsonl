@@ -41750,8 +41750,6 @@
 {"parent": "GlobalTheory.GroupBplus.Closed.act_comp_pol_eq", "child": "GlobalTheory.IsoDesc.IsQuot.trans", "via": ["solution"]}
 {"parent": "GlobalTheory.GroupBplus.Closed.act_comp_pol_eq", "child": "GlobalTheory.PDivGroup.pairing_tateMap", "via": ["solution"]}
 {"parent": "GlobalTheory.GroupBplus.Closed.act_comp_pol_eq", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.trans", "via": ["solution"]}
-{"parent": "SelectiveDisclosure.example_section_3_2", "child": "SelectiveDisclosure_Environment", "via": ["solution"]}
-{"parent": "SelectiveDisclosure.example_section_3_2", "child": "SelectiveDisclosure_SenderStrategy", "via": ["solution"]}
 {"parent": "GlobalTheory.ChainPts.DualAct.dualMap_secOf_tanMor", "child": "GlobalTheory.HasQExpansion.congr", "via": ["solution"]}
 {"parent": "GlobalTheory.ChainPts.DualAct.dualMap_secOf_tanMor", "child": "GlobalTheory.WeilMul.CommV.congr", "via": ["solution"]}
 {"parent": "GlobalTheory.ChainPts.DualAct.dualMap_secOf_tanMor", "child": "ReciprocityTheory.ChartRestriction.G.Sh.PTAgree.trans", "via": ["solution"]}

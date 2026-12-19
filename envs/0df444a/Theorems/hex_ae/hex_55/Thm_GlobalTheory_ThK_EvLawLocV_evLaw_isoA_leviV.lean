@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_55.Thm_GlobalTheory_ThK_EvLawLocV_evLaw_isoA_leviV
 -- name    : GlobalTheory.ThK.EvLawLocV.evLaw_isoA_leviV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:49:47.472787+00:00
 -- url     : https://prove2.me/theorems/ae55c389-5a5c-53b8-a627-5a932783f886

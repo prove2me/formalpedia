@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_f0.Thm_GlobalTheory_DeepLevel_pow_step
 -- name    : GlobalTheory.DeepLevel.pow_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:57:00.289484+00:00
 -- url     : https://prove2.me/theorems/0cf06c90-6266-55a2-8060-ffbd58037526

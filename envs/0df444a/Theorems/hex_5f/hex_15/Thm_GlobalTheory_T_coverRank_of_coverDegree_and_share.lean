@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_15.Thm_GlobalTheory_T_coverRank_of_coverDegree_and_share
 -- name    : GlobalTheory.T.coverRank_of_coverDegree_and_share
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:09:36.399221+00:00
 -- url     : https://prove2.me/theorems/5f156a65-f0e9-5354-889e-066460326c65

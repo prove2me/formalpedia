@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_fd.Thm_GlobalTheory_SiegJoin_chartSt5_holds
 -- name    : GlobalTheory.SiegJoin.chartSt5_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T05:45:52.784001+00:00
 -- url     : https://prove2.me/theorems/6dfd5394-516e-53ab-ad20-d26b64309de6

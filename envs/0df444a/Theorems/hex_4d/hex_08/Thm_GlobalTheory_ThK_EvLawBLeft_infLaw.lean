@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_08.Thm_GlobalTheory_ThK_EvLawBLeft_infLaw
 -- name    : GlobalTheory.ThK.EvLawBLeft.infLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:53:37.881209+00:00
 -- url     : https://prove2.me/theorems/4d083b6d-37bb-5800-9de7-f57be334b57d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_5f.Thm_GlobalTheory_MixHt_Step_isMix_succ
 -- name    : GlobalTheory.MixHt.Step.isMix_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:44.540477+00:00
 -- url     : https://prove2.me/theorems/535f1eef-629a-5647-8fc0-802ed3fb752b

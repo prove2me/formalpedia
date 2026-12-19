@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_e4.Thm_GlobalTheory_Div_vanishing_ample_snc_charZero
 -- name    : GlobalTheory.Div.vanishing_ample_snc_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:19:54.678939+00:00
 -- url     : https://prove2.me/theorems/02e4c75d-d1e4-5054-8705-851338860329

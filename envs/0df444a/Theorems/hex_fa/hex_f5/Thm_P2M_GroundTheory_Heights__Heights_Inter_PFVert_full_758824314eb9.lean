@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f5.Thm_P2M_GroundTheory_Heights__Heights_Inter_PFVert_full_758824314eb9
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_PFVert_full_758824314eb9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:37:15.917501+00:00
 -- url     : https://prove2.me/theorems/faf5f220-c06c-5787-968c-1e985949c2a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_d4.Thm_CompOT_NotHilbertian_prop_8_2_centering
 -- name    : CompOT.NotHilbertian.prop_8_2_centering
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T02:33:24.878454+00:00
 -- url     : https://prove2.me/theorems/ced42da1-1ec6-462e-b54c-10820a817d3f

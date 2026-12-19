@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9d.Thm_GlobalTheory_Mem_RsCoef_glue
 -- name    : GlobalTheory.Mem.RsCoef.glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:30:10.432863+00:00
 -- url     : https://prove2.me/theorems/e99dbb24-2221-549b-bf0c-b5a4ab2f1a8d

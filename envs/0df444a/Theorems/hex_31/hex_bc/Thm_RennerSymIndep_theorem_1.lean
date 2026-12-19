@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_bc.Thm_RennerSymIndep_theorem_1
 -- name    : RennerSymIndep.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:19:51.039249+00:00
 -- url     : https://prove2.me/theorems/31bce6de-aadc-544a-bdca-c3744ce5a9c4

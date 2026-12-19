@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_f0.Thm_GlobalTheory_TupExt_models_stage
 -- name    : GlobalTheory.TupExt.models_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:03:30.991231+00:00
 -- url     : https://prove2.me/theorems/01f04268-7fd5-5950-a5ea-8c7a850f82d9

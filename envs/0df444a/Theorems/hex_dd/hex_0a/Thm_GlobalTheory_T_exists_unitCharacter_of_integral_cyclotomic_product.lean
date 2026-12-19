@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_0a.Thm_GlobalTheory_T_exists_unitCharacter_of_integral_cyclotomic_product
 -- name    : GlobalTheory.T.exists_unitCharacter_of_integral_cyclotomic_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T10:18:23.044042+00:00
 -- url     : https://prove2.me/theorems/dd0a6226-6381-503a-b68b-c053dd5410a5

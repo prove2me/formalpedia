@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_b9.Thm_UpperTheory_V_Ws_continuous_resLe
 -- name    : UpperTheory.V.Ws.continuous_resLe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:10:58.660407+00:00
 -- url     : https://prove2.me/theorems/56b9285a-8f05-5e1b-af4b-833400d890bd

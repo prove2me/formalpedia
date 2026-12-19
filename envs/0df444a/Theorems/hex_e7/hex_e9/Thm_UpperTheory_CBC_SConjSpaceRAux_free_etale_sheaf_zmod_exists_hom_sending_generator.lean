@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_e9.Thm_UpperTheory_CBC_SConjSpaceRAux_free_etale_sheaf_zmod_exists_hom_sending_generator
 -- name    : UpperTheory.CBC.SConjSpaceRAux.free_etale_sheaf_zmod_exists_hom_sending_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:28:16.878621+00:00
 -- url     : https://prove2.me/theorems/e7e9d170-aacc-517f-99ca-caad4e1be144

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_66.Thm_UpperTheory_Lit_functionalsSeparate_free
 -- name    : UpperTheory.Lit.functionalsSeparate_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T04:48:57.99141+00:00
 -- url     : https://prove2.me/theorems/1d66342f-6401-5a76-8e67-d069298e27a2

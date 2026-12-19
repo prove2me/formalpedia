@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_26.Thm_GlobalTheory_ThetaRegularityConstant_exists_ch2Const
 -- name    : GlobalTheory.ThetaRegularityConstant.exists_ch2Const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:45:29.600027+00:00
 -- url     : https://prove2.me/theorems/3f26e4cd-dec7-5a3a-8535-a61c57e27844

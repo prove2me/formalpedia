@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_43.Thm_GlobalTheory_GoodCsdTwist_regAlg_twist
 -- name    : GlobalTheory.GoodCsdTwist.regAlg_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:15:04.726543+00:00
 -- url     : https://prove2.me/theorems/4a43777b-93ad-5914-9b72-05b8a949de9d

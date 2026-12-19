@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_0d.Thm_UpperTheory_TNZ_Grp_P_PJ_core
 -- name    : UpperTheory.TNZ.Grp.P_PJ.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:50:02.344106+00:00
 -- url     : https://prove2.me/theorems/d00d6750-0e2b-5a7a-9c0e-6cae073f6c87

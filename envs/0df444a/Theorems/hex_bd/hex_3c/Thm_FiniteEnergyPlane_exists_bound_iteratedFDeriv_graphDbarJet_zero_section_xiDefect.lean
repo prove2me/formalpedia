@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_3c.Thm_FiniteEnergyPlane_exists_bound_iteratedFDeriv_graphDbarJet_zero_section_xiDefect
 -- name    : FiniteEnergyPlane.exists_bound_iteratedFDeriv_graphDbarJet_zero_section_xiDefect
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-18T10:11:01.092933+00:00
 -- url     : https://prove2.me/theorems/bd3cc5ca-8da3-5a55-9942-48c195ad1660

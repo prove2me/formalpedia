@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_70.Thm_QAlgorithms_Papers_Independent_Information100_P67_disjointPrivacyOverlap
 -- name    : QAlgorithms.Papers.Independent.Information100.P67.disjointPrivacyOverlap
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:52:44.353462+00:00
 -- url     : https://prove2.me/theorems/56704748-c892-47cc-a971-4c89fba3383c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b4.Thm_GlobalTheory_HeightCounting_RatSide_sRat_of_duties
 -- name    : GlobalTheory.HeightCounting.RatSide.sRat_of_duties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:28:46.049344+00:00
 -- url     : https://prove2.me/theorems/40b425c5-6d45-5fc6-aa0a-8a864292259c

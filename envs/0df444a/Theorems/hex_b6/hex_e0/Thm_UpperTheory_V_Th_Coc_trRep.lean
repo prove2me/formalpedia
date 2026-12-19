@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_e0.Thm_UpperTheory_V_Th_Coc_trRep
 -- name    : UpperTheory.V.Th.Coc.trRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:31:54.918075+00:00
 -- url     : https://prove2.me/theorems/b6e080c0-8b30-5312-8dd2-3f7d5ecc2c5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a2.Thm_GlobalTheory_InertCoh_cobound_mem_coc
 -- name    : GlobalTheory.InertCoh.cobound_mem_coc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:07:57.04578+00:00
 -- url     : https://prove2.me/theorems/50a2d369-b1c1-5faa-b0af-32fbd2f72a8e

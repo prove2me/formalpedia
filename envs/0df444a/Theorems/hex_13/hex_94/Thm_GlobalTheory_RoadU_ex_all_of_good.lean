@@ -1,0 +1,76 @@
+-- Prove2me | Theorems.hex_13.hex_94.Thm_GlobalTheory_RoadU_ex_all_of_good
+-- name    : GlobalTheory.RoadU.ex_all_of_good
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-18T13:21:48.327011+00:00
+-- url     : https://prove2.me/theorems/139490a5-2657-5c54-af25-fedcc73d7982
+-- title:
+--   Road U: ex all of good
+-- statement:
+--   The Road U construction uses the ex all of good property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExAllOfGood.lean#L57-L112
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExAllOfGood.lean#L57-L112
+
+import Mathlib
+import Definitions.hex_55.hex_c5.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_CyclicStrongAtCusp
+import Definitions.hex_a3.hex_4c.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsSpanFormsNeBot_6dc011777b75f87a
+import Definitions.hex_83.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AutomorphicFormsFiniteGL
+import Definitions.hex_16.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspidalGLLocalComponentsEventuallySatake
+import Definitions.hex_8f.hex_f4.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_InfiniteQuadraticCMGoodBaseChangeSplit
+import Definitions.hex_19.hex_b3.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ResInjective
+import Definitions.hex_82.hex_06.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_PolarizedPairBaseChangePolarizedSameWeight
+import Definitions.hex_96.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_UnrOfConjRes
+import Definitions.hex_4d.hex_15.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsPlaceNormVEq
+import Definitions.hex_fe.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_QuadLift
+import Definitions.hex_ba.hex_bc.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExAllOfGood
+import Theorems.hex_99.hex_05.Thm_Formalism_BasicNotions_D7_NuFull_good
+import Theorems.hex_23.hex_42.Thm_Formalism_BasicNotions_D7_RRFull_good
+import Theorems.hex_e9.hex_cf.Thm_Formalism_BasicNotions_Loc_GoodCoef_good
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_52.hex_8d.Thm_Formalism_FourierDecayAlt_P_NFx4_NO_B1
+import Theorems.hex_d6.hex_43.Thm_Formalism_FourierDecayAlt_P_Qx2_PolyFam_good
+import Theorems.hex_6c.hex_18.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_OD_good
+import Theorems.hex_1b.hex_17.Thm_Formalism_L2_Col_GFamS_PosH_good
+import Theorems.hex_8c.hex_d7.Thm_Formalism_L2_Col_GFam_PosH_good
+import Theorems.hex_ee.hex_55.Thm_Formalism_L2_Col_GSD_PosH_good
+import Theorems.hex_9d.hex_ee.Thm_Formalism_L2_DIV_IsBaseChar_good
+import Theorems.hex_f5.hex_d9.Thm_Formalism_L2_DIV_Tup_good
+import Theorems.hex_fa.hex_66.Thm_Formalism_L2_G_Cmp_ValRat_all
+import Theorems.hex_b5.hex_6c.Thm_Formalism_L2_Geo_FormsPkg_MjSat_all
+import Theorems.hex_54.hex_a6.Thm_Formalism_L2_GlobalTheoryTheory_HLatOps_Iso_good
+import Theorems.hex_a6.hex_15.Thm_Formalism_MainNotions_LatticeVariant_Pack_good
+import Theorems.hex_5e.hex_7b.Thm_GlobalTheory_ActValues_good
+import Theorems.hex_2c.hex_75.Thm_GlobalTheory_Ex_FamVal_good
+import Theorems.hex_d6.hex_47.Thm_GlobalTheory_Ex_GtValues_good
+import Theorems.hex_ae.hex_ce.Thm_GlobalTheory_Ex_ThetaSeries_good
+import Theorems.hex_b3.hex_7a.Thm_GlobalTheory_GalCut_InScope_all
+import Theorems.hex_27.hex_ab.Thm_GlobalTheory_IndefiniteRowSideFullHecke_CMTypeEmbeddings_IsCuspParam_unr
+import Theorems.hex_85.hex_08.Thm_GlobalTheory_IsoValConst_good
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_61.hex_a1.Thm_GlobalTheory_RealWeil_Sm_good
+import Theorems.hex_2a.hex_f1.Thm_GlobalTheory_ThetaInValues_good
+import Theorems.hex_e7.hex_47.Thm_GlobalTheory_ToricDistribution_Corr_unr
+import Theorems.hex_73.hex_9d.Thm_GlobalTheory_TwistChoice_SameExport_good
+import Theorems.hex_0f.hex_af.Thm_GlobalTheory_ValuesPullIso_good
+import Theorems.hex_fa.hex_0f.Thm_P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Neutral.B1 Formalism.L2.Host Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.MainNotions.N Polynomial
+open GlobalTheory.CuspRep GlobalTheory.WeilDeligne GlobalTheory.Pst GlobalTheory.LocLanglands GlobalTheory.HeckeGal GlobalTheory.LocGL GlobalTheory.GalOfCusp GlobalTheory.GLq
+open GlobalTheory.PRep GlobalTheory.SmGL GlobalTheory.SplitWeil GlobalTheory.GalCut GlobalTheory.RoadU GlobalTheory.AboveL
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+noncomputable section
+open GlobalTheory GlobalTheory.RoadU
+open UpperTheory.V.Af
+
+theorem GlobalTheory.RoadU.ex_all_of_good : Inputs → Ex .good → SphericalLevelCondition .good .unr → Ex .all := by sorry

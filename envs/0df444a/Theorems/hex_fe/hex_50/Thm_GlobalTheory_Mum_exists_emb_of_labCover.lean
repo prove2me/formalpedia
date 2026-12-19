@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_50.Thm_GlobalTheory_Mum_exists_emb_of_labCover
 -- name    : GlobalTheory.Mum.exists_emb_of_labCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T03:22:49.113022+00:00
 -- url     : https://prove2.me/theorems/fe500645-c2d8-57d1-a4e0-bea5c03773ab

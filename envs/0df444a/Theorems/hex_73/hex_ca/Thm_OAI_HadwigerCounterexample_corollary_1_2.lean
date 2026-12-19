@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ca.Thm_OAI_HadwigerCounterexample_corollary_1_2
 -- name    : OAI.HadwigerCounterexample.corollary_1_2
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-20T21:56:20.547681+00:00
 -- url     : https://prove2.me/theorems/73ca88e4-49c0-4130-8823-cc1fe242a9aa

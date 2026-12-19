@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_d6.Thm_GlobalTheory_NormBelow_unrAt_under_of_compNorm
 -- name    : GlobalTheory.NormBelow.unrAt_under_of_compNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:33:44.933004+00:00
 -- url     : https://prove2.me/theorems/6fd6420c-6f0b-5b4b-afbf-05b5fa92b4b5

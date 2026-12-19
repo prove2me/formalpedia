@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_45.Thm_DecompCommonAgency_proposition_6
 -- name    : DecompCommonAgency.proposition_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:43:42.204973+00:00
 -- url     : https://prove2.me/theorems/1b45f729-b300-52a4-9dea-5d9cf4010cd0

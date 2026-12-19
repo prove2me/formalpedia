@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_8d.Thm_CrystallineSemistableComparison_fc_range_le
 -- name    : CrystallineSemistableComparison.fc_range_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:30:50.718899+00:00
 -- url     : https://prove2.me/theorems/708de552-0813-5e91-b9fa-51443aa1d044

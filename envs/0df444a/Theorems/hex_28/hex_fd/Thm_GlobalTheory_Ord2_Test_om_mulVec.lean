@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_fd.Thm_GlobalTheory_Ord2_Test_om_mulVec
 -- name    : GlobalTheory.Ord2.Test.om_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:40:52.123921+00:00
 -- url     : https://prove2.me/theorems/28fdc409-57d2-5ea9-be97-949b8c76dc8d

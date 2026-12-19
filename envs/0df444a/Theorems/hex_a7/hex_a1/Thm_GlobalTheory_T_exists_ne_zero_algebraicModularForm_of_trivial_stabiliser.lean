@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_a1.Thm_GlobalTheory_T_exists_ne_zero_algebraicModularForm_of_trivial_stabiliser
 -- name    : GlobalTheory.T.exists_ne_zero_algebraicModularForm_of_trivial_stabiliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T09:55:36.105767+00:00
 -- url     : https://prove2.me/theorems/a7a1b66b-b663-5e69-9601-a9ac842b9146

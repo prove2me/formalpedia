@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_9a.Thm_GlobalTheory_HeightCounting_Up_exists_grid_fieldHas
 -- name    : GlobalTheory.HeightCounting.Up.exists_grid_fieldHas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:27:02.904051+00:00
 -- url     : https://prove2.me/theorems/ef9a7014-cf18-556c-9ff4-4ef55b7360bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_a3.Thm_GlobalTheory_T_weaklyAttachedGaloisRepresentation_baseChange_restrict
 -- name    : GlobalTheory.T.weaklyAttachedGaloisRepresentation_baseChange_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:21:57.077727+00:00
 -- url     : https://prove2.me/theorems/e9a3a199-d68e-52ab-b874-37e7b4bf6301

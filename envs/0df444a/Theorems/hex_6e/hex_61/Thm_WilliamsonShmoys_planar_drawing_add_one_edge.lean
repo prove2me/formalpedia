@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_61.Thm_WilliamsonShmoys_planar_drawing_add_one_edge
 -- name    : WilliamsonShmoys.planar_drawing_add_one_edge
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T01:25:46.482559+00:00
 -- url     : https://prove2.me/theorems/6e610b29-3993-448d-9f83-b72950e30fb5

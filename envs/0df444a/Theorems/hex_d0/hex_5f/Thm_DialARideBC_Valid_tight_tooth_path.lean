@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_5f.Thm_DialARideBC_Valid_tight_tooth_path
 -- name    : DialARideBC.Valid.tight_tooth_path
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T07:51:37.336115+00:00
 -- url     : https://prove2.me/theorems/d05f6aae-93cf-403e-a8f8-c238d8d99cc8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_f8.Thm_GlobalTheory_T_config_b_stabilizer_ideles_haar_first
 -- name    : GlobalTheory.T.config_b_stabilizer_ideles_haar_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:31:10.523436+00:00
 -- url     : https://prove2.me/theorems/13f8adf6-9245-5a18-bf67-fdcf64ec1951

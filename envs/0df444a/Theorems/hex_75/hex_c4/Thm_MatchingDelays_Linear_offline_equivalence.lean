@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c4.Thm_MatchingDelays_Linear_offline_equivalence
 -- name    : MatchingDelays.Linear.offline_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:53:30.937571+00:00
 -- url     : https://prove2.me/theorems/75c4f685-93ed-4756-b4d0-94a9c778b4d9

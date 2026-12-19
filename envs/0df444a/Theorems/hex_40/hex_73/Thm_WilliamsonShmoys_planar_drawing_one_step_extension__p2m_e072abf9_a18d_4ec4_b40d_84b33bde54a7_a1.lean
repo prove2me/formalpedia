@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_73.Thm_WilliamsonShmoys_planar_drawing_one_step_extension__p2m_e072abf9_a18d_4ec4_b40d_84b33bde54a7_a1
 -- name    : WilliamsonShmoys.planar_drawing_one_step_extension__p2m_e072abf9_a18d_4ec4_b40d_84b33bde54a7_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T03:01:27.741346+00:00
 -- url     : https://prove2.me/theorems/4073f4d5-ff76-4438-9b90-1c257ec3d306

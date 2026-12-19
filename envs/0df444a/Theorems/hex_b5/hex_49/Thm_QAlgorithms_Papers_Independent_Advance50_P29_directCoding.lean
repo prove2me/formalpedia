@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_49.Thm_QAlgorithms_Papers_Independent_Advance50_P29_directCoding
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.directCoding
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:23:45.681326+00:00
 -- url     : https://prove2.me/theorems/b54963a3-0c27-4d65-a8f9-11bd2dabd19e

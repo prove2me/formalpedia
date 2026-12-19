@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_07.Thm_PersuasionStopping_theorem_7
 -- name    : PersuasionStopping.theorem_7
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:49:42.074073+00:00
 -- url     : https://prove2.me/theorems/430777c3-7467-516f-9d43-3c963485b405

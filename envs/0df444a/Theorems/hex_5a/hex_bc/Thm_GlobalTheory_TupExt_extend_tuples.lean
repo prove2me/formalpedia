@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_bc.Thm_GlobalTheory_TupExt_extend_tuples
 -- name    : GlobalTheory.TupExt.extend_tuples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:18:49.096766+00:00
 -- url     : https://prove2.me/theorems/5abc1aa0-495d-52b2-9442-7b24c80fd710

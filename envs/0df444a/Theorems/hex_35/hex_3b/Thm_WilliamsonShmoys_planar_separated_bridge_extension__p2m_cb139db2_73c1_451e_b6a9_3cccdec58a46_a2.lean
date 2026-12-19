@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_3b.Thm_WilliamsonShmoys_planar_separated_bridge_extension__p2m_cb139db2_73c1_451e_b6a9_3cccdec58a46_a2
 -- name    : WilliamsonShmoys.planar_separated_bridge_extension__p2m_cb139db2_73c1_451e_b6a9_3cccdec58a46_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T05:24:40.150578+00:00
 -- url     : https://prove2.me/theorems/353b61e0-8cec-4373-8be0-6e3443fc0711

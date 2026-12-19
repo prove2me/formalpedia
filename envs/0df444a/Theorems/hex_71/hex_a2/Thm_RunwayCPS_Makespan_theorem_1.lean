@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a2.Thm_RunwayCPS_Makespan_theorem_1
 -- name    : RunwayCPS.Makespan.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:08:53.424857+00:00
 -- url     : https://prove2.me/theorems/71a2536d-ba34-468a-9c76-8ff338a8f612

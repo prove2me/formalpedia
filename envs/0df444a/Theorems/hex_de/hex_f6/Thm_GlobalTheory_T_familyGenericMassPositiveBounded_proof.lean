@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f6.Thm_GlobalTheory_T_familyGenericMassPositiveBounded_proof
 -- name    : GlobalTheory.T.familyGenericMassPositiveBounded_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:17:19.264968+00:00
 -- url     : https://prove2.me/theorems/def682d8-c2f5-51ae-87eb-d6c30c06eda1

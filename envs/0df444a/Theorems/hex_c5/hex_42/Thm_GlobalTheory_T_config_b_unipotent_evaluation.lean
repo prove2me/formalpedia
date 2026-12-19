@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_42.Thm_GlobalTheory_T_config_b_unipotent_evaluation
 -- name    : GlobalTheory.T.config_b_unipotent_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:06:37.204552+00:00
 -- url     : https://prove2.me/theorems/c542337d-2a06-5088-a8c0-e8a2a9ccf915

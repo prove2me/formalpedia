@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a9.Thm_HumanAIProd_lemma_D_4
 -- name    : HumanAIProd.lemma_D_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T20:55:52.051262+00:00
 -- url     : https://prove2.me/theorems/92a9cb98-1172-5670-a082-f0a59ddb2fdf

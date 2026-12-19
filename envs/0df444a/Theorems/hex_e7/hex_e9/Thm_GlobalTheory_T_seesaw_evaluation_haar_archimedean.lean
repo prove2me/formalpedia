@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_e9.Thm_GlobalTheory_T_seesaw_evaluation_haar_archimedean
 -- name    : GlobalTheory.T.seesaw_evaluation_haar_archimedean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:18:53.377458+00:00
 -- url     : https://prove2.me/theorems/e7e9d8b2-9314-5bcc-a1d9-8031b64cfcda

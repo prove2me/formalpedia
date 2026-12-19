@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_38.Thm_UpperTheory_unipotent_upper_map_surjective
 -- name    : UpperTheory.unipotent_upper_map_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:21:14.046399+00:00
 -- url     : https://prove2.me/theorems/19387ee6-755c-56ee-8d5f-1f2dc33d7117

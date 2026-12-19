@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ca.Thm_EntrepChoice_TestChoice_case4_LG
 -- name    : EntrepChoice.TestChoice.case4_LG
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T22:11:19.431021+00:00
 -- url     : https://prove2.me/theorems/1eca9338-96a6-446b-8e9a-51bf800b6bf7

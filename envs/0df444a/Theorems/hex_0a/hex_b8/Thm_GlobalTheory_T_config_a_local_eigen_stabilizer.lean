@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_b8.Thm_GlobalTheory_T_config_a_local_eigen_stabilizer
 -- name    : GlobalTheory.T.config_a_local_eigen_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:26:29.068008+00:00
 -- url     : https://prove2.me/theorems/0ab8c9d8-5a01-54f6-aab9-228dd85ccdb6

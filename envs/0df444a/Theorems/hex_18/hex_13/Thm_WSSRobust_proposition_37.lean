@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_13.Thm_WSSRobust_proposition_37
 -- name    : WSSRobust.proposition_37
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:16:36.877008+00:00
 -- url     : https://prove2.me/theorems/1813d3b0-7885-5bc8-b60b-09d493070f41

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_c8.Thm_GlobalTheory_T_exists_deformation_base_ring_local_domain
 -- name    : GlobalTheory.T.exists_deformation_base_ring_local_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:19:51.152172+00:00
 -- url     : https://prove2.me/theorems/b4c80b0e-31f4-533e-b8ea-4075873d3692

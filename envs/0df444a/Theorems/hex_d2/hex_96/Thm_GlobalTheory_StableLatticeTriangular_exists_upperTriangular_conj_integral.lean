@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_96.Thm_GlobalTheory_StableLatticeTriangular_exists_upperTriangular_conj_integral
 -- name    : GlobalTheory.StableLatticeTriangular.exists_upperTriangular_conj_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:48:26.580084+00:00
 -- url     : https://prove2.me/theorems/d2965614-5b40-5604-9743-5972b22e615e

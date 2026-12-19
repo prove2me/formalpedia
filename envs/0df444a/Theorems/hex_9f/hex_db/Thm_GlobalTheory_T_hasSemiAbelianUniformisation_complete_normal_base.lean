@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_db.Thm_GlobalTheory_T_hasSemiAbelianUniformisation_complete_normal_base
 -- name    : GlobalTheory.T.hasSemiAbelianUniformisation_complete_normal_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T04:52:00.84367+00:00
 -- url     : https://prove2.me/theorems/9fdbb119-e255-5951-aa2b-17fe8ce9991f

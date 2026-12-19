@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_44.Thm_GlobalTheory_Ord2_AuxiliaryInertOddPrime_comm_fix
 -- name    : GlobalTheory.Ord2.AuxiliaryInertOddPrime.comm_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:15:08.010096+00:00
 -- url     : https://prove2.me/theorems/25444286-7a36-52be-ab5f-deae6fb8ffc8

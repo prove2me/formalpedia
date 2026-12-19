@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_a3.Thm_GlobalTheory_BlockPoint_OddTerm_arFun_rel
 -- name    : GlobalTheory.BlockPoint.OddTerm.arFun_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T00:52:20.973769+00:00
 -- url     : https://prove2.me/theorems/e7a31b6f-eec7-5138-863c-13de6059adbe

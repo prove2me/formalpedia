@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_0b.Thm_UpperTheory_V_Th_Nm_n4
 -- name    : UpperTheory.V.Th.Nm.n4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:22:32.237329+00:00
 -- url     : https://prove2.me/theorems/b80b8824-996c-5c0d-b260-7c110ee8215b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_82.Thm_GlobalTheory_ChainPts_eqChainSt_of_halves
 -- name    : GlobalTheory.ChainPts.eqChainSt_of_halves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:30:13.744428+00:00
 -- url     : https://prove2.me/theorems/d1829394-35af-5cb8-85b6-c36a02f59cf0

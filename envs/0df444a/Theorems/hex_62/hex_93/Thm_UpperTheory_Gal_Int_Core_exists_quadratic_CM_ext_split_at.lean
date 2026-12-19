@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_93.Thm_UpperTheory_Gal_Int_Core_exists_quadratic_CM_ext_split_at
 -- name    : UpperTheory.Gal.Int.Core.exists_quadratic_CM_ext_split_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:10:31.834909+00:00
 -- url     : https://prove2.me/theorems/6293dfd5-126b-5e68-ad20-170886e46848

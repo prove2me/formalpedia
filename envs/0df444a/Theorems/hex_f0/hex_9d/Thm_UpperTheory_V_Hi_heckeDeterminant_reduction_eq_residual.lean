@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_9d.Thm_UpperTheory_V_Hi_heckeDeterminant_reduction_eq_residual
 -- name    : UpperTheory.V.Hi.heckeDeterminant_reduction_eq_residual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:53:50.219572+00:00
 -- url     : https://prove2.me/theorems/f09d7066-1cbe-508b-9df4-392d066b2f21

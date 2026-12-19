@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ca.Thm_GlobalTheory_siegelToroidalIntegral_holds
 -- name    : GlobalTheory.siegelToroidalIntegral_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T06:00:24.690011+00:00
 -- url     : https://prove2.me/theorems/b7ca3e9d-ef0a-53cd-b700-3b5f9b791a4a

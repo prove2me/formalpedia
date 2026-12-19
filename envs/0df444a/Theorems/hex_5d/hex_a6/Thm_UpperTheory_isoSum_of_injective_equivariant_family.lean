@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_a6.Thm_UpperTheory_isoSum_of_injective_equivariant_family
 -- name    : UpperTheory.isoSum_of_injective_equivariant_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:08:13.077276+00:00
 -- url     : https://prove2.me/theorems/5da648e3-f57c-5c7e-9a48-f0e3a0e93956

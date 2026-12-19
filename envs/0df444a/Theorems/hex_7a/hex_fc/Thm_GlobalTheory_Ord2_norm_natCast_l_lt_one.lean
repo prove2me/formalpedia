@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_fc.Thm_GlobalTheory_Ord2_norm_natCast_l_lt_one
 -- name    : GlobalTheory.Ord2.norm_natCast_l_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:11:38.54419+00:00
 -- url     : https://prove2.me/theorems/7afc8860-1b4c-57d1-8fab-495785fcac59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_93.Thm_GlobalTheory_T_share_of_toroidal
 -- name    : GlobalTheory.T.share_of_toroidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:07:34.960752+00:00
 -- url     : https://prove2.me/theorems/6f9395de-0f09-5237-b0e0-2f913412b72e

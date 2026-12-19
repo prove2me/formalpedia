@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_0c.Thm_GlobalTheory_GeoTies_linked_ties_alt
 -- name    : GlobalTheory.GeoTies.linked_ties_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:03:44.130708+00:00
 -- url     : https://prove2.me/theorems/3c0c5ec8-1ed7-5491-8cbc-55a9ae3af247

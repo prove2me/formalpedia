@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_cf.Thm_GlobalTheory_Fc_RL_DefSide_drs_pt
 -- name    : GlobalTheory.Fc.RL.DefSide.drs_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T00:27:47.57563+00:00
 -- url     : https://prove2.me/theorems/11cfcb5a-9514-52c9-80b2-8215f4557024

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_09.Thm_GlobalTheory_T_bad_embedding_locus_covered_by_regular_alt
 -- name    : GlobalTheory.T.bad_embedding_locus_covered_by_regular_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T00:15:55.29972+00:00
 -- url     : https://prove2.me/theorems/9909fbb0-fcb4-51bc-a60b-959fea7bfdec

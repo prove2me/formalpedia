@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_7a.Thm_GlobalTheory_T_stage_triangle_factor_step_second
 -- name    : GlobalTheory.T.stage_triangle_factor_step_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T04:34:43.159808+00:00
 -- url     : https://prove2.me/theorems/357a326f-4ec4-5e09-a410-394dc1e7cad3

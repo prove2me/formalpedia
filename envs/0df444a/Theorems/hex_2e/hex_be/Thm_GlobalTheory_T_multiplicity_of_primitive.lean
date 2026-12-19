@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_be.Thm_GlobalTheory_T_multiplicity_of_primitive
 -- name    : GlobalTheory.T.multiplicity_of_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T09:29:46.428119+00:00
 -- url     : https://prove2.me/theorems/2ebe105d-27bf-5b29-bcc6-87ce550cdf83

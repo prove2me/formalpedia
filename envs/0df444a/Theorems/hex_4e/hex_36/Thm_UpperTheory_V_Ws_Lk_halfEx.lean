@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_36.Thm_UpperTheory_V_Ws_Lk_halfEx
 -- name    : UpperTheory.V.Ws.Lk.halfEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:25:31.399247+00:00
 -- url     : https://prove2.me/theorems/4e366c99-e8ac-5e6f-b98b-3b69bd5a9fa5

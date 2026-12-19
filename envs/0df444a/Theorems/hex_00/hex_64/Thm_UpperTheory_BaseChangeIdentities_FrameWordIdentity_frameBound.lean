@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_64.Thm_UpperTheory_BaseChangeIdentities_FrameWordIdentity_frameBound
 -- name    : UpperTheory.BaseChangeIdentities.FrameWordIdentity.frameBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T01:04:44.146084+00:00
 -- url     : https://prove2.me/theorems/00641bf2-2651-579a-9660-e0b0ea6c1674

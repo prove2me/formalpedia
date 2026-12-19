@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_5b.Thm_GlobalTheory_T_rk_small_scale_le_of_share
 -- name    : GlobalTheory.T.rk_small_scale_le_of_share
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:09:15.761555+00:00
 -- url     : https://prove2.me/theorems/1b5b22d3-3810-58dc-b866-3fa84a903383

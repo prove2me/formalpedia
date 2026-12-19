@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_24.Thm_GlobalTheory_HeightCounting_RatSide_eig_span_of_state
 -- name    : GlobalTheory.HeightCounting.RatSide.eig_span_of_state
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:57:45.220133+00:00
 -- url     : https://prove2.me/theorems/c42402a1-f5d5-5fc9-9167-d263182bdd9c

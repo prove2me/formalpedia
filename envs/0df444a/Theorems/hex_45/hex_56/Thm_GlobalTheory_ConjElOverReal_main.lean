@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_56.Thm_GlobalTheory_ConjElOverReal_main
 -- name    : GlobalTheory.ConjElOverReal.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:28:32.273366+00:00
 -- url     : https://prove2.me/theorems/4556cceb-dda5-5858-87a0-5e4c750afd2c

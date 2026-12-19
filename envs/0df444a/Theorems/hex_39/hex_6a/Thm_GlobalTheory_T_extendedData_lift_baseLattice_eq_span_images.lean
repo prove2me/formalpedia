@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_6a.Thm_GlobalTheory_T_extendedData_lift_baseLattice_eq_span_images
 -- name    : GlobalTheory.T.extendedData_lift_baseLattice_eq_span_images
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:23:33.676489+00:00
 -- url     : https://prove2.me/theorems/396aee56-8a0b-5329-8a0f-5b6004258e78

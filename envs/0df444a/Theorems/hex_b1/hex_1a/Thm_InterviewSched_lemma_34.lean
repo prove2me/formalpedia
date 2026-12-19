@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_1a.Thm_InterviewSched_lemma_34
 -- name    : InterviewSched.lemma_34
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T20:59:45.406617+00:00
 -- url     : https://prove2.me/theorems/b11a1944-318e-564d-8d18-85c2b2345223

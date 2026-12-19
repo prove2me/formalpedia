@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ad.Thm_GlobalTheory_T_exists_character_primeConductor_degree_prime_pow
 -- name    : GlobalTheory.T.exists_character_primeConductor_degree_prime_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:57:55.087832+00:00
 -- url     : https://prove2.me/theorems/e8ad1f60-f5b5-5b9f-a691-954ef1818510

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_bb.Thm_GlobalTheory_IrrConj_irr_of_repIso
 -- name    : GlobalTheory.IrrConj.irr_of_repIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:39:00.068085+00:00
 -- url     : https://prove2.me/theorems/e2bb8c5e-4826-5e3a-933d-335fd0fc6ef2

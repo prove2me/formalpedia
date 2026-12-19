@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_75.Thm_GlobalTheory_CovTop_HodgeSteps_rk_le_one_add_min_mul_rk_neg
 -- name    : GlobalTheory.CovTop.HodgeSteps.rk_le_one_add_min_mul_rk_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:11:25.597518+00:00
 -- url     : https://prove2.me/theorems/0275e304-b228-5433-8a3a-77f3468974b4

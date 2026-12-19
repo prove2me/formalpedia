@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_87.Thm_GlobalTheory_SiegMinTop_minSt5
 -- name    : GlobalTheory.SiegMinTop.minSt5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-17T23:26:28.998033+00:00
 -- url     : https://prove2.me/theorems/c8873675-f342-5d16-bfc0-cf517222bc3e

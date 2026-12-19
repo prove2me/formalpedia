@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_5c.Thm_P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:35:24.935928+00:00
 -- url     : https://prove2.me/theorems/3c5cc8a1-4574-5cd2-8e2c-7c3cb5d11510

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ac.Thm_GlobalTheory_T_corankOneNonGenericRowBound_closed
 -- name    : GlobalTheory.T.corankOneNonGenericRowBound_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:20:30.507322+00:00
 -- url     : https://prove2.me/theorems/ffac8aa3-96b1-544e-8805-6de2b475bf46

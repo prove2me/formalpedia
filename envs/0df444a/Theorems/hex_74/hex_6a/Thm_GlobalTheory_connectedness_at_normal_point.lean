@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_6a.Thm_GlobalTheory_connectedness_at_normal_point
 -- name    : GlobalTheory.connectedness_at_normal_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:42:58.53527+00:00
 -- url     : https://prove2.me/theorems/746a10b7-a2a9-52c9-9550-f7205c440433

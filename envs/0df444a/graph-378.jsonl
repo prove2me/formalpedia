@@ -13118,8 +13118,6 @@
 {"parent": "GlobalTheory.T.true_geometry_finite_index", "child": "GlobalTheory.Fam.MidLoc.mid_locFac", "via": ["solution"]}
 {"parent": "GlobalTheory.T.true_geometry_finite_index", "child": "Formalism.L2.Th1.A.Q1.first", "via": ["solution"]}
 {"parent": "GlobalTheory.T.true_geometry_finite_index", "child": "Formalism.FourierDecayAlt.P.Qx6.HatData.Rep.apply", "via": ["solution"]}
-{"parent": "IncentInfoAcq.theorem_1", "child": "IncentInfoAcq.cutoff_truthful", "via": ["solution"]}
-{"parent": "IncentInfoAcq.theorem_1", "child": "IncentInfoAcq_OptimalCutoff", "via": ["solution"]}
 {"parent": "GlobalTheory.ResThree.main_alt_alt", "child": "GlobalTheory.ShFam.SrcFam.pins", "via": ["solution"]}
 {"parent": "GlobalTheory.ResThree.main_alt_alt", "child": "GlobalTheory.QuadSymbol.NormIndex.Nm.symm", "via": ["solution"]}
 {"parent": "GlobalTheory.ResThree.main_alt_alt", "child": "Formalism.FourierDecayAlt.P.LeftDerivativeCurves.Comm.symm", "via": ["solution"]}
@@ -99436,7 +99434,6 @@
 {"parent": "OAI.NumberTheory.Beal.Mordell.piece844_q852", "child": "OAI.NumberTheory.Beal.Mordell.Check.fast_eq_q852", "via": ["solution"]}
 {"parent": "OAI.NumberTheory.Beal.Mordell.piece844_q852", "child": "OAI.NumberTheory.Beal.Mordell.Check.sound_q852", "via": ["solution"]}
 {"parent": "GlobalTheory.MumAdj.adj_groups", "child": "GlobalTheory.MumAdj.exists_linHom", "via": ["solution"]}
-{"parent": "SelDisclosure.theorem_4", "child": "SelDisclosure_GeneralData", "via": ["solution"]}
 {"parent": "GlobalTheory.Mum.TraitUnif.extLam_pull_square", "child": "GlobalTheory.AugCot.map_comp", "via": ["solution"]}
 {"parent": "GlobalTheory.Mum.TraitUnif.extLam_pull_square", "child": "GlobalTheory.realExtBilin_tmul", "via": ["solution"]}
 {"parent": "GlobalTheory.Mum.TraitUnif.extLam_pull_square", "child": "GlobalTheory.KuennethOne.rs_self", "via": ["solution"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d8.Thm_GlobalTheory_T_chernNumbers_eq_integral_chernForms_smoothMetric
 -- name    : GlobalTheory.T.chernNumbers_eq_integral_chernForms_smoothMetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T02:45:36.97288+00:00
 -- url     : https://prove2.me/theorems/ded84d94-d3c5-52f3-99cd-e94b77b65973

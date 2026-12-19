@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_56.Thm_WilliamsonShmoys_exists_planar_supergraph_with_edge_between_unreachable_vertices
 -- name    : WilliamsonShmoys.exists_planar_supergraph_with_edge_between_unreachable_vertices
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T16:49:52.821988+00:00
 -- url     : https://prove2.me/theorems/f5566c16-ad1a-4dc9-9719-9b410e9d0ed0

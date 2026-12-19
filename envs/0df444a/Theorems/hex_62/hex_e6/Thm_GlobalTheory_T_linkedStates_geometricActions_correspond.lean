@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e6.Thm_GlobalTheory_T_linkedStates_geometricActions_correspond
 -- name    : GlobalTheory.T.linkedStates_geometricActions_correspond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T10:55:51.869379+00:00
 -- url     : https://prove2.me/theorems/62e6e6e7-cc3f-5d98-a19f-643815a2d28a

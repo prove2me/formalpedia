@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d7.Thm_GlobalTheory_Ord2_CoefDual_dual_tower
 -- name    : GlobalTheory.Ord2.CoefDual.dual_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:13:10.647485+00:00
 -- url     : https://prove2.me/theorems/b6d73be5-e35d-504b-9213-aba55d7aa83b

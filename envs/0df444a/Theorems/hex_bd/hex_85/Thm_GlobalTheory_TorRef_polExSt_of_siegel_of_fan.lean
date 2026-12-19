@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_85.Thm_GlobalTheory_TorRef_polExSt_of_siegel_of_fan
 -- name    : GlobalTheory.TorRef.polExSt_of_siegel_of_fan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T02:00:44.165304+00:00
 -- url     : https://prove2.me/theorems/bd857287-fa72-5422-bc4f-b02a488419ad

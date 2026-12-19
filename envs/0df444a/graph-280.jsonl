@@ -11917,7 +11917,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k0482", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp18_k2566", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp18_k3162", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Alimi2026BMG.lemma_1", "child": "Alimi2026BMG_Defs", "via": ["statement"]}
+{"parent": "Alimi2026BMG.lemma_1", "child": "Alimi2026BMG_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k1067", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k0928", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp18_k2756", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -26181,7 +26181,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_RegularityLocalize_full_9e70b24c0875", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedPow_full_1ba91175cbba", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_RegularityLocalize_full_9e70b24c0875", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallGenTwist_full_a53bb44e30ea", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_RegularityLocalize_full_9e70b24c0875", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_RegularityLocalize_full_9e70b24c0875", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_RegularityLocalize_full_9e70b24c0875", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_RegularityLocalize_full_9e70b24c0875", "child": "P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_RegularityLocalize_full_9e70b24c0875", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_RegularityLocalize_full_9e70b24c0875", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}
@@ -28398,7 +28398,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_SemilocIntegral_full_832e54fa6071", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedPow_full_1ba91175cbba", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_SemilocIntegral_full_832e54fa6071", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallGenTwist_full_a53bb44e30ea", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_SemilocIntegral_full_832e54fa6071", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_SemilocIntegral_full_832e54fa6071", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_SemilocIntegral_full_832e54fa6071", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_SemilocIntegral_full_832e54fa6071", "child": "P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_SemilocIntegral_full_832e54fa6071", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_SemilocIntegral_full_832e54fa6071", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}
@@ -31179,7 +31179,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagPullI_full_17cd20c63b8f", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedPow_full_1ba91175cbba", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagPullI_full_17cd20c63b8f", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallGenTwist_full_a53bb44e30ea", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagPullI_full_17cd20c63b8f", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagPullI_full_17cd20c63b8f", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagPullI_full_17cd20c63b8f", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagPullI_full_17cd20c63b8f", "child": "P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagPullI_full_17cd20c63b8f", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagPullI_full_17cd20c63b8f", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}
@@ -32580,7 +32580,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagOrdOne_full_a906f0a36e5f", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedPow_full_1ba91175cbba", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagOrdOne_full_a906f0a36e5f", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallGenTwist_full_a53bb44e30ea", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagOrdOne_full_a906f0a36e5f", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagOrdOne_full_a906f0a36e5f", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagOrdOne_full_a906f0a36e5f", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagOrdOne_full_a906f0a36e5f", "child": "P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagOrdOne_full_a906f0a36e5f", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagOrdOne_full_a906f0a36e5f", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}
@@ -34562,7 +34562,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagDiv_full_5630590106e0", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedPow_full_1ba91175cbba", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagDiv_full_5630590106e0", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallGenTwist_full_a53bb44e30ea", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagDiv_full_5630590106e0", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagDiv_full_5630590106e0", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagDiv_full_5630590106e0", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagDiv_full_5630590106e0", "child": "P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagDiv_full_5630590106e0", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagDiv_full_5630590106e0", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}
@@ -40410,7 +40410,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_VerticalDegreeAfterAdjoining_full_0c210c84585b", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedPow_full_1ba91175cbba", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_VerticalDegreeAfterAdjoining_full_0c210c84585b", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallGenTwist_full_a53bb44e30ea", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_VerticalDegreeAfterAdjoining_full_0c210c84585b", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_VerticalDegreeAfterAdjoining_full_0c210c84585b", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_VerticalDegreeAfterAdjoining_full_0c210c84585b", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_VerticalDegreeAfterAdjoining_full_0c210c84585b", "child": "P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_VerticalDegreeAfterAdjoining_full_0c210c84585b", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_VerticalDegreeAfterAdjoining_full_0c210c84585b", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}
@@ -46464,7 +46464,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_FibreDimensionZero_full_d527d3ead368", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedPow_full_1ba91175cbba", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_FibreDimensionZero_full_d527d3ead368", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallGenTwist_full_a53bb44e30ea", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_FibreDimensionZero_full_d527d3ead368", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_FibreDimensionZero_full_d527d3ead368", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_FibreDimensionZero_full_d527d3ead368", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_FibreDimensionZero_full_d527d3ead368", "child": "P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_FibreDimensionZero_full_d527d3ead368", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_FibreDimensionZero_full_d527d3ead368", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}
@@ -48013,7 +48013,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagRatioBasis_full_f450dbb40b2c", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedPow_full_1ba91175cbba", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagRatioBasis_full_f450dbb40b2c", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallGenTwist_full_a53bb44e30ea", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagRatioBasis_full_f450dbb40b2c", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagRatioBasis_full_f450dbb40b2c", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagRatioBasis_full_f450dbb40b2c", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagRatioBasis_full_f450dbb40b2c", "child": "P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagRatioBasis_full_f450dbb40b2c", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagRatioBasis_full_f450dbb40b2c", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}
@@ -49550,7 +49550,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_LineFibreBlocks_full_fad06207f465", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedPow_full_1ba91175cbba", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_LineFibreBlocks_full_fad06207f465", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallGenTwist_full_a53bb44e30ea", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_LineFibreBlocks_full_fad06207f465", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_LineFibreBlocks_full_fad06207f465", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_LineFibreBlocks_full_fad06207f465", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_LineFibreBlocks_full_fad06207f465", "child": "P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_LineFibreBlocks_full_fad06207f465", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_LineFibreBlocks_full_fad06207f465", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}
@@ -53668,7 +53668,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "P2M_GroundTheory_Heights__Heights_Kleiman_DegLocExact_full_b36b4876bd47", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SectionBounded_full_0851235f2fcf", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_FibreSectionsCovering_full_f81a76555a18", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUnique_full_7fc55abaafba", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUnique_full_7fc55abaafba", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSemilocLength", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "P2M_GroundTheory_Heights__Heights_MonomialMap_full_9fddd5520a47", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "P2M_GroundTheory_Heights__Heights_ChartKernel_full_30baf834fa56", "via": ["statement"]}
@@ -53796,7 +53796,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedPow_full_1ba91175cbba", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallGenTwist_full_a53bb44e30ea", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}
@@ -54519,7 +54519,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "P2M_GroundTheory_Heights__Heights_AddBlockBridge_full_64df81fc6855", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagOffMinor", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "P2M_GroundTheory_Heights__Heights_SymplDetSchur_full_696d556fa325", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "P2M_GroundTheory_Heights__Heights_Targets_ProjContract_full_5e5bc210fcc1", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "P2M_GroundTheory_Heights__Heights_Targets_ProjContract_full_5e5bc210fcc1", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "P2M_GroundTheory_Heights__Heights_VarSlabMeasure_full_7324afeda5fe", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SublatticeExtension_full_dfafc1dc221e", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_full_45ecbceff8e2", "child": "P2M_GroundTheory_Heights__Heights_NumbersDVR_SpecialIdealMultiHomog_full_2811bc85ebb5", "via": ["statement"]}
@@ -56947,7 +56947,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_FibreTranscendenceDegreeAlt_full_5e8e6d9c55fe", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedPow_full_1ba91175cbba", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_FibreTranscendenceDegreeAlt_full_5e8e6d9c55fe", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallGenTwist_full_a53bb44e30ea", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_FibreTranscendenceDegreeAlt_full_5e8e6d9c55fe", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_FibreTranscendenceDegreeAlt_full_5e8e6d9c55fe", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_FibreTranscendenceDegreeAlt_full_5e8e6d9c55fe", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_FibreTranscendenceDegreeAlt_full_5e8e6d9c55fe", "child": "P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_FibreTranscendenceDegreeAlt_full_5e8e6d9c55fe", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_FibreTranscendenceDegreeAlt_full_5e8e6d9c55fe", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}
@@ -61731,7 +61731,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_LocRingDimOne_full_3b30dc992fe3", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedPow_full_1ba91175cbba", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_LocRingDimOne_full_3b30dc992fe3", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallGenTwist_full_a53bb44e30ea", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_LocRingDimOne_full_3b30dc992fe3", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_LocRingDimOne_full_3b30dc992fe3", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_LocRingDimOne_full_3b30dc992fe3", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_LocRingDimOne_full_3b30dc992fe3", "child": "P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_LocRingDimOne_full_3b30dc992fe3", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_LocRingDimOne_full_3b30dc992fe3", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}
@@ -64939,7 +64939,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_SemilocFinite_full_88b10a715fa3", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedPow_full_1ba91175cbba", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_SemilocFinite_full_88b10a715fa3", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallGenTwist_full_a53bb44e30ea", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_SemilocFinite_full_88b10a715fa3", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_SemilocFinite_full_88b10a715fa3", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_SemilocFinite_full_88b10a715fa3", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_SemilocFinite_full_88b10a715fa3", "child": "P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_SemilocFinite_full_88b10a715fa3", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_SemilocFinite_full_88b10a715fa3", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}
@@ -68159,7 +68159,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_IntClosureLocFinite_full_f5e5cc95228a", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedPow_full_1ba91175cbba", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_IntClosureLocFinite_full_f5e5cc95228a", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallGenTwist_full_a53bb44e30ea", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_IntClosureLocFinite_full_f5e5cc95228a", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_IntClosureLocFinite_full_f5e5cc95228a", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_IntClosureLocFinite_full_f5e5cc95228a", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_IntClosureLocFinite_full_f5e5cc95228a", "child": "P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_IntClosureLocFinite_full_f5e5cc95228a", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_IntClosureLocFinite_full_f5e5cc95228a", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}
@@ -70519,7 +70519,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_PullbackVanishingOfNullCycle_full_0b6770e8327c", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedPow_full_1ba91175cbba", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_PullbackVanishingOfNullCycle_full_0b6770e8327c", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallGenTwist_full_a53bb44e30ea", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_PullbackVanishingOfNullCycle_full_0b6770e8327c", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PullbackVanishingOfNullCycle_full_0b6770e8327c", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PullbackVanishingOfNullCycle_full_0b6770e8327c", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_PullbackVanishingOfNullCycle_full_0b6770e8327c", "child": "P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_PullbackVanishingOfNullCycle_full_0b6770e8327c", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_PullbackVanishingOfNullCycle_full_0b6770e8327c", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}
@@ -77726,7 +77726,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_WWRatioBasis_full_dda4d82e2b30", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedPow_full_1ba91175cbba", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_WWRatioBasis_full_dda4d82e2b30", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallGenTwist_full_a53bb44e30ea", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_WWRatioBasis_full_dda4d82e2b30", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_WWRatioBasis_full_dda4d82e2b30", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_WWRatioBasis_full_dda4d82e2b30", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_WWRatioBasis_full_dda4d82e2b30", "child": "P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_WWRatioBasis_full_dda4d82e2b30", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_WWRatioBasis_full_dda4d82e2b30", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}
@@ -79717,7 +79717,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_VerticalDegree_full_30226b1c8e0b", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedPow_full_1ba91175cbba", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_VerticalDegree_full_30226b1c8e0b", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallGenTwist_full_a53bb44e30ea", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_VerticalDegree_full_30226b1c8e0b", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_VerticalDegree_full_30226b1c8e0b", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_VerticalDegree_full_30226b1c8e0b", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_VerticalDegree_full_30226b1c8e0b", "child": "P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_VerticalDegree_full_30226b1c8e0b", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_VerticalDegree_full_30226b1c8e0b", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}
@@ -81499,7 +81499,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionHorizontal_full_69777cfba02c", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedPow_full_1ba91175cbba", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionHorizontal_full_69777cfba02c", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallGenTwist_full_a53bb44e30ea", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionHorizontal_full_69777cfba02c", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionHorizontal_full_69777cfba02c", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionHorizontal_full_69777cfba02c", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionHorizontal_full_69777cfba02c", "child": "P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionHorizontal_full_69777cfba02c", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionHorizontal_full_69777cfba02c", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}
@@ -87899,7 +87899,7 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_WWArithVar_full_0736bd72ed1e", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedPow_full_1ba91175cbba", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_WWArithVar_full_0736bd72ed1e", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallGenTwist_full_a53bb44e30ea", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_WWArithVar_full_0736bd72ed1e", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_WWArithVar_full_0736bd72ed1e", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_WWArithVar_full_0736bd72ed1e", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_WWArithVar_full_0736bd72ed1e", "child": "P2M_GroundTheory_Heights__Heights_ChartLength_full_4dfe2b7ac2d1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_WWArithVar_full_0736bd72ed1e", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_WWArithVar_full_0736bd72ed1e", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}

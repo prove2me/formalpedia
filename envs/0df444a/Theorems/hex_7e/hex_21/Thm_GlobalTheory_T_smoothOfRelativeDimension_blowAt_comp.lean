@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_21.Thm_GlobalTheory_T_smoothOfRelativeDimension_blowAt_comp
 -- name    : GlobalTheory.T.smoothOfRelativeDimension_blowAt_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T05:42:31.113259+00:00
 -- url     : https://prove2.me/theorems/7e21ef7d-0cee-5b54-ab82-59791d1064ad

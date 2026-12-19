@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f6.Thm_QAlgorithms_Papers_Independent_Support50_P30_globalHaar_dataStatistics
 -- name    : QAlgorithms.Papers.Independent.Support50.P30.globalHaar_dataStatistics
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-23T21:29:14.913977+00:00
 -- url     : https://prove2.me/theorems/6ff6f36e-49c1-4955-82dc-4799a0523083

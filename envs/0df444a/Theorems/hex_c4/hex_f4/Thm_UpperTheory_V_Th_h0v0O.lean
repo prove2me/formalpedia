@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_f4.Thm_UpperTheory_V_Th_h0v0O
 -- name    : UpperTheory.V.Th.h0v0O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:13:24.264715+00:00
 -- url     : https://prove2.me/theorems/c4f433ef-770d-569b-a35a-8f13426a5657

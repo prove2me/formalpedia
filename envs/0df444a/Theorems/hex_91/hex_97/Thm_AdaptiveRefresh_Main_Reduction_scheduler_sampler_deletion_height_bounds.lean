@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_97.Thm_AdaptiveRefresh_Main_Reduction_scheduler_sampler_deletion_height_bounds
 -- name    : AdaptiveRefresh.Main.Reduction.scheduler_sampler_deletion_height_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @diandian
 -- created : 2026-12-17T00:24:57.086487+00:00
 -- url     : https://prove2.me/theorems/919792cd-45e3-53b8-8eea-4785a6b8b122

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_50.Thm_GlobalTheory_Ord2_XiCoc_norm_le_one_of_int
 -- name    : GlobalTheory.Ord2.XiCoc.norm_le_one_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T10:55:13.209881+00:00
 -- url     : https://prove2.me/theorems/4950f571-3141-5ca0-bd81-4cf5135a0f04

@@ -27239,13 +27239,13 @@
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKsingStep", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKsingNStr", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKsingStep", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKsingFour", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKsingStep", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL", "via": ["statement"]}
-{"parent": "TrapClifford.lemma_2_9", "child": "TrapClifford_Matrix_Constructions", "via": ["statement"]}
-{"parent": "TrapClifford.lemma_2_9", "child": "PPADSIS_SubexpSIS_Negligible", "via": ["statement"]}
-{"parent": "TrapClifford.lemma_2_9", "child": "TrapClifford_Model_LinCircuit", "via": ["statement"]}
-{"parent": "TrapClifford.lemma_2_9", "child": "TrapClifford_Model_Quantum", "via": ["statement"]}
-{"parent": "TrapClifford.lemma_2_9", "child": "TrapClifford_Matrix_Trapdoored", "via": ["statement"]}
-{"parent": "TrapClifford.lemma_2_9", "child": "TrapClifford_Model_RAM", "via": ["statement"]}
-{"parent": "TrapClifford.lemma_2_9", "child": "TrapClifford_Model_LPN", "via": ["statement"]}
+{"parent": "TrapClifford.lemma_2_9", "child": "TrapClifford_Matrix_Constructions", "via": ["solution", "statement"]}
+{"parent": "TrapClifford.lemma_2_9", "child": "PPADSIS_SubexpSIS_Negligible", "via": ["solution", "statement"]}
+{"parent": "TrapClifford.lemma_2_9", "child": "TrapClifford_Model_LinCircuit", "via": ["solution", "statement"]}
+{"parent": "TrapClifford.lemma_2_9", "child": "TrapClifford_Model_Quantum", "via": ["solution", "statement"]}
+{"parent": "TrapClifford.lemma_2_9", "child": "TrapClifford_Matrix_Trapdoored", "via": ["solution", "statement"]}
+{"parent": "TrapClifford.lemma_2_9", "child": "TrapClifford_Model_RAM", "via": ["solution", "statement"]}
+{"parent": "TrapClifford.lemma_2_9", "child": "TrapClifford_Model_LPN", "via": ["solution", "statement"]}
 {"parent": "OAI.Computability.BorderVNP.ProvedStretch.paidIdentityStretch_rat", "child": "OAIQ682EF000", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompHt.fg_htLat", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEmbeddingPadicComplexInt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompHt.fg_htLat", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AlCSurjectiveAndLinearIndependentBLie", "via": ["solution", "statement"]}
@@ -67295,165 +67295,165 @@
 {"parent": "GlobalTheory.ConeMeasSmall.eventually_fixed", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConeMeasSmall.eventually_fixed", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchwartzCharacterSeminormBound", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k0112", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHolomorphicZeroSetDimH", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimeGermCanonicalCover", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHolomorphicIsolatedFibreOpen", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PRegularQuotientIndependent", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StBranchProperAtPoint", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIrreducibleGermRegularDimGe", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIsolatedFibreOpenFixed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNonIsolatedFibreCurve", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PZariskiAnalyticNormality", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PProperOpenProjectionBranchLocus", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalModelExists", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPerfectFieldExtensionFormallySmooth", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PConeAvoidsOpen", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGermGeneralCoordinates", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PDerivationCotangentIndependent", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PWeierstrassFiniteness", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PBranchInverseHolomorphic", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFlatLocalRegularSequence", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHolomorphicFibreInfinite", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLocalParametrisation", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PProperHolomorphicSurjective", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveFormWindow", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PManifoldZerosComplementConnected", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPowerSumsEsymmAnalytic", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimeGermProjectionStep", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteModuloEliminate", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PDiscrAdjoin", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalRiemannExtension", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSeparateWeierstrassDivision", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_InjectiveHolomorphicJacobianNeZeroHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIrreducibleGermProjectionImageNear", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIrreducibleFiniteGermProjectionOpenAt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCompactHolomorphicFibreFinite", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGenericPrimitive", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalGermIrreducible", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitivePresentationCover", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PAnalyticGermsNoetherian", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIsolatedFibreNear", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFibreBound", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionsContainOpen", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NormalRiemannExtensionLocal", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PBranchContainsNormalPoint", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PBranchProperAtPoint", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGermFiniteProjection", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLinearNoetherNormalization", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHolGermsNoetherian", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalComplementConnected", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHolGermsUFD", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIsolatedFibreLocalUnbranched", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionOffZerosDense", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalOpenMapping", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteFibreGermIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalGermIntegrallyClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHausdorffNullComplementConnected", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalLocalDepthTwo", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveFormRemainder", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSerreSFlatAscent", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalModelProper", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PConeAvoidsExists", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGermWeierstrassDivision", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGermCentredIntegralEquation", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLocalTrace", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGermProjectionFunctionForm", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFormalFibresRegular", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveFormFullBranchConstant", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHolGermPointIdealSpan", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveFormSheetedLocusCutOut", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGenericProjectionFinite", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteProjectionPushforwardStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PProperOpenProjectionLocalCover", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGridProductLowerBound", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPolynomialRootPredicateFactor", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSerreRFlatAscent", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjHomInjective", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveFormFullRootFactor", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_CentredDiscCoverCurveHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimeGermNullstellensatz", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCompletionNormalDescent", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalLocallyIrreducible", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PAnalyticGermComponents", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFormalFibreQuotient", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PDerivationAdicCompletion", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIrreducibleGermRegularConnected", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PWeaklyHolomorphicIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHomogDimZeroPow", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteMapOpen", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PParametricCircleIntegralAnalytic", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFlatDimFormula", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIrreducibleGermComplementConnected", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPolyKaehlerFree", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGermCompletionEquiv", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PDiscriminantCover", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLocalBranchedCovering", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_BranchInverseOffHypersurfaceHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PProperSheetedFibreEsymm", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalBoundedQuotient", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_ImportsAlt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MeetOverHypersurfaceOfGermStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFibreDiscriminantHolomorphic", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGermWeierstrassPreparation", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PWeierstrassDivisionAtPoint", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPolyGermPointPow", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSerreCriterion", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PProperOpenProjectionLocalUnbranched", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PAffineCompletionNormal", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteModuloIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFlatNormalFibres", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BranchProperAtPointHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionProperBall", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DominantComponentsOfGermStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PProperOpenProjectionCover", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_RegularLocusIdentityHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionSheetedClosureEquations", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_ExistsMulEqZeroOfMemAssociatedPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCotangentBasisInPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveFormSheetedOffDiscriminant", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PAdicCompletionRegular", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGermMinimalPolynomialDivides", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalZerosNowhereDense", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimeGermFiniteProjection", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveElementFibres", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PUnitaryZariskiDense", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimeGermPrimitivePresentation", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIrreducibleGermProjectionOpenNear", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PBranchLift", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PVanishNearPoint", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveFormSheetedIffRootFull", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PWeierstrassPolynomialDivision", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PRueckertNullstellensatz", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteFibreCentredEquation", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCircleArgumentPrinciple", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PRiemannExtensionAnalytic", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PBranchAwayFromRim", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PRankDeficientFibreInfinite", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLeadIdealDim", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteGermProjectionOpenAt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLinearFormCut", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionSheetsDense", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveFormMinimalFactorPoints", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFlatLocalRegularElement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHolGermsIntegrallyClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteModuloGeneralEquation", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PConeAvoidsFinite", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AnalyticGermFiniteProjectionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_ParametrisationSheetsConnectedHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PDerivationMinorOfDetection", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PJacobianPrimeDerivations", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLocalGeneratorsClearDenominators", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFormalFibresRegularPolynomial", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PAnalyticRootBranch", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveFormSheetedPointsNear", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIrreducibleGermPrimitiveForm", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PAnalyticSimpleRootBranch", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalMaximumPrinciple", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalModelOpenMapping", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPolyDerivationsDetectSquare", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteGermProjectionCover", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIrreducibleGermPointsOffDiscriminant", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PMaximalCountUnbranched", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHolomorphicZeroSetDimH", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimeGermCanonicalCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHolomorphicIsolatedFibreOpen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PRegularQuotientIndependent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StBranchProperAtPoint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIrreducibleGermRegularDimGe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIsolatedFibreOpenFixed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNonIsolatedFibreCurve", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PZariskiAnalyticNormality", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PProperOpenProjectionBranchLocus", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalModelExists", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPerfectFieldExtensionFormallySmooth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PConeAvoidsOpen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGermGeneralCoordinates", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PDerivationCotangentIndependent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PWeierstrassFiniteness", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PBranchInverseHolomorphic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFlatLocalRegularSequence", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHolomorphicFibreInfinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLocalParametrisation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PProperHolomorphicSurjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveFormWindow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PManifoldZerosComplementConnected", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPowerSumsEsymmAnalytic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimeGermProjectionStep", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteModuloEliminate", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PDiscrAdjoin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalRiemannExtension", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSeparateWeierstrassDivision", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_InjectiveHolomorphicJacobianNeZeroHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIrreducibleGermProjectionImageNear", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIrreducibleFiniteGermProjectionOpenAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCompactHolomorphicFibreFinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGenericPrimitive", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalGermIrreducible", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitivePresentationCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PAnalyticGermsNoetherian", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIsolatedFibreNear", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFibreBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionsContainOpen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NormalRiemannExtensionLocal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PBranchContainsNormalPoint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PBranchProperAtPoint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGermFiniteProjection", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLinearNoetherNormalization", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHolGermsNoetherian", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalComplementConnected", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHolGermsUFD", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIsolatedFibreLocalUnbranched", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionOffZerosDense", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalOpenMapping", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteFibreGermIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalGermIntegrallyClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHausdorffNullComplementConnected", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalLocalDepthTwo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveFormRemainder", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSerreSFlatAscent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalModelProper", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PConeAvoidsExists", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGermWeierstrassDivision", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGermCentredIntegralEquation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLocalTrace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGermProjectionFunctionForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFormalFibresRegular", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveFormFullBranchConstant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHolGermPointIdealSpan", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveFormSheetedLocusCutOut", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGenericProjectionFinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteProjectionPushforwardStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PProperOpenProjectionLocalCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGridProductLowerBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPolynomialRootPredicateFactor", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSerreRFlatAscent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjHomInjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveFormFullRootFactor", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_CentredDiscCoverCurveHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimeGermNullstellensatz", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCompletionNormalDescent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalLocallyIrreducible", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PAnalyticGermComponents", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFormalFibreQuotient", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PDerivationAdicCompletion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIrreducibleGermRegularConnected", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PWeaklyHolomorphicIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHomogDimZeroPow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteMapOpen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PParametricCircleIntegralAnalytic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFlatDimFormula", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIrreducibleGermComplementConnected", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPolyKaehlerFree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGermCompletionEquiv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PDiscriminantCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLocalBranchedCovering", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_BranchInverseOffHypersurfaceHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PProperSheetedFibreEsymm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalBoundedQuotient", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_ImportsAlt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MeetOverHypersurfaceOfGermStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFibreDiscriminantHolomorphic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGermWeierstrassPreparation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PWeierstrassDivisionAtPoint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPolyGermPointPow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSerreCriterion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PProperOpenProjectionLocalUnbranched", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PAffineCompletionNormal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteModuloIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFlatNormalFibres", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BranchProperAtPointHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionProperBall", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DominantComponentsOfGermStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PProperOpenProjectionCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_RegularLocusIdentityHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionSheetedClosureEquations", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_ExistsMulEqZeroOfMemAssociatedPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCotangentBasisInPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveFormSheetedOffDiscriminant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PAdicCompletionRegular", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGermMinimalPolynomialDivides", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalZerosNowhereDense", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimeGermFiniteProjection", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveElementFibres", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PUnitaryZariskiDense", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimeGermPrimitivePresentation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIrreducibleGermProjectionOpenNear", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PBranchLift", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PVanishNearPoint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveFormSheetedIffRootFull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PWeierstrassPolynomialDivision", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PRueckertNullstellensatz", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteFibreCentredEquation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCircleArgumentPrinciple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PRiemannExtensionAnalytic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PBranchAwayFromRim", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PRankDeficientFibreInfinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLeadIdealDim", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteGermProjectionOpenAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLinearFormCut", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionSheetsDense", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveFormMinimalFactorPoints", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFlatLocalRegularElement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHolGermsIntegrallyClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteModuloGeneralEquation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PConeAvoidsFinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AnalyticGermFiniteProjectionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_ParametrisationSheetsConnectedHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PDerivationMinorOfDetection", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PJacobianPrimeDerivations", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLocalGeneratorsClearDenominators", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFormalFibresRegularPolynomial", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PAnalyticRootBranch", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPrimitiveFormSheetedPointsNear", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIrreducibleGermPrimitiveForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PAnalyticSimpleRootBranch", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalMaximumPrinciple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalModelOpenMapping", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPolyDerivationsDetectSquare", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteGermProjectionCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIrreducibleGermPointsOffDiscriminant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PMaximalCountUnbranched", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BernNarrow.pair_multiplicity_one_ramified", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalMultiplicityOneIrreducibleGL", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BernNarrow.pair_multiplicity_one_ramified", "child": "Development_WeilBound_CoreStatements_LocallyConstantCoinvariants_SoCoinvariantsOfBernstein", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BernNarrow.pair_multiplicity_one_ramified", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
@@ -84968,13 +84968,13 @@
 {"parent": "GlobalTheory.SquareAgree.KerStabCpt.algD_eq_polData", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SeesawUnfoldingValueStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SquareAgree.KerStabCpt.algD_eq_polData", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SquareAgree.KerStabCpt.algD_eq_polData", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
-{"parent": "TrapClifford.inverse_composition", "child": "TrapClifford_Clifford_Basic", "via": ["statement"]}
-{"parent": "TrapClifford.inverse_composition", "child": "PPADSIS_SubexpSIS_Negligible", "via": ["statement"]}
-{"parent": "TrapClifford.inverse_composition", "child": "TrapClifford_Model_LinCircuit", "via": ["statement"]}
-{"parent": "TrapClifford.inverse_composition", "child": "TrapClifford_Clifford_Trapdoored", "via": ["statement"]}
-{"parent": "TrapClifford.inverse_composition", "child": "TrapClifford_Model_Quantum", "via": ["statement"]}
-{"parent": "TrapClifford.inverse_composition", "child": "TrapClifford_Model_RAM", "via": ["statement"]}
-{"parent": "TrapClifford.inverse_composition", "child": "TrapClifford_Model_LPN", "via": ["statement"]}
+{"parent": "TrapClifford.inverse_composition", "child": "TrapClifford_Clifford_Basic", "via": ["solution", "statement"]}
+{"parent": "TrapClifford.inverse_composition", "child": "PPADSIS_SubexpSIS_Negligible", "via": ["solution", "statement"]}
+{"parent": "TrapClifford.inverse_composition", "child": "TrapClifford_Model_LinCircuit", "via": ["solution", "statement"]}
+{"parent": "TrapClifford.inverse_composition", "child": "TrapClifford_Clifford_Trapdoored", "via": ["solution", "statement"]}
+{"parent": "TrapClifford.inverse_composition", "child": "TrapClifford_Model_Quantum", "via": ["solution", "statement"]}
+{"parent": "TrapClifford.inverse_composition", "child": "TrapClifford_Model_RAM", "via": ["solution", "statement"]}
+{"parent": "TrapClifford.inverse_composition", "child": "TrapClifford_Model_LPN", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.N.ExtNRows3.finrank_Mj_eq_D0", "child": "Formalism_LocalToGlobal_NormalizedHeckeFactors_BaseRowsEqRecordRows", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.N.ExtNRows3.finrank_Mj_eq_D0", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_RowSideDetermined", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.N.ExtNRows3.finrank_Mj_eq_D0", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_BaseRowsEqRecordRows", "via": ["solution", "statement"]}

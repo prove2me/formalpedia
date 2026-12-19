@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_64.Thm_GlobalTheory_Glob_open_and_linked_of_stronger_extension
 -- name    : GlobalTheory.Glob.open_and_linked_of_stronger_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:59:10.375699+00:00
 -- url     : https://prove2.me/theorems/ac647d7d-8941-5d21-91a3-84ed47077698

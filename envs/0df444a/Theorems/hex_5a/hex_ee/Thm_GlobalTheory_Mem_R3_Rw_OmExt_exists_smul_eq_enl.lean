@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_ee.Thm_GlobalTheory_Mem_R3_Rw_OmExt_exists_smul_eq_enl
 -- name    : GlobalTheory.Mem.R3.Rw.OmExt.exists_smul_eq_enl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:21:59.913798+00:00
 -- url     : https://prove2.me/theorems/5aee5a7c-479b-5bb6-8670-c906b2042da0

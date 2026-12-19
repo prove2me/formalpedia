@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f3.Thm_GlobalTheory_T_triple_pair_period_identity_case_a_four
 -- name    : GlobalTheory.T.triple_pair_period_identity_case_a_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:12:12.894786+00:00
 -- url     : https://prove2.me/theorems/26f394f1-4b45-5542-903e-ab2abd0c22b7

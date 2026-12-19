@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f3.Thm_EqualPay_lemma_2_3
 -- name    : EqualPay.lemma_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:42:13.028484+00:00
 -- url     : https://prove2.me/theorems/6ef3b1bb-7dd9-560a-801a-0c895828a465

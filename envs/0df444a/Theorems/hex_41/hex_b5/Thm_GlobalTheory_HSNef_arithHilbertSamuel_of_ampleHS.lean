@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b5.Thm_GlobalTheory_HSNef_arithHilbertSamuel_of_ampleHS
 -- name    : GlobalTheory.HSNef.arithHilbertSamuel_of_ampleHS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:07:44.977604+00:00
 -- url     : https://prove2.me/theorems/41b5a624-2db9-5cf3-b336-3929c4ebdb0c

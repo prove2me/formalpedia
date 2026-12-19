@@ -8066,17 +8066,17 @@
 {"parent": "GlobalTheory.Core.Mi.LevChain.mem_levS_iff_moves", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsCompactOpenLatticeStabilizerAtPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LevChain.mem_levS_iff_moves", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LevChain.mem_levS_iff_moves", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
-{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["statement"]}
-{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasTuplesOfLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "Formalism.FourierDecayAlt.P.InverseBoundedFixedPoint.LW.MW", "via": ["statement"]}
-{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["statement"]}
-{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RealisationExtendsByNewTuplesKeepingLawsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RealisationExtendsByNewTuplesKeepingLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
+{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasTuplesOfLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "Formalism.FourierDecayAlt.P.InverseBoundedFixedPoint.LW.MW", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RealisationExtendsByNewTuplesKeepingLawsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RealisationExtendsByNewTuplesKeepingLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TrivialSquareZeroExtensionPullbackStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SRelOneOneIff", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TrivialSquareZeroExtensionPullbackStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TrivialSquareZeroExtensionPullback", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TrivialSquareZeroExtensionPullbackStatement", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsGaloisCover", "via": ["statement"]}
@@ -14811,17 +14811,17 @@
 {"parent": "P2M_GlobalTheory_IdVGen_intAt_add__09c84df51910", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_IdVGen_intAt_add__09c84df51910", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_IdVGen_intAt_add__09c84df51910", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__WeilRepresentationUnitaryPair_ea616377c41c0a47", "via": ["solution", "statement"]}
-{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_TauBimultOfIsPullDeg", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllSixAbelianSchemeLawsHold", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_PsiCoordExistsUniqueUpToUnitLocal", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_ValuationFormPsiBalancedSymmetricPeriodForm", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsSymmetricFormAlongDvr", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsPelUnifPsiCoord", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ValEqOfAppInjective", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsPullbackDegPreStrictLineBundleIso", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsFiniteCubeInduction", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_GlobalFnsHolds", "via": ["statement"]}
+{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_TauBimultOfIsPullDeg", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllSixAbelianSchemeLawsHold", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_PsiCoordExistsUniqueUpToUnitLocal", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_ValuationFormPsiBalancedSymmetricPeriodForm", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsSymmetricFormAlongDvr", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsPelUnifPsiCoord", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ValEqOfAppInjective", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsPullbackDegPreStrictLineBundleIso", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsFiniteCubeInduction", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_GlobalFnsHolds", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CoefficientHeisenbergEquivarianceStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaLiftEisensteinLevelSubgroup", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CoefficientHeisenbergEquivarianceStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CoefficientHeisenbergEquivariance", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CoefficientHeisenbergEquivarianceStatement", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_ThetaIdempotents_HeckeEta", "via": ["statement"]}

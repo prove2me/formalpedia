@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_e1.Thm_MeloHernandez2026_ex_Z7C3_selfadjoint
 -- name    : MeloHernandez2026.ex_Z7C3_selfadjoint
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T10:32:11.435593+00:00
 -- url     : https://prove2.me/theorems/80e133b4-8c87-538f-ade0-41a4fcaaea4d

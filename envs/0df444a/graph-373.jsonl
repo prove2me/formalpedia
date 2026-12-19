@@ -92505,8 +92505,6 @@
 {"parent": "GlobalTheory.LieBasisChange.mul_eq_one", "child": "Reformulated.AutPerF.Ainf.theta_xi", "via": ["solution"]}
 {"parent": "GlobalTheory.LieBasisChange.mul_eq_one", "child": "GlobalTheory.AbDual.IsCorrForm.unique", "via": ["solution"]}
 {"parent": "GlobalTheory.LieBasisChange.mul_eq_one", "child": "GlobalTheory.ZV.MapDeg.unique", "via": ["solution"]}
-{"parent": "SelectiveDisclosure.example_appendix_f", "child": "SelectiveDisclosure_Environment", "via": ["solution"]}
-{"parent": "SelectiveDisclosure.example_appendix_f", "child": "SelectiveDisclosure_SenderStrategy", "via": ["solution"]}
 {"parent": "UpperTheory.Gal.productCup_of_system.locForms_of", "child": "Reformulated.AutPerF.OCK.coe_ofInteger", "via": ["solution"]}
 {"parent": "UpperTheory.Gal.productCup_of_system.locForms_of", "child": "GlobalTheory.quotientMapCSupSpanLinFormEquiv_mk", "via": ["solution"]}
 {"parent": "UpperTheory.Gal.productCup_of_system.locForms_of", "child": "GlobalTheory.realExtBilin_tmul", "via": ["solution"]}

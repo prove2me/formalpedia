@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_9d.Thm_UpperTheory_TNZ_Grp_step_spCount
 -- name    : UpperTheory.TNZ.Grp.step_spCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:49:19.155684+00:00
 -- url     : https://prove2.me/theorems/439d6835-5954-5be1-a8d2-c6f3eb3fdd5a

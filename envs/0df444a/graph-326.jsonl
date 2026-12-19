@@ -11153,24 +11153,24 @@
 {"parent": "GlobalTheory.ArInt.chInt_logSq_unit_eq_zero", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArInt.chInt_logSq_unit_eq_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PullbackSmoothFunctionCInfAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArInt.chInt_logSq_unit_eq_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithmeticDegreeMixedLinearRoot", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_CmpSt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FlatDegree", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_PotentialsBoundedRegSettingEqReference", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_HodgeLatticeFlagStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_HodgeComparisonCompatibility", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "GroundTheory_HeightsAndTheta_Heights_Regularisation_BoundedStatements", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_TrivFlagHodgeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_HeightBoundFullIntersectionSystemStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Statements_TowerExistence_GoodTowerExists", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_LocalAtPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_IntersectionDegreeLower", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_IntersectionDegreeUpperStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_NumberField", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "GlobalTheory.LiftsToSymplectic.levi", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_PadicIntegersHenselianFiniteResidue", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_CmpSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FlatDegree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_PotentialsBoundedRegSettingEqReference", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_HodgeLatticeFlagStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_HodgeComparisonCompatibility", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "GroundTheory_HeightsAndTheta_Heights_Regularisation_BoundedStatements", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_TrivFlagHodgeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_HeightBoundFullIntersectionSystemStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Statements_TowerExistence_GoodTowerExists", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_LocalAtPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_IntersectionDegreeLower", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_IntersectionDegreeUpperStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_NumberField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "GlobalTheory.LiftsToSymplectic.levi", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.intersection_degree_lower", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_PadicIntegersHenselianFiniteResidue", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovMult.mult_of", "child": "Formalism.IndefR.FWT.IsChosenExtremalVector.io", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovMult.mult_of", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovMult.mult_of", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf", "via": ["solution", "statement"]}

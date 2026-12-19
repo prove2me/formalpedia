@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_36.Thm_GlobalTheory_KeyEvenClosing_keyGlob
 -- name    : GlobalTheory.KeyEvenClosing.keyGlob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:08:38.953061+00:00
 -- url     : https://prove2.me/theorems/03361e72-7258-576b-bd47-d4033bed702a

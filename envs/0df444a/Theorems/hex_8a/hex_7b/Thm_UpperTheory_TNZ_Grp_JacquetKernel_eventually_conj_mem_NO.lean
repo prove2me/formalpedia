@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_7b.Thm_UpperTheory_TNZ_Grp_JacquetKernel_eventually_conj_mem_NO
 -- name    : UpperTheory.TNZ.Grp.JacquetKernel.eventually_conj_mem_NO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:32:32.223678+00:00
 -- url     : https://prove2.me/theorems/8a7b1437-71b0-58c5-918d-aa1b892c81b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_8e.Thm_UpperTheory_TNZ_Grp_P_spOrd_prin_sub_multi
 -- name    : UpperTheory.TNZ.Grp.P_spOrd.prin_sub_multi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:57:07.592953+00:00
 -- url     : https://prove2.me/theorems/e28e20d1-9ea3-5c98-9409-0c5603a70319

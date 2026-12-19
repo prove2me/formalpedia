@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e7.Thm_GlobalTheory_SerThird_cenLoc_third_alt
 -- name    : GlobalTheory.SerThird.cenLoc_third_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T09:54:48.474484+00:00
 -- url     : https://prove2.me/theorems/e5e7adaf-6811-5b9b-b3a1-4707b9ad9053

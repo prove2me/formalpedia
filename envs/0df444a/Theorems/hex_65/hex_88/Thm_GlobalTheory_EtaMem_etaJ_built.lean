@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_88.Thm_GlobalTheory_EtaMem_etaJ_built
 -- name    : GlobalTheory.EtaMem.etaJ_built
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T09:56:19.135084+00:00
 -- url     : https://prove2.me/theorems/658854b5-bb9e-53b4-8c5d-35cc5fca1cf1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_df.Thm_GlobalTheory_vanishing_logRes_pushforward_and_local
 -- name    : GlobalTheory.vanishing_logRes_pushforward_and_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:06.42899+00:00
 -- url     : https://prove2.me/theorems/0cdf96a1-cb79-5af9-8ee7-495b92d8ac1f

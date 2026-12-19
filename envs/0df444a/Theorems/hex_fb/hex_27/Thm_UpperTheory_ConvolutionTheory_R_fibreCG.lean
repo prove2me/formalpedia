@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_27.Thm_UpperTheory_ConvolutionTheory_R_fibreCG
 -- name    : UpperTheory.ConvolutionTheory.R.fibreCG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:19:50.276057+00:00
 -- url     : https://prove2.me/theorems/fb27722e-7e81-5803-872f-0319857fb7f9

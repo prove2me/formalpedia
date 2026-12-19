@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_df.Thm_GlobalTheory_LocalHeart_not_klt_at_points
 -- name    : GlobalTheory.LocalHeart.not_klt_at_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-17T23:13:45.783518+00:00
 -- url     : https://prove2.me/theorems/eedf2bbd-86a4-5644-8c61-c6027682eeaf

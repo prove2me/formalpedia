@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_31.Thm_GlobalTheory_Ord2_CupCob_om_le_left
 -- name    : GlobalTheory.Ord2.CupCob.om_le_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:10:44.894646+00:00
 -- url     : https://prove2.me/theorems/2e311bfb-7c18-5c0d-b5f9-d32753c3b1d8

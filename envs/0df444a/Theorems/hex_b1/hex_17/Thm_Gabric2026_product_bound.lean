@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_17.Thm_Gabric2026_product_bound
 -- name    : Gabric2026.product_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T20:25:28.053176+00:00
 -- url     : https://prove2.me/theorems/b1172735-e741-51b5-8a66-abf10b42f327

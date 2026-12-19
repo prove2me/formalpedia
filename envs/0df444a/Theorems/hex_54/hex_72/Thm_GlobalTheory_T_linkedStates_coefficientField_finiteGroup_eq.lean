@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_72.Thm_GlobalTheory_T_linkedStates_coefficientField_finiteGroup_eq
 -- name    : GlobalTheory.T.linkedStates_coefficientField_finiteGroup_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T10:16:11.849501+00:00
 -- url     : https://prove2.me/theorems/54726f43-10fe-51cb-84c3-bc4d5f23ebe8

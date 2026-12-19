@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d5.Thm_GlobalTheory_ThK_ConeLinLevi_coneLin_levi
 -- name    : GlobalTheory.ThK.ConeLinLevi.coneLin_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:03:46.594742+00:00
 -- url     : https://prove2.me/theorems/f5d59b7c-4588-52dc-b41c-2c8a9d0953c5

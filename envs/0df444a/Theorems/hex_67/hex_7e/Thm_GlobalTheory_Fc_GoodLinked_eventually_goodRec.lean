@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_7e.Thm_GlobalTheory_Fc_GoodLinked_eventually_goodRec
 -- name    : GlobalTheory.Fc.GoodLinked.eventually_goodRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T09:49:43.449918+00:00
 -- url     : https://prove2.me/theorems/677e967b-3e06-5768-bfbd-5cf4f1e6f9dc

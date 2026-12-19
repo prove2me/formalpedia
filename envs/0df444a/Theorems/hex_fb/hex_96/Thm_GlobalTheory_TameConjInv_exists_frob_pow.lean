@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_96.Thm_GlobalTheory_TameConjInv_exists_frob_pow
 -- name    : GlobalTheory.TameConjInv.exists_frob_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:21:01.016544+00:00
 -- url     : https://prove2.me/theorems/fb961071-d8bc-5810-acb7-45e36a4a6487

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_4d.Thm_QAlgorithms_Papers_Independent_Support21_P18_measurement_output
 -- name    : QAlgorithms.Papers.Independent.Support21.P18.measurement_output
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T04:48:56.78499+00:00
 -- url     : https://prove2.me/theorems/c54db100-a739-44a2-a71b-30cc0ab362d5

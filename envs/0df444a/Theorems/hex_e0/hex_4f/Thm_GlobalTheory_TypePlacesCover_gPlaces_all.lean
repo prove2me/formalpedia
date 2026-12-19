@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_4f.Thm_GlobalTheory_TypePlacesCover_gPlaces_all
 -- name    : GlobalTheory.TypePlacesCover.gPlaces_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:39:23.391766+00:00
 -- url     : https://prove2.me/theorems/e04fb7d5-4b6e-5b85-8fee-34e617488420

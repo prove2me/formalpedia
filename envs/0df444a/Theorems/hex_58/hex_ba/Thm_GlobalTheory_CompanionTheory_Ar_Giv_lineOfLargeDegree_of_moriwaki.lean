@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ba.Thm_GlobalTheory_CompanionTheory_Ar_Giv_lineOfLargeDegree_of_moriwaki
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:28:54.076475+00:00
 -- url     : https://prove2.me/theorems/58ba4efb-e065-5d4a-a70a-50948b2d4fbb

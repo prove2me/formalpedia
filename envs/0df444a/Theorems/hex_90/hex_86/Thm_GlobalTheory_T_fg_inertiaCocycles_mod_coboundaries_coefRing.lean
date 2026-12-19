@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_86.Thm_GlobalTheory_T_fg_inertiaCocycles_mod_coboundaries_coefRing
 -- name    : GlobalTheory.T.fg_inertiaCocycles_mod_coboundaries_coefRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:17:00.007483+00:00
 -- url     : https://prove2.me/theorems/90869b5f-55d7-5bf4-a5a2-7b19792dd855

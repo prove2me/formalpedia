@@ -56416,17 +56416,17 @@
 {"parent": "GlobalTheory.Desc.UAgree.ext_of_schDom", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Desc.UAgree.ext_of_schDom", "child": "GlobalTheory.SS.SectionTranslation.ext_of_schDom", "via": ["statement"]}
 {"parent": "GlobalTheory.Desc.UAgree.ext_of_schDom", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TwistConjugateTuplesSameRealisationExtensionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "Formalism.FourierDecayAlt.P.InverseBoundedFixedPoint.LW.MW", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasTuplesOfLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TwistConjugateTuplesSameRealisationExtension", "via": ["statement"]}
+{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TwistConjugateTuplesSameRealisationExtensionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "Formalism.FourierDecayAlt.P.InverseBoundedFixedPoint.LW.MW", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasTuplesOfLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TwistConjugateTuplesSameRealisationExtension", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.RowModPrime.resS_eq_rho", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsPointOfLastCoordinateDilationOnePrime", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.RowModPrime.resS_eq_rho", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.RowModPrime.resS_eq_rho", "child": "Formalism.HermitianLatticeCounting.Final.S8.residue", "via": ["solution", "statement"]}

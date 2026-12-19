@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_27.Thm_GlobalTheory_T_config_A_theta_integral_fold
 -- name    : GlobalTheory.T.config_A_theta_integral_fold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:23:27.154595+00:00
 -- url     : https://prove2.me/theorems/f427b684-4697-5493-a089-cb51e896b674

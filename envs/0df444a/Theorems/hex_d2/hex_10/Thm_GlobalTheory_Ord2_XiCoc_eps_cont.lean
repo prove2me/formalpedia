@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_10.Thm_GlobalTheory_Ord2_XiCoc_eps_cont
 -- name    : GlobalTheory.Ord2.XiCoc.eps_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:02:44.733236+00:00
 -- url     : https://prove2.me/theorems/d210b762-e11d-518e-9aa4-f155167e76e5

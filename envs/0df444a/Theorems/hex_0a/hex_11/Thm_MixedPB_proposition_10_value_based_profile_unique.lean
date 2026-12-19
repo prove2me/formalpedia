@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_11.Thm_MixedPB_proposition_10_value_based_profile_unique
 -- name    : MixedPB.proposition_10_value_based_profile_unique
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:10:16.945013+00:00
 -- url     : https://prove2.me/theorems/0a11f5a3-8b98-5a61-8013-2b44078e0581

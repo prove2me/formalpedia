@@ -1,0 +1,44 @@
+-- Prove2me | Definitions.hex_2d.hex_48.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AmpleArithHilbertSamuelOfPrincipalisation
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_AmpleArithHilbertSamuelOfPrincipalisation
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-18T18:17:31.214467+00:00
+-- url     : https://prove2.me/theorems/2d481e99-35d4-512f-895a-c0edffed563b
+-- title:
+--   Ample Arith Hilbert Samuel Of Principalisation
+-- statement:
+--   Definitions and structural lemmas for Ample Arith Hilbert Samuel Of Principalisation, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AmpleArithHilbertSamuelOfPrincipalisation.lean
+
+import Mathlib
+import Definitions.hex_2f.hex_a2.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SmallFam
+import Definitions.hex_46.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsRatioOfWeight
+import Definitions.hex_a4.hex_56.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GeometricallyConnectedOfIsIsoRestrict_f3ea578707b0384e
+import Definitions.hex_fa.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArCalcOfPrincipalisation
+import Definitions.hex_c4.hex_74.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermLineBundleGeometricDegreeRaiseWeightStatement
+import Definitions.hex_7f.hex_7e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithHilbertSamuelSmallSectionsChangeOfMetricStatement
+import Definitions.hex_1a.hex_14.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFubiniStudyWeightsBoundedDifferenceStatement
+import Definitions.hex_f4.hex_49.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SectionCountGrowthMetricNearGeneratorMaxStatement
+import Definitions.hex_5a.hex_ac.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsGoodSectionGroupFamilyAmpleMultiplesStatement
+import Definitions.hex_ff.hex_16.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SelfIntersectionCanonicalWeightsTendstoZeroStatement
+import Definitions.hex_39.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormBasepointFreeSectionsLeOneFubiniStudyStatement
+import Definitions.hex_2a.hex_cd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FubiniStudyWeightIncrementSemiPositiveCurvatureStatement
+import Definitions.hex_09.hex_54.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBasepointFreeSectionTupleAmpleArithStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory AlgebraicGeometry TopologicalSpace Filter Topology
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.ArInt GlobalTheory.CxPts GlobalTheory.Cartier GlobalTheory.VolBr GlobalTheory.HSAmp GlobalTheory.HSNef
+namespace GlobalTheory.HSNef
+end GlobalTheory.HSNef
+
+

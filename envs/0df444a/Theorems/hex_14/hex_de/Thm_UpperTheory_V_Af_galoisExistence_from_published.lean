@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_de.Thm_UpperTheory_V_Af_galoisExistence_from_published
 -- name    : UpperTheory.V.Af.galoisExistence_from_published
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:03:30.67054+00:00
 -- url     : https://prove2.me/theorems/14dea6dd-b509-57e8-bfcc-bfb75e0f45a4

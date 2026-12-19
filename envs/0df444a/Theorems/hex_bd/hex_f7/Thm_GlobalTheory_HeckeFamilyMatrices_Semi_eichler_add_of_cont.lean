@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_f7.Thm_GlobalTheory_HeckeFamilyMatrices_Semi_eichler_add_of_cont
 -- name    : GlobalTheory.HeckeFamilyMatrices.Semi.eichler_add_of_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:31:25.366283+00:00
 -- url     : https://prove2.me/theorems/bdf71ac1-0d1b-510f-a535-9f9d9dfeafc8

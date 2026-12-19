@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_39.Thm_P2M_GlobalTheory_PreValForm_Q_zero__87402dd94dd6
 -- name    : P2M_GlobalTheory_PreValForm_Q_zero__87402dd94dd6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:41:55.139431+00:00
 -- url     : https://prove2.me/theorems/52392faa-15c1-52c6-9d3b-ec60820eafc7

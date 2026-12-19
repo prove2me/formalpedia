@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_02.Thm_QAlgorithms_Papers_Independent_Advance50_P29_uniformEntropies
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.uniformEntropies
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:10:15.293757+00:00
 -- url     : https://prove2.me/theorems/a0022c08-2dd2-4a46-beec-9186427f0363

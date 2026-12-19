@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_14.Thm_GlobalTheory_T_chain_cover_of_hypotheses
 -- name    : GlobalTheory.T.chain_cover_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:52:23.870898+00:00
 -- url     : https://prove2.me/theorems/b5141652-1306-525c-baa7-cec3efccf45c

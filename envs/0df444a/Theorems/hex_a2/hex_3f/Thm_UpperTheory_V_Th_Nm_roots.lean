@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_3f.Thm_UpperTheory_V_Th_Nm_roots
 -- name    : UpperTheory.V.Th.Nm.roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:08:01.108497+00:00
 -- url     : https://prove2.me/theorems/a23faf93-adee-5f3c-adaa-8f42c5335b58

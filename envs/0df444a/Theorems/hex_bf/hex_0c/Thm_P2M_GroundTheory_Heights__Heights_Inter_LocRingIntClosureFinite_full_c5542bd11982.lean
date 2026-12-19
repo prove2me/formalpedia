@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_0c.Thm_P2M_GroundTheory_Heights__Heights_Inter_LocRingIntClosureFinite_full_c5542bd11982
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_LocRingIntClosureFinite_full_c5542bd11982
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:38:11.916487+00:00
 -- url     : https://prove2.me/theorems/bf0cdf2f-cbe8-5366-88ca-ce104dfb5c8f

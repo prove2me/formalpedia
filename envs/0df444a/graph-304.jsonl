@@ -90590,13 +90590,13 @@
 {"parent": "GlobalTheory.TraceLattice.exists_traceForm_matrix", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TraceLattice.exists_traceForm_matrix", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TraceLattice.exists_traceForm_matrix", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TorRef.exists_monomial_order_linForm", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_PsiCoordExistsUniqueUpToUnitLocal", "via": ["statement"]}
-{"parent": "GlobalTheory.TorRef.exists_monomial_order_linForm", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConeLinearFormPositivity", "via": ["statement"]}
-{"parent": "GlobalTheory.TorRef.exists_monomial_order_linForm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_HeightTheory_RegKrull", "via": ["statement"]}
-{"parent": "GlobalTheory.TorRef.exists_monomial_order_linForm", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalizationAtPrimeIsDiscreteValuationRingOfHeig", "via": ["statement"]}
-{"parent": "GlobalTheory.TorRef.exists_monomial_order_linForm", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCdvrMkLeContinuum", "via": ["statement"]}
-{"parent": "GlobalTheory.TorRef.exists_monomial_order_linForm", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TraitOrdOfTraitOrdPt", "via": ["statement"]}
-{"parent": "GlobalTheory.TorRef.exists_monomial_order_linForm", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLevelFormAlongDvr", "via": ["statement"]}
+{"parent": "GlobalTheory.TorRef.exists_monomial_order_linForm", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_PsiCoordExistsUniqueUpToUnitLocal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TorRef.exists_monomial_order_linForm", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConeLinearFormPositivity", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TorRef.exists_monomial_order_linForm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_HeightTheory_RegKrull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TorRef.exists_monomial_order_linForm", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalizationAtPrimeIsDiscreteValuationRingOfHeig", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TorRef.exists_monomial_order_linForm", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCdvrMkLeContinuum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TorRef.exists_monomial_order_linForm", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TraitOrdOfTraitOrdPt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TorRef.exists_monomial_order_linForm", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLevelFormAlongDvr", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShFam.Hor.PolyBd.PB.of_le", "child": "GlobalTheory.IsAdicFamily.of_le", "via": ["statement"]}
 {"parent": "GlobalTheory.ShFam.Hor.PolyBd.PB.of_le", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HorizontalCoordinatePolynomialBound", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShFam.Hor.PolyBd.PB.of_le", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PerValNeZero", "via": ["solution", "statement"]}
@@ -93869,7 +93869,7 @@
 {"parent": "GlobalTheory.ThKSpanAut.isAut_small_of_le_kInf", "child": "Formalism.FourierDecayAlt.P.LeftDerivativeCurves.Comm.symm", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp22_k1362", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp21_k1535", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp16_s79", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp16_s79", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "OAIQ844VE118", "child": "OAIQ844VE093", "via": ["statement"]}
 {"parent": "OAIQ844VE118", "child": "OAIQ844VE091", "via": ["statement"]}
 {"parent": "OAIQ844VE118", "child": "OAIQ844VE092", "via": ["statement"]}
@@ -93900,7 +93900,7 @@
 {"parent": "GlobalTheory.InvertIdeal.exists_div_sec", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InvertIdeal.exists_div_sec", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.exists_div_sec", "via": ["statement"]}
 {"parent": "GlobalTheory.InvertIdeal.exists_div_sec", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp16_s76", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp16_s76", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagEmb.CellOpen.mem_basicOpen_fnOn", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagEmb.CellOpen.mem_basicOpen_fnOn", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagEmb.CellOpen.mem_basicOpen_fnOn", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
@@ -99938,12 +99938,12 @@
 {"parent": "GlobalTheory.FlatSplit.flat", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatSplit.flat", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlatLineC1LogBoundStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatSplit.flat", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CovolXOfCovol", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TorRef.phiDivZSt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConeLinearFormNonnegStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.TorRef.phiDivZSt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PhiDivisorIntegralHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.TorRef.phiDivZSt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TorsionRankBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.TorRef.phiDivZSt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsRegularFunctionTraitOrderStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.TorRef.phiDivZSt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HasLinForms", "via": ["statement"]}
-{"parent": "GlobalTheory.TorRef.phiDivZSt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TraitOrderCompatibleStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.TorRef.phiDivZSt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConeLinearFormNonnegStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TorRef.phiDivZSt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PhiDivisorIntegralHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TorRef.phiDivZSt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TorsionRankBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TorRef.phiDivZSt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsRegularFunctionTraitOrderStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TorRef.phiDivZSt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HasLinForms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TorRef.phiDivZSt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TraitOrderCompatibleStatement", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CommutesWithOfIsSquareConstOfTriple", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_UnitaryConjugation", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CommutesWithOfIsSquareConstOfTriple", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CommutesWithOfIsSquareConstOfTriple", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_6e.Thm_GlobalTheory_Mum_hasFin_of_labCover
 -- name    : GlobalTheory.Mum.hasFin_of_labCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T03:38:44.94619+00:00
 -- url     : https://prove2.me/theorems/6d6e8dc2-a372-55ec-a78c-adbcb24afa69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_0d.Thm_UpperTheory_KN_exists_fock_form_eq_of_mem_mtLat
 -- name    : UpperTheory.KN.exists_fock_form_eq_of_mem_mtLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:16:59.267512+00:00
 -- url     : https://prove2.me/theorems/4e0d15ee-57e3-5e19-8e56-3c0865ff69d7

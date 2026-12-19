@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_a8.Thm_WilliamsonShmoys_planar_component_edge_extension__p2m_ae0a4a79_a73d_4cfa_8a9e_24a09f20fefd_a2
 -- name    : WilliamsonShmoys.planar_component_edge_extension__p2m_ae0a4a79_a73d_4cfa_8a9e_24a09f20fefd_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T22:36:17.883685+00:00
 -- url     : https://prove2.me/theorems/5aa8d3b4-9880-40b3-8b69-bd7faf0454fe

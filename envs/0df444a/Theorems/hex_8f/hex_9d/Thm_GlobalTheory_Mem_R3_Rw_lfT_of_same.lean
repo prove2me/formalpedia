@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_9d.Thm_GlobalTheory_Mem_R3_Rw_lfT_of_same
 -- name    : GlobalTheory.Mem.R3.Rw.lfT_of_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:32:29.976876+00:00
 -- url     : https://prove2.me/theorems/8f9d442e-565a-597e-a91b-66854828f781

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_8b.Thm_GlobalTheory_NeatUni_exists_class
 -- name    : GlobalTheory.NeatUni.exists_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T09:58:28.358687+00:00
 -- url     : https://prove2.me/theorems/338b4bc5-257d-50b3-bd53-2018c45b6a75

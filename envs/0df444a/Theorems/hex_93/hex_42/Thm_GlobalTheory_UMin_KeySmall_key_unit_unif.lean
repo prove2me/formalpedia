@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_42.Thm_GlobalTheory_UMin_KeySmall_key_unit_unif
 -- name    : GlobalTheory.UMin.KeySmall.key_unit_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:05:28.430705+00:00
 -- url     : https://prove2.me/theorems/9342caae-3bd7-5409-9cc1-7614236e6da1

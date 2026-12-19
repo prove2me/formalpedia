@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_a1.Thm_MultiQHT_proposition_6_1
 -- name    : MultiQHT.proposition_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:07:33.942189+00:00
 -- url     : https://prove2.me/theorems/79a1c329-1e32-5914-bb98-0e40445516d4

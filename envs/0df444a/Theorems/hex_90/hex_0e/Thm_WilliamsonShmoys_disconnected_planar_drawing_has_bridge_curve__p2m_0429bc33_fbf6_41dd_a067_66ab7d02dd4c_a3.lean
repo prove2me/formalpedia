@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_0e.Thm_WilliamsonShmoys_disconnected_planar_drawing_has_bridge_curve__p2m_0429bc33_fbf6_41dd_a067_66ab7d02dd4c_a3
 -- name    : WilliamsonShmoys.disconnected_planar_drawing_has_bridge_curve__p2m_0429bc33_fbf6_41dd_a067_66ab7d02dd4c_a3
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T23:57:22.234462+00:00
 -- url     : https://prove2.me/theorems/900e7e40-4ceb-4ae8-a941-0f4c07ea09ea

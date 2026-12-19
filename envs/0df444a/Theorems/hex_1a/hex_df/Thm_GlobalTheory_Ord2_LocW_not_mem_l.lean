@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_df.Thm_GlobalTheory_Ord2_LocW_not_mem_l
 -- name    : GlobalTheory.Ord2.LocW.not_mem_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:27:02.521071+00:00
 -- url     : https://prove2.me/theorems/1adfff2b-0ce7-5993-a412-cbc7f9ded62b

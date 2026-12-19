@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_be.Thm_GlobalTheory_ColRows_rowsU_of_colPins_alt
 -- name    : GlobalTheory.ColRows.rowsU_of_colPins_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:06:38.694858+00:00
 -- url     : https://prove2.me/theorems/b2be5d2e-4a5c-5a11-a256-9de8344b68c6

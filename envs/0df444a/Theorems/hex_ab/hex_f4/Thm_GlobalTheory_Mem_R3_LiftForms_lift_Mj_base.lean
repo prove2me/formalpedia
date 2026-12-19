@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f4.Thm_GlobalTheory_Mem_R3_LiftForms_lift_Mj_base
 -- name    : GlobalTheory.Mem.R3.LiftForms.lift_Mj_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:17:26.802553+00:00
 -- url     : https://prove2.me/theorems/abf48ac3-52c2-54ba-b097-aab30d7a90a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_f6.Thm_UpperTheory_V_Hi_Up_pt_cont
 -- name    : UpperTheory.V.Hi.Up.pt_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:33:49.035287+00:00
 -- url     : https://prove2.me/theorems/2df65685-fc55-5187-b376-603b51212835

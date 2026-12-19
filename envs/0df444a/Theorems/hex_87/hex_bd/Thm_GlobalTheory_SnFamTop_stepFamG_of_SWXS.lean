@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_bd.Thm_GlobalTheory_SnFamTop_stepFamG_of_SWXS
 -- name    : GlobalTheory.SnFamTop.stepFamG_of_SWXS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:19:48.007399+00:00
 -- url     : https://prove2.me/theorems/87bdd15d-3776-52cd-aba0-e61d5e4e511c

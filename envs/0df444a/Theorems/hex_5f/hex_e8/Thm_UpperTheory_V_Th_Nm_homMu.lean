@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_e8.Thm_UpperTheory_V_Th_Nm_homMu
 -- name    : UpperTheory.V.Th.Nm.homMu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:28:33.10914+00:00
 -- url     : https://prove2.me/theorems/5fe8f363-f4df-59ea-91d5-766ba3d65d93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_0d.Thm_GlobalTheory_UnipThetaTerm_form_mulVec
 -- name    : GlobalTheory.UnipThetaTerm.form_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:26:10.575826+00:00
 -- url     : https://prove2.me/theorems/3f0dda88-86df-5b46-8801-668337539b49

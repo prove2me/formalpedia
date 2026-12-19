@@ -68458,7 +68458,7 @@
 {"parent": "Monodromy.ReversibleCompilation.counter_departure", "child": "Monodromy.StagedProgram.haltSignal_embed", "via": ["solution"]}
 {"parent": "Monodromy.ReversibleCompilation.counter_departure", "child": "Monodromy_Continuation", "via": ["solution"]}
 {"parent": "Monodromy.ReversibleCompilation.counter_departure", "child": "Monodromy_Counter", "via": ["solution", "statement"]}
-{"parent": "Monodromy.ReversibleCompilation.cycle_step", "child": "Monodromy_Counter", "via": ["statement"]}
+{"parent": "Monodromy.ReversibleCompilation.cycle_step", "child": "Monodromy_Counter", "via": ["solution", "statement"]}
 {"parent": "Monodromy.ReversibleCompilation.marked_firstReturn", "child": "Monodromy_FormalCompilation", "via": ["statement"]}
 {"parent": "Monodromy.ReversibleCompilation.step_reaches", "child": "Monodromy.Counter.Reversible.step_iff", "via": ["solution"]}
 {"parent": "Monodromy.ReversibleCompilation.step_reaches", "child": "Monodromy.ReversibleCompilation.cycle_step", "via": ["solution"]}
@@ -99877,13 +99877,13 @@
 {"parent": "NeedPersuasion_FirstBest_Objects", "child": "NeedPersuasion_FirstBest_Model", "via": ["statement"]}
 {"parent": "NeedPersuasion_FullInfo_Constants", "child": "NeedPersuasion_FullInfo_Model", "via": ["statement"]}
 {"parent": "NeedPersuasion_Homog_BetaFi", "child": "NeedPersuasion_Homog_Model", "via": ["statement"]}
-{"parent": "NegAdPosition.CoLocate.eq_A5_corrected", "child": "NegAdPosition_CoLocate_Model", "via": ["statement"]}
-{"parent": "NegAdPosition.CoLocate.eq_A6_corrected", "child": "NegAdPosition_CoLocate_Model", "via": ["statement"]}
-{"parent": "NegAdPosition.CoLocate.lemma_1", "child": "NegAdPosition_CoLocate_Model", "via": ["statement"]}
+{"parent": "NegAdPosition.CoLocate.eq_A5_corrected", "child": "NegAdPosition_CoLocate_Model", "via": ["solution", "statement"]}
+{"parent": "NegAdPosition.CoLocate.eq_A6_corrected", "child": "NegAdPosition_CoLocate_Model", "via": ["solution", "statement"]}
+{"parent": "NegAdPosition.CoLocate.lemma_1", "child": "NegAdPosition_CoLocate_Model", "via": ["solution", "statement"]}
 {"parent": "NegAdPosition.CoLocate.lemma_2", "child": "NegAdPosition_CoLocate_Model", "via": ["statement"]}
 {"parent": "NegAdPosition.CoLocate.lemma_3", "child": "NegAdPosition_CoLocate_Model", "via": ["statement"]}
 {"parent": "NegAdPosition.CoLocate.lemma_4", "child": "NegAdPosition_CoLocate_Model", "via": ["statement"]}
-{"parent": "NegAdPosition.CoLocate.lemma_5_corrected", "child": "NegAdPosition_CoLocate_Model", "via": ["statement"]}
+{"parent": "NegAdPosition.CoLocate.lemma_5_corrected", "child": "NegAdPosition_CoLocate_Model", "via": ["solution", "statement"]}
 {"parent": "NegAdPosition.CoLocate.proposition_2", "child": "NegAdPosition_CoLocate_Model", "via": ["solution", "statement"]}
 {"parent": "NegAdPosition.CoLocate.table_1_apart", "child": "NegAdPosition_CoLocate_Model", "via": ["statement"]}
 {"parent": "NegAdPosition.CoLocate.table_1_colocation", "child": "NegAdPosition_CoLocate_Model", "via": ["statement"]}

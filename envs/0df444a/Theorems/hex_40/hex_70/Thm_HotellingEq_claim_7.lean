@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_70.Thm_HotellingEq_claim_7
 -- name    : HotellingEq.claim_7
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:13:41.40847+00:00
 -- url     : https://prove2.me/theorems/4070014d-0a6d-56c4-9a2b-2f6fb802f4ea

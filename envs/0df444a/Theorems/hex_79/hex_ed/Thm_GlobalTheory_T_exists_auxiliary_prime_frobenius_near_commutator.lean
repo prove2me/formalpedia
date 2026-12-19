@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ed.Thm_GlobalTheory_T_exists_auxiliary_prime_frobenius_near_commutator
 -- name    : GlobalTheory.T.exists_auxiliary_prime_frobenius_near_commutator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:37:22.71649+00:00
 -- url     : https://prove2.me/theorems/79ed090b-8e4a-5933-9f44-0a1387e29e37

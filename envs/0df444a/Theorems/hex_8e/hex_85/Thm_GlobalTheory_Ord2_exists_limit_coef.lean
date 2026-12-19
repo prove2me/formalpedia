@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_85.Thm_GlobalTheory_Ord2_exists_limit_coef
 -- name    : GlobalTheory.Ord2.exists_limit_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:44:41.054687+00:00
 -- url     : https://prove2.me/theorems/8e857da0-e4bd-562d-b96b-c6b157e3103b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_fb.Thm_GlobalTheory_ConeSmallLawC_coneI_lawC
 -- name    : GlobalTheory.ConeSmallLawC.coneI_lawC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:16:25.378111+00:00
 -- url     : https://prove2.me/theorems/83fb850b-4dc9-5650-bc78-12ad1696ef6b

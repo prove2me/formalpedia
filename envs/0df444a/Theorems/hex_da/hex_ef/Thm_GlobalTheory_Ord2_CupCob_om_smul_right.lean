@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ef.Thm_GlobalTheory_Ord2_CupCob_om_smul_right
 -- name    : GlobalTheory.Ord2.CupCob.om_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:40:37.110848+00:00
 -- url     : https://prove2.me/theorems/daef2d83-70e5-5e81-a27e-4e47734bd913

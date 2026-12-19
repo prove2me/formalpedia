@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_0a.Thm_GlobalTheory_CoefJoin_coef_of_finite
 -- name    : GlobalTheory.CoefJoin.coef_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T10:15:20.441028+00:00
 -- url     : https://prove2.me/theorems/190a336c-2836-5df3-ae31-c752b8d7bfc9

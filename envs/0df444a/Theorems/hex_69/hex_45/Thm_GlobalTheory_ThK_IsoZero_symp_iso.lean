@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_45.Thm_GlobalTheory_ThK_IsoZero_symp_iso
 -- name    : GlobalTheory.ThK.IsoZero.symp_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:17:16.871488+00:00
 -- url     : https://prove2.me/theorems/69451671-da0b-5598-846b-97eaa789b879

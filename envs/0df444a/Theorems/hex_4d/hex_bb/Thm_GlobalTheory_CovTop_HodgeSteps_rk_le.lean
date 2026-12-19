@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_bb.Thm_GlobalTheory_CovTop_HodgeSteps_rk_le
 -- name    : GlobalTheory.CovTop.HodgeSteps.rk_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:08:41.894289+00:00
 -- url     : https://prove2.me/theorems/4dbbc5a5-55c9-5654-b0e9-1689a5fd0a37

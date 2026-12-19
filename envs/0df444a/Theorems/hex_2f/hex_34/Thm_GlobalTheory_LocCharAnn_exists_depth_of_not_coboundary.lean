@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_34.Thm_GlobalTheory_LocCharAnn_exists_depth_of_not_coboundary
 -- name    : GlobalTheory.LocCharAnn.exists_depth_of_not_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:46:38.839033+00:00
 -- url     : https://prove2.me/theorems/2f341ca1-f943-522a-b087-6d6f01cb60ad

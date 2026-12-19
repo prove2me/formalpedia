@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_57.Thm_UpperTheory_V_Ws_Pu_noOm
 -- name    : UpperTheory.V.Ws.Pu.noOm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:15:06.459094+00:00
 -- url     : https://prove2.me/theorems/e757b612-b285-5f99-8c0e-5edf9296bc8e

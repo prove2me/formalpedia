@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_75.Thm_GlobalTheory_ThK_ConePlane_exists_plane_model_ev
 -- name    : GlobalTheory.ThK.ConePlane.exists_plane_model_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:40:40.757276+00:00
 -- url     : https://prove2.me/theorems/b3756ba8-3206-5511-9488-288f5ad2de32

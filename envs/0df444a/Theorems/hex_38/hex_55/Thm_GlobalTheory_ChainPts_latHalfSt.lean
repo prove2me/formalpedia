@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_55.Thm_GlobalTheory_ChainPts_latHalfSt
 -- name    : GlobalTheory.ChainPts.latHalfSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:57:02.303806+00:00
 -- url     : https://prove2.me/theorems/38559e4c-0e32-5f1a-8812-074b7f2f2e1b

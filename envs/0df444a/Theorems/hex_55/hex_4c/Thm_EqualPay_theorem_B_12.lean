@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_4c.Thm_EqualPay_theorem_B_12
 -- name    : EqualPay.theorem_B_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:44:25.11551+00:00
 -- url     : https://prove2.me/theorems/554c6efd-be2a-5269-87ca-e8bdeb25b8f9

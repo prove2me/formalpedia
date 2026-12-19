@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a4.Thm_WilliamsonShmoys_planar_drawing_insert_edge_from_components
 -- name    : WilliamsonShmoys.planar_drawing_insert_edge_from_components
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T16:15:14.417202+00:00
 -- url     : https://prove2.me/theorems/c2a497b0-0886-48fb-a8c8-80700f0d36f6

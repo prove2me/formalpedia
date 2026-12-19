@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_56.Thm_GlobalTheory_SerThird_cenLoc_third
 -- name    : GlobalTheory.SerThird.cenLoc_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T09:51:30.586107+00:00
 -- url     : https://prove2.me/theorems/d856593a-350f-5baa-81ec-c54475c24c42

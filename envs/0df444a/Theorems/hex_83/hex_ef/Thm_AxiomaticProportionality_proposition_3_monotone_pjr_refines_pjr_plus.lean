@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ef.Thm_AxiomaticProportionality_proposition_3_monotone_pjr_refines_pjr_plus
 -- name    : AxiomaticProportionality.proposition_3_monotone_pjr_refines_pjr_plus
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:37:14.39646+00:00
 -- url     : https://prove2.me/theorems/83ef2b27-b883-5d90-9262-420077084ac9

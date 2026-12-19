@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a4.Thm_GlobalTheory_T_config_b_eigen_integral_haar
 -- name    : GlobalTheory.T.config_b_eigen_integral_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:21:51.202518+00:00
 -- url     : https://prove2.me/theorems/58a47e01-d173-510f-aae9-c2677521f656

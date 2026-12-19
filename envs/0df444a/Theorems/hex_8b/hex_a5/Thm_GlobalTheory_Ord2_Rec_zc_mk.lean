@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a5.Thm_GlobalTheory_Ord2_Rec_zc_mk
 -- name    : GlobalTheory.Ord2.Rec.zc_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:41:08.734874+00:00
 -- url     : https://prove2.me/theorems/8ba5cfe9-2738-599b-a2e9-badd6153e661

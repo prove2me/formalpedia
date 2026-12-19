@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_f9.Thm_IncentInfoAcq_lemma_8
 -- name    : IncentInfoAcq.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T22:00:57.898628+00:00
 -- url     : https://prove2.me/theorems/e5f9848b-1fd8-5b7b-b222-3a59ea0cda87

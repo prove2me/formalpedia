@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_31.Thm_GlobalTheory_ThK_levi_evaluation_triple
 -- name    : GlobalTheory.ThK.levi_evaluation_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:55:59.25209+00:00
 -- url     : https://prove2.me/theorems/1d315c93-000b-5a56-b193-5b67001b16e5

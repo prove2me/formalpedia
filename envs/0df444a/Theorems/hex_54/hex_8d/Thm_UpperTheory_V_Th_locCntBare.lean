@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_8d.Thm_UpperTheory_V_Th_locCntBare
 -- name    : UpperTheory.V.Th.locCntBare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:46:11.938695+00:00
 -- url     : https://prove2.me/theorems/548df76c-9cb1-5089-97b2-fc8e892caf03

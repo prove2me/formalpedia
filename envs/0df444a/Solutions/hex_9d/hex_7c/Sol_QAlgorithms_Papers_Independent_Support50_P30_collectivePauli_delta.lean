@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QAlgorithms.Papers.Independent.Support50.P30.collectivePauli_delta
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-12-17T21:37:47.83479+00:00
 -- url     : https://prove2.me/submissions/7b84fec4-64bf-44f2-98e6-55a72a18f9af
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_2f.hex_68.Thm_QAlgorithms_Papers_Independent_Support50_P30_kLocalPauli_formulas
 import Definitions.hex_08.hex_c3.Def_QAlgorithms_Papers_Independent_Support50_P30

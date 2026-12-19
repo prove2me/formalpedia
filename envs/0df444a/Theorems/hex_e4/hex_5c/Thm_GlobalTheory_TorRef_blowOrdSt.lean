@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_5c.Thm_GlobalTheory_TorRef_blowOrdSt
 -- name    : GlobalTheory.TorRef.blowOrdSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T01:00:15.126265+00:00
 -- url     : https://prove2.me/theorems/e45c39a8-2df3-5039-ae59-92833aefae56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_43.Thm_UpperTheory_TNZ_Grp_step_exGrp
 -- name    : UpperTheory.TNZ.Grp.step_exGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:52:43.790487+00:00
 -- url     : https://prove2.me/theorems/3d431097-6927-54bd-8fbb-4fc5a9eb492e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_06.Thm_GlobalTheory_T_continuous_galoisRepRankTwoTateDual_of_ordinaryNormalForm
 -- name    : GlobalTheory.T.continuous_galoisRepRankTwoTateDual_of_ordinaryNormalForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:52:28.65649+00:00
 -- url     : https://prove2.me/theorems/4f064042-899c-5e8c-ab53-122d32a5d95a

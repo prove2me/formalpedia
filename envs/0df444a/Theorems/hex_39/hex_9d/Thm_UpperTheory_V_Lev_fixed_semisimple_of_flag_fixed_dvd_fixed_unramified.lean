@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_9d.Thm_UpperTheory_V_Lev_fixed_semisimple_of_flag_fixed_dvd_fixed_unramified
 -- name    : UpperTheory.V.Lev.fixed_semisimple_of_flag_fixed_dvd_fixed_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:18:40.838314+00:00
 -- url     : https://prove2.me/theorems/399da6f8-9ccd-5a70-9968-8528a35049d0

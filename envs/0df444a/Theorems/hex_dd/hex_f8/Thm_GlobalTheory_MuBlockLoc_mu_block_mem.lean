@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f8.Thm_GlobalTheory_MuBlockLoc_mu_block_mem
 -- name    : GlobalTheory.MuBlockLoc.mu_block_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T09:10:54.986937+00:00
 -- url     : https://prove2.me/theorems/ddf82440-714f-5226-af08-b8ecdbcc1888

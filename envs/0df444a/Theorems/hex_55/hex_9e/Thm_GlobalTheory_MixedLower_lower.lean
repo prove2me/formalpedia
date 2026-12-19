@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9e.Thm_GlobalTheory_MixedLower_lower
 -- name    : GlobalTheory.MixedLower.lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-17T23:10:25.634308+00:00
 -- url     : https://prove2.me/theorems/559ec875-a0af-55a6-9780-7d887f5c4044

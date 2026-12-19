@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_c3.Thm_GlobalTheory_T_kernelSite_series_independent_away_from_place_over_p
 -- name    : GlobalTheory.T.kernelSite_series_independent_away_from_place_over_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T02:44:23.473761+00:00
 -- url     : https://prove2.me/theorems/eac337f7-5050-5131-a4a0-fbfefce4e1c2

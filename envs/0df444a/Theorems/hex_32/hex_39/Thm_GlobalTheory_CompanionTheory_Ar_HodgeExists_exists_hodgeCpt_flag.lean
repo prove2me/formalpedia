@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_39.Thm_GlobalTheory_CompanionTheory_Ar_HodgeExists_exists_hodgeCpt_flag
 -- name    : GlobalTheory.CompanionTheory.Ar.HodgeExists.exists_hodgeCpt_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:58.486012+00:00
 -- url     : https://prove2.me/theorems/32394a54-ea99-5576-a0a4-c264177d3437

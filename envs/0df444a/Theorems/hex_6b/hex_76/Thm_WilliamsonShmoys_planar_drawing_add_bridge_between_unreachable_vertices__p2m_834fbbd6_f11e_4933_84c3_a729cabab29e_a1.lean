@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_76.Thm_WilliamsonShmoys_planar_drawing_add_bridge_between_unreachable_vertices__p2m_834fbbd6_f11e_4933_84c3_a729cabab29e_a1
 -- name    : WilliamsonShmoys.planar_drawing_add_bridge_between_unreachable_vertices__p2m_834fbbd6_f11e_4933_84c3_a729cabab29e_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T12:12:41.181278+00:00
 -- url     : https://prove2.me/theorems/6b761602-ec4e-4b71-82d8-bcea18a590f0

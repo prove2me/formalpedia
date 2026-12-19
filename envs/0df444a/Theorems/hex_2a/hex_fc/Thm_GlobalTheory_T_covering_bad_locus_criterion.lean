@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_fc.Thm_GlobalTheory_T_covering_bad_locus_criterion
 -- name    : GlobalTheory.T.covering_bad_locus_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T02:38:31.576297+00:00
 -- url     : https://prove2.me/theorems/2afc142a-974c-53f4-96fd-f644498b0e7a

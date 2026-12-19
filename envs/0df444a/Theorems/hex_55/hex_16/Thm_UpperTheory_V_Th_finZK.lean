@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_16.Thm_UpperTheory_V_Th_finZK
 -- name    : UpperTheory.V.Th.finZK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:53:57.699309+00:00
 -- url     : https://prove2.me/theorems/55169e92-1b2a-5b14-9523-0dff2303be90

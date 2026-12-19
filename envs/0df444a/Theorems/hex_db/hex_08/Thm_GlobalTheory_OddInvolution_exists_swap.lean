@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_08.Thm_GlobalTheory_OddInvolution_exists_swap
 -- name    : GlobalTheory.OddInvolution.exists_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:45:53.063682+00:00
 -- url     : https://prove2.me/theorems/db083db6-ac6f-5382-ae05-5e5616d59517

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e1.Thm_AdaptiveRefresh_Main_Reduction_scheduler_runtime_carry_specifications
 -- name    : AdaptiveRefresh.Main.Reduction.scheduler_runtime_carry_specifications
--- status  : Open
+-- status  : Proved
 -- author  : @diandian
 -- created : 2026-12-17T00:02:38.913736+00:00
 -- url     : https://prove2.me/theorems/1ce1ebe2-7edd-58e0-a1ad-6b92ba57db66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b4.Thm_GlobalTheory_T_arithHilbertSamuel_nef_of_ample
 -- name    : GlobalTheory.T.arithHilbertSamuel_nef_of_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T10:13:28.58908+00:00
 -- url     : https://prove2.me/theorems/51b4a362-a853-52b7-9fb8-2384954858c3

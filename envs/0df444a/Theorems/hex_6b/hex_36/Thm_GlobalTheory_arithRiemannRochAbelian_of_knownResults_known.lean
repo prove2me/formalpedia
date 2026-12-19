@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_36.Thm_GlobalTheory_arithRiemannRochAbelian_of_knownResults_known
 -- name    : GlobalTheory.arithRiemannRochAbelian_of_knownResults_known
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:49:44.382016+00:00
 -- url     : https://prove2.me/theorems/6b364323-7de2-5cd0-a1b9-c8b46daf31f8

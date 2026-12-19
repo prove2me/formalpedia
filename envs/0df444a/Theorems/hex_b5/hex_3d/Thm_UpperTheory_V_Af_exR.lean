@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3d.Thm_UpperTheory_V_Af_exR
 -- name    : UpperTheory.V.Af.exR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:17:18.627439+00:00
 -- url     : https://prove2.me/theorems/b53da0c3-09a9-5039-a5f0-e634569b30ad

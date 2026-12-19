@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_51.Thm_GlobalTheory_T_connectedness_lemma_at_normal_point_logResolution
 -- name    : GlobalTheory.T.connectedness_lemma_at_normal_point_logResolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:03:10.959874+00:00
 -- url     : https://prove2.me/theorems/05511fe1-509e-51f3-8e1c-9290c42b7c0c

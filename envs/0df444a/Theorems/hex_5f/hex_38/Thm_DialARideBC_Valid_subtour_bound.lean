@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_38.Thm_DialARideBC_Valid_subtour_bound
 -- name    : DialARideBC.Valid.subtour_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T07:51:43.483143+00:00
 -- url     : https://prove2.me/theorems/5f389058-1c48-410c-b512-4c67ca113e2b

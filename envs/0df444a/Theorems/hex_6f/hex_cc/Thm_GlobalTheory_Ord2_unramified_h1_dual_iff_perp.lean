@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_cc.Thm_GlobalTheory_Ord2_unramified_h1_dual_iff_perp
 -- name    : GlobalTheory.Ord2.unramified_h1_dual_iff_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:00:54.203839+00:00
 -- url     : https://prove2.me/theorems/6fcc225b-e7fd-5061-b3f0-ae58bba556ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_d8.Thm_GlobalTheory_Ord2_AuxiliaryInertOddPrime_val_natCast_lt_one_iff
 -- name    : GlobalTheory.Ord2.AuxiliaryInertOddPrime.val_natCast_lt_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T10:46:51.616805+00:00
 -- url     : https://prove2.me/theorems/1ed8fc70-5e06-532d-98d6-2c754d455290

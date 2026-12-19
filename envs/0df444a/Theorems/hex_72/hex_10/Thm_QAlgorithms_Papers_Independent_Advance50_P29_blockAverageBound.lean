@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_10.Thm_QAlgorithms_Papers_Independent_Advance50_P29_blockAverageBound
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.blockAverageBound
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:20:50.572252+00:00
 -- url     : https://prove2.me/theorems/7210ede6-343a-4ef4-bcd6-be0d82539efc

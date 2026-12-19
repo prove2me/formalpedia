@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_78.Thm_GlobalTheory_HeckeFamilyMatrices_Semi_iter_mf
 -- name    : GlobalTheory.HeckeFamilyMatrices.Semi.iter_mf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:24:29.362767+00:00
 -- url     : https://prove2.me/theorems/1778c9ae-9bc2-59b4-927b-84e1f02507c5

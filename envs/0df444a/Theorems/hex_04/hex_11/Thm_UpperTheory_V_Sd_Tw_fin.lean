@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_11.Thm_UpperTheory_V_Sd_Tw_fin
 -- name    : UpperTheory.V.Sd.Tw.fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:26:03.314352+00:00
 -- url     : https://prove2.me/theorems/04111e9f-a26c-5c79-bc2a-a7a56708fbfb

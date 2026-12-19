@@ -2078,7 +2078,7 @@
 {"parent": "NetPriceDisc.Random.footnote_6", "child": "NetPriceDisc_Random_Model", "via": ["solution", "statement"]}
 {"parent": "NetPriceDisc.Random.lemma_5_2", "child": "NetPriceDisc_Random_Model", "via": ["solution", "statement"]}
 {"parent": "NetPriceDisc.Random.lemma_5_3", "child": "NetPriceDisc_Random_Model", "via": ["solution", "statement"]}
-{"parent": "NetPriceDisc.Random.lemma_5_5_i", "child": "NetPriceDisc_Random_Model", "via": ["statement"]}
+{"parent": "NetPriceDisc.Random.lemma_5_5_i", "child": "NetPriceDisc_Random_Model", "via": ["solution", "statement"]}
 {"parent": "NetPriceDisc.Random.lemma_5_5_ii", "child": "NetPriceDisc_Random_Model", "via": ["statement"]}
 {"parent": "NetPriceDisc.Random.theorem_5_1", "child": "NetPriceDisc.Random.eq_14", "via": ["solution"]}
 {"parent": "NetPriceDisc.Random.theorem_5_1", "child": "NetPriceDisc.Random.eq_29", "via": ["solution"]}
@@ -2132,7 +2132,7 @@
 {"parent": "NetServicePricing_optimalRevenue", "child": "NetServicePricing_Policy", "via": ["statement"]}
 {"parent": "NetServicePricing_optimalRevenue", "child": "NetServicePricing_revenue", "via": ["statement"]}
 {"parent": "NetServicePricing_revenue", "child": "NetServicePricing_consumption", "via": ["statement"]}
-{"parent": "NetTraffic.OnOffFBM.cond2_iff_dT", "child": "NetTraffic_OnOffFBM_Setting", "via": ["statement"]}
+{"parent": "NetTraffic.OnOffFBM.cond2_iff_dT", "child": "NetTraffic_OnOffFBM_Setting", "via": ["solution", "statement"]}
 {"parent": "NetTraffic.OnOffFBM.eq_2_5", "child": "NetTraffic_OnOffFBM_Setting", "via": ["statement"]}
 {"parent": "NetTraffic.OnOffFBM.eq_7_1", "child": "NetTraffic_OnOffFBM_Setting", "via": ["statement"]}
 {"parent": "NetTraffic.OnOffFBM.eq_7_4", "child": "NetTraffic_OnOffFBM_Setting", "via": ["statement"]}
@@ -2143,7 +2143,7 @@
 {"parent": "NetTraffic.OnOffStable.lemma_10", "child": "NetTraffic_OnOffStable_Setting", "via": ["statement"]}
 {"parent": "NetTraffic.OnOffStable.lemma_11", "child": "NetTraffic_OnOffStable_Setting", "via": ["statement"]}
 {"parent": "NetTraffic.OnOffStable.lemma_12_normalised", "child": "NetTraffic_OnOffStable_Setting", "via": ["statement"]}
-{"parent": "NetTraffic.OnOffStable.lemma_3", "child": "NetTraffic_OnOffStable_Setting", "via": ["statement"]}
+{"parent": "NetTraffic.OnOffStable.lemma_3", "child": "NetTraffic_OnOffStable_Setting", "via": ["solution", "statement"]}
 {"parent": "NetTraffic.OnOffStable.lemma_4", "child": "NetTraffic_OnOffStable_Setting", "via": ["statement"]}
 {"parent": "NetTraffic.OnOffStable.lemma_5", "child": "NetTraffic_OnOffStable_Setting", "via": ["statement"]}
 {"parent": "NetTraffic.OnOffStable.lemma_6", "child": "NetTraffic_OnOffStable_Setting", "via": ["statement"]}
@@ -2154,13 +2154,13 @@
 {"parent": "NetTraffic.PoissonFBM.G_stationary_increments", "child": "NetTraffic_PoissonFBM_Setting", "via": ["statement"]}
 {"parent": "NetTraffic.PoissonFBM.eq_2_14", "child": "NetTraffic_PoissonFBM_Setting", "via": ["statement"]}
 {"parent": "NetTraffic.PoissonFBM.eq_4_14", "child": "NetTraffic_PoissonFBM_Setting", "via": ["solution", "statement"]}
-{"parent": "NetTraffic.PoissonFBM.eq_4_9", "child": "NetTraffic_PoissonFBM_Setting", "via": ["statement"]}
+{"parent": "NetTraffic.PoissonFBM.eq_4_9", "child": "NetTraffic_PoissonFBM_Setting", "via": ["solution", "statement"]}
 {"parent": "NetTraffic.PoissonFBM.eq_6_3", "child": "NetTraffic_PoissonFBM_Setting", "via": ["statement"]}
 {"parent": "NetTraffic.PoissonFBM.eq_6_5_corrected", "child": "NetTraffic_PoissonFBM_Setting", "via": ["statement"]}
 {"parent": "NetTraffic.PoissonFBM.eq_6_8", "child": "NetTraffic_PoissonFBM_Setting", "via": ["statement"]}
 {"parent": "NetTraffic.PoissonFBM.increment_fourth_moment", "child": "NetTraffic_PoissonFBM_Setting", "via": ["statement"]}
 {"parent": "NetTraffic.PoissonFBM.lemma_1_fast", "child": "NetTraffic_PoissonFBM_Setting", "via": ["statement"]}
-{"parent": "NetTraffic.PoissonFBM.lemma_2_fast", "child": "NetTraffic_PoissonFBM_Setting", "via": ["statement"]}
+{"parent": "NetTraffic.PoissonFBM.lemma_2_fast", "child": "NetTraffic_PoissonFBM_Setting", "via": ["solution", "statement"]}
 {"parent": "NetTraffic.PoissonFBM.theorem_3_corrected", "child": "NetTraffic_PoissonFBM_Setting", "via": ["statement"]}
 {"parent": "NetTraffic.PoissonStable.eq_2_14", "child": "NetTraffic_PoissonStable_Setting", "via": ["statement"]}
 {"parent": "NetTraffic.PoissonStable.eq_4_15", "child": "NetTraffic_PoissonStable_Setting", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_4d.Thm_UpperTheory_Gal_UnramifiedFromSplittingCriterion_freshChar_holds
 -- name    : UpperTheory.Gal.UnramifiedFromSplittingCriterion.freshChar_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:32:43.836296+00:00
 -- url     : https://prove2.me/theorems/924da10a-98c4-5398-83b9-59cb950fadfc

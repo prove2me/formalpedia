@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_4a.Thm_FrictionAuction_proposition_4_2
 -- name    : FrictionAuction.proposition_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:30:52.272472+00:00
 -- url     : https://prove2.me/theorems/a04a1118-6e38-56d3-b870-24cb16869298

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_09.Thm_UpperTheory_TNZ_Grp_step_spOrd
 -- name    : UpperTheory.TNZ.Grp.step_spOrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:49:33.534167+00:00
 -- url     : https://prove2.me/theorems/270967b7-8c0c-544d-a223-7a238b8685ca

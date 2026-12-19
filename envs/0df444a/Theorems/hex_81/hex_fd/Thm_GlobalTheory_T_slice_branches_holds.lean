@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_fd.Thm_GlobalTheory_T_slice_branches_holds
 -- name    : GlobalTheory.T.slice_branches_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:40:39.198356+00:00
 -- url     : https://prove2.me/theorems/81fd41b2-0a98-5195-9fef-40e7432bf6a8

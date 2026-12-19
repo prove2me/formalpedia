@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_5d.Thm_GlobalTheory_CovTest_homog_swap_exists_of_ar_calc
 -- name    : GlobalTheory.CovTest.homog_swap_exists_of_ar_calc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T02:33:00.997682+00:00
 -- url     : https://prove2.me/theorems/0e5d94f3-b1c5-510f-8a3f-20ed3cfc2ef8

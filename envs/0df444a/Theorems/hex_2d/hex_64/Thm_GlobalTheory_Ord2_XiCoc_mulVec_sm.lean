@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_64.Thm_GlobalTheory_Ord2_XiCoc_mulVec_sm
 -- name    : GlobalTheory.Ord2.XiCoc.mulVec_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:14:32.592876+00:00
 -- url     : https://prove2.me/theorems/2d64ebbd-2beb-5389-969a-ef351c6f9fd4

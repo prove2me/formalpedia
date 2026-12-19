@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_7c.Thm_QAlgorithms_Papers_Independent_Support50_P30_collectivePauli_delta
 -- name    : QAlgorithms.Papers.Independent.Support50.P30.collectivePauli_delta
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-23T21:21:56.101063+00:00
 -- url     : https://prove2.me/theorems/9d7c2bc1-f184-4d9e-990c-cb45c8c8b697

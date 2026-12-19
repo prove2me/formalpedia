@@ -64128,13 +64128,13 @@
 {"parent": "DynApproxIdx_Main_NativeGroupNumericTags", "child": "DynApproxIdx_Main_NativeErrataBuckets", "via": ["statement"]}
 {"parent": "DynApproxIdx_Main_NativeGroupNumericTags", "child": "DynApproxIdx_Main_NativeSortNumericTags", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1075", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.adelicLattice_smul_mem_of_agree_away_from_place", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_SameOffRefl", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelicLattice_smul_mem_of_agree_away_from_place", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelicLattice_smul_mem_of_agree_away_from_place", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_AdelicLatticeSmulMemOfAgreeAwayFromPlaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelicLattice_smul_mem_of_agree_away_from_place", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_AdelicLatticeSmulMemOfAgreeAwayFromPlace", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelicLattice_smul_mem_of_agree_away_from_place", "child": "Formalism_LocalToGlobal_GroupLattices_TiedFamilies_TiePtOne", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelicLattice_smul_mem_of_agree_away_from_place", "child": "Formalism_SharpRestriction_GrowthBounds_ChartedClasses_ToLEInvApply", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelicLattice_smul_mem_of_agree_away_from_place", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ExistsMidLevIff", "via": ["statement"]}
+{"parent": "GlobalTheory.T.adelicLattice_smul_mem_of_agree_away_from_place", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_SameOffRefl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelicLattice_smul_mem_of_agree_away_from_place", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelicLattice_smul_mem_of_agree_away_from_place", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_AdelicLatticeSmulMemOfAgreeAwayFromPlaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelicLattice_smul_mem_of_agree_away_from_place", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_AdelicLatticeSmulMemOfAgreeAwayFromPlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelicLattice_smul_mem_of_agree_away_from_place", "child": "Formalism_LocalToGlobal_GroupLattices_TiedFamilies_TiePtOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelicLattice_smul_mem_of_agree_away_from_place", "child": "Formalism_SharpRestriction_GrowthBounds_ChartedClasses_ToLEInvApply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelicLattice_smul_mem_of_agree_away_from_place", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ExistsMidLevIff", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DvdOfValuationLeAllDvr", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_PsiCoordExistsUniqueUpToUnitLocal", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DvdOfValuationLeAllDvr", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DvdOfValuationLeAllDvr", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_MemRangeOfForallHeightEqOneOfIsReflexive", "via": ["statement"]}

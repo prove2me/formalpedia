@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_f8.Thm_GlobalTheory_T_kawamata_viehweg_spreading
 -- name    : GlobalTheory.T.kawamata_viehweg_spreading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:25:50.743056+00:00
 -- url     : https://prove2.me/theorems/2df8c1d5-8b62-5dfa-8fe8-8231d3d29486

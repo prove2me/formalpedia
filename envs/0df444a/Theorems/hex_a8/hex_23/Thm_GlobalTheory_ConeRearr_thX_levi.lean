@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_23.Thm_GlobalTheory_ConeRearr_thX_levi
 -- name    : GlobalTheory.ConeRearr.thX_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:11:49.943708+00:00
 -- url     : https://prove2.me/theorems/a823eddc-9396-5d17-ab85-bdf98cf6f282

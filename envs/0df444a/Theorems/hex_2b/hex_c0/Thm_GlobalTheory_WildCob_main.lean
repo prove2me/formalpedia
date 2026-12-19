@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_c0.Thm_GlobalTheory_WildCob_main
 -- name    : GlobalTheory.WildCob.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:53:25.484472+00:00
 -- url     : https://prove2.me/theorems/2bc06a3e-8f03-5772-8121-e92f38a836a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_19.Thm_DemandTypeContracts_lemma_C_2
 -- name    : DemandTypeContracts.lemma_C_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:03:39.320991+00:00
 -- url     : https://prove2.me/theorems/9d1989c1-01e1-5f72-9237-3e8d6cd789e7

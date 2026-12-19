@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_4e.Thm_UpperTheory_CBC_SConjSatR_holds
 -- name    : UpperTheory.CBC.SConjSatR_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:19:07.135257+00:00
 -- url     : https://prove2.me/theorems/054e816e-f8a7-556d-a1ab-341b071654eb

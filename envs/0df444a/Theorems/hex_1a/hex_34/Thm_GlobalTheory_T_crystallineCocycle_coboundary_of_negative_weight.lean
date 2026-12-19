@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_34.Thm_GlobalTheory_T_crystallineCocycle_coboundary_of_negative_weight
 -- name    : GlobalTheory.T.crystallineCocycle_coboundary_of_negative_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:45:44.379951+00:00
 -- url     : https://prove2.me/theorems/1a34fba2-f83a-5b86-9198-de00b61f0cb8

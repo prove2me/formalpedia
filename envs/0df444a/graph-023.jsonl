@@ -20165,7 +20165,7 @@
 {"parent": "MatchedUCLB_slope", "child": "MatchedUCLB_phaseH", "via": ["statement"]}
 {"parent": "MatchedUCLB_smoothMax", "child": "MatchedUCLB_psi", "via": ["statement"]}
 {"parent": "MatchedUCLB_theta", "child": "MatchedUCLB_a0", "via": ["statement"]}
-{"parent": "MatchingDelays.Linear.offline_equivalence", "child": "MatchingDelays_Linear_Instance", "via": ["statement"]}
+{"parent": "MatchingDelays.Linear.offline_equivalence", "child": "MatchingDelays_Linear_Instance", "via": ["solution", "statement"]}
 {"parent": "MatchingDelays_Linear_Execution", "child": "MatchingDelays_Linear_Policy", "via": ["statement"]}
 {"parent": "MatchingDelays_Linear_Policy", "child": "MatchingDelays_Linear_Instance", "via": ["statement"]}
 {"parent": "MatchingGFT.TightE.corollary_3_3", "child": "MatchingGFT_TightE_Market", "via": ["solution", "statement"]}
@@ -27409,8 +27409,8 @@
 {"parent": "MatroidProphetKW.RankOne.Supplement.theorem_1", "child": "MatroidProphetKW_Single_Algorithm", "via": ["solution", "statement"]}
 {"parent": "MatroidProphetKW.RankOne.Supplement.theorem_1", "child": "MatroidProphetKW_Single_Setting", "via": ["solution", "statement"]}
 {"parent": "MatroidProphetKW.RankOne.half_mean_threshold", "child": "MatroidProphetKW_RankOne_Setting", "via": ["solution", "statement"]}
-{"parent": "MatroidProphetKW.RankOne.tail_bound", "child": "MatroidProphetKW_RankOne_Setting", "via": ["statement"]}
-{"parent": "MatroidProphetKW.RankOne.tail_bound_max", "child": "MatroidProphetKW_RankOne_Setting", "via": ["statement"]}
+{"parent": "MatroidProphetKW.RankOne.tail_bound", "child": "MatroidProphetKW_RankOne_Setting", "via": ["solution", "statement"]}
+{"parent": "MatroidProphetKW.RankOne.tail_bound_max", "child": "MatroidProphetKW_RankOne_Setting", "via": ["solution", "statement"]}
 {"parent": "MatroidProphetKW.RankOne.upper_tail", "child": "MatroidProphetKW_RankOne_Setting", "via": ["solution", "statement"]}
 {"parent": "MatroidProphetKW.Single.eq_11", "child": "MatroidProphetKW_Single_Online", "via": ["statement"]}
 {"parent": "MatroidProphetKW.Single.eq_11", "child": "MatroidProphetKW_Single_Setting", "via": ["statement"]}

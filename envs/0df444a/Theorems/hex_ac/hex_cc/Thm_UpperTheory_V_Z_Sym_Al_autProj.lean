@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_cc.Thm_UpperTheory_V_Z_Sym_Al_autProj
 -- name    : UpperTheory.V.Z.Sym.Al.autProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:29:00.697172+00:00
 -- url     : https://prove2.me/theorems/accc9ab3-0ceb-5927-982c-be7c064c85ca

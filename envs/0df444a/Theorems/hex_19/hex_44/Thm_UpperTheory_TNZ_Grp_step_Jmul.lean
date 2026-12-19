@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_44.Thm_UpperTheory_TNZ_Grp_step_Jmul
 -- name    : UpperTheory.TNZ.Grp.step_Jmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:31:14.918357+00:00
 -- url     : https://prove2.me/theorems/194496d0-77a2-5676-8e58-e871f2f03f25

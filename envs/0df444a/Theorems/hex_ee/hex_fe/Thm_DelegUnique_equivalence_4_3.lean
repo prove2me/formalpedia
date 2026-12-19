@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_fe.Thm_DelegUnique_equivalence_4_3
 -- name    : DelegUnique.equivalence_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:57:30.259858+00:00
 -- url     : https://prove2.me/theorems/eefeaa17-8ed3-5181-ba8b-5a4b83bbb04d

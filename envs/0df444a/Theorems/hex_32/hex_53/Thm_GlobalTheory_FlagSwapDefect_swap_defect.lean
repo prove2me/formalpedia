@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_53.Thm_GlobalTheory_FlagSwapDefect_swap_defect
 -- name    : GlobalTheory.FlagSwapDefect.swap_defect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T02:16:22.878817+00:00
 -- url     : https://prove2.me/theorems/3253141c-5d1f-5e9c-82d5-80781dfdb9a5

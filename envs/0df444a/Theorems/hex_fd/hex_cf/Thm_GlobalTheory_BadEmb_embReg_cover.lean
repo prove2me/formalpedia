@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_cf.Thm_GlobalTheory_BadEmb_embReg_cover
 -- name    : GlobalTheory.BadEmb.embReg_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:49:40.188404+00:00
 -- url     : https://prove2.me/theorems/fdcf4a90-6e27-5e42-8b7b-ec9fcf8b638c

@@ -55804,8 +55804,8 @@
 {"parent": "TreewidthApprox.Pushed.folklore_separation", "child": "TreewidthApprox_Pushed_Setting", "via": ["statement"]}
 {"parent": "TreewidthApprox.Pushed.four_inequalities", "child": "TreewidthApprox_Pushed_Setting", "via": ["solution", "statement"]}
 {"parent": "TreewidthApprox.Pushed.glue_terminal_sep", "child": "TreewidthApprox_Pushed_Setting", "via": ["solution", "statement"]}
-{"parent": "TreewidthApprox.Pushed.lemma_2_1", "child": "RobertsonSeymour1986_GM5_TreewidthLE", "via": ["statement"]}
-{"parent": "TreewidthApprox.Pushed.lemma_2_1", "child": "TreewidthApprox_Pushed_Setting", "via": ["statement"]}
+{"parent": "TreewidthApprox.Pushed.lemma_2_1", "child": "RobertsonSeymour1986_GM5_TreewidthLE", "via": ["solution", "statement"]}
+{"parent": "TreewidthApprox.Pushed.lemma_2_1", "child": "TreewidthApprox_Pushed_Setting", "via": ["solution", "statement"]}
 {"parent": "TreewidthApprox.Pushed.lemma_6_5", "child": "RobertsonSeymour1986_GM5_TreewidthLE", "via": ["solution", "statement"]}
 {"parent": "TreewidthApprox.Pushed.lemma_6_5", "child": "TreewidthApprox_Pushed_Setting", "via": ["solution", "statement"]}
 {"parent": "TreewidthApprox.Pushed.packing_argument", "child": "TreewidthApprox_Pushed_Setting", "via": ["solution", "statement"]}

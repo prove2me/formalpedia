@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_71.Thm_IdentifyControl_KR_ugc_loopless
 -- name    : IdentifyControl.KR.ugc_loopless
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T12:22:56.768054+00:00
 -- url     : https://prove2.me/theorems/8c711a91-a939-5fdd-a50f-8fdaf90764e4

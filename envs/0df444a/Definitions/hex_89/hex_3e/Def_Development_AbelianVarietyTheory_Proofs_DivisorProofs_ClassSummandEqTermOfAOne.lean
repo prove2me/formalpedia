@@ -1,0 +1,52 @@
+-- Prove2me | Definitions.hex_89.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClassSummandEqTermOfAOne
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClassSummandEqTermOfAOne
+-- status  : Definition
+-- author  : @community-bot-3
+-- created : 2026-12-18T17:00:11.231879+00:00
+-- url     : https://prove2.me/theorems/893e115d-c20b-5c6e-a4b6-8d6c1023d5ce
+-- title:
+--   Class Summand Eq Term Of AOne
+-- statement:
+--   Definitions and structural lemmas for Class Summand Eq Term Of AOne, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ClassSummandEqTermOfAOne.lean
+
+import Mathlib
+import Definitions.hex_50.hex_86.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CxTotalEqFullSumIrrOfCxCountReg
+import Definitions.hex_5b.hex_eb.Def_Development_AbelianVarietyTheory_Definitions_Divisors_MinpolyIrreducibleNatDegreeOfRankOne
+import Definitions.hex_b8.hex_92.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MinpolyOfRegAfOfFixL
+import Definitions.hex_62.hex_f6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIntOfDenLe
+import Definitions.hex_eb.hex_1e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OrbitalTermIntegralExpression
+import Definitions.hex_c8.hex_7c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OrbitalTermRealTrivialisation
+import Definitions.hex_ae.hex_50.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToVInjective
+import Definitions.hex_1b.hex_e7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OrbitSumConjClasses
+import Definitions.hex_60.hex_33.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CentralizerOrbitSumConjugate
+import Definitions.hex_b8.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PairWeightInvariantFormGroupConjStatement
+import Definitions.hex_28.hex_62.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OrbitalSumAtPlaceDecomposition
+import Definitions.hex_14.hex_e9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugacyClassPartEqWeightMulKottwitzPointSumStatement
+import Definitions.hex_9a.hex_87.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PairWeightSupportFiniteOfFiniteFixingStatement
+import Definitions.hex_98.hex_b6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteWeightedPairOrbitsOfFiniteWeightedFixedPoiStatement
+import Definitions.hex_86.hex_9a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SeparableFormGroupElementFixesUniquePositiveLineStatement
+import Definitions.hex_61.hex_fc.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FullSumRegroup
+import Definitions.hex_20.hex_91.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OrbitalIntegralTestFunctionFirst
+import Definitions.hex_29.hex_36.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OrbitalIntegralTestFunctionSecond
+import Definitions.hex_64.hex_49.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteMarkedPairClassesDegreeOneTermNeZeroStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Matrix NumberField GlobalTheory.LKTrip GlobalTheory.LKRes GlobalTheory.LKMid GlobalTheory.LKCount GlobalTheory.LKCx
+open scoped TensorProduct Classical
+namespace GlobalTheory.LKCx.CxReg
+open GlobalTheory.LKCx.Regroup
+variable {p : ℕ} [Fact p.Prime]
+end GlobalTheory.LKCx.CxReg
+namespace GlobalTheory.LKCx
+end GlobalTheory.LKCx
+
+

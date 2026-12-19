@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_f1.Thm_HotellingEq_claim_9
 -- name    : HotellingEq.claim_9
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:11:53.391369+00:00
 -- url     : https://prove2.me/theorems/05f15b8d-3ce4-56da-8d0a-01fdadd71582

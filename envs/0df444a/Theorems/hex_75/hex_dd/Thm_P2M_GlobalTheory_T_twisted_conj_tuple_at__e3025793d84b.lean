@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_dd.Thm_P2M_GlobalTheory_T_twisted_conj_tuple_at__e3025793d84b
 -- name    : P2M_GlobalTheory_T_twisted_conj_tuple_at__e3025793d84b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:22.334026+00:00
 -- url     : https://prove2.me/theorems/75dd792b-ee7e-547a-934a-04ec9a99c712

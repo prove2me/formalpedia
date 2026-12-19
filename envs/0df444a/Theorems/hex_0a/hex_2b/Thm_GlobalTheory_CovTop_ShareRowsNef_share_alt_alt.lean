@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_2b.Thm_GlobalTheory_CovTop_ShareRowsNef_share_alt_alt
 -- name    : GlobalTheory.CovTop.ShareRowsNef.share_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:30:26.505743+00:00
 -- url     : https://prove2.me/theorems/0a2b921b-1914-59af-8dee-6f0a0ca8472a

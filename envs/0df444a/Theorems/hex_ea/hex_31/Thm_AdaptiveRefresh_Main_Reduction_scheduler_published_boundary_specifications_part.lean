@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_31.Thm_AdaptiveRefresh_Main_Reduction_scheduler_published_boundary_specifications_part
 -- name    : AdaptiveRefresh.Main.Reduction.scheduler_published_boundary_specifications_part
--- status  : Open
+-- status  : Proved
 -- author  : @diandian
 -- created : 2026-12-17T01:23:19.094747+00:00
 -- url     : https://prove2.me/theorems/ea31a4ba-4da1-5e43-a200-f3f49def87c1

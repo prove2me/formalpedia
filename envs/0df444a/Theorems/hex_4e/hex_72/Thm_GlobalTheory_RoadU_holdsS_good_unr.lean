@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_72.Thm_GlobalTheory_RoadU_holdsS_good_unr
 -- name    : GlobalTheory.RoadU.holdsS_good_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:31:48.438015+00:00
 -- url     : https://prove2.me/theorems/4e7286e4-4dc2-52cf-92d4-ca619af3f768

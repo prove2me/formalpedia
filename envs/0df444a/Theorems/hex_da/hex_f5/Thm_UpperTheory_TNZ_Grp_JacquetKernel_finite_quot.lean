@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f5.Thm_UpperTheory_TNZ_Grp_JacquetKernel_finite_quot
 -- name    : UpperTheory.TNZ.Grp.JacquetKernel.finite_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:26:02.560666+00:00
 -- url     : https://prove2.me/theorems/daf5586d-a085-5edd-aeaf-03bcb1624a47

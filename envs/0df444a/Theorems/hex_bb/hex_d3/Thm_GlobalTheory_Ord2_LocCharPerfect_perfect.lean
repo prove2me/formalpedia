@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d3.Thm_GlobalTheory_Ord2_LocCharPerfect_perfect
 -- name    : GlobalTheory.Ord2.LocCharPerfect.perfect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T10:15:38.21804+00:00
 -- url     : https://prove2.me/theorems/bbd365ee-c18a-59c1-8210-807f355d36b4

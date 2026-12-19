@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_9a.Thm_GlobalTheory_Ord2_GwCount_exists_bound_of_mem_span
 -- name    : GlobalTheory.Ord2.GwCount.exists_bound_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T10:54:39.177482+00:00
 -- url     : https://prove2.me/theorems/649ac56d-3469-5cbc-9cef-827e9d7cd6a8

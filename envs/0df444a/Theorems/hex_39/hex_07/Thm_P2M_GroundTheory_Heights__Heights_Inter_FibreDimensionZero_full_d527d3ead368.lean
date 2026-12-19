@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_07.Thm_P2M_GroundTheory_Heights__Heights_Inter_FibreDimensionZero_full_d527d3ead368
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_FibreDimensionZero_full_d527d3ead368
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:35:18.849115+00:00
 -- url     : https://prove2.me/theorems/39072ff6-7fd4-56d0-8f07-a28daf3030cf

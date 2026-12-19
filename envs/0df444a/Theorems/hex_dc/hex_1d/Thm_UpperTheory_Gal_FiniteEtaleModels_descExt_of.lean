@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_1d.Thm_UpperTheory_Gal_FiniteEtaleModels_descExt_of
 -- name    : UpperTheory.Gal.FiniteEtaleModels.descExt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:30:29.814044+00:00
 -- url     : https://prove2.me/theorems/dc1da02f-880d-5039-811c-4e7e3fa3c823

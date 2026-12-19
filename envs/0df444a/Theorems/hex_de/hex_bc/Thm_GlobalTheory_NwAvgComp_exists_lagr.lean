@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_bc.Thm_GlobalTheory_NwAvgComp_exists_lagr
 -- name    : GlobalTheory.NwAvgComp.exists_lagr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:20:06.497822+00:00
 -- url     : https://prove2.me/theorems/debcec01-b972-58a9-bee8-1113e917e12e

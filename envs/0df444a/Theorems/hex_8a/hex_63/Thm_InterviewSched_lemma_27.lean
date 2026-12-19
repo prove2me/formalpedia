@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_63.Thm_InterviewSched_lemma_27
 -- name    : InterviewSched.lemma_27
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:12:10.827836+00:00
 -- url     : https://prove2.me/theorems/8a63a185-f87b-5d2a-9b3a-c96dd59b8483

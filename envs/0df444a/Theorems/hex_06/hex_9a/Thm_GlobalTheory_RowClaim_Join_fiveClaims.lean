@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_9a.Thm_GlobalTheory_RowClaim_Join_fiveClaims
 -- name    : GlobalTheory.RowClaim.Join.fiveClaims
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T03:44:43.781489+00:00
 -- url     : https://prove2.me/theorems/069ab076-03ef-52f4-8a81-b71a148020a3

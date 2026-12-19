@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_89.Thm_GlobalTheory_ShiftInfA_evShift_levi
 -- name    : GlobalTheory.ShiftInfA.evShift_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:53:13.048615+00:00
 -- url     : https://prove2.me/theorems/008976e4-b208-5355-ad2e-6e039019e0b5

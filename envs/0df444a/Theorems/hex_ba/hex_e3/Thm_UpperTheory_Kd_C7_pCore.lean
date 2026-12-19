@@ -1,0 +1,49 @@
+-- Prove2me | Theorems.hex_ba.hex_e3.Thm_UpperTheory_Kd_C7_pCore
+-- name    : UpperTheory.Kd.C7.pCore
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-12-18T18:58:53.153783+00:00
+-- url     : https://prove2.me/theorems/bae35019-b927-5bdb-9404-e8038b724fe4
+-- title:
+--   C7: p Core
+-- statement:
+--   The C7 construction uses the p Core property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/LangPolynomials/MemOfMulMem.lean#L253-L352
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/LangPolynomials/MemOfMulMem.lean#L253-L352
+
+import Definitions.hex_9e.hex_c1.Def_Development_AutomorphicArithmetic_Foundations_IwahoriReduction_LangPolynomials_NormOfDvd
+import Definitions.hex_44.hex_98.Def_Development_AutomorphicArithmetic_Foundations_IwahoriReduction_LangPolynomials_FrobEx
+import Definitions.hex_ef.hex_12.Def_Development_AutomorphicArithmetic_Foundations_IwahoriReduction_LangPolynomials_DvdOfNormLe
+import Definitions.hex_b1.hex_f5.Def_Development_AutomorphicArithmetic_Foundations_IwahoriReduction_LangPolynomials_ToBasis
+import Definitions.hex_d0.hex_70.Def_Development_AutomorphicArithmetic_Foundations_IwahoriReduction_LangPolynomials_ContOf
+import Definitions.hex_9c.hex_4b.Def_Development_AutomorphicArithmetic_Foundations_IwahoriReduction_LangPolynomials_ExistsTau
+import Definitions.hex_88.hex_e0.Def_Development_AutomorphicArithmetic_Foundations_IwahoriReduction_LangPolynomials_IwOpsRedUn
+import Definitions.hex_fd.hex_b4.Def_Development_AutomorphicArithmetic_Foundations_IwahoriReduction_LangPolynomials_SerMulPow
+import Definitions.hex_7b.hex_12.Def_Development_AutomorphicArithmetic_Foundations_IwahoriReduction_LangPolynomials_RepUniq
+import Definitions.hex_71.hex_fd.Def_Development_AutomorphicArithmetic_Foundations_IwahoriReduction_LangPolynomials_RepAdd
+import Definitions.hex_c3.hex_4b.Def_Development_AutomorphicArithmetic_Foundations_IwahoriReduction_LangPolynomials_RepSmul
+import Definitions.hex_4c.hex_4f.Def_Development_AutomorphicArithmetic_Foundations_IwahoriReduction_LangPolynomials_IsUnitNat
+import Definitions.hex_75.hex_37.Def_Development_AutomorphicArithmetic_Foundations_IwahoriReduction_LangPolynomials_RepFrob
+import Definitions.hex_52.hex_e9.Def_Development_AutomorphicArithmetic_Foundations_IwahoriReduction_LangPolynomials_Period
+import Definitions.hex_37.hex_02.Def_Development_AutomorphicArithmetic_Foundations_IwahoriReduction_LangPolynomials_PConj
+import Definitions.hex_cf.hex_c8.Def_Development_AutomorphicArithmetic_Foundations_IwahoriReduction_LangPolynomials_DivEqZeroOfCg
+import Definitions.hex_69.hex_8c.Def_Development_AutomorphicArithmetic_Foundations_IwahoriReduction_LangPolynomials_HtvExpand
+import Definitions.hex_60.hex_fa.Def_Development_AutomorphicArithmetic_Foundations_IwahoriReduction_LangPolynomials_NormSubLeOne
+import Definitions.hex_c5.hex_4b.Def_Development_AbelianVarietyTheory_Definitions_Foundations_ExistsEqSubOfMemCob
+import Definitions.hex_a8.hex_7b.Def_Development_AutomorphicArithmetic_Foundations_IwahoriReduction_LangPolynomials_MemOfMulMem
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.MainNotions.N GlobalTheory.GalOfCusp UpperTheory.V UpperTheory.V.Af UpperTheory.V.HV GlobalTheory.Ord2 GlobalTheory.KZ GlobalTheory.Col
+open UpperTheory UpperTheory.Kd UpperTheory.Kd.C7
+variable {l : ℕ} [Fact l.Prime] {Ω : Type} [Field Ω] [Algebra ℚ Ω] [IsAlgClosure ℚ Ω] {A : ValuationSubring Ω}
+
+theorem UpperTheory.Kd.C7.pCore : SCore := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_5b.Thm_UpperTheory_CBC_SConjSpaceCAux_exists_GD
 -- name    : UpperTheory.CBC.SConjSpaceCAux.exists_GD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T10:20:27.607232+00:00
 -- url     : https://prove2.me/theorems/a35bc915-4783-5816-accc-4d34625611d8

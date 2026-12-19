@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_1f.Thm_GlobalTheory_Mem_R3_Tr_inGeo_tr
 -- name    : GlobalTheory.Mem.R3.Tr.inGeo_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:29:17.635483+00:00
 -- url     : https://prove2.me/theorems/f41f9a11-addf-55ef-892b-675d3964ee01

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_3e.Thm_GlobalTheory_T_exists_homog_swap_symmetric
 -- name    : GlobalTheory.T.exists_homog_swap_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T02:48:19.120617+00:00
 -- url     : https://prove2.me/theorems/f43edb97-8754-52e0-845b-364d10e7b4c8

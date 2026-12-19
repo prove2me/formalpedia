@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_52.Thm_DecompCommonAgency_proposition_12
 -- name    : DecompCommonAgency.proposition_12
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:44:27.100993+00:00
 -- url     : https://prove2.me/theorems/2a524f2b-dc38-51dd-b00d-9c2779be1c4c

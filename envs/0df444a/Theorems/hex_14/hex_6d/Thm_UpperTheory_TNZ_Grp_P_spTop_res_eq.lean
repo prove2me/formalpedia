@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_6d.Thm_UpperTheory_TNZ_Grp_P_spTop_res_eq
 -- name    : UpperTheory.TNZ.Grp.P_spTop.res_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:33:14.795751+00:00
 -- url     : https://prove2.me/theorems/146db78b-5726-50b0-bcd1-2b325a86e091

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_40.Thm_GlobalTheory_CovTop_covering_rank_of_descent_steps
 -- name    : GlobalTheory.CovTop.covering_rank_of_descent_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T20:05:13.90765+00:00
 -- url     : https://prove2.me/theorems/0540047b-63ba-5519-bfe7-afcc12cebd09

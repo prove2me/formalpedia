@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_7f.Thm_GlobalTheory_FrameBlockTriangular_blockTri_at
 -- name    : GlobalTheory.FrameBlockTriangular.blockTri_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:00:26.310823+00:00
 -- url     : https://prove2.me/theorems/a17f61b4-9370-53c0-8c10-02aa06df633b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b7.Thm_GlobalTheory_T_klt_of_klt_restrict_alt
 -- name    : GlobalTheory.T.klt_of_klt_restrict_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:29:22.923621+00:00
 -- url     : https://prove2.me/theorems/1db74823-6044-5a26-b0f5-548e03560a72

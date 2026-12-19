@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e3.Thm_UpperTheory_TNZ_Grp_P_TzE_eig_Tz
 -- name    : UpperTheory.TNZ.Grp.P_TzE.eig_Tz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:04:42.767736+00:00
 -- url     : https://prove2.me/theorems/a2e30c42-8467-510c-b944-28c8b654343a

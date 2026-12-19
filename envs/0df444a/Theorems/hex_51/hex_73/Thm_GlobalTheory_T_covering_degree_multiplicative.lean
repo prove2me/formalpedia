@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_73.Thm_GlobalTheory_T_covering_degree_multiplicative
 -- name    : GlobalTheory.T.covering_degree_multiplicative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:46:44.37046+00:00
 -- url     : https://prove2.me/theorems/5173005c-d109-5a66-8c1d-4233cc43af6a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_95.Thm_GlobalTheory_Ord2_LocW_coc_dec
 -- name    : GlobalTheory.Ord2.LocW.coc_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:28:57.354222+00:00
 -- url     : https://prove2.me/theorems/48959842-a99d-5e4d-989c-e40c4d4adb86

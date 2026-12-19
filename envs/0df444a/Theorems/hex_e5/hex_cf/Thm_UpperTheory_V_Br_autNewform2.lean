@@ -1,0 +1,64 @@
+-- Prove2me | Theorems.hex_e5.hex_cf.Thm_UpperTheory_V_Br_autNewform2
+-- name    : UpperTheory.V.Br.autNewform2
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-12-18T17:26:31.779945+00:00
+-- url     : https://prove2.me/theorems/e5cf465e-329e-5ef4-a6da-9bf6f651ca97
+-- title:
+--   Br: aut Newform2
+-- statement:
+--   The Br construction uses the aut Newform2 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/GaloisLibrary/CrystallineBaseChange/CharpolySmul.lean#L191-L223
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/GaloisLibrary/CrystallineBaseChange/CharpolySmul.lean#L191-L223
+
+import Definitions.hex_90.hex_43.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_CrystallineBaseChange_RnStmt
+import Definitions.hex_53.hex_37.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_GalUnitary
+import Definitions.hex_be.hex_41.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PublishedTheorems_RepNewform
+import Definitions.hex_91.hex_64.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_RankTwoAutomorphyDescendsFromAbelianCMToRat
+import Definitions.hex_7f.hex_22.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_TemperedLocalComponents_SelfDualR
+import Definitions.hex_47.hex_e1.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_TemperedLocalComponents_RealExistenceFromPublished
+import Definitions.hex_84.hex_22.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_TemperedLocalComponents_AlgOfCyc
+import Definitions.hex_f2.hex_0d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_TemperedLocalComponents_LevelQ
+import Definitions.hex_f3.hex_dc.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_TemperedLocalComponents_NewformAut
+import Definitions.hex_75.hex_58.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_JumpsOpen
+import Definitions.hex_15.hex_4a.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_SelmerTransport_Places
+import Definitions.hex_00.hex_aa.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsDecompositionGroupCyclotomicCharacterZpowN
+import Definitions.hex_0a.hex_fb.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_CrystallineBaseChange_CharpolySmul
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_52.hex_8d.Thm_Formalism_FourierDecayAlt_P_NFx4_NO_B1
+import Theorems.hex_6a.hex_ec.Thm_Formalism_FourierDecayAlt_P_S3x4_exists_over
+import Theorems.hex_eb.hex_fd.Thm_Formalism_HC_Der_exists_over
+import Theorems.hex_6c.hex_a2.Thm_Formalism_L2_SG_Pf_G1_exists_over
+import Theorems.hex_9c.hex_e8.Thm_GlobalTheory_Biadditive_exists_over
+import Theorems.hex_5e.hex_d7.Thm_GlobalTheory_CMVal_InhabK_exists_over
+import Theorems.hex_30.hex_dd.Thm_GlobalTheory_CharVal_exists_over
+import Theorems.hex_ac.hex_03.Thm_GlobalTheory_HilbertRecip_exists_over
+import Theorems.hex_01.hex_03.Thm_GlobalTheory_InfAdeleCM_exists_over
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_7b.hex_1b.Thm_GlobalTheory_Mem_Chr_CharModel_exists_over
+import Theorems.hex_22.hex_85.Thm_GlobalTheory_Mem_Top_Inh_exists_over
+import Theorems.hex_ea.hex_5a.Thm_GlobalTheory_Mem_Top_TwFin_exists_over
+import Theorems.hex_67.hex_b1.Thm_GlobalTheory_UU_BiTransport_exists_over
+import Theorems.hex_8c.hex_a4.Thm_GlobalTheory_ZH_MinorModel_exists_over
+import Theorems.hex_fa.hex_0f.Thm_P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b
+import Theorems.hex_36.hex_3e.Thm_P2M_Formalism_BasicNotions_Examples__PlOver_exists_over_433e35f3a722
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Neutral.B1 Formalism.L2.Host Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.MainNotions.N Polynomial
+open GlobalTheory.CuspRep GlobalTheory.WeilDeligne GlobalTheory.Pst GlobalTheory.LocLanglands GlobalTheory.LocGL GlobalTheory.GalOfCusp Formalism.WeaklyAdmissibleFiltrations
+open scoped Matrix
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+open UpperTheory.V UpperTheory.V.Af UpperTheory.V.Br.AutomorphicNewformFromAlmostEverywhere
+
+theorem UpperTheory.V.Br.autNewform2 :
+    UpperTheory.V.Af.HypothesesH → UpperTheory.V.Br.RepNewAE → UpperTheory.V.Pr.AutNewform := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a6.Thm_GlobalTheory_CompanionTheory_Relay_hodge_comp_cover_primes
 -- name    : GlobalTheory.CompanionTheory.Relay.hodge_comp_cover_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:34:04.849913+00:00
 -- url     : https://prove2.me/theorems/24a66308-5798-54b9-9e91-6452d30dcb20

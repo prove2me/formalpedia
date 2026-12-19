@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f8.Thm_GlobalTheory_BCT_isOpen_globLev
 -- name    : GlobalTheory.BCT.isOpen_globLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:02:32.123703+00:00
 -- url     : https://prove2.me/theorems/63f8b56d-5a42-5034-a451-88dfc160df37

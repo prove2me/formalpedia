@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c8.Thm_GlobalTheory_T_central_frame_split_nontrivial_at
 -- name    : GlobalTheory.T.central_frame_split_nontrivial_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T10:28:54.659621+00:00
 -- url     : https://prove2.me/theorems/09c81d1d-5ada-5025-b524-7403f33e9046

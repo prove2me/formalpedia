@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_1e.Thm_GlobalTheory_T_hh_power_sum_eq_boundary_form
 -- name    : GlobalTheory.T.hh_power_sum_eq_boundary_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T02:44:55.518844+00:00
 -- url     : https://prove2.me/theorems/0b1e4ea1-addd-5133-b75d-9f8b9200f0ca

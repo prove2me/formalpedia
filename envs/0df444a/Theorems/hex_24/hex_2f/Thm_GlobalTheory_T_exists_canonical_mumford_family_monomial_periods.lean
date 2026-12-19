@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_2f.Thm_GlobalTheory_T_exists_canonical_mumford_family_monomial_periods
 -- name    : GlobalTheory.T.exists_canonical_mumford_family_monomial_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T05:22:41.279583+00:00
 -- url     : https://prove2.me/theorems/242f6c40-6955-5619-bba4-c830d78d4292

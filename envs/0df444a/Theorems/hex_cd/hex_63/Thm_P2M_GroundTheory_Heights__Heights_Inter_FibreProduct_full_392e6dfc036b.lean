@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_63.Thm_P2M_GroundTheory_Heights__Heights_Inter_FibreProduct_full_392e6dfc036b
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_FibreProduct_full_392e6dfc036b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:37:08.378784+00:00
 -- url     : https://prove2.me/theorems/cd634e5a-1fb9-5de8-941e-18e517b9e9fa

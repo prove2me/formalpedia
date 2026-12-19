@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_a4.Thm_DemandTypeContracts_lemma_B_6
 -- name    : DemandTypeContracts.lemma_B_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:05:50.508021+00:00
 -- url     : https://prove2.me/theorems/0da47670-aa93-594e-a834-e1369cace4e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_4d.Thm_UpperTheory_V_Z_J_D_Dc_absMain
 -- name    : UpperTheory.V.Z.J.D.Dc.absMain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:11:40.918882+00:00
 -- url     : https://prove2.me/theorems/114dd800-61fd-5177-8c57-8e0811b94fa1

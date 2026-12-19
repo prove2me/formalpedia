@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ed.Thm_AxiomaticProportionality_proposition_17_npr_witness
 -- name    : AxiomaticProportionality.proposition_17_npr_witness
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:39:02.040491+00:00
 -- url     : https://prove2.me/theorems/78ede0bb-22e6-5814-83b7-9268dfde48ca

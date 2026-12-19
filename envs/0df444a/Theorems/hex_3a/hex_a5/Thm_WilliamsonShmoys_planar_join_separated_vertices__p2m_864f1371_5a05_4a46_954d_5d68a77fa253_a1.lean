@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a5.Thm_WilliamsonShmoys_planar_join_separated_vertices__p2m_864f1371_5a05_4a46_954d_5d68a77fa253_a1
 -- name    : WilliamsonShmoys.planar_join_separated_vertices__p2m_864f1371_5a05_4a46_954d_5d68a77fa253_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T04:36:15.88073+00:00
 -- url     : https://prove2.me/theorems/3aa5230c-4315-4ebe-89c1-e40f6294d530

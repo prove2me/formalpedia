@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_20.Thm_QAlgorithms_Papers_Independent_Advance50_P29_normalizedProjectionMoment
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.normalizedProjectionMoment
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:25:32.684529+00:00
 -- url     : https://prove2.me/theorems/b920d95c-dc72-48da-9a18-0002268d17d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_a3.Thm_GlobalTheory_FieldPair_klt_of_adjKlt_locModel
 -- name    : GlobalTheory.FieldPair.klt_of_adjKlt_locModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:26:09.45762+00:00
 -- url     : https://prove2.me/theorems/54a30d76-2083-52a8-975e-aee54c379ee3

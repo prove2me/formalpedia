@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_d2.Thm_FiniteEnergyPlane_graphChart_rescaled_bounds_near_puncture
 -- name    : FiniteEnergyPlane.graphChart_rescaled_bounds_near_puncture
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-18T09:39:27.266942+00:00
 -- url     : https://prove2.me/theorems/c3d280b4-83df-5d20-ab0f-16e4ac5658cf

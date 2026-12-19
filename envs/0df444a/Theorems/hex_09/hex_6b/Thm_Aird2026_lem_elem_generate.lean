@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_6b.Thm_Aird2026_lem_elem_generate
 -- name    : Aird2026.lem_elem_generate
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T19:17:36.796487+00:00
 -- url     : https://prove2.me/theorems/096b4e9a-37e6-5527-83c2-ddc37bee77dd

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WilliamsonShmoys.planar_drawing_add_edge_between_unreachable_vertices__p2m_a01887ab_b605_44b6_af24_b6696d8b1f6b_a1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-11-01T13:06:07.595169+00:00
 -- url     : https://prove2.me/submissions/32df2765-0afa-44a1-aadc-b048d4e62452
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_1d.hex_d7.Def_WilliamsonShmoys_PlanarDrawingOn

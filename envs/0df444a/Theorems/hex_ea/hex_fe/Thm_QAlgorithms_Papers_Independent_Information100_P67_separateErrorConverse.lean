@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_fe.Thm_QAlgorithms_Papers_Independent_Information100_P67_separateErrorConverse
 -- name    : QAlgorithms.Papers.Independent.Information100.P67.separateErrorConverse
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T13:05:01.041725+00:00
 -- url     : https://prove2.me/theorems/eafeedb4-81ed-428b-8d1f-be10bb36908b

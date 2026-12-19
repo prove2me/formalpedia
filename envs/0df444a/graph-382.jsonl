@@ -75745,7 +75745,6 @@
 {"parent": "GlobalTheory.TwV.DelA.ptS_isPt", "child": "Formalism.GM.leadingTermLemmas.core", "via": ["solution"]}
 {"parent": "GlobalTheory.UCanon.LevLift.exists_roots_of_pull_mulDeg", "child": "GlobalTheory.UCanon.LevLift.roots_of_pull", "via": ["solution"]}
 {"parent": "GlobalTheory.UCanon.LevLift.exists_roots_of_pull_mulDeg", "child": "GlobalTheory.UCanon.LevLift.degPre_cocharPoint_nsmul_eq_pow_levelLift", "via": ["solution"]}
-{"parent": "IncentInfoAcq.theorem_2", "child": "IncentInfoAcq.cutoff_truthful", "via": ["solution"]}
 {"parent": "GlobalTheory.T.matrix_norm_first_column", "child": "P2M_GlobalTheory_TriFrame_matNorm_zero_eq_sup__bf34dd91d6df", "via": ["solution"]}
 {"parent": "GlobalTheory.HeightCounting.SameTw.sameTwist_at", "child": "GlobalTheory.HeightCounting.SameTw.sameTwist_of_oneField", "via": ["solution"]}
 {"parent": "GlobalTheory.HeightCounting.SameTw.sameTwist_at", "child": "Formalism.L2.Geo.FormsPkg.MjSat.all", "via": ["solution"]}

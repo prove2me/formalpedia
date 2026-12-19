@@ -1,0 +1,38 @@
+-- Prove2me | Definitions.hex_aa.hex_e4.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DoublingInputsImply
+-- name    : Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DoublingInputsImply
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-18T23:56:40.320983+00:00
+-- url     : https://prove2.me/theorems/aae464b4-b81f-55d9-b3fc-c7c5f1198d4f
+-- title:
+--   Doubling Inputs Imply
+-- statement:
+--   Definitions and structural lemmas for Doubling Inputs Imply, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/DoublingInputsImply.lean
+
+import Mathlib
+import Definitions.hex_53.hex_b7.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RowRatW
+import Definitions.hex_dd.hex_c8.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DiscreteSeriesCoverExistsIff_7eb5d24567d9e698
+import Definitions.hex_21.hex_77.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_BesselFormsTrivialNeBot
+import Definitions.hex_ed.hex_72.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__FormalDegreeCompactDualIff_d708c1b4fa6cfda8
+import Definitions.hex_96.hex_4e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__SiegelWeilUnitaryConvergent_6cdf70ad939a5ece
+import Definitions.hex_18.hex_f3.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__SiegelEisensteinSimplePoleOfDoublingMethod_eea702fa33a2d0b6
+import Definitions.hex_f7.hex_c8.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__SiegelWeilUnitarySchrodinger_b1606ba69d90bc85
+import Definitions.hex_ac.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_Hypotheses3OfSiegelWeil
+import Definitions.hex_8f.hex_80.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_AtDatMultEq
+import Definitions.hex_64.hex_7b.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HeckeLPartialContinuationHolds
+import Definitions.hex_94.hex_18.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_RhoMemOfMkEq
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.Mem.Top.Bl GlobalTheory.Mem.LiteralAutomorphy
+namespace GlobalTheory.Mem
+end GlobalTheory.Mem
+
+

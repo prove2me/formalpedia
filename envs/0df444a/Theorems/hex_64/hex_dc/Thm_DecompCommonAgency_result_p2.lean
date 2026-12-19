@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_dc.Thm_DecompCommonAgency_result_p2
 -- name    : DecompCommonAgency.result_p2
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:43:48.212531+00:00
 -- url     : https://prove2.me/theorems/64dc5863-18c0-5ab4-ad0e-cd2ffd81952f

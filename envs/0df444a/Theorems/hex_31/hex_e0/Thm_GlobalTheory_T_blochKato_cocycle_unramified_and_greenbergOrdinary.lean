@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e0.Thm_GlobalTheory_T_blochKato_cocycle_unramified_and_greenbergOrdinary
 -- name    : GlobalTheory.T.blochKato_cocycle_unramified_and_greenbergOrdinary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:17:04.150239+00:00
 -- url     : https://prove2.me/theorems/31e0910c-e5e6-59d1-9d96-4968959be460

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_99.Thm_GlobalTheory_GoodCsdTwist_neg_one_zpow_natAbs
 -- name    : GlobalTheory.GoodCsdTwist.neg_one_zpow_natAbs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:17:29.596958+00:00
 -- url     : https://prove2.me/theorems/b099ef97-aac6-5fd2-8b82-e40e6ba44aaa

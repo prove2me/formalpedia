@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ed.Thm_GlobalTheory_T_theta_evaluation_zero_cone
 -- name    : GlobalTheory.T.theta_evaluation_zero_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:34:17.782763+00:00
 -- url     : https://prove2.me/theorems/caed22d3-6ff2-5c58-a398-6bb9c315bdc5

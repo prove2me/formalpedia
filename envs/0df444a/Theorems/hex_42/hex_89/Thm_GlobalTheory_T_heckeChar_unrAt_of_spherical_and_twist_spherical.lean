@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_89.Thm_GlobalTheory_T_heckeChar_unrAt_of_spherical_and_twist_spherical
 -- name    : GlobalTheory.T.heckeChar_unrAt_of_spherical_and_twist_spherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:25:26.6766+00:00
 -- url     : https://prove2.me/theorems/4289b7af-ee25-5bab-b743-746e0a9fee18

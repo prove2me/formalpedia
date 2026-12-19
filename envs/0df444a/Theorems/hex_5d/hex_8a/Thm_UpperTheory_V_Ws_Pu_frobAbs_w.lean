@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_8a.Thm_UpperTheory_V_Ws_Pu_frobAbs_w
 -- name    : UpperTheory.V.Ws.Pu.frobAbs_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:04:08.688566+00:00
 -- url     : https://prove2.me/theorems/5d8ae9ce-e0d3-542f-8b1d-4eb496925493

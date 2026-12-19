@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2e.Thm_GlobalTheory_T_arithmetic_function_line_adeles
 -- name    : GlobalTheory.T.arithmetic_function_line_adeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:28:29.302424+00:00
 -- url     : https://prove2.me/theorems/5b2e7094-2117-5b09-96c1-7afd76b273a0

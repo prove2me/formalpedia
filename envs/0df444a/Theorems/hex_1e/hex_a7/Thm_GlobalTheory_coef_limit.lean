@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_a7.Thm_GlobalTheory_coef_limit
 -- name    : GlobalTheory.coef_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:56:33.194642+00:00
 -- url     : https://prove2.me/theorems/1ea75962-aaee-52eb-8aa0-f48aebd8e86a

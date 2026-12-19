@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a6.Thm_GlobalTheory_T_conjugate_twist_of_discrete_series
 -- name    : GlobalTheory.T.conjugate_twist_of_discrete_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:15:42.339243+00:00
 -- url     : https://prove2.me/theorems/98a6e4c5-a3b9-5de9-88c8-7a6f5cf5b4e9

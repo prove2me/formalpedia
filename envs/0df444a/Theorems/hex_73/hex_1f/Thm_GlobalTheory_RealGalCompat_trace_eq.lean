@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_1f.Thm_GlobalTheory_RealGalCompat_trace_eq
 -- name    : GlobalTheory.RealGalCompat.trace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:09:22.600512+00:00
 -- url     : https://prove2.me/theorems/731fb3e4-67e3-577f-a576-af54b3e35827

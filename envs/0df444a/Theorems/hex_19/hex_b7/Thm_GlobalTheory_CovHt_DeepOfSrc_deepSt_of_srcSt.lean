@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b7.Thm_GlobalTheory_CovHt_DeepOfSrc_deepSt_of_srcSt
 -- name    : GlobalTheory.CovHt.DeepOfSrc.deepSt_of_srcSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T02:58:46.916789+00:00
 -- url     : https://prove2.me/theorems/19b78409-6ee9-58c7-922c-9bf80df6b9cf

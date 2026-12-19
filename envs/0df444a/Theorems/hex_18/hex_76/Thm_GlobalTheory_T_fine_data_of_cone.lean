@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_76.Thm_GlobalTheory_T_fine_data_of_cone
 -- name    : GlobalTheory.T.fine_data_of_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:47:16.348484+00:00
 -- url     : https://prove2.me/theorems/1876843c-d0ab-5658-b864-898b6b41fda1

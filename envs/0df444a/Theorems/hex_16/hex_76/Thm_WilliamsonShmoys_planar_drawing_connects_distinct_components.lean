@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_76.Thm_WilliamsonShmoys_planar_drawing_connects_distinct_components
 -- name    : WilliamsonShmoys.planar_drawing_connects_distinct_components
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T09:41:49.817165+00:00
 -- url     : https://prove2.me/theorems/1676ed9e-6226-4dc5-9f39-dd497a5ebd97

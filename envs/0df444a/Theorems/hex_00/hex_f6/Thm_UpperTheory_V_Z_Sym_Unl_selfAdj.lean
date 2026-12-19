@@ -1,0 +1,55 @@
+-- Prove2me | Theorems.hex_00.hex_f6.Thm_UpperTheory_V_Z_Sym_Unl_selfAdj
+-- name    : UpperTheory.V.Z.Sym.Unl.selfAdj
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-12-18T19:29:53.16631+00:00
+-- url     : https://prove2.me/theorems/00f6c851-6ea7-52ec-a1f6-86a07957d677
+-- title:
+--   Unl: self Adj
+-- statement:
+--   The Unl construction uses the self Adj property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/SymmetricPowerTransfer/UnlinkedHalfIntegral/UnlinkedHeckeRoots/SelfAdj.lean#L32-L85
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/SymmetricPowerTransfer/UnlinkedHalfIntegral/UnlinkedHeckeRoots/SelfAdj.lean#L32-L85
+
+import Definitions.hex_ee.hex_6e.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_SymmetricPowerTransfer_UnlinkedHalfIntegral_UnitFormC
+import Definitions.hex_4a.hex_ad.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_CyclicCharacterEigen_CoefZero
+import Definitions.hex_b7.hex_31.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HeckeProjectionEigenform
+import Definitions.hex_f0.hex_d1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformLiftFourierCoefficients
+import Definitions.hex_1a.hex_93.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GlobalRankinSelbergBasicFactsStatement
+import Definitions.hex_3d.hex_77.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CongruenceSubgroupCosetDecompositionStatement
+import Definitions.hex_d7.hex_0a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HeckeCosetRepresentativesStatement
+import Definitions.hex_c7.hex_a6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FundamentalDomainDescriptionStatement
+import Definitions.hex_d4.hex_27.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FundamentalDomainInvarianceOfDescriptionStatement
+import Definitions.hex_fb.hex_40.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FundamentalDomainIntegralCentralInvarianceStatement
+import Definitions.hex_c3.hex_51.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CentralCharacterIntegralPropertiesStatement
+import Definitions.hex_dd.hex_97.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformLiftExistenceStatement
+import Definitions.hex_01.hex_87.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformLiftConductorStatement
+import Definitions.hex_73.hex_f0.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformLiftLevelStatement
+import Definitions.hex_05.hex_9c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformLiftLevelCharacterStatement
+import Definitions.hex_3a.hex_9e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformLiftLocalTypeStatement
+import Definitions.hex_c0.hex_17.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformLiftHeckeEigenvaluesStatement
+import Definitions.hex_7c.hex_11.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformLiftWhittakerExpansionStatement
+import Definitions.hex_fe.hex_82.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformLiftRapidDecayStatement
+import Definitions.hex_3a.hex_e9.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_SymmetricPowerTransfer_UnlinkedHalfIntegral_UnlinkedHeckeRoots_SelfAdj
+import Theorems.hex_f3.hex_12.Thm_PI_UnitaryGroupMassFormula_PhConvProj_SelfAdj_selfAdj
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain MeasureTheory Matrix Filter Topology
+open GroundTheory.Global GroundTheory.LocalField GroundTheory.Automorphic GroundTheory.Automorphic.AutomorphicForm
+open GroundTheory.Automorphic.GodementSection (localChar)
+open GroundTheory.Automorphic.Reduction (finAt infAt)
+open scoped NumberField.AdeleRing ValuativeRel ComplexConjugate
+open Ad3 Ad3.R
+open UpperTheory UpperTheory.V UpperTheory.V.Z UpperTheory.V.Z.Sym UpperTheory.V.Z.Sym.Unl
+
+theorem UpperTheory.V.Z.Sym.Unl.selfAdj : SelfAdj := by sorry

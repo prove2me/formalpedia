@@ -1,0 +1,51 @@
+-- Prove2me | Theorems.hex_d8.hex_9f.Thm_UpperTheory_V_Pr_symmetric_cube_theorem_of_endomorphisms
+-- name    : UpperTheory.V.Pr.symmetric_cube_theorem_of_endomorphisms
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-12-18T13:03:17.815082+00:00
+-- url     : https://prove2.me/theorems/d89f544f-8578-556a-bafe-a0062373065b
+-- title:
+--   Pr: symmetric cube theorem of endomorphisms
+-- statement:
+--   The Pr construction uses the symmetric cube theorem of endomorphisms property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/CurveDVRSpecialization/SymmetricCubeTheoremOfEndomorphisms.lean#L114-L169
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/CurveDVRSpecialization/SymmetricCubeTheoremOfEndomorphisms.lean#L114-L169
+
+import Definitions.hex_3e.hex_10.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_RatTorsionFree
+import Definitions.hex_33.hex_35.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PublishedTheorems_KisinCrTrivial
+import Definitions.hex_ce.hex_a5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_RestrictionToDecompositionGroup
+import Definitions.hex_4b.hex_2a.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_ConstOfChar
+import Definitions.hex_2d.hex_61.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_UniversalDiagonalOfTriangularPoints
+import Definitions.hex_37.hex_a0.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_FrameClassOne
+import Definitions.hex_7f.hex_3b.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_HostOk
+import Definitions.hex_4c.hex_e0.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_IrrOpen
+import Definitions.hex_12.hex_09.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_IsCharZeroPtOfIsPtHom
+import Definitions.hex_8d.hex_e9.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_GaussianFieldRangeEqKerQuarticChar
+import Definitions.hex_08.hex_54.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_LevelIso
+import Definitions.hex_75.hex_92.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_MatIrr
+import Definitions.hex_06.hex_7c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_SymmetricCubeTheoremOfEndomorphisms
+import Theorems.hex_54.hex_f3.Thm_Formalism_FourierDecayAlt_P_HermitianFormRankFour_complete
+import Theorems.hex_f0.hex_56.Thm_Formalism_FourierDecayAlt_P_HermitianFormSums_complete
+import Theorems.hex_4b.hex_ca.Thm_Formalism_FourierDecayAlt_P_SkewHermitianParts_complete
+import Theorems.hex_09.hex_40.Thm_Formalism_InvariantFactorPaths_G7_WModel_complete
+import Theorems.hex_8d.hex_13.Thm_Formalism_L2_G_IntCl_complete
+import Theorems.hex_41.hex_b8.Thm_GlobalTheory_Mem_Top_LayOfCore_fin
+import Theorems.hex_25.hex_df.Thm_GlobalTheory_PrincipalCompletion_complete
+import Theorems.hex_c0.hex_1e.Thm_ReciprocityTheory_ChartRestriction_G_Semi_Nb_complete
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsLocalRing Formalism.ConjugateSelfDual ReciprocityTheory.Gal GlobalTheory.GalOfCusp UpperTheory.V.HV UpperTheory.V.U3 UpperTheory.V.Aut UpperTheory.V.Pr UpperTheory.V
+attribute [-instance] UpperTheory.V.Pr.IsCD.toIsDomain UpperTheory.V.Pr.IsCD.toIsDiscreteValuationRing UpperTheory.V.Pr.IsCD.complete
+  UpperTheory.V.Pr.IsCD.fin UpperTheory.V.Pr.IsCD.isLocalHom
+
+theorem UpperTheory.V.Pr.symmetric_cube_theorem_of_endomorphisms :
+    HostEnd → AutomorphyClauseStatement := by sorry

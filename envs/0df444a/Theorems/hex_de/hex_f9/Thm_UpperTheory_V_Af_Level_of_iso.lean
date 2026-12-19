@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f9.Thm_UpperTheory_V_Af_Level_of_iso
 -- name    : UpperTheory.V.Af.Level.of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T10:54:19.957498+00:00
 -- url     : https://prove2.me/theorems/def9cc7b-317d-5b43-8740-a10b98718329

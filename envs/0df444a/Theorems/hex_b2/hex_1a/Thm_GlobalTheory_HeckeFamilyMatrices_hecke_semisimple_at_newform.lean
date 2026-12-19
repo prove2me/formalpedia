@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_1a.Thm_GlobalTheory_HeckeFamilyMatrices_hecke_semisimple_at_newform
 -- name    : GlobalTheory.HeckeFamilyMatrices.hecke_semisimple_at_newform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:26:26.865273+00:00
 -- url     : https://prove2.me/theorems/b21a3a03-98ae-56fa-8fc6-fb3cc0540fb5

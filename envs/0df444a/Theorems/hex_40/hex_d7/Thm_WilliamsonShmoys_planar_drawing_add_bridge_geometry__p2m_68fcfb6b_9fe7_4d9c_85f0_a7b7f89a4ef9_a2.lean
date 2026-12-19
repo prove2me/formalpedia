@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d7.Thm_WilliamsonShmoys_planar_drawing_add_bridge_geometry__p2m_68fcfb6b_9fe7_4d9c_85f0_a7b7f89a4ef9_a2
 -- name    : WilliamsonShmoys.planar_drawing_add_bridge_geometry__p2m_68fcfb6b_9fe7_4d9c_85f0_a7b7f89a4ef9_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T08:14:22.318852+00:00
 -- url     : https://prove2.me/theorems/40d76f6e-d9c4-42d2-ac24-f14ba1b0b61d

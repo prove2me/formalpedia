@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_5c.Thm_MangasarianFJ_GenFJ_lemma_1
 -- name    : MangasarianFJ.GenFJ.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T12:26:05.949935+00:00
 -- url     : https://prove2.me/theorems/fc5c8a2d-abce-4d9d-bec1-f87f9dab2097

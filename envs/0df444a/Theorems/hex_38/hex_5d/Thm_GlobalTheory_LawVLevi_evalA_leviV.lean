@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_5d.Thm_GlobalTheory_LawVLevi_evalA_leviV
 -- name    : GlobalTheory.LawVLevi.evalA_leviV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:01:28.842318+00:00
 -- url     : https://prove2.me/theorems/385dd703-bcf2-5b37-89fb-fc584a984676

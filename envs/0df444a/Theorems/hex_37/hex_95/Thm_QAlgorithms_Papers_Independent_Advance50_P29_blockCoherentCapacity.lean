@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_95.Thm_QAlgorithms_Papers_Independent_Advance50_P29_blockCoherentCapacity
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.blockCoherentCapacity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:23:01.208545+00:00
 -- url     : https://prove2.me/theorems/37956e41-b589-4ec5-bdca-0b8a25c2d3eb

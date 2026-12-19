@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_70.Thm_GlobalTheory_CovTest_GeoSwap_geo_swap
 -- name    : GlobalTheory.CovTest.GeoSwap.geo_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T02:54:43.687985+00:00
 -- url     : https://prove2.me/theorems/fc702e16-5c97-576f-83b7-c8550fc16513

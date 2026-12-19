@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_59.Thm_UpperTheory_V_Br_pureP
 -- name    : UpperTheory.V.Br.pureP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:52:23.258906+00:00
 -- url     : https://prove2.me/theorems/5e596f04-e0e6-5c85-b972-aeaf548534a4

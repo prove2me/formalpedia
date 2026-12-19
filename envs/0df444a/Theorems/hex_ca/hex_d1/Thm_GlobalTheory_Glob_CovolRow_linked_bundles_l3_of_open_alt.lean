@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d1.Thm_GlobalTheory_Glob_CovolRow_linked_bundles_l3_of_open_alt
 -- name    : GlobalTheory.Glob.CovolRow.linked_bundles_l3_of_open_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:20:20.576721+00:00
 -- url     : https://prove2.me/theorems/cad15870-1f74-5914-8cfc-781e1466d935

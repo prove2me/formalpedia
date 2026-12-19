@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_02.Thm_SteinerSystem_triple_existence
 -- name    : SteinerSystem.triple_existence
--- status  : Open
+-- status  : Disproved
 -- author  : @parclytaxel
 -- created : 2026-11-11T05:58:03.664195+00:00
 -- url     : https://prove2.me/theorems/8b02df6c-c858-42a1-ae7b-3967212d9a25

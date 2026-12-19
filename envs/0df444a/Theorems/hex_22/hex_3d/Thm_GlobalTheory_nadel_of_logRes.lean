@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_3d.Thm_GlobalTheory_nadel_of_logRes
 -- name    : GlobalTheory.nadel_of_logRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:10:20.256143+00:00
 -- url     : https://prove2.me/theorems/223d59ac-4f9d-5a90-b6f1-1f26eebc238f

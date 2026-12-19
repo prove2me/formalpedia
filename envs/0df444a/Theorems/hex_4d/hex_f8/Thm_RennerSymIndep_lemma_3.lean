@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_f8.Thm_RennerSymIndep_lemma_3
 -- name    : RennerSymIndep.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:46:25.28096+00:00
 -- url     : https://prove2.me/theorems/4df8326d-1ff7-5b0d-b9b3-4624ea2eff8d

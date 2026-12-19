@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d9.Thm_GlobalTheory_FieldPair_SpecTower_klt_of_tower
 -- name    : GlobalTheory.FieldPair.SpecTower.klt_of_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:30:20.5744+00:00
 -- url     : https://prove2.me/theorems/c5d92110-2625-573c-bce3-bb25867a99ab

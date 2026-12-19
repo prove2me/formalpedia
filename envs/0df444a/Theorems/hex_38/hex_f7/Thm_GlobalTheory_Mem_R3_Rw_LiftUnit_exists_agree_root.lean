@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_f7.Thm_GlobalTheory_Mem_R3_Rw_LiftUnit_exists_agree_root
 -- name    : GlobalTheory.Mem.R3.Rw.LiftUnit.exists_agree_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:13:53.995223+00:00
 -- url     : https://prove2.me/theorems/38f7eab9-ff67-5cc0-9a4f-b2a9b75e6e23

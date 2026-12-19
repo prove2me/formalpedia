@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_d7.Thm_GlobalTheory_InertiaFixed_mem_H1ur_of_perp
 -- name    : GlobalTheory.InertiaFixed.mem_H1ur_of_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:21:03.243357+00:00
 -- url     : https://prove2.me/theorems/afd710fe-7841-521a-9db4-9bf77802868f

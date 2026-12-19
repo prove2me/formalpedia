@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_27.Thm_GlobalTheory_T_quadraticHeckeChar_unramified_of_isUnramifiedAt
 -- name    : GlobalTheory.T.quadraticHeckeChar_unramified_of_isUnramifiedAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:13:51.406069+00:00
 -- url     : https://prove2.me/theorems/3f27c267-dbde-5266-8994-44abc7c124e6

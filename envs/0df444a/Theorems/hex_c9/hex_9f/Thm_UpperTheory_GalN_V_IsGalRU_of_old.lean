@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_9f.Thm_UpperTheory_GalN_V_IsGalRU_of_old
 -- name    : UpperTheory.GalN.V.IsGalRU.of_old
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:03:14.288341+00:00
 -- url     : https://prove2.me/theorems/c99f8a8d-1ac5-5c45-a1ab-d9ac0e99a83e

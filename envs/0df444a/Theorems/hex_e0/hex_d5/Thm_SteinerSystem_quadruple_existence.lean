@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d5.Thm_SteinerSystem_quadruple_existence
 -- name    : SteinerSystem.quadruple_existence
--- status  : Open
+-- status  : Disproved
 -- author  : @parclytaxel
 -- created : 2026-11-11T05:58:58.91293+00:00
 -- url     : https://prove2.me/theorems/e0d5b1bd-848e-4fc1-9c30-13169c51eb74

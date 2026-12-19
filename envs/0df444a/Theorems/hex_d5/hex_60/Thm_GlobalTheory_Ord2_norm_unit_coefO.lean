@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_60.Thm_GlobalTheory_Ord2_norm_unit_coefO
 -- name    : GlobalTheory.Ord2.norm_unit_coefO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T10:12:51.302218+00:00
 -- url     : https://prove2.me/theorems/d5603f9d-6d0b-5c30-a535-6a4a3745dc65

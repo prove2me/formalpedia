@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_3d.Thm_GlobalTheory_CovTop_covering_rank_of_descent_steps_alt
 -- name    : GlobalTheory.CovTop.covering_rank_of_descent_steps_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:15:50.591122+00:00
 -- url     : https://prove2.me/theorems/f13d7f4b-4693-5334-a728-400e64c94b1a

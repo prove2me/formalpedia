@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_7f.Thm_HotellingEq_proposition_2
 -- name    : HotellingEq.proposition_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:09:20.92471+00:00
 -- url     : https://prove2.me/theorems/417fda25-7d62-53cd-a0ce-a8a39d50c177

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c2.Thm_UpperTheory_TNZ_Grp_P_spTop_exists_unit_ne
 -- name    : UpperTheory.TNZ.Grp.P_spTop.exists_unit_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:22:02.326083+00:00
 -- url     : https://prove2.me/theorems/7dc29d8a-b80c-50fc-96be-6642af18304e

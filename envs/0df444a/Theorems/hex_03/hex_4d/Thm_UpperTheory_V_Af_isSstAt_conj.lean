@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_4d.Thm_UpperTheory_V_Af_isSstAt_conj
 -- name    : UpperTheory.V.Af.isSstAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:48:10.79986+00:00
 -- url     : https://prove2.me/theorems/034d7922-eb12-549c-9722-69c1221a706a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_f2.Thm_GlobalTheory_Mem_RsCoef_rs_coef
 -- name    : GlobalTheory.Mem.RsCoef.rs_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:18:13.059474+00:00
 -- url     : https://prove2.me/theorems/61f24f55-3818-5bad-92c5-aa1c0f1feb14

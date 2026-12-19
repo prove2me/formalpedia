@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_cc.Thm_Aird2026_cor_rank_PSL
 -- name    : Aird2026.cor_rank_PSL
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T19:20:07.278715+00:00
 -- url     : https://prove2.me/theorems/5dccb124-3145-55d6-9301-665e34b5bbb5

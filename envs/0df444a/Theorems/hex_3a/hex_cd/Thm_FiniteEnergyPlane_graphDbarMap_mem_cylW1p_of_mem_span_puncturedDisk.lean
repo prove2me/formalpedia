@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_cd.Thm_FiniteEnergyPlane_graphDbarMap_mem_cylW1p_of_mem_span_puncturedDisk
 -- name    : FiniteEnergyPlane.graphDbarMap_mem_cylW1p_of_mem_span_puncturedDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-15T23:27:01.561995+00:00
 -- url     : https://prove2.me/theorems/3acdb221-86b8-5d3b-ac9a-0604d79cbc37

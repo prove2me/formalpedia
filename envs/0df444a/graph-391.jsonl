@@ -40440,7 +40440,6 @@
 {"parent": "GlobalTheory.MovedDict.movedVacuum_dict", "child": "GlobalTheory.T.vacuum_vector_moved_pair", "via": ["solution"]}
 {"parent": "GlobalTheory.MovedDict.movedVacuum_dict", "child": "GlobalTheory.T.exists_unit_modulus_local_factor", "via": ["solution"]}
 {"parent": "GlobalTheory.MovedDict.movedVacuum_dict", "child": "Formalism.L2.Th1.A.Q1.first", "via": ["solution"]}
-{"parent": "MixedPB.corollary_2_ex_ante_budget_increase", "child": "MixedPB_MinShare", "via": ["solution"]}
 {"parent": "PositivityTheory.Rg.BcB.F.B3.PWordId2.lm", "child": "Formalism.FourierDecayAlt.P.Mx6.L4.T_ne", "via": ["solution"]}
 {"parent": "PositivityTheory.Rg.BcB.F.B3.PWordId2.lm", "child": "PositivityTheory.Rg.BcB.F.B3.PWordId2.sph_eq", "via": ["solution"]}
 {"parent": "PositivityTheory.Rg.BcB.F.B3.PWordId2.lm", "child": "Formalism.MainNotions.S.TieN.JtOrbOKN.ok", "via": ["solution"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_32.Thm_GlobalTheory_Ord2_LocW_mul_adj_mulVec
 -- name    : GlobalTheory.Ord2.LocW.mul_adj_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:29:12.996182+00:00
 -- url     : https://prove2.me/theorems/fc326728-8e5e-5da9-b381-73a68119e4df

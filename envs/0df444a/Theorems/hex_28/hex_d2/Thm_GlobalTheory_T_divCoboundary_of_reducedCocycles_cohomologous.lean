@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d2.Thm_GlobalTheory_T_divCoboundary_of_reducedCocycles_cohomologous
 -- name    : GlobalTheory.T.divCoboundary_of_reducedCocycles_cohomologous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:31:56.249407+00:00
 -- url     : https://prove2.me/theorems/28d24996-c64c-5cee-ab73-2c07e2207ddf

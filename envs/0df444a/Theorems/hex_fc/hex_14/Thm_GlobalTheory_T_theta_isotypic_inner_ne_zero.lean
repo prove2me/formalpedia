@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_14.Thm_GlobalTheory_T_theta_isotypic_inner_ne_zero
 -- name    : GlobalTheory.T.theta_isotypic_inner_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:26:07.886869+00:00
 -- url     : https://prove2.me/theorems/fc14b8a8-498d-5cbb-b1ca-189ff20b8f50

@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for GlobalTheory.SiegJoin.siegelToroidalPolCharts
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-18T19:29:11.053507+00:00
+-- url     : https://prove2.me/submissions/1cd9830c-44a9-40f3-883a-c89a92733aaf
+
+import Mathlib
+import Definitions.hex_a2.hex_6c.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ExistsMinAt
+import Definitions.hex_7c.hex_97.Def_Development_AbelianVarietyTheory_Definitions_Divisors_MinSt5OfMinSt4
+import Definitions.hex_92.hex_b7.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__SiegelToroidalPolCharts_b3217ed998ffde8d
+import Definitions.hex_b5.hex_75.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSiegelFamilyCyclotomicAwayOddLevelStatement
+import Definitions.hex_c4.hex_ee.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MinimalSiegelCompactificationExistsStatement
+import Definitions.hex_5f.hex_21.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormalisedBlowupAmpleDivisorCompactificationStatement
+import Definitions.hex_b3.hex_49.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MinimalBlowupSmoothWithSemiAbelianChartsStatement
+import Definitions.hex_f5.hex_96.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DescSt5
+import Definitions.hex_88.hex_af.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SiegelToroidalPolChartsOfSteps5
+import Definitions.hex_58.hex_09.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SiegelToroidalCompactificationPolarisedCharts
+import Theorems.hex_2c.hex_cf.Thm_GlobalTheory_SiegDescent_descSt5
+import Theorems.hex_fc.hex_4e.Thm_GlobalTheory_SiegJoin_siegelToroidalPolCharts_of_steps5
+import Theorems.hex_df.hex_b3.Thm_GlobalTheory_T_exists_siegelFamily_cyclotomicAway_odd_level
+import Theorems.hex_5c.hex_59.Thm_GlobalTheory_T_minimalBlowup_smooth_with_semiAbelianCharts
+import Theorems.hex_4a.hex_57.Thm_GlobalTheory_T_minimalSiegelCompactification_exists
+import Theorems.hex_e7.hex_35.Thm_GlobalTheory_T_normalisedBlowup_ampleDivisor_compactification
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj IsLocalRing
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.Toroidal GlobalTheory.LocM GlobalTheory.PolFan GlobalTheory.ZM GlobalTheory.SiegelTor GlobalTheory.TorRef GlobalTheory.PolDeg GlobalTheory.SiegJoin
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+namespace GlobalTheory.SiegJoin
+theorem _root_.solution : GlobalTheory.Published.SiegelToroidalPolCharts :=
+  GlobalTheory.SiegJoin.siegelToroidalPolCharts_of_steps5 GlobalTheory.T.exists_siegelFamily_cyclotomicAway_odd_level GlobalTheory.T.minimalSiegelCompactification_exists GlobalTheory.T.normalisedBlowup_ampleDivisor_compactification
+    GlobalTheory.T.minimalBlowup_smooth_with_semiAbelianCharts GlobalTheory.SiegDescent.descSt5
+end GlobalTheory.SiegJoin

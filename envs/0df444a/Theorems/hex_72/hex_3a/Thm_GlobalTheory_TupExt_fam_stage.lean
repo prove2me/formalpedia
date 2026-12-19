@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_3a.Thm_GlobalTheory_TupExt_fam_stage
 -- name    : GlobalTheory.TupExt.fam_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:04:34.690131+00:00
 -- url     : https://prove2.me/theorems/723a1304-0a03-5aad-b650-c33fa3c6bbe4

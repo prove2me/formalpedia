@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_5a.Thm_GlobalTheory_T_seesaw_type_a_local_part_triple
 -- name    : GlobalTheory.T.seesaw_type_a_local_part_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:49:06.635046+00:00
 -- url     : https://prove2.me/theorems/605a410c-b27c-520c-9f65-b3467d150e9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d8.Thm_UpperTheory_exists_automorphicRep_twist_by_character
 -- name    : UpperTheory.exists_automorphicRep_twist_by_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:41:41.938215+00:00
 -- url     : https://prove2.me/theorems/fad87c7b-88f8-5e82-b57d-f44955aac989

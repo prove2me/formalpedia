@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f7.Thm_UpperTheory_CBC_SConjSpaceCAux_GD_symm_c
 -- name    : UpperTheory.CBC.SConjSpaceCAux.GD.symm_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T10:27:48.480909+00:00
 -- url     : https://prove2.me/theorems/00f7b7fe-78a8-5764-bfdc-2fafdc4072d9

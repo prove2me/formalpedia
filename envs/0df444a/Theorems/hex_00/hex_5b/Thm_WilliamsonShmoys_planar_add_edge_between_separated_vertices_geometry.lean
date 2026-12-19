@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_5b.Thm_WilliamsonShmoys_planar_add_edge_between_separated_vertices_geometry
 -- name    : WilliamsonShmoys.planar_add_edge_between_separated_vertices_geometry
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T15:18:02.656838+00:00
 -- url     : https://prove2.me/theorems/005bebec-4750-4344-93f7-a812d7834e31

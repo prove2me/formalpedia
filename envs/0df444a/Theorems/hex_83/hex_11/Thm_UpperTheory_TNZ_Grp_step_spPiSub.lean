@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_11.Thm_UpperTheory_TNZ_Grp_step_spPiSub
 -- name    : UpperTheory.TNZ.Grp.step_spPiSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:09:01.339364+00:00
 -- url     : https://prove2.me/theorems/83110472-6f3a-5258-b11b-39de6ab26e15

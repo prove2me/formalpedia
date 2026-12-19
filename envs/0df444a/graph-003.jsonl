@@ -23232,7 +23232,7 @@
 {"parent": "CancelFreeHessian_Formula_Tree", "child": "CancelFreeHessian_Formula_Graph", "via": ["statement"]}
 {"parent": "CandesTao.CompletionI.dual_certificate_existence_i", "child": "CandesTao_Shared_StrongIncoherence", "via": ["statement"]}
 {"parent": "CandesTao.CompletionI.dual_certificate_existence_i", "child": "matrix_completion_tangent", "via": ["statement"]}
-{"parent": "CandesTao.CompletionI.exponent_bound", "child": "CandesTao_CompletionI_AdmissiblePair", "via": ["statement"]}
+{"parent": "CandesTao.CompletionI.exponent_bound", "child": "CandesTao_CompletionI_AdmissiblePair", "via": ["solution", "statement"]}
 {"parent": "CandesTao.CompletionI.matrix_completion_i", "child": "CandesTao_Shared_StrongIncoherence", "via": ["statement"]}
 {"parent": "CandesTao.CompletionI.matrix_completion_i", "child": "matrix_completion_basic", "via": ["statement"]}
 {"parent": "CandesTao.CompletionI.moment_bound_i", "child": "CandesTao_CompletionI_MomentMatrix", "via": ["statement"]}

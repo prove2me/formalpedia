@@ -918,21 +918,21 @@
 {"parent": "GlobalTheory.CompanionTheory.RealTh.key_zero", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_ImportsSideMore", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RSLift.ofInf_mul", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_VerticalStrips_UnramifiedEulerProductIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RSLift.ofInf_mul", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformLiftLevel", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PUnitaryZariskiDense", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_ParametrisationSheetsConnectedHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLinearFormCut", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PConeAvoidsOpen", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PBranchChartIntX", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjHomInjective", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BranchProperAtPointHoldsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BranchIntDecompose", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PConeAvoidsExists", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGenericProjectionFinite", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHomogDimZeroPow", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionsContainOpen", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PConeAvoidsFinite", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLeadIdealDim", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PBranchIntDecompose", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PUnitaryZariskiDense", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_ParametrisationSheetsConnectedHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLinearFormCut", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PConeAvoidsOpen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PBranchChartIntX", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjHomInjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BranchProperAtPointHoldsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BranchIntDecompose", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PConeAvoidsExists", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGenericProjectionFinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHomogDimZeroPow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionsContainOpen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PConeAvoidsFinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLeadIdealDim", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.branchIntDecompose", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PBranchIntDecompose", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_RealLocalIntegrals_RealGammaLimits_FunctionalEquationGL2GL1Complex", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_RealLocalIntegrals_RealGammaLimits_Z2", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LubinTatePeriodNotFiltered", "child": "GroundTheory_PAdicHodge_ExistsGalFixCyclotomicLayerCycloCharNeOne", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LubinTatePeriodNotFiltered", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GaloisActionPeriodProductStatement", "via": ["statement"]}
@@ -44983,17 +44983,17 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_IsBlockPoint", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_ExistsConjMemMajCptFrame", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_IsBlockPoint", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMajorantFrameCompactSubgroupLeStatement", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k2470", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PParamChartInt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PParamPieceInt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PParamOffRegularZero", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BranchProperAtPointHoldsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PParamDensIntegrable", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PChartIntCountAdd", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSliceBranchInt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PParamCritNull", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PRegularInjectivePieces", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SliceBranchInt", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PParamChartInt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PParamPieceInt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PParamOffRegularZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BranchProperAtPointHoldsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PParamDensIntegrable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PChartIntCountAdd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSliceBranchInt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PParamCritNull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PRegularInjectivePieces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SliceBranchInt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacScalar.symp_act", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFactorPureTensorComponentAtPlace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacScalar.symp_act", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaActionExists", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacScalar.symp_act", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaKernelArchimedeanUnipotentSupportStatement", "via": ["solution", "statement"]}
@@ -61181,12 +61181,12 @@
 {"parent": "PositivityTheory.SiegelWeilFormula.Act.C4.Bq.isPar_of_nq_k", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_ParabolicBlockForms_NilpotentFramePartApplyZero", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Act.C4.Bq.isPar_of_nq_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Act.C4.Bq.isPar_of_nq_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_UnipotentNilpotentMulEqZero", "via": ["solution", "statement"]}
-{"parent": "period_ring_base.base_fs_surj", "child": "Development_WeilBound_RepresentationTheoryGL_PeriodRingBases_FixedBaseSurjectivity_GaloisPeriodCyclotomic", "via": ["statement"]}
-{"parent": "period_ring_base.base_fs_surj", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_AinfMapSurjective", "via": ["statement"]}
-{"parent": "period_ring_base.base_fs_surj", "child": "Development_WeilBound_RepresentationTheoryGL_PeriodRingBases_PeriodRingUnits_DieudonneManinBasisModification", "via": ["statement"]}
-{"parent": "period_ring_base.base_fs_surj", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_AwayExistsSelf", "via": ["statement"]}
-{"parent": "period_ring_base.base_fs_surj", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_FundIotaTANeZero", "via": ["statement"]}
-{"parent": "period_ring_base.base_fs_surj", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_PhiGalCris", "via": ["statement"]}
+{"parent": "period_ring_base.base_fs_surj", "child": "Development_WeilBound_RepresentationTheoryGL_PeriodRingBases_FixedBaseSurjectivity_GaloisPeriodCyclotomic", "via": ["solution", "statement"]}
+{"parent": "period_ring_base.base_fs_surj", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_AinfMapSurjective", "via": ["solution", "statement"]}
+{"parent": "period_ring_base.base_fs_surj", "child": "Development_WeilBound_RepresentationTheoryGL_PeriodRingBases_PeriodRingUnits_DieudonneManinBasisModification", "via": ["solution", "statement"]}
+{"parent": "period_ring_base.base_fs_surj", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_AwayExistsSelf", "via": ["solution", "statement"]}
+{"parent": "period_ring_base.base_fs_surj", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_FundIotaTANeZero", "via": ["solution", "statement"]}
+{"parent": "period_ring_base.base_fs_surj", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_PhiGalCris", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k4359", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Parseval.Ibp.continuous_phase", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_RealLocalIntegrals_RealGammaLimits_UnipotentTateFunctionalEquation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Parseval.Ibp.continuous_phase", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GauIntegrable", "via": ["solution", "statement"]}
@@ -98196,13 +98196,13 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaceIsoCompatibleLocalLanglandsFour", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsTheRecOfIsRecLit", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaceIsoCompatibleLocalLanglandsFour", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
 {"parent": "IntrinsicCutCost_GrossCode", "child": "IntrinsicCutCost_Stabilizer", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Lelong.lelongLimitAtBranches", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BranchProperAtPointHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Lelong.lelongLimitAtBranches", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BranchIntDecompose", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Lelong.lelongLimitAtBranches", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPolydiscLelongLimit", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Lelong.lelongLimitAtBranches", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StLelongLimitAtBranches", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Lelong.lelongLimitAtBranches", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLelongLimitAtBranches", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Lelong.lelongLimitAtBranches", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LelongLimitAtBranches", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Lelong.lelongLimitAtBranches", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SliceBranchInt", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Lelong.lelongLimitAtBranches", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BranchProperAtPointHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Lelong.lelongLimitAtBranches", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BranchIntDecompose", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Lelong.lelongLimitAtBranches", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPolydiscLelongLimit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Lelong.lelongLimitAtBranches", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StLelongLimitAtBranches", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Lelong.lelongLimitAtBranches", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLelongLimitAtBranches", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Lelong.lelongLimitAtBranches", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LelongLimitAtBranches", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Lelong.lelongLimitAtBranches", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SliceBranchInt", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k1027", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RankinSelbergTorusIntegrals.integrable_Tt", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_VerticalStrips_UnramifiedEulerProductIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RankinSelbergTorusIntegrals.integrable_Tt", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RankinSelbergThirdOfSecondFourth", "via": ["solution", "statement"]}

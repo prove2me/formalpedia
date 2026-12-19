@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_62.Thm_GlobalTheory_Ord2_CupCob_cup_cob
 -- name    : GlobalTheory.Ord2.CupCob.cup_cob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T10:58:28.11139+00:00
 -- url     : https://prove2.me/theorems/c1626d32-c902-5de6-9f8f-41b2c8aaf34b

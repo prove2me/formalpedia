@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ae.Thm_GlobalTheory_T_share_of_deep_good_size_flat_deg_cover_degree
 -- name    : GlobalTheory.T.share_of_deep_good_size_flat_deg_cover_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:33:08.601484+00:00
 -- url     : https://prove2.me/theorems/69ae9745-a2b3-530f-ba1c-e2adbee2c449

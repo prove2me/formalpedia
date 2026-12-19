@@ -1,0 +1,94 @@
+-- Prove2me | Theorems.hex_7f.hex_92.Thm_UpperTheory_Cb_Mark_cxSumAtM_unfold
+-- name    : UpperTheory.Cb.Mark.cxSumAtM_unfold
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-12-18T17:44:13.210492+00:00
+-- url     : https://prove2.me/theorems/7f92d794-a3b3-5c3d-a89f-38c0ef64a72f
+-- title:
+--   Mark: cx Sum At M unfold
+-- statement:
+--   The Mark construction uses the cx Sum At M unfold property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/EtaleClopenDescent/ComplexCountRegularMarkedPoints.lean#L251-L289
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/EtaleClopenDescent/ComplexCountRegularMarkedPoints.lean#L251-L289
+
+import Mathlib
+import Definitions.hex_cf.hex_c7.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_MarkWeightedFixedPointEqDefinitePairOdd
+import Definitions.hex_89.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClassSummandEqTermOfAOne
+import Definitions.hex_d8.hex_45.Def_Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_ComplexCountRegularMarkedPoints
+import Theorems.hex_be.hex_f8.Thm_Formalism_FourierDecayAlt_P_CapelliAbstractCharacter_star
+import Theorems.hex_5b.hex_88.Thm_Formalism_FourierDecayAlt_P_DeterminantVectorSums_star
+import Theorems.hex_22.hex_bd.Thm_Formalism_FourierDecayAlt_P_HermitianFormFactor_Frame_herm
+import Theorems.hex_cb.hex_c1.Thm_Formalism_HC_D7_exists_rep
+import Theorems.hex_c2.hex_1f.Thm_Formalism_HermitianLattices_Ext_L3_QuadAdj_exists_rep
+import Theorems.hex_89.hex_e4.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_FS_Test_herm
+import Theorems.hex_12.hex_56.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_G0_herm
+import Theorems.hex_5e.hex_fe.Thm_Formalism_L2_Pj_LieAlg_herm
+import Theorems.hex_c9.hex_ce.Thm_Formalism_L2_SG_LocVol_LJP_herm
+import Theorems.hex_25.hex_f5.Thm_Formalism_MainNotions_FormalGroupSystem_Pf_exists_rep
+import Theorems.hex_8f.hex_a2.Thm_Formalism_MainNotions_InterlacingSignCuts_PSDK_herm
+import Theorems.hex_eb.hex_1d.Thm_Formalism_MainNotions_LatticeVariant_exists_rep
+import Theorems.hex_b6.hex_0d.Thm_Formalism_MainNotions_Lnk_Mod_hf
+import Theorems.hex_85.hex_14.Thm_Formalism_MainNotions_LocalOrbitGerms_grp
+import Theorems.hex_bd.hex_93.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_FBIdAd_hA
+import Theorems.hex_cf.hex_ee.Thm_Formalism_MainNotions_Proposition5Numerics_IsMH_C
+import Theorems.hex_9c.hex_7a.Thm_GlobalTheory_BesselCompare_exists_rep
+import Theorems.hex_2c.hex_83.Thm_GlobalTheory_CartanTrace_herm
+import Theorems.hex_06.hex_59.Thm_GlobalTheory_Cyc_TwistLift_exists_rep
+import Theorems.hex_24.hex_06.Thm_GlobalTheory_FrameBiextId_hA
+import Theorems.hex_91.hex_1f.Thm_GlobalTheory_GroupGlue_exists_rep
+import Theorems.hex_b9.hex_44.Thm_GlobalTheory_LevelCover_exists_rep
+import Theorems.hex_fb.hex_f3.Thm_GlobalTheory_LocLanglands_Laws_exists_rep
+import Theorems.hex_6f.hex_60.Thm_GlobalTheory_MatchParts_exists_rep
+import Theorems.hex_31.hex_f4.Thm_GlobalTheory_PadicFourierLattice_exists_rep
+import Theorems.hex_ab.hex_e2.Thm_GlobalTheory_PerfectPairing_exists_rep
+import Theorems.hex_7d.hex_85.Thm_GlobalTheory_PointUnif_IsExp_exists_rep
+import Theorems.hex_d1.hex_c5.Thm_GlobalTheory_SimLift_exists_rep
+import Theorems.hex_cb.hex_b1.Thm_GlobalTheory_SymLin_Rep_out
+import Theorems.hex_5a.hex_01.Thm_GlobalTheory_ThetaRational_exists_rep
+import Theorems.hex_39.hex_a4.Thm_GlobalTheory_UT_SymFrame_GRep_out
+import Theorems.hex_29.hex_d1.Thm_GlobalTheory_UU_BoxSec_Rep_out
+import Theorems.hex_f7.hex_e8.Thm_GlobalTheory_UU_Weight_exists_rep
+import Theorems.hex_0c.hex_50.Thm_GlobalTheory_WeightPoint_exists_rep
+import Theorems.hex_03.hex_8f.Thm_GlobalTheory_WeilDeligne_WD_exists_rep
+import Theorems.hex_06.hex_65.Thm_GlobalTheory_ZH_WeightZeroUnit_exists_rep
+import Theorems.hex_f1.hex_e1.Thm_GlobalTheory_ZJ_KerSubgroup_exists_rep
+import Theorems.hex_32.hex_ff.Thm_PI_Residue_exists_rep
+import Theorems.hex_a6.hex_8a.Thm_PI_TwNormLat_W_herm
+import Theorems.hex_a0.hex_e8.Thm_PI_UnitaryGroupMassFormula_FlagGramNonneg_herm
+import Theorems.hex_38.hex_dc.Thm_ReciprocityTheory_ChartRestriction_DS_HW_KType_exists_rep
+import Theorems.hex_63.hex_6c.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_hA
+import Theorems.hex_3d.hex_7e.Thm_ReciprocityTheory_L2DbarEstimates_Ck_re
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Matrix NumberField GlobalTheory.LKTrip GlobalTheory.LKRes GlobalTheory.LKMid GlobalTheory.LKCount GlobalTheory.LKCx GlobalTheory.RootSumWeights GlobalTheory.CxUnfold
+open scoped TensorProduct Classical
+open UpperTheory UpperTheory.Cb UpperTheory.Cb.Mark
+variable {p : ℕ} [Fact p.Prime] {G : HTGroup p} {v : InfinitePlace G.F} {β : G.Cˣ}
+variable (w : Polynomial G.F → ℂ → ℂ) (x : (AfP p ⊗[ℚ] G.C)ˣ) (t : (AfP p)ˣ) (hx : Triv G (AfP p) β x t)
+  (Kf : Subgroup G.GAf) (f : G.GAf → ℂ) (K' : Subgroup (Gr G 1)) (f' : Gr G 1 → ℂ)
+  (hf : ∀ k ∈ Kf, ∀ g, f (k⁻¹ * g * k) = f g) (hf' : ∀ k ∈ K', ∀ g, f' (k⁻¹ * g * k) = f' g)
+include hf hf'
+
+theorem UpperTheory.Cb.Mark.cxSumAtM_unfold
+    (hA : ∀ (h : G.GAf × Gr G 1) (z : Fin G.n → ℂ), 0 < (star z ⬝ᵥ (herm G v β *ᵥ z)).re →
+      Set.Finite {y : grp G β | FixL G v β y z ∧
+        f (h.1⁻¹ * toAfF G β x t hx y * h.1) * f' (h.2⁻¹ * toP1 G β y * h.2) ≠ 0})
+    (hB : Set.Finite {q : Pts G v β x t hx Kf K' | ∃ y : grp G β, FixL G v β y (Quot.out q).2.1 ∧
+      f ((Quot.out q).1.1⁻¹ * toAfF G β x t hx y * (Quot.out q).1.1) *
+        f' ((Quot.out q).1.2⁻¹ * toP1 G β y * (Quot.out q).1.2) ≠ 0})
+    (hu : ∀ (y₀ : grp G β) (h : G.GAf), f (h⁻¹ * toAfF G β x t hx y₀ * h) ≠ 0 → ∀ z z' : Fin G.n → ℂ,
+      0 < (star z ⬝ᵥ (herm G v β *ᵥ z)).re → 0 < (star z' ⬝ᵥ (herm G v β *ᵥ z')).re →
+      FixL G v β y₀ z → FixL G v β y₀ z' → ∃ c : ℂ, z' = c • z) :
+    cxSumAtM G v w β x t hx Kf f K' f' =
+      ∑ᶠ c : ConjClasses (grp G β),
+        clsW (v := v) w x t hx Kf f K' f' (Classical.choose (ConjClasses.exists_rep c)) := by sorry

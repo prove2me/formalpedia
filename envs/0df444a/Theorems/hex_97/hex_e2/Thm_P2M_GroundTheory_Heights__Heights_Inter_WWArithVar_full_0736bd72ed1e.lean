@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e2.Thm_P2M_GroundTheory_Heights__Heights_Inter_WWArithVar_full_0736bd72ed1e
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_WWArithVar_full_0736bd72ed1e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:37:24.95649+00:00
 -- url     : https://prove2.me/theorems/97e2b6dc-f722-5f00-b1bf-188db3d47973

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_d1.Thm_WilliamsonShmoys_planar_drawing_bridge_for_unreachable_vertices_v2
 -- name    : WilliamsonShmoys.planar_drawing_bridge_for_unreachable_vertices_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T06:44:17.209042+00:00
 -- url     : https://prove2.me/theorems/f6d1023a-7949-4701-bae5-734b9d81926e

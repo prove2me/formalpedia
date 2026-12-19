@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_8b.Thm_GlobalTheory_T_exists_regular_function_trait_order
 -- name    : GlobalTheory.T.exists_regular_function_trait_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:38:22.709807+00:00
 -- url     : https://prove2.me/theorems/1c8bed05-67e4-5df2-8c0c-5af1b3dd390f

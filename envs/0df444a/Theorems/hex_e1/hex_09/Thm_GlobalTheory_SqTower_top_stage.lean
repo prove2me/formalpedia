@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_09.Thm_GlobalTheory_SqTower_top_stage
 -- name    : GlobalTheory.SqTower.top_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T04:19:52.403713+00:00
 -- url     : https://prove2.me/theorems/e1098b9a-2a64-543c-9fd0-2d0ac4079558

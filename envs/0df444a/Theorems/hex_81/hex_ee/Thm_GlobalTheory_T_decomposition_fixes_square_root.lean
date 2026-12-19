@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ee.Thm_GlobalTheory_T_decomposition_fixes_square_root
 -- name    : GlobalTheory.T.decomposition_fixes_square_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T10:14:26.230867+00:00
 -- url     : https://prove2.me/theorems/81eecddf-22a1-5bb0-84f9-d8eeb4f0c2fe

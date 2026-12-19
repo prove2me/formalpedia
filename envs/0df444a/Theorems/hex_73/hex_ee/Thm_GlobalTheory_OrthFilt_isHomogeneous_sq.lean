@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ee.Thm_GlobalTheory_OrthFilt_isHomogeneous_sq
 -- name    : GlobalTheory.OrthFilt.isHomogeneous_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:32:11.548145+00:00
 -- url     : https://prove2.me/theorems/73eedf7d-c8e7-520c-9609-d7f43112a089

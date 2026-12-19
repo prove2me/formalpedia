@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_31.Thm_GlobalTheory_ConeRearr_ev_shift_unip
 -- name    : GlobalTheory.ConeRearr.ev_shift_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:06:43.898233+00:00
 -- url     : https://prove2.me/theorems/d3313168-ea39-5b9b-8a5e-ef7d1e15627d

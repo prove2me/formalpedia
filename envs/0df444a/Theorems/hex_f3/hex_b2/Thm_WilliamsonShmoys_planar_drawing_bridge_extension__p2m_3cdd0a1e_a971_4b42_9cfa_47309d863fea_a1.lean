@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b2.Thm_WilliamsonShmoys_planar_drawing_bridge_extension__p2m_3cdd0a1e_a971_4b42_9cfa_47309d863fea_a1
 -- name    : WilliamsonShmoys.planar_drawing_bridge_extension__p2m_3cdd0a1e_a971_4b42_9cfa_47309d863fea_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T09:08:37.813385+00:00
 -- url     : https://prove2.me/theorems/f3b2afb4-7f8b-4821-878f-11c88d67ff5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_cf.Thm_TreewidthApprox_Pushed_lemma_2_1
 -- name    : TreewidthApprox.Pushed.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:30:35.062157+00:00
 -- url     : https://prove2.me/theorems/5ecfc625-bacb-44a6-943c-0e2a388c2dd7

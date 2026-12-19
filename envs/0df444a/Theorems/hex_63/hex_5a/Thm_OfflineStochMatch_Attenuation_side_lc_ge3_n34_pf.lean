@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_5a.Thm_OfflineStochMatch_Attenuation_side_lc_ge3_n34_pf
 -- name    : OfflineStochMatch.Attenuation.side_lc_ge3_n34_pf
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-01T15:44:17.167413+00:00
 -- url     : https://prove2.me/theorems/635a50dd-ae9c-573a-a154-43d82e8576a3

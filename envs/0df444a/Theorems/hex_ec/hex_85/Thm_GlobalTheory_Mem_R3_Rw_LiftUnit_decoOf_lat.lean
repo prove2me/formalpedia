@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_85.Thm_GlobalTheory_Mem_R3_Rw_LiftUnit_decoOf_lat
 -- name    : GlobalTheory.Mem.R3.Rw.LiftUnit.decoOf_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:18:21.964506+00:00
 -- url     : https://prove2.me/theorems/ec8519d0-58f8-552f-b460-41c51158e0f0

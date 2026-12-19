@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d2.Thm_GlobalTheory_TorRef_exists_regularFn_traitOrdPt_chart
 -- name    : GlobalTheory.TorRef.exists_regularFn_traitOrdPt_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:29:03.280485+00:00
 -- url     : https://prove2.me/theorems/1bd21412-7444-54ee-8939-17b7ca5cf12e

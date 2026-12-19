@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_13.Thm_GlobalTheory_T_siegelToroidalCompactification_polarisedCharts
 -- name    : GlobalTheory.T.siegelToroidalCompactification_polarisedCharts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T05:58:46.496837+00:00
 -- url     : https://prove2.me/theorems/b813a2dd-0b59-5daf-ac38-53548f26f2e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e8.Thm_GlobalTheory_CompanionTheory_Relay_hodge_comp_cover_cm_signs
 -- name    : GlobalTheory.CompanionTheory.Relay.hodge_comp_cover_cm_signs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:33:04.899876+00:00
 -- url     : https://prove2.me/theorems/dde8a42a-f571-5d01-b8e0-d2707f126c93

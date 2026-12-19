@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_7f.Thm_GlobalTheory_T_exists_mumford_family
 -- name    : GlobalTheory.T.exists_mumford_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T05:28:20.342801+00:00
 -- url     : https://prove2.me/theorems/187f7504-830d-5412-9223-3c61b2068776

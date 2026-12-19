@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e2.Thm_NetPriceDisc_Random_lemma_5_5_ii
 -- name    : NetPriceDisc.Random.lemma_5_5_ii
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-19T01:22:33.188516+00:00
 -- url     : https://prove2.me/theorems/85e22c78-06c6-46e2-a601-58b0404dfca7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ab.Thm_GlobalTheory_T_cone_linear_form_positivity
 -- name    : GlobalTheory.T.cone_linear_form_positivity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:43:39.281221+00:00
 -- url     : https://prove2.me/theorems/01ab9c53-3d47-5211-9de6-58ad4002b98d

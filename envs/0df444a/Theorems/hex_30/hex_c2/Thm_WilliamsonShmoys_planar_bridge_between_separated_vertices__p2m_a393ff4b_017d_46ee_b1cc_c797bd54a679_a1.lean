@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c2.Thm_WilliamsonShmoys_planar_bridge_between_separated_vertices__p2m_a393ff4b_017d_46ee_b1cc_c797bd54a679_a1
 -- name    : WilliamsonShmoys.planar_bridge_between_separated_vertices__p2m_a393ff4b_017d_46ee_b1cc_c797bd54a679_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T04:20:34.154868+00:00
 -- url     : https://prove2.me/theorems/30c29ada-ff7a-4fa1-8d68-faf97c23b8e0

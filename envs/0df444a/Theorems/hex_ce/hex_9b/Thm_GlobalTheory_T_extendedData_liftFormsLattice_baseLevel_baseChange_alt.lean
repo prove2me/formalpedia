@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_9b.Thm_GlobalTheory_T_extendedData_liftFormsLattice_baseLevel_baseChange_alt
 -- name    : GlobalTheory.T.extendedData_liftFormsLattice_baseLevel_baseChange_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:50:06.88434+00:00
 -- url     : https://prove2.me/theorems/ce9b7823-64e3-51e8-b325-6ec79366407e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_1c.Thm_GlobalTheory_ScalarNormBound_exists_bound
 -- name    : GlobalTheory.ScalarNormBound.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:49:38.561072+00:00
 -- url     : https://prove2.me/theorems/a91ca9ab-395a-542f-b636-3c740b96c385

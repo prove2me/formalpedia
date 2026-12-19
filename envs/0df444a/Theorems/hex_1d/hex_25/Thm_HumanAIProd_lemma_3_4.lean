@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_25.Thm_HumanAIProd_lemma_3_4
 -- name    : HumanAIProd.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T20:49:52.372233+00:00
 -- url     : https://prove2.me/theorems/1d259557-b178-5870-8fba-9ef7fca6583c

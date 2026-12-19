@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_21.Thm_GlobalTheory_ThK_evZero_stepB
 -- name    : GlobalTheory.ThK.evZero_stepB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:41:25.678992+00:00
 -- url     : https://prove2.me/theorems/de21e59e-d62b-5577-97b9-967d98b31771

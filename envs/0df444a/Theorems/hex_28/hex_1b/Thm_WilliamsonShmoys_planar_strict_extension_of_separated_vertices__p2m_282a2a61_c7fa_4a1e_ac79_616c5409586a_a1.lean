@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_1b.Thm_WilliamsonShmoys_planar_strict_extension_of_separated_vertices__p2m_282a2a61_c7fa_4a1e_ac79_616c5409586a_a1
 -- name    : WilliamsonShmoys.planar_strict_extension_of_separated_vertices__p2m_282a2a61_c7fa_4a1e_ac79_616c5409586a_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T00:46:49.391287+00:00
 -- url     : https://prove2.me/theorems/281bf234-57f8-455f-a0ca-b7ff75024b61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_fe.Thm_GlobalTheory_T_linkedStates_rationalForms_correspond_coordinatewise
 -- name    : GlobalTheory.T.linkedStates_rationalForms_correspond_coordinatewise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T09:55:08.060877+00:00
 -- url     : https://prove2.me/theorems/1afe6b47-3584-5db8-a6fb-43c160b54b3e

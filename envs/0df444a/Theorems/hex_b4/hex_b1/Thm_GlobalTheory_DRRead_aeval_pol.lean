@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b1.Thm_GlobalTheory_DRRead_aeval_pol
 -- name    : GlobalTheory.DRRead.aeval_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:16:57.084341+00:00
 -- url     : https://prove2.me/theorems/b4b1c7fe-6897-5c76-89ad-24fd531de746

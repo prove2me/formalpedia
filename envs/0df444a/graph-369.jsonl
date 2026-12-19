@@ -35711,9 +35711,6 @@
 {"parent": "TargetingNoTransfers.fact_4", "child": "TargetingNoTransfers.proposition_6", "via": ["solution"]}
 {"parent": "TargetingNoTransfers.fact_4", "child": "TargetingNoTransfers.pure_price_variation", "via": ["solution"]}
 {"parent": "ProphetLDP.proposition_5_2", "child": "ProphetLDP.theorem_4_4", "via": ["solution"]}
-{"parent": "UniformKIV.theorem_1", "child": "UniformKIV.asymptotic_quantile_comparisons", "via": ["solution"]}
-{"parent": "UniformKIV.theorem_1", "child": "UniformKIV.eventually_log_calibration", "via": ["solution"]}
-{"parent": "UniformKIV.theorem_1", "child": "UniformKIV.quantile_comparison_inference", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.CmpBund.bund", "child": "Reformulated.AutPerF.OCK.coe_ofInteger", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.CmpBund.bund", "child": "GlobalTheory.realExtBilin_tmul", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.CmpBund.bund", "child": "GlobalTheory.restrictPoints_val", "via": ["solution"]}
@@ -37959,7 +37956,6 @@
 {"parent": "GlobalTheory.T.flatVector_eq_unit_mul_centralTranslate_liftVector", "child": "Formalism.L2.Th1.A.Q1.first", "via": ["solution"]}
 {"parent": "GlobalTheory.T.flatVector_eq_unit_mul_centralTranslate_liftVector", "child": "Formalism.FourierDecayAlt.P.Qx6.HatData.Rep.apply", "via": ["solution"]}
 {"parent": "GlobalTheory.T.flatVector_eq_unit_mul_centralTranslate_liftVector", "child": "GlobalTheory.AutMult.IsTensorMap.apply", "via": ["solution"]}
-{"parent": "UniformKIV.corollary_1", "child": "UniformKIV.theorem_1", "via": ["solution"]}
 {"parent": "IdentifyControl.corollary_5_4", "child": "IdentifyControl_Encoding", "via": ["solution"]}
 {"parent": "IdentifyControl.corollary_5_4", "child": "IdentifyControl.theorem_5_3", "via": ["solution"]}
 {"parent": "GlobalTheory.DefThetaNZ.exists_algF_thetaInt_ne_zero", "child": "GlobalTheory.Published.HeckeTateFunctionalEquation.cm", "via": ["solution"]}
@@ -38361,11 +38357,6 @@
 {"parent": "GlobalTheory.BigOn.Exp.rowAt_of", "child": "GlobalTheory.BigOn.Exp.ratHyp0_at_point", "via": ["solution"]}
 {"parent": "GlobalTheory.BigOn.Exp.rowAt_of", "child": "GlobalTheory.BigTop.EvPt.and", "via": ["solution"]}
 {"parent": "GlobalTheory.BigOn.Exp.rowAt_of", "child": "GlobalTheory.EX.DC.HostWW.imp", "via": ["solution"]}
-{"parent": "FrictionAuction.theorem_3_1", "child": "FrictionAuction.theorem_4_4", "via": ["solution"]}
-{"parent": "FrictionAuction.theorem_3_1", "child": "FrictionAuction.requirement_rank_complement", "via": ["solution"]}
-{"parent": "FrictionAuction.theorem_3_1", "child": "FrictionAuction.proposition_5_3", "via": ["solution"]}
-{"parent": "FrictionAuction.theorem_3_1", "child": "FrictionAuction.theorem_4_3", "via": ["solution"]}
-{"parent": "FrictionAuction.theorem_3_1", "child": "FrictionAuction.proposition_5_1", "via": ["solution"]}
 {"parent": "IdentifyControl.theorem_C_1", "child": "IdentifyControl.theorem_C_1_mem", "via": ["solution"]}
 {"parent": "IdentifyControl.theorem_C_1", "child": "IdentifyControl.theorem_C_1_hard", "via": ["solution"]}
 {"parent": "ExpSchoolChoice.section_3_1_rm_example", "child": "ExpSchoolChoice_Mechanisms", "via": ["solution"]}
@@ -71957,7 +71948,6 @@
 {"parent": "GlobalTheory.AV.AbVar.isFinite_iff_tmap_injective_and_isIsogeny_iff_vmap_bijective", "child": "P2M_GlobalTheory_T_isFinite_iff_finite_ker__c0277d9719f2", "via": ["solution"]}
 {"parent": "GlobalTheory.AV.AbVar.isFinite_iff_tmap_injective_and_isIsogeny_iff_vmap_bijective", "child": "ReciprocityTheory.PGsh.L2.h1", "via": ["solution"]}
 {"parent": "GlobalTheory.AV.AbVar.isFinite_iff_tmap_injective_and_isIsogeny_iff_vmap_bijective", "child": "GlobalTheory.Published.ComplexMultiplicationJSt.finrank_eq", "via": ["solution"]}
-{"parent": "FrictionAuction.proposition_5_3", "child": "FrictionAuction.requirement_rank_complement", "via": ["solution"]}
 {"parent": "GlobalTheory.BigOn.Exp.expAlg", "child": "GlobalTheory.T.rational_series_of_reciprocity_hypotheses", "via": ["solution"]}
 {"parent": "GlobalTheory.BigOn.Exp.expAlg", "child": "Formalism.IndefR.Cx.CxCore.h2", "via": ["solution"]}
 {"parent": "GlobalTheory.BigOn.Exp.expAlg", "child": "GlobalTheory.T.scaleRoot_of_cuspRapidDecay_of_reciprocity_of_rayClassField", "via": ["solution"]}

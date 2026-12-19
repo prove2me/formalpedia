@@ -9313,9 +9313,6 @@
 {"parent": "OAI.NumberTheory.Beal.Mordell.piece772_q852", "child": "OAI.NumberTheory.Beal.Mordell.Check.sound_q852", "via": ["solution"]}
 {"parent": "GlobalTheory.Port.memberChainForms_levelPrime_eq_member", "child": "GlobalTheory.Port.formsInMem_top", "via": ["solution"]}
 {"parent": "GlobalTheory.Port.memberChainForms_levelPrime_eq_member", "child": "GlobalTheory.Port.formsInMem_mid", "via": ["solution"]}
-{"parent": "SelDisclosure.proposition_2", "child": "SelDisclosure_poolValue", "via": ["solution"]}
-{"parent": "SelDisclosure.proposition_2", "child": "SelDisclosure_burden", "via": ["solution"]}
-{"parent": "SelDisclosure.proposition_2", "child": "SelDisclosure_GeneralData", "via": ["solution"]}
 {"parent": "GlobalTheory.FamTorsion.pow_left_of_isGrpPullback", "child": "GlobalTheory.PolFan.MultCellsAmong.succ", "via": ["solution"]}
 {"parent": "GlobalTheory.FamTorsion.pow_left_of_isGrpPullback", "child": "GlobalTheory.AffineThickening.Lifts.zero", "via": ["solution"]}
 {"parent": "GlobalTheory.FamTorsion.pow_left_of_isGrpPullback", "child": "Formalism.BaseCaseIdentities.OrdGE.zero", "via": ["solution"]}
@@ -92701,8 +92698,6 @@
 {"parent": "GlobalTheory.HeightCounting.Rigid.rawPack_eq_pow", "child": "Formalism.MainNotions.ModuliIntegralCharts.H1.FBIdAd.hF", "via": ["solution"]}
 {"parent": "IdentifyControl.switch_gadget_correct", "child": "IdentifyControl_Encoding", "via": ["solution"]}
 {"parent": "IdentifyControl.switch_gadget_correct", "child": "IdentifyControl_BundleGadget", "via": ["solution"]}
-{"parent": "SelDisclosure.theorem_15", "child": "SelDisclosure_MainTextData", "via": ["solution"]}
-{"parent": "SelDisclosure.theorem_15", "child": "SelDisclosure_poolValue", "via": ["solution"]}
 {"parent": "UpperTheory.Gal.productCup_of_system.thT_of", "child": "Reformulated.AutPerF.OCK.coe_ofInteger", "via": ["solution"]}
 {"parent": "UpperTheory.Gal.productCup_of_system.thT_of", "child": "GlobalTheory.quotientMapCSupSpanLinFormEquiv_mk", "via": ["solution"]}
 {"parent": "UpperTheory.Gal.productCup_of_system.thT_of", "child": "GlobalTheory.realExtBilin_tmul", "via": ["solution"]}

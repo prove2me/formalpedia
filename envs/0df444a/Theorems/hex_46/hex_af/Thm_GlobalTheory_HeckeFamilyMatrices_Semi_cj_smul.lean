@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_af.Thm_GlobalTheory_HeckeFamilyMatrices_Semi_cj_smul
 -- name    : GlobalTheory.HeckeFamilyMatrices.Semi.cj_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:21:09.272352+00:00
 -- url     : https://prove2.me/theorems/46af8b6e-ab12-5906-a5f6-653d894cf483

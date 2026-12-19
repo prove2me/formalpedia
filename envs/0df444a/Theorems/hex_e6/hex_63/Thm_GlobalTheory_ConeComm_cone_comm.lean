@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_63.Thm_GlobalTheory_ConeComm_cone_comm
 -- name    : GlobalTheory.ConeComm.cone_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:54:00.67845+00:00
 -- url     : https://prove2.me/theorems/e66333a7-d5cf-5bbf-a802-53499289994c

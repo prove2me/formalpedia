@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_24.Thm_GlobalTheory_T_galoisRepRankTwoTateDual_eq_one_of_mem_ker_unramifiedQuotient
 -- name    : GlobalTheory.T.galoisRepRankTwoTateDual_eq_one_of_mem_ker_unramifiedQuotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:12:26.613953+00:00
 -- url     : https://prove2.me/theorems/6a246333-7419-56ee-8d71-bcd9c6a6ef9c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_aa.Thm_GlobalTheory_HeightCounting_Up_oPin_at_mem
 -- name    : GlobalTheory.HeightCounting.Up.oPin_at_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T09:39:31.230179+00:00
 -- url     : https://prove2.me/theorems/a2aa04b2-d06e-5493-946f-053c85bfa57a

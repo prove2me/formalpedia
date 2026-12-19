@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_fa.Thm_GlobalTheory_T_valuation_multiplicity_run_estimate
 -- name    : GlobalTheory.T.valuation_multiplicity_run_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:54:56.42661+00:00
 -- url     : https://prove2.me/theorems/6bfaed20-bc5f-5448-9d27-125648e4ecba

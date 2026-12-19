@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_09.Thm_NegAdPosition_CoLocate_lemma_1
 -- name    : NegAdPosition.CoLocate.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:36:23.309533+00:00
 -- url     : https://prove2.me/theorems/0d091ab6-031a-40fc-9f01-93c82d6843c6

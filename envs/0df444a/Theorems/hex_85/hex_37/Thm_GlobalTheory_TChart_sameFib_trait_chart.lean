@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_37.Thm_GlobalTheory_TChart_sameFib_trait_chart
 -- name    : GlobalTheory.TChart.sameFib_trait_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T05:15:22.010929+00:00
 -- url     : https://prove2.me/theorems/8537e892-1f97-56f3-a009-44f60dc97d48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_23.Thm_GlobalTheory_T_kernel_columns_from_ties
 -- name    : GlobalTheory.T.kernel_columns_from_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:39:00.872886+00:00
 -- url     : https://prove2.me/theorems/9823f46a-e9ce-577a-bb15-1365fe18b154

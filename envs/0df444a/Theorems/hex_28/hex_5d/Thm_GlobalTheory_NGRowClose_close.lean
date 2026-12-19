@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_5d.Thm_GlobalTheory_NGRowClose_close
 -- name    : GlobalTheory.NGRowClose.close
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:56:23.416076+00:00
 -- url     : https://prove2.me/theorems/285dddae-8c3c-550b-9cee-39ef290082ca

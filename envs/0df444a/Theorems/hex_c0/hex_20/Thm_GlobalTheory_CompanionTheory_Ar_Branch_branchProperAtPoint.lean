@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_20.Thm_GlobalTheory_CompanionTheory_Ar_Branch_branchProperAtPoint
 -- name    : GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:33:20.337554+00:00
 -- url     : https://prove2.me/theorems/c020e9ae-3423-5c00-b4a6-e0c788efb0d2

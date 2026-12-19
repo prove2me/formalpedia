@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_f4.Thm_UpperTheory_local_part_evaluation_config_two
 -- name    : UpperTheory.local_part_evaluation_config_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:04:27.012677+00:00
 -- url     : https://prove2.me/theorems/22f4f7d0-9e2d-545a-a554-59234e77c6d4

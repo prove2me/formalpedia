@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a1.Thm_GlobalTheory_Unfold_Tied_unfold_tied
 -- name    : GlobalTheory.Unfold.Tied.unfold_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:59:43.07832+00:00
 -- url     : https://prove2.me/theorems/bca1ecf4-db4e-514e-b7f5-b0897bc70ed5

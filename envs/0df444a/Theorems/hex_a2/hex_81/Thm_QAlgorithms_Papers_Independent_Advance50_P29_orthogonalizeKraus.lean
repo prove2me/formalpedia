@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_81.Thm_QAlgorithms_Papers_Independent_Advance50_P29_orthogonalizeKraus
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.orthogonalizeKraus
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:11:48.167312+00:00
 -- url     : https://prove2.me/theorems/a2812c39-277d-4b43-a2b0-2fbbff860f72

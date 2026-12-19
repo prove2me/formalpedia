@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_27.Thm_GlobalTheory_T_eigen_occurrence_with_local_data
 -- name    : GlobalTheory.T.eigen_occurrence_with_local_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:10:50.144704+00:00
 -- url     : https://prove2.me/theorems/c1276516-8ad7-5b97-ac4d-c7c99b36bf8d

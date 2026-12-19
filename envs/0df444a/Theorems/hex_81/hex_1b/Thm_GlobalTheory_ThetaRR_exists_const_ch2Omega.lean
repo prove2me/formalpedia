@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_1b.Thm_GlobalTheory_ThetaRR_exists_const_ch2Omega
 -- name    : GlobalTheory.ThetaRR.exists_const_ch2Omega
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:02:22.132717+00:00
 -- url     : https://prove2.me/theorems/811ba449-5b5c-5b14-8b23-15816bc3f0ec

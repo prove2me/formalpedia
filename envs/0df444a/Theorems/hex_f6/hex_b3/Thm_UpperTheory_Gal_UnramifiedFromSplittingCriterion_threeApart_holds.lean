@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b3.Thm_UpperTheory_Gal_UnramifiedFromSplittingCriterion_threeApart_holds
 -- name    : UpperTheory.Gal.UnramifiedFromSplittingCriterion.threeApart_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:15:21.670541+00:00
 -- url     : https://prove2.me/theorems/f6b3d412-a157-51fa-849a-fed7b046c162

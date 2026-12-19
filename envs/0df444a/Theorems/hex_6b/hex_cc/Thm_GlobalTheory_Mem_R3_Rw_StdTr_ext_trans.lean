@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_cc.Thm_GlobalTheory_Mem_R3_Rw_StdTr_ext_trans
 -- name    : GlobalTheory.Mem.R3.Rw.StdTr.ext_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T09:13:05.423536+00:00
 -- url     : https://prove2.me/theorems/6bcc0c20-1b97-52f9-ba5f-d75a1e3907f9

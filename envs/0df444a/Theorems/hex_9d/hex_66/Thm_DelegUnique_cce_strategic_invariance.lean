@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_66.Thm_DelegUnique_cce_strategic_invariance
 -- name    : DelegUnique.cce_strategic_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:57:32.661218+00:00
 -- url     : https://prove2.me/theorems/9d66779e-1f01-59d1-9ea7-da2b845af9bf

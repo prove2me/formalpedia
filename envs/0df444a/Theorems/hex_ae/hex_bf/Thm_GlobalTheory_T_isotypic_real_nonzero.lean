@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_bf.Thm_GlobalTheory_T_isotypic_real_nonzero
 -- name    : GlobalTheory.T.isotypic_real_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:03:19.254532+00:00
 -- url     : https://prove2.me/theorems/aebf1c8b-9fbf-5788-a55a-3bf51e31cc76

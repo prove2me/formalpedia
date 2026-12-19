@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_56.Thm_GlobalTheory_T_true_geometry_family_invariance_alt
 -- name    : GlobalTheory.T.true_geometry_family_invariance_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T07:39:28.1715+00:00
 -- url     : https://prove2.me/theorems/945674cf-de5b-54b1-a17b-c940b780a05b

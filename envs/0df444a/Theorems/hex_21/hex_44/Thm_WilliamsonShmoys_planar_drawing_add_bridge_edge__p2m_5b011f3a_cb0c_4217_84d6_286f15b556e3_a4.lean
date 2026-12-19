@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_44.Thm_WilliamsonShmoys_planar_drawing_add_bridge_edge__p2m_5b011f3a_cb0c_4217_84d6_286f15b556e3_a4
 -- name    : WilliamsonShmoys.planar_drawing_add_bridge_edge__p2m_5b011f3a_cb0c_4217_84d6_286f15b556e3_a4
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T22:29:26.13901+00:00
 -- url     : https://prove2.me/theorems/2144b5f1-9053-4452-8f73-8d0169db879d

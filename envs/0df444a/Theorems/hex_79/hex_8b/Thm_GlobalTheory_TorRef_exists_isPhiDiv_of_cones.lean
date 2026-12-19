@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8b.Thm_GlobalTheory_TorRef_exists_isPhiDiv_of_cones
 -- name    : GlobalTheory.TorRef.exists_isPhiDiv_of_cones
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:35:48.722307+00:00
 -- url     : https://prove2.me/theorems/798b3f54-0b13-5071-86b2-cfbf4efa13e9

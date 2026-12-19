@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_2c.Thm_QAlgorithms_Papers_Independent_Advance50_P29_invariantHermitianForm
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.invariantHermitianForm
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:24:40.845134+00:00
 -- url     : https://prove2.me/theorems/182c34d0-5711-488f-aced-c51d15036002

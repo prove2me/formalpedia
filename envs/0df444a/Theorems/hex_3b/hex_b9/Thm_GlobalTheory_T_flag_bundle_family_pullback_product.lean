@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b9.Thm_GlobalTheory_T_flag_bundle_family_pullback_product
 -- name    : GlobalTheory.T.flag_bundle_family_pullback_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T03:06:52.745253+00:00
 -- url     : https://prove2.me/theorems/3bb952d3-d481-5e83-ace2-db69558a09d1

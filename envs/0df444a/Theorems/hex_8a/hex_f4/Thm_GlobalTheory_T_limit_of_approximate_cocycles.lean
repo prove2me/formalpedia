@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f4.Thm_GlobalTheory_T_limit_of_approximate_cocycles
 -- name    : GlobalTheory.T.limit_of_approximate_cocycles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:16:23.898188+00:00
 -- url     : https://prove2.me/theorems/8af4d061-3ab3-5257-a1ff-6a107d9319bb

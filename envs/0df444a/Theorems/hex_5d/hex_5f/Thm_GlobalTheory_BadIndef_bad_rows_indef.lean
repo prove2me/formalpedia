@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5f.Thm_GlobalTheory_BadIndef_bad_rows_indef
 -- name    : GlobalTheory.BadIndef.bad_rows_indef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T00:29:51.53192+00:00
 -- url     : https://prove2.me/theorems/5d5f2271-5f50-533d-9894-b82b649937c8

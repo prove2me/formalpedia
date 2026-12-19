@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_cc.Thm_GlobalTheory_ChainPts_Cover_exists_cover_of_sys
 -- name    : GlobalTheory.ChainPts.Cover.exists_cover_of_sys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:02:54.06577+00:00
 -- url     : https://prove2.me/theorems/85cc90b0-9edc-5185-bc70-878f2131fea5

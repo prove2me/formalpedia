@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_23.Thm_GlobalTheory_Mem_R3_LiftForms_extendedData_liftFormsLattice_baseLevel_baseChange
 -- name    : GlobalTheory.Mem.R3.LiftForms.extendedData_liftFormsLattice_baseLevel_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:37:50.231419+00:00
 -- url     : https://prove2.me/theorems/00239387-e975-5ca9-b7d1-9af968e14ad3

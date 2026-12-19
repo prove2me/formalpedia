@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_56.Thm_GlobalTheory_XTermConv_conv
 -- name    : GlobalTheory.XTermConv.conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:11:42.774493+00:00
 -- url     : https://prove2.me/theorems/cf5602c9-df9e-578f-a6ba-04bfd7d594a4

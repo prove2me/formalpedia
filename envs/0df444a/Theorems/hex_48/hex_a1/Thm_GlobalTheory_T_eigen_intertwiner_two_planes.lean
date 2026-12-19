@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a1.Thm_GlobalTheory_T_eigen_intertwiner_two_planes
 -- name    : GlobalTheory.T.eigen_intertwiner_two_planes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:04:19.746839+00:00
 -- url     : https://prove2.me/theorems/48a1d2de-1172-5ee3-af33-19f5241fbe2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_3f.Thm_GlobalTheory_T_unfolding_identity_matched_family_closed_terms
 -- name    : GlobalTheory.T.unfolding_identity_matched_family_closed_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:02:05.690196+00:00
 -- url     : https://prove2.me/theorems/6b3fade2-c118-53ef-84c1-658640328f1e

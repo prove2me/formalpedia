@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_70.Thm_GlobalTheory_NefUpper_main
 -- name    : GlobalTheory.NefUpper.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T09:20:11.085051+00:00
 -- url     : https://prove2.me/theorems/3b70f841-6afd-5317-89f9-386a117a3528

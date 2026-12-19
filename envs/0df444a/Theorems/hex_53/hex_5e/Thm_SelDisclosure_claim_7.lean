@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_5e.Thm_SelDisclosure_claim_7
 -- name    : SelDisclosure.claim_7
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:47:46.677375+00:00
 -- url     : https://prove2.me/theorems/535e2040-a318-553b-be3e-7e4ca3c25498

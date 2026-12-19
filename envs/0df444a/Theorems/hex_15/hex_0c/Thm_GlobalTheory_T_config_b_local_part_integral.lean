@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_0c.Thm_GlobalTheory_T_config_b_local_part_integral
 -- name    : GlobalTheory.T.config_b_local_part_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:15:21.345785+00:00
 -- url     : https://prove2.me/theorems/150cae16-1b8d-580c-bc3c-4119a41741a6

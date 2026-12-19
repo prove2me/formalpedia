@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_98.Thm_GlobalTheory_Ord2_Test_cyclotomic_two_cocycle
 -- name    : GlobalTheory.Ord2.Test.cyclotomic_two_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:39:27.107709+00:00
 -- url     : https://prove2.me/theorems/92985041-8065-51f4-bf1a-db173b285ac1

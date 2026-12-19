@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_00.Thm_UpperTheory_V_Ws_Link_rho_val
 -- name    : UpperTheory.V.Ws.Link.rho_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:43:33.563813+00:00
 -- url     : https://prove2.me/theorems/a700bf79-9c62-5930-bc6f-103c220dcc12

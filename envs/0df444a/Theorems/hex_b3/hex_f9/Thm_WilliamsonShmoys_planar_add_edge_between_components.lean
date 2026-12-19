@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f9.Thm_WilliamsonShmoys_planar_add_edge_between_components
 -- name    : WilliamsonShmoys.planar_add_edge_between_components
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T07:49:07.855452+00:00
 -- url     : https://prove2.me/theorems/b3f9b640-d2aa-417b-942c-4505ce07564c

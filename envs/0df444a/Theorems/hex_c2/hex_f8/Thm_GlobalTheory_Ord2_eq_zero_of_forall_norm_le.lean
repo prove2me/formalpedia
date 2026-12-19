@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f8.Thm_GlobalTheory_Ord2_eq_zero_of_forall_norm_le
 -- name    : GlobalTheory.Ord2.eq_zero_of_forall_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:21:38.551596+00:00
 -- url     : https://prove2.me/theorems/c2f8f7f2-f2bf-5726-aea1-6b5dd1c7b700

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_45.Thm_GlobalTheory_RowSphSmall_rowLoc_overRows
 -- name    : GlobalTheory.RowSphSmall.rowLoc_overRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:23:49.136252+00:00
 -- url     : https://prove2.me/theorems/8545ec9f-deb5-5a6e-9de2-dc69e547ed78

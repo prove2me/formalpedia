@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_53.Thm_GlobalTheory_Mem_R3_Rw_GeoTies_eq_of_span
 -- name    : GlobalTheory.Mem.R3.Rw.GeoTies.eq_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:28:32.581488+00:00
 -- url     : https://prove2.me/theorems/fd53b817-9212-5b81-b47f-ba18d5d482c4

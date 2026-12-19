@@ -1,0 +1,40 @@
+-- Prove2me | Theorems.hex_0f.hex_e6.Thm_GroundTheory_PAdicHodge_TeichLift_norm_ptEval_of_mult_eq_zero
+-- name    : GroundTheory.PAdicHodge.TeichLift.norm_ptEval_of_mult_eq_zero
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-12-19T00:07:14.137408+00:00
+-- url     : https://prove2.me/theorems/0fe61200-8d48-5790-a848-db5cdd962ad8
+-- title:
+--   Teich Lift: norm pt Eval of mult eq zero
+-- statement:
+--   The Teich Lift construction uses the norm pt Eval of mult eq zero property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/PAdicHodge/IsUnitAnnResOfMultEqZero.lean#L398-L427
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/PAdicHodge/IsUnitAnnResOfMultEqZero.lean#L398-L427
+
+import Mathlib
+import Definitions.hex_7f.hex_ab.Def_GroundTheory_PAdicHodge_WAFracAnnCris
+import Definitions.hex_7d.hex_16.Def_GroundTheory_PAdicHodge_WAFracAnnPt
+import Definitions.hex_a9.hex_d7.Def_GroundTheory_PAdicHodge_IsUnitAnnResOfMultEqZero
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+noncomputable section
+set_option linter.unusedSectionVars false
+open GroundTheory GroundTheory.PAdicHodge
+open GroundTheory.PAdicHodge.TeichLift
+open Laurent Filter Topology UniformSpace
+variable {p : ℕ} [hp : Fact p.Prime] {L : Type*} [NontriviallyNormedField L] [IsUltrametricDist L]
+  [CharP L p] [PerfectRing L p] {Γ : Type*} [CommRing Γ] (T : TeichLift p L Γ)
+  {ρ0 : Set.Ioo (0 : ℝ) 1} {σ0 : Set.Ioc (0 : ℝ) ρ0}
+
+theorem GroundTheory.PAdicHodge.TeichLift.norm_ptEval_of_mult_eq_zero {u : T.RobbaExt ρ0} (hu : u ≠ 0) {ξ : T.int} (hξ : T.IsPrimOne ξ)
+    (hr : T.ptRad ξ < ρ0) (hm : T.mult u (T.ptRad ξ) = 0) :
+    ‖T.ptEval hξ hr.le u‖ = T.extNorm ρ0 (T.ptRadIoc hξ hr.le) u := by sorry

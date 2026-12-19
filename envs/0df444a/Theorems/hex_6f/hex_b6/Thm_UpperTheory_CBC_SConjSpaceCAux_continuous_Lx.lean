@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b6.Thm_UpperTheory_CBC_SConjSpaceCAux_continuous_Lx
 -- name    : UpperTheory.CBC.SConjSpaceCAux.continuous_Lx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:22:51.041999+00:00
 -- url     : https://prove2.me/theorems/6fb656e0-0bcf-5bbb-93a8-624ff052278d

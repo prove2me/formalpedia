@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ee.Thm_MeloHernandez2026_hat_selfadj_idem
 -- name    : MeloHernandez2026.hat_selfadj_idem
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T10:35:56.717881+00:00
 -- url     : https://prove2.me/theorems/1beedd57-749d-548f-9ab8-24e16aa66827

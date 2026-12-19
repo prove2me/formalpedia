@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_13.Thm_WilliamsonShmoys_planar_disconnected_has_bridge_extension__p2m_319c6fe2_72dc_4179_bbfd_8ad17647c43d_a1
 -- name    : WilliamsonShmoys.planar_disconnected_has_bridge_extension__p2m_319c6fe2_72dc_4179_bbfd_8ad17647c43d_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T05:07:39.325239+00:00
 -- url     : https://prove2.me/theorems/cb139db2-73c1-451e-b6a9-3cccdec58a46

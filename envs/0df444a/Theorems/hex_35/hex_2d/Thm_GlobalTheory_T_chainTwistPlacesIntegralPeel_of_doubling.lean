@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_2d.Thm_GlobalTheory_T_chainTwistPlacesIntegralPeel_of_doubling
 -- name    : GlobalTheory.T.chainTwistPlacesIntegralPeel_of_doubling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:31:06.212585+00:00
 -- url     : https://prove2.me/theorems/352db455-db59-5898-84e9-33ed33e7e48b

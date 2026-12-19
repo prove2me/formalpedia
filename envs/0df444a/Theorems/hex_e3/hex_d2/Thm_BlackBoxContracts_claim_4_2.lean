@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d2.Thm_BlackBoxContracts_claim_4_2
 -- name    : BlackBoxContracts.claim_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:37:34.210991+00:00
 -- url     : https://prove2.me/theorems/e3d20f55-5860-5ff1-9e37-fd9c71fe1e3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b8.Thm_UpperTheory_V_Hi_levelUR2GalRes
 -- name    : UpperTheory.V.Hi.levelUR2GalRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:43:10.551585+00:00
 -- url     : https://prove2.me/theorems/dfb8236b-809b-5d3f-9d10-1c9218fc027a

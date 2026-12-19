@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_d0.Thm_GlobalTheory_T_config_b_levi_evaluation_compatible
 -- name    : GlobalTheory.T.config_b_levi_evaluation_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:51:42.540084+00:00
 -- url     : https://prove2.me/theorems/9cd08687-0915-521c-8fa2-244384241036

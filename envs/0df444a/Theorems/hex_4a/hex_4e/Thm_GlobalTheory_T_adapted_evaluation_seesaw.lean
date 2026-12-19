@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_4e.Thm_GlobalTheory_T_adapted_evaluation_seesaw
 -- name    : GlobalTheory.T.adapted_evaluation_seesaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:25:24.154485+00:00
 -- url     : https://prove2.me/theorems/4a4ee2be-3319-5adc-a362-e550e6756191

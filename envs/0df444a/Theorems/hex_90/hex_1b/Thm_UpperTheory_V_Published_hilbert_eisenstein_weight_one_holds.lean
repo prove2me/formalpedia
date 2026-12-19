@@ -1,0 +1,43 @@
+-- Prove2me | Theorems.hex_90.hex_1b.Thm_UpperTheory_V_Published_hilbert_eisenstein_weight_one_holds
+-- name    : UpperTheory.V.Published.hilbert_eisenstein_weight_one_holds
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-18T19:21:52.779784+00:00
+-- url     : https://prove2.me/theorems/901b2392-a59c-5311-81ca-fe932a5a8ea7
+-- title:
+--   Published: hilbert eisenstein weight one holds
+-- statement:
+--   The Published construction uses the hilbert eisenstein weight one holds property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/PositivityTheory/AutomorphicForms/PublishedInputs/HilbertEisenstein/HilbertEisensteinWeightOneHolds.lean#L19-L21
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/PositivityTheory/AutomorphicForms/PublishedInputs/HilbertEisenstein/HilbertEisensteinWeightOneHolds.lean#L19-L21
+
+import Definitions.hex_a6.hex_bc.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_ImportsAlt
+import Definitions.hex_49.hex_50.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_PoissonSummationHolds
+import Definitions.hex_d9.hex_e3.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_InvMulVecScalarMul
+import Definitions.hex_36.hex_76.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_ContDiffOnOfContDiffAtOne
+import Definitions.hex_a8.hex_1b.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_SGrowth
+import Definitions.hex_b8.hex_48.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_LeftInvarianceHolds
+import Definitions.hex_d7.hex_fd.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_SLevel
+import Definitions.hex_d9.hex_c0.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_OpenKernelHolds
+import Definitions.hex_44.hex_16.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_CentralCharacterHolds
+import Definitions.hex_94.hex_94.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_KFinitenessHolds
+import Definitions.hex_33.hex_d7.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_WeightHolds
+import Definitions.hex_b6.hex_53.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_EisensteinLowWeight
+import Definitions.hex_b2.hex_4b.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_CenterFinitenessHolds
+import Definitions.hex_14.hex_8f.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_FourierExpansionHolds
+import Definitions.hex_3d.hex_5e.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_ScalarActionHolds
+import Definitions.hex_2c.hex_b4.Def_PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_HilbertEisensteinWeightOneHolds
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+open UpperTheory.HilbertEisensteinWeightOne
+
+theorem UpperTheory.V.Published.hilbert_eisenstein_weight_one_holds : UpperTheory.V.Published.HilbertEisOne := by sorry

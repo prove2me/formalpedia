@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_ba.Thm_GlobalTheory_DeepLevel_norm_le_iff_dvd
 -- name    : GlobalTheory.DeepLevel.norm_le_iff_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:50:40.182716+00:00
 -- url     : https://prove2.me/theorems/adba7a6f-b525-56d4-b980-31ee60f955a5

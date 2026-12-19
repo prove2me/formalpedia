@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_8a.Thm_GlobalTheory_T_infinite_quadraticCM_goodBaseChange_split
 -- name    : GlobalTheory.T.infinite_quadraticCM_goodBaseChange_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:12:35.799583+00:00
 -- url     : https://prove2.me/theorems/3e8a1e3d-8ba4-543f-b1a2-64fe1068f7bd

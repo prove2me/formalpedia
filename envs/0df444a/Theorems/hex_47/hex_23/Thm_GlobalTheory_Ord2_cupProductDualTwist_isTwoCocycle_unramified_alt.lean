@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_23.Thm_GlobalTheory_Ord2_cupProductDualTwist_isTwoCocycle_unramified_alt
 -- name    : GlobalTheory.Ord2.cupProductDualTwist_isTwoCocycle_unramified_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:30:57.445019+00:00
 -- url     : https://prove2.me/theorems/47238218-5b3a-5c8e-bc85-d97311c591f3

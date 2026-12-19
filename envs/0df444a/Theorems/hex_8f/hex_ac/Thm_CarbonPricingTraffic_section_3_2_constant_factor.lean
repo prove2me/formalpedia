@@ -14,8 +14,10 @@
 --   Here PoS is the price of stability, $\sigma$ the implementability factor, and $R$ the smoothness bound of Section 3.2.
 --
 --   This places Theorem 3.2 (for constant externalities, every feasible budget is implementable) within the framework of Section 3.2. For constant externalities, strictly feasible budgets need no relaxation, since every constant function is $(1,0)$-smooth. Conversely, no class of continuous functions can have implementability factor below its price of stability, which here equals $1$.
+--
+--   **Citation note.** The page reference in the Lean docstring is off; the correct reference is Theorem 3.2 (p. 11) of arXiv:2508.09280v2.
 -- source:
---   Griesbach, Harks, Klimm, Markl, Warode, Carbon Pricing in Traffic Networks, arXiv:2508.09280v2, Theorem 3.2 (p. 13) and Section 3.2 (pp. 14-17: Corollary 3.2, Proposition 3.1)
+--   Griesbach, Harks, Klimm, Markl, Warode, Carbon Pricing in Traffic Networks, arXiv:2508.09280v2, Theorem 3.2 (p. 11) and Section 3.2 (pp. 14-17: Corollary 3.2, Proposition 3.1)
 
 import Mathlib
 import Definitions.hex_0e.hex_42.Def_CarbonPricingTraffic_Model

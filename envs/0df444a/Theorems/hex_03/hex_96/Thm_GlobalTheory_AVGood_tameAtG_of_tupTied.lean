@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_96.Thm_GlobalTheory_AVGood_tameAtG_of_tupTied
 -- name    : GlobalTheory.AVGood.tameAtG_of_tupTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:00:57.701772+00:00
 -- url     : https://prove2.me/theorems/0396343c-3302-5c36-838c-2a85c6aed252

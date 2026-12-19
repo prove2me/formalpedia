@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_3c.Thm_GlobalTheory_CompanionTheory_Ar_SliceBranch_sliceBranches
 -- name    : GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranches
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:21:56.23055+00:00
 -- url     : https://prove2.me/theorems/873cc9c3-799f-53b6-89b7-fc07fb1df59c

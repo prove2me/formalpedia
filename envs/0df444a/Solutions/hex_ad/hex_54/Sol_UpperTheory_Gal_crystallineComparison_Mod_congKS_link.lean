@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for UpperTheory.Gal.crystallineComparison.Mod.congKS_link
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-18T23:02:51.535648+00:00
+-- url     : https://prove2.me/submissions/18041c37-558d-4f62-8e76-20a012efede6
+
+import Definitions.hex_d9.hex_b9.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_IdealSplitHolds
+import Definitions.hex_39.hex_27.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RadicalStalks_OrdGen
+import Definitions.hex_c0.hex_71.Def_Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_ExistsHeckeCorrespondenceOnIntegralShimuraModel
+import Definitions.hex_a5.hex_e5.Def_Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_ExistsPIsogenyKernelEqSubgroupScheme
+import Definitions.hex_4b.hex_31.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_MEsNorm
+import Definitions.hex_5b.hex_a6.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_QuotObjLink
+import Theorems.hex_61.hex_d3.Thm_UpperTheory_Gal_crystallineComparison_Mod_esGen_link
+import Theorems.hex_cd.hex_e0.Thm_UpperTheory_Gal_crystallineComparison_Mod_esNorm_link
+import Theorems.hex_5a.hex_8f.Thm_UpperTheory_Gal_crystallineComparison_Mod_ordGen_link
+import Theorems.hex_60.hex_ac.Thm_UpperTheory_Gal_crystallineComparison_Mod_quotObj_link
+import Theorems.hex_48.hex_02.Thm_UpperTheory_Gal_crystallineComparison_Mod_congKS_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.Gal UpperTheory.Gal.crystallineComparison UpperTheory.Gal.crystallineComparison.Mod
+namespace UpperTheory.Gal.crystallineComparison.Mod
+theorem _root_.solution : CongKS := congKS_holds esNorm_link esGen_link ordGen_link quotObj_link
+end UpperTheory.Gal.crystallineComparison.Mod

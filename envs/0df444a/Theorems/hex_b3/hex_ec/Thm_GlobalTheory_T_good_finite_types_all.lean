@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ec.Thm_GlobalTheory_T_good_finite_types_all
 -- name    : GlobalTheory.T.good_finite_types_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T09:55:21.286236+00:00
 -- url     : https://prove2.me/theorems/b3eca6b3-3a87-5213-99ba-890eb3f625c2

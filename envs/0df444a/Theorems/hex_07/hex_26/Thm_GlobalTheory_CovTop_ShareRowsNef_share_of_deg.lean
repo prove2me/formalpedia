@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_26.Thm_GlobalTheory_CovTop_ShareRowsNef_share_of_deg
 -- name    : GlobalTheory.CovTop.ShareRowsNef.share_of_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:36:10.373601+00:00
 -- url     : https://prove2.me/theorems/072661af-5925-53a1-83cd-879ffde03c65

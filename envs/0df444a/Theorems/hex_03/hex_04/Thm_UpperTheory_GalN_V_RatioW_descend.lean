@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_04.Thm_UpperTheory_GalN_V_RatioW_descend
 -- name    : UpperTheory.GalN.V.RatioW.descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:09:48.339597+00:00
 -- url     : https://prove2.me/theorems/03040399-2dbc-5510-a0ab-2ea670a2f72f

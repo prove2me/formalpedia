@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_11.Thm_P2M_GroundTheory_Heights__Heights_Inter_PushforwardProjectivePoint_full_d59879e1ffe7
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_PushforwardProjectivePoint_full_d59879e1ffe7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:44:24.23148+00:00
 -- url     : https://prove2.me/theorems/d1112637-0622-5ff0-a8fe-a37280b3adce

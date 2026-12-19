@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d0.Thm_GlobalTheory_T_doubling_levi_translation_identity
 -- name    : GlobalTheory.T.doubling_levi_translation_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:41:41.906836+00:00
 -- url     : https://prove2.me/theorems/4dd00fe5-b8c7-5ecb-90f9-97543d6f7255

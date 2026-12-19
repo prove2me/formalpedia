@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_1c.Thm_GlobalTheory_DomModels_domSt_holds
 -- name    : GlobalTheory.DomModels.domSt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:49:48.32501+00:00
 -- url     : https://prove2.me/theorems/391cc102-a4ad-5335-a674-2b37e6de63a4

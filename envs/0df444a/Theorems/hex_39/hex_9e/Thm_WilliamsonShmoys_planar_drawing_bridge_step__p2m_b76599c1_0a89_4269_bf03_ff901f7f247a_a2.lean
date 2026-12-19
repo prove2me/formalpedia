@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_9e.Thm_WilliamsonShmoys_planar_drawing_bridge_step__p2m_b76599c1_0a89_4269_bf03_ff901f7f247a_a2
 -- name    : WilliamsonShmoys.planar_drawing_bridge_step__p2m_b76599c1_0a89_4269_bf03_ff901f7f247a_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T23:46:09.02038+00:00
 -- url     : https://prove2.me/theorems/399eeee6-4234-4eb0-9aa5-260fcba2f92a

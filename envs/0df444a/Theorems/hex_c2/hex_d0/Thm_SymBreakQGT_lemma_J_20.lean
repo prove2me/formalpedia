@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d0.Thm_SymBreakQGT_lemma_J_20
 -- name    : SymBreakQGT.lemma_J_20
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:19:24.712615+00:00
 -- url     : https://prove2.me/theorems/c2d08cd8-797c-5fab-ba98-3ba11e8bc2d5

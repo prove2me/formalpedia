@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_13.Thm_GlobalTheory_T_inertiaCocycle_eq_zero_of_vanish_wild_tameGenerator
 -- name    : GlobalTheory.T.inertiaCocycle_eq_zero_of_vanish_wild_tameGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:20:04.428389+00:00
 -- url     : https://prove2.me/theorems/ee132d4c-782b-5736-b357-e42f128400d0

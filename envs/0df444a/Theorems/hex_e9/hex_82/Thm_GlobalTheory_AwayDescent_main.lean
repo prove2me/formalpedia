@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_82.Thm_GlobalTheory_AwayDescent_main
 -- name    : GlobalTheory.AwayDescent.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T10:43:03.885918+00:00
 -- url     : https://prove2.me/theorems/e982e3e5-1876-5c5b-970f-459483378ec5

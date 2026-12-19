@@ -94978,7 +94978,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DdcLeviFormEqZeroOfComplexLineInvariantStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DdcLeviFormEqZeroOfComplexLineInvariant", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DdcLeviFormEqZeroOfComplexLineInvariantStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_BsLApply", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp18_k1492", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "MeloHernandez2026.cor_selfadj_coeff", "child": "MeloHernandez2026_Defs", "via": ["statement"]}
+{"parent": "MeloHernandez2026.cor_selfadj_coeff", "child": "MeloHernandez2026_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DualHeight.cdim_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SelfIntersectionDual", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DualHeight.cdim_eq", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DualHeight.cdim_eq", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}

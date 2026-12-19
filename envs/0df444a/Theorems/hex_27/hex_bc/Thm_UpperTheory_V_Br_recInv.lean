@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_bc.Thm_UpperTheory_V_Br_recInv
 -- name    : UpperTheory.V.Br.recInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:48:53.552177+00:00
 -- url     : https://prove2.me/theorems/27bcc45c-4f19-5058-a4b0-d9672bb5e0a0

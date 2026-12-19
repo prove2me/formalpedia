@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_74.Thm_UpperTheory_TNZ_Grp_P_Jmul_inPow_mul
 -- name    : UpperTheory.TNZ.Grp.P_Jmul.inPow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:32:52.008628+00:00
 -- url     : https://prove2.me/theorems/8174462b-bc85-5464-8848-685ea1b2f8f5

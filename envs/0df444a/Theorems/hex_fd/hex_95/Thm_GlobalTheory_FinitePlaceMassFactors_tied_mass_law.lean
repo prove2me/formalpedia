@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_95.Thm_GlobalTheory_FinitePlaceMassFactors_tied_mass_law
 -- name    : GlobalTheory.FinitePlaceMassFactors.tied_mass_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:03:39.113081+00:00
 -- url     : https://prove2.me/theorems/fd95ca1c-c382-5b35-8e4b-87392eee03f7

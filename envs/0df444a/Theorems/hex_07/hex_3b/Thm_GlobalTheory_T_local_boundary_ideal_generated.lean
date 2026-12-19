@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_3b.Thm_GlobalTheory_T_local_boundary_ideal_generated
 -- name    : GlobalTheory.T.local_boundary_ideal_generated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:34:15.301412+00:00
 -- url     : https://prove2.me/theorems/073baa84-e7d9-5205-a548-a04bdc0c7475

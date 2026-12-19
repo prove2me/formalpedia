@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_cb.Thm_P2M_GroundTheory_Heights__Heights_Inter_SemilocFinite_full_88b10a715fa3
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_SemilocFinite_full_88b10a715fa3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:37:25.524983+00:00
 -- url     : https://prove2.me/theorems/80cb0d67-a439-57f9-abb5-eee926b5cd1c

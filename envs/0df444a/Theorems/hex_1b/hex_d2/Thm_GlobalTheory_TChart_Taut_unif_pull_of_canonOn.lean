@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d2.Thm_GlobalTheory_TChart_Taut_unif_pull_of_canonOn
 -- name    : GlobalTheory.TChart.Taut.unif_pull_of_canonOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T05:09:06.25276+00:00
 -- url     : https://prove2.me/theorems/1bd2eaca-4488-5cf3-8d3e-3d4113c99057

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_73.Thm_HumanAIProd_example_C_5
 -- name    : HumanAIProd.example_C_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T20:47:53.043052+00:00
 -- url     : https://prove2.me/theorems/c0731329-bd91-5436-a5f7-a017adfbb444

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_34.Thm_GlobalTheory_T_localConditions_independent_of_place_over
 -- name    : GlobalTheory.T.localConditions_independent_of_place_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:25:12.429592+00:00
 -- url     : https://prove2.me/theorems/2f34921d-3889-5ab9-8e44-e51a04197715

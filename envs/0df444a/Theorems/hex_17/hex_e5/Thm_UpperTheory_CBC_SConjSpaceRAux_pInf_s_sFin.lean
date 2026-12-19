@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e5.Thm_UpperTheory_CBC_SConjSpaceRAux_pInf_s_sFin
 -- name    : UpperTheory.CBC.SConjSpaceRAux.pInf_s_sFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:36:11.559477+00:00
 -- url     : https://prove2.me/theorems/17e5fd86-dd5e-5af5-a0db-085c54712bee

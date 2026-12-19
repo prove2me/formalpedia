@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e9.Thm_GlobalTheory_CharPVanish_charp_of_lift
 -- name    : GlobalTheory.CharPVanish.charp_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:10:32.244616+00:00
 -- url     : https://prove2.me/theorems/73e9fce5-b21b-52f4-9991-eab68a07e773

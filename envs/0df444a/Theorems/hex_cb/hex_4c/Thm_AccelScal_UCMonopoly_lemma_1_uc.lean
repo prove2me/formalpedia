@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4c.Thm_AccelScal_UCMonopoly_lemma_1_uc
 -- name    : AccelScal.UCMonopoly.lemma_1_uc
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:48:03.263965+00:00
 -- url     : https://prove2.me/theorems/cb4c1d0b-3547-49db-9558-cdfb0eae1ff8

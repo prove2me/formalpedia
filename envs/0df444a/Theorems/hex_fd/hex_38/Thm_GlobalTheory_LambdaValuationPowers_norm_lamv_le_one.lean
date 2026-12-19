@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_38.Thm_GlobalTheory_LambdaValuationPowers_norm_lamv_le_one
 -- name    : GlobalTheory.LambdaValuationPowers.norm_lamv_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:52:05.082943+00:00
 -- url     : https://prove2.me/theorems/fd381b67-4ff3-519d-ac54-08b3725a0237

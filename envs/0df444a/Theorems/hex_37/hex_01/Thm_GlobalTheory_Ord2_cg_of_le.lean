@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_01.Thm_GlobalTheory_Ord2_cg_of_le
 -- name    : GlobalTheory.Ord2.cg_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:44:30.971408+00:00
 -- url     : https://prove2.me/theorems/370124b3-57e1-5e1d-b0fe-b236a4448fef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_65.Thm_WilliamsonShmoys_planar_drawing_adds_missing_edge_with_cardinality
 -- name    : WilliamsonShmoys.planar_drawing_adds_missing_edge_with_cardinality
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T09:34:44.185735+00:00
 -- url     : https://prove2.me/theorems/3a656764-22f2-4932-92d5-5463247600c7

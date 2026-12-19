@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_6e.Thm_P2M_GroundTheory_Heights__Heights_Inter_RegularityLocalize_full_9e70b24c0875
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_RegularityLocalize_full_9e70b24c0875
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:35:35.7322+00:00
 -- url     : https://prove2.me/theorems/216edbfe-d2a0-5aa6-ac96-586340f27ed7

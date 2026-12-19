@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e9.Thm_GlobalTheory_AnisRatInv_unitary_rat
 -- name    : GlobalTheory.AnisRatInv.unitary_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:21:05.273187+00:00
 -- url     : https://prove2.me/theorems/5be9fdcf-15a1-59c4-8831-686bd03684b9

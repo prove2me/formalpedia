@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f7.Thm_Alimi2026BMG_lemma_1
 -- name    : Alimi2026BMG.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T00:02:46.815548+00:00
 -- url     : https://prove2.me/theorems/cdf77df1-f651-5511-ac76-9c9845228760

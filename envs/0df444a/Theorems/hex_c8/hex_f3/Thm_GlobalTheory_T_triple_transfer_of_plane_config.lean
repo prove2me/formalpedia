@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f3.Thm_GlobalTheory_T_triple_transfer_of_plane_config
 -- name    : GlobalTheory.T.triple_transfer_of_plane_config
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:28:47.076149+00:00
 -- url     : https://prove2.me/theorems/c8f3d5d2-055a-57ae-828b-3209f463cecc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_cf.Thm_GlobalTheory_T_arithmetic_degree_second_chern_flag
 -- name    : GlobalTheory.T.arithmetic_degree_second_chern_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:17:06.635156+00:00
 -- url     : https://prove2.me/theorems/0fcf2336-036d-5824-bbe6-6b73176237bc

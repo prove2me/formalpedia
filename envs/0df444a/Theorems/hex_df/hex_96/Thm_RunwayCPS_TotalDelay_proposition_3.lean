@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_96.Thm_RunwayCPS_TotalDelay_proposition_3
 -- name    : RunwayCPS.TotalDelay.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:11:22.955882+00:00
 -- url     : https://prove2.me/theorems/df96703f-054b-4e1a-8fa9-e1d12d9fc991

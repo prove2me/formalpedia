@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_68.Thm_GlobalTheory_Ord2_memE_inv_of_mem
 -- name    : GlobalTheory.Ord2.memE_inv_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:09:19.551746+00:00
 -- url     : https://prove2.me/theorems/f06820cc-7582-5b3c-a5a4-84c23cdcc676

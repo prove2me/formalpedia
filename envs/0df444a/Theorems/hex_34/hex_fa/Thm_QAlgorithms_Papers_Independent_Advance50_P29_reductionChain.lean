@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_fa.Thm_QAlgorithms_Papers_Independent_Advance50_P29_reductionChain
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.reductionChain
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:19:51.726157+00:00
 -- url     : https://prove2.me/theorems/34fa2353-176a-472f-a712-122af2d44eb3

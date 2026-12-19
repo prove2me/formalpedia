@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_29.Thm_MatroidProphetKW_RankOne_tail_bound_max
 -- name    : MatroidProphetKW.RankOne.tail_bound_max
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T11:25:38.267976+00:00
 -- url     : https://prove2.me/theorems/54299dcd-ab5b-46e0-b197-c9708d6ae5b4

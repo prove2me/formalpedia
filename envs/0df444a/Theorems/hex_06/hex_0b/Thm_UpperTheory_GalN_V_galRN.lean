@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_0b.Thm_UpperTheory_GalN_V_galRN
 -- name    : UpperTheory.GalN.V.galRN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:18:42.838966+00:00
 -- url     : https://prove2.me/theorems/060bd67e-c2b0-51fe-86f5-68ab5347d486

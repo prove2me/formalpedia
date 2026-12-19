@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c2.Thm_GlobalTheory_ConeSmallLaw_coneI_law
 -- name    : GlobalTheory.ConeSmallLaw.coneI_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:25:59.721661+00:00
 -- url     : https://prove2.me/theorems/d2c2770f-e278-5997-a039-d7a0fb888b01

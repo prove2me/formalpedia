@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_18.Thm_GlobalTheory_CenAtLoc_zlStable_at
 -- name    : GlobalTheory.CenAtLoc.zlStable_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:15:59.291495+00:00
 -- url     : https://prove2.me/theorems/1a18e0a5-f91d-5a03-8bd4-7ad4694ca83c

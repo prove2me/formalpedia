@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_69.Thm_GlobalTheory_T_exists_homogeneous_swap_regular
 -- name    : GlobalTheory.T.exists_homogeneous_swap_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T02:15:04.35265+00:00
 -- url     : https://prove2.me/theorems/9e693d09-8738-5830-90d8-294c4a325e39

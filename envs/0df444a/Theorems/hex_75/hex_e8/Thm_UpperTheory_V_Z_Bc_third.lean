@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e8.Thm_UpperTheory_V_Z_Bc_third
 -- name    : UpperTheory.V.Z.Bc.third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:22:30.507951+00:00
 -- url     : https://prove2.me/theorems/75e8b1d5-34ea-555f-a378-044a827a0b7a

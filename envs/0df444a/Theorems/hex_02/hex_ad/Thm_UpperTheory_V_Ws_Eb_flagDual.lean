@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ad.Thm_UpperTheory_V_Ws_Eb_flagDual
 -- name    : UpperTheory.V.Ws.Eb.flagDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:02:40.297833+00:00
 -- url     : https://prove2.me/theorems/02adde0b-7707-5af3-b603-c3f7bef54bc1

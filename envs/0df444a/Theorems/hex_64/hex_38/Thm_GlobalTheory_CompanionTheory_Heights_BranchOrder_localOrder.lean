@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_38.Thm_GlobalTheory_CompanionTheory_Heights_BranchOrder_localOrder
 -- name    : GlobalTheory.CompanionTheory.Heights.BranchOrder.localOrder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:47:04.394932+00:00
 -- url     : https://prove2.me/theorems/6438d148-7fda-50db-adce-a27f90db9c40

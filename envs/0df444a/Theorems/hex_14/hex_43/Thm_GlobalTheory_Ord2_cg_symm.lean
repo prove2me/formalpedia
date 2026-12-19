@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_43.Thm_GlobalTheory_Ord2_cg_symm
 -- name    : GlobalTheory.Ord2.cg_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:10:37.316413+00:00
 -- url     : https://prove2.me/theorems/1443d416-40e4-521d-87a1-ca06f766a032

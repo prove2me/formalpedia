@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_4c.Thm_UpperTheory_TNZ_Grp_step_ccBound
 -- name    : UpperTheory.TNZ.Grp.step_ccBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T10:53:46.777485+00:00
 -- url     : https://prove2.me/theorems/b44cf219-0c6d-5357-bc98-7dd5272879b3

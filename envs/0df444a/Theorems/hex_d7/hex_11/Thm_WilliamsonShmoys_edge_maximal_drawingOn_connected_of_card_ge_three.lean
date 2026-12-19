@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_11.Thm_WilliamsonShmoys_edge_maximal_drawingOn_connected_of_card_ge_three
 -- name    : WilliamsonShmoys.edge_maximal_drawingOn_connected_of_card_ge_three
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T02:36:32.292951+00:00
 -- url     : https://prove2.me/theorems/d711bd65-6efb-4e74-97dd-6cc5049e08d9

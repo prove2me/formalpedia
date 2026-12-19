@@ -93971,34 +93971,34 @@
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P28.wiretap_memoryless", "child": "QAlgorithms_Papers_Independent_Advance50_P28", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P28.wiretap_one_shot", "child": "QAlgorithms_Papers_Independent_Advance50_P28", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P28.wiretap_rates_and_exponent", "child": "QAlgorithms_Papers_Independent_Advance50_P28", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.blockAverageBound", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.blockCoherentCapacity", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.decouplingRecovery", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.decouplingSecondMoment", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.decouplingSecondMomentBound", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.directCoding", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.haarEntryMoments", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.invariantHermitianForm", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.krausRecovery", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.krausWeightEntropy", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.mixedInputAchievable", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.normalizedProjectionMoment", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.orthogonalizeKraus", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.quantumCoding", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.randomCodeFidelity", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.reducedOperationBounds", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.reductionChain", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.reductionFidelity", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.subspaceInputCapacity", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.typicalOperationBounds", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.typicalSequenceCount", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.typicalSequenceMass", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.typicalSubspaceDimension", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.typicalSubspaceMass", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.uniformCapacity", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.uniformEntropies", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.unitalAverage", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.unitalCapacity", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.blockAverageBound", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.blockCoherentCapacity", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.decouplingRecovery", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.decouplingSecondMoment", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.decouplingSecondMomentBound", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.directCoding", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.haarEntryMoments", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.invariantHermitianForm", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.krausRecovery", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.krausWeightEntropy", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.mixedInputAchievable", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.normalizedProjectionMoment", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.orthogonalizeKraus", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.quantumCoding", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.randomCodeFidelity", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.reducedOperationBounds", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.reductionChain", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.reductionFidelity", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.subspaceInputCapacity", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.typicalOperationBounds", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.typicalSequenceCount", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.typicalSequenceMass", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.typicalSubspaceDimension", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.typicalSubspaceMass", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.uniformCapacity", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.uniformEntropies", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.unitalAverage", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P29.unitalCapacity", "child": "QAlgorithms_Papers_Independent_Advance50_P29", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P30.almostMixed_chernoff", "child": "QAlgorithms_Papers_Independent_Advance50_P30", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P30.almostMixed_partialTrace", "child": "QAlgorithms_Papers_Independent_Advance50_P30", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P30.almostPure_chernoff", "child": "QAlgorithms_Papers_Independent_Advance50_P30", "via": ["statement"]}

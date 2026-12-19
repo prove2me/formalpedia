@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b4.Thm_CommittedLiquidity_BreakEven_market_prices_unique
 -- name    : CommittedLiquidity.BreakEven.market_prices_unique
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:46:29.720746+00:00
 -- url     : https://prove2.me/theorems/1eb4739f-930c-444e-97c1-e06367870a31

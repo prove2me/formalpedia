@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_68.Thm_QAlgorithms_Papers_Independent_Support50_P30_kLocalPauli_formulas
 -- name    : QAlgorithms.Papers.Independent.Support50.P30.kLocalPauli_formulas
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-23T21:27:19.239976+00:00
 -- url     : https://prove2.me/theorems/2f68042b-ad4d-4205-8989-b3b5a2a5ae12

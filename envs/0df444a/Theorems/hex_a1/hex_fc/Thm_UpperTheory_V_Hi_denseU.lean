@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_fc.Thm_UpperTheory_V_Hi_denseU
 -- name    : UpperTheory.V.Hi.denseU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:15:20.156941+00:00
 -- url     : https://prove2.me/theorems/a1fc05a4-5cf4-5562-9b78-f3645e5dfbd6

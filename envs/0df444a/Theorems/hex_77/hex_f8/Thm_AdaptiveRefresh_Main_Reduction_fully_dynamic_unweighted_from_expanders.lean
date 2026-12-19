@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f8.Thm_AdaptiveRefresh_Main_Reduction_fully_dynamic_unweighted_from_expanders
 -- name    : AdaptiveRefresh.Main.Reduction.fully_dynamic_unweighted_from_expanders
--- status  : Open
+-- status  : Proved
 -- author  : @diandian
 -- created : 2026-12-09T23:19:28.152881+00:00
 -- url     : https://prove2.me/theorems/77f80438-b932-5bab-acd7-1fcde0de2664

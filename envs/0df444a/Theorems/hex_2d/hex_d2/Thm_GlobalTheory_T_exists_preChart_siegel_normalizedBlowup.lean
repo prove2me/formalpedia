@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d2.Thm_GlobalTheory_T_exists_preChart_siegel_normalizedBlowup
 -- name    : GlobalTheory.T.exists_preChart_siegel_normalizedBlowup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T05:43:06.747768+00:00
 -- url     : https://prove2.me/theorems/2dd24a2b-275e-54aa-91f6-41736615462d

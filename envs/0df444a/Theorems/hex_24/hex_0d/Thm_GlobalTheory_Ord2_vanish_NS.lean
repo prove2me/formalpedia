@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_0d.Thm_GlobalTheory_Ord2_vanish_NS
 -- name    : GlobalTheory.Ord2.vanish_NS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:32:31.195315+00:00
 -- url     : https://prove2.me/theorems/240d69f0-8b04-51ca-9fed-0894fcbb5c84

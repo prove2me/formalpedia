@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_46.Thm_TBSGStrategyIteration_exists_optimal_profile
 -- name    : TBSGStrategyIteration.exists_optimal_profile
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-02T00:35:25.284327+00:00
 -- url     : https://prove2.me/theorems/e246beca-9742-412a-b329-0a0e3ce694de

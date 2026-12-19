@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_29.Thm_UpperTheory_V_Z_Bc_gapTwo
 -- name    : UpperTheory.V.Z.Bc.gapTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:22:11.921082+00:00
 -- url     : https://prove2.me/theorems/6d29910c-5dd6-536a-8e0e-8095414501f7

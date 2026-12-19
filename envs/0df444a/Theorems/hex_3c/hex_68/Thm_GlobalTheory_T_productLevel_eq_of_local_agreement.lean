@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_68.Thm_GlobalTheory_T_productLevel_eq_of_local_agreement
 -- name    : GlobalTheory.T.productLevel_eq_of_local_agreement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T09:55:10.719216+00:00
 -- url     : https://prove2.me/theorems/3c688bd7-fd09-53d6-8f63-79b1eb94f1fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e1.Thm_NetTraffic_OnOffFBM_cond2_iff_dT
 -- name    : NetTraffic.OnOffFBM.cond2_iff_dT
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:03:26.925189+00:00
 -- url     : https://prove2.me/theorems/3de1d5bf-b677-4d90-a323-5378f04cc609

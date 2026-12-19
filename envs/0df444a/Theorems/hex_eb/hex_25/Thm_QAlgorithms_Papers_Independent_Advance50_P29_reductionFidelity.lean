@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_25.Thm_QAlgorithms_Papers_Independent_Advance50_P29_reductionFidelity
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.reductionFidelity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:03:57.185715+00:00
 -- url     : https://prove2.me/theorems/eb2569e4-c619-427e-a112-d87edf8ab589

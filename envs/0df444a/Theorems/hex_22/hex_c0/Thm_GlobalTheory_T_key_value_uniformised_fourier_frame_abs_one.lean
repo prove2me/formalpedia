@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_c0.Thm_GlobalTheory_T_key_value_uniformised_fourier_frame_abs_one
 -- name    : GlobalTheory.T.key_value_uniformised_fourier_frame_abs_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:47:20.352017+00:00
 -- url     : https://prove2.me/theorems/22c09722-ce4d-5cf8-a61c-8f183d1e81a9

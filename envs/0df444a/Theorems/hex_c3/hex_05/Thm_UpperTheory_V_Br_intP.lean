@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_05.Thm_UpperTheory_V_Br_intP
 -- name    : UpperTheory.V.Br.intP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:22:45.308591+00:00
 -- url     : https://prove2.me/theorems/c305d5ab-e198-5f1f-87b5-49e73f26af50

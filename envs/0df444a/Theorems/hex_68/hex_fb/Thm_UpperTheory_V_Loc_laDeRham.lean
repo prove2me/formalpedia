@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_fb.Thm_UpperTheory_V_Loc_laDeRham
 -- name    : UpperTheory.V.Loc.laDeRham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:43:38.788634+00:00
 -- url     : https://prove2.me/theorems/68fb1720-c246-5baf-b044-e73d9620f721

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_47.Thm_QAlgorithms_Papers_Independent_Information100_P67_decodedPrivacyOverlap
 -- name    : QAlgorithms.Papers.Independent.Information100.P67.decodedPrivacyOverlap
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:51:41.138608+00:00
 -- url     : https://prove2.me/theorems/3047c77f-f01d-4a9b-a980-d912f55db351

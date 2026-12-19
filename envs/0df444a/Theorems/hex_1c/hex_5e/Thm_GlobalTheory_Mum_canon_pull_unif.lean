@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_5e.Thm_GlobalTheory_Mum_canon_pull_unif
 -- name    : GlobalTheory.Mum.canon_pull_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T05:03:59.679918+00:00
 -- url     : https://prove2.me/theorems/1c5e9070-1e6e-55db-a323-5c15bafda9b1

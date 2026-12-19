@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c7.Thm_GlobalTheory_Core_Diag_oneOn_singleton_of_siegelWeil_of_stepChoice
 -- name    : GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T06:49:58.208122+00:00
 -- url     : https://prove2.me/theorems/45c7fe36-5ea3-5e8b-ab8d-8435ccd0a446

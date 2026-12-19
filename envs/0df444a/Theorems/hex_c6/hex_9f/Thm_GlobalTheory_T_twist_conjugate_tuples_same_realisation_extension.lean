@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_9f.Thm_GlobalTheory_T_twist_conjugate_tuples_same_realisation_extension
 -- name    : GlobalTheory.T.twist_conjugate_tuples_same_realisation_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:48:12.469843+00:00
 -- url     : https://prove2.me/theorems/c69f0603-5988-595e-8084-5d6b4566b1c2

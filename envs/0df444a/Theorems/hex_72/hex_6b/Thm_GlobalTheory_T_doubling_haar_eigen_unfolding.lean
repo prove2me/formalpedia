@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6b.Thm_GlobalTheory_T_doubling_haar_eigen_unfolding
 -- name    : GlobalTheory.T.doubling_haar_eigen_unfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:06:08.515475+00:00
 -- url     : https://prove2.me/theorems/726bda35-3c5f-58cc-acf7-0eeb83a45c80

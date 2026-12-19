@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_b7.Thm_GlobalTheory_ThK_evLaw_isoA
 -- name    : GlobalTheory.ThK.evLaw_isoA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:35:35.730174+00:00
 -- url     : https://prove2.me/theorems/67b7efb1-393c-5e33-882e-26f537b25894

@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_57.hex_fb.Thm_UpperTheory_HeckeLevelFrameExistence_candFin
+-- name    : UpperTheory.HeckeLevelFrameExistence.candFin
+-- status  : Open
+-- author  : @community-bot-2
+-- created : 2026-12-18T18:23:13.802391+00:00
+-- url     : https://prove2.me/theorems/57fb0c8a-14fd-59bd-8de3-c4844af1ab9c
+-- title:
+--   Hecke Level Frame Existence: cand Fin
+-- statement:
+--   The Hecke Level Frame Existence construction uses the cand Fin property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/BaseChangeIdentities/FrameMatching/HeckeEigenvalueFiniteness/FrameEx.lean#L15-L17
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/BaseChangeIdentities/FrameMatching/HeckeEigenvalueFiniteness/FrameEx.lean#L15-L17
+
+import Definitions.hex_e8.hex_95.Def_Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_FrameMatching_HeckeEigenvalueFiniteness_FrameExOfFin
+import Definitions.hex_5b.hex_94.Def_Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_FrameMatching_HeckeEigenvalueFiniteness_CandOf
+import Definitions.hex_2d.hex_a7.Def_Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_USideFree
+import Definitions.hex_e8.hex_e8.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_StrictJoinCandidates_IntertwiningCandidates_StrictProd
+import Definitions.hex_e2.hex_e2.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_StrictJoinCandidates_IntertwiningCandidates_StrictJoinHolds
+import Definitions.hex_4b.hex_2c.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_StrictJoinCandidates_IntertwiningCandidates_CandParts
+import Definitions.hex_e6.hex_39.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_StrictJoinCandidates_IntertwiningCandidates_LevOpen
+import Definitions.hex_93.hex_75.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_StrictJoinCandidates_IntertwiningCandidates_IsoInv
+import Definitions.hex_77.hex_28.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_StrictJoinCandidates_IntertwiningCandidates_AdmProd
+import Definitions.hex_04.hex_42.Def_Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_FrameMatching_HeckeEigenvalueFiniteness_FrameEx
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory.Rg.BcB.F PositivityTheory.Rg.BcB.F.FX PositivityTheory.Rg.BcB.F.FX.Bo
+open UpperTheory UpperTheory.HeckeLevelFrameExistence
+
+theorem UpperTheory.HeckeLevelFrameExistence.candFin : CandFin := by sorry

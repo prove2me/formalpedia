@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_26.Thm_GlobalTheory_MixHt_StepVal_step_val
 -- name    : GlobalTheory.MixHt.StepVal.step_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:00:41.23673+00:00
 -- url     : https://prove2.me/theorems/fd265cbe-b7ad-55de-95e7-f39589badf95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_66.Thm_GlobalTheory_T_stage_triangle_integral_vanishing
 -- name    : GlobalTheory.T.stage_triangle_integral_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T03:43:35.372081+00:00
 -- url     : https://prove2.me/theorems/ec662af0-8dfe-5b28-9589-9ccef4866bc6

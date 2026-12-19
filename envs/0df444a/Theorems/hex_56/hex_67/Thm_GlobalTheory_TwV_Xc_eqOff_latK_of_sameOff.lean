@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_67.Thm_GlobalTheory_TwV_Xc_eqOff_latK_of_sameOff
 -- name    : GlobalTheory.TwV.Xc.eqOff_latK_of_sameOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:46:24.82811+00:00
 -- url     : https://prove2.me/theorems/566775d6-ecd4-5ea6-b236-8ddb91dac3ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_fb.Thm_GlobalTheory_T_exists_upperTriangular_conj_integral_compact
 -- name    : GlobalTheory.T.exists_upperTriangular_conj_integral_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:13:09.611399+00:00
 -- url     : https://prove2.me/theorems/21fbf876-b30d-58ee-8ea1-c70986bbe704

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_11.Thm_SelDisclosure_proposition_9
 -- name    : SelDisclosure.proposition_9
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:48:41.839903+00:00
 -- url     : https://prove2.me/theorems/2f112d0e-15dd-5e1c-87cb-71cf5238504e

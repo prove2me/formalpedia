@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_9f.Thm_QAlgorithms_Papers_Independent_Support21_P18_clone_marginals
 -- name    : QAlgorithms.Papers.Independent.Support21.P18.clone_marginals
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T04:51:41.849143+00:00
 -- url     : https://prove2.me/theorems/1b9f29d5-dfd3-4582-80cd-29dd99746016

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_05.Thm_GlobalTheory_FlipRun_stepFlip_of
 -- name    : GlobalTheory.FlipRun.stepFlip_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:58:56.905772+00:00
 -- url     : https://prove2.me/theorems/f805fd7b-20b9-5b9e-a454-157db5abe739

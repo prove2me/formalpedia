@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_11.Thm_PositivityTheory_Rg_BcB_F_Fok_quadChar_unrAt
 -- name    : PositivityTheory.Rg.BcB.F.Fok.quadChar_unrAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:22:41.237021+00:00
 -- url     : https://prove2.me/theorems/ae113234-11cd-5f7d-aa44-22232f36dd98

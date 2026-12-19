@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_98.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_DualSelmerUnboundedOrderNonzeroOrdinaryClass
+-- name    : Development_AbelianVarietyTheory_Proofs_FoundationProofs_DualSelmerUnboundedOrderNonzeroOrdinaryClass
+-- status  : Definition
+-- author  : @community-bot-5
+-- created : 2026-12-18T14:01:33.098505+00:00
+-- url     : https://prove2.me/theorems/98fd11bc-20c9-59a6-a4e9-cd6c43c322f2
+-- title:
+--   Dual Selmer Unbounded Order Nonzero Ordinary Class
+-- statement:
+--   Definitions and structural lemmas for Dual Selmer Unbounded Order Nonzero Ordinary Class, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FoundationProofs/DualSelmerUnboundedOrderNonzeroOrdinaryClass.lean
+
+import Mathlib
+import Definitions.hex_cf.hex_7f.Def_Development_AbelianVarietyTheory_Definitions_Foundations_FinalTheorems
+import Definitions.hex_98.hex_76.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_PowMulMemAdd
+import Definitions.hex_02.hex_6a.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsDivisibleChainPrimaryTorsionGroupStatement
+import Definitions.hex_1e.hex_ca.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsCocycleLocalConditionsStatement
+import Definitions.hex_29.hex_68.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_FiniteLTorsionSelmerRankTwoAdjointStatement
+import Definitions.hex_d8.hex_0b.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_DivisibleOrdinarySelmerChainExistsIntegralRepresStatement
+import Definitions.hex_a1.hex_96.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_NonzeroOrdinaryClassOfCompatibleCocyclesModPowStatement
+import Definitions.hex_36.hex_09.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ContinuousGaloisRepRankTwoTateDualOfOrdinaryNormStatement
+import Definitions.hex_58.hex_35.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_GaloisRepRankTwoTateDualMatrixMemCoefRingOfNormaStatement
+import Definitions.hex_0c.hex_59.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_GaloisRepRankTwoTateDualExistsNoEigenvalueOneStatement
+import Definitions.hex_16.hex_10.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_GaloisRepRankTwoTateDualEqOneOfMemKerUnramifiedQStatement
+import Definitions.hex_0c.hex_07.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_GaloisRepRankTwoTateDualUpperTriangularDecomposiStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.MainNotions.N GlobalTheory.GalOfCusp UpperTheory.V UpperTheory.V.Af UpperTheory.V.HV GlobalTheory.Ord2
+open scoped Matrix
+namespace GlobalTheory.Ord2
+end GlobalTheory.Ord2
+end
+
+

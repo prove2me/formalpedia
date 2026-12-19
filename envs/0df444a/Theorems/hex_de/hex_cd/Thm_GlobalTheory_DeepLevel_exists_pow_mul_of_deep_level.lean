@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_cd.Thm_GlobalTheory_DeepLevel_exists_pow_mul_of_deep_level
 -- name    : GlobalTheory.DeepLevel.exists_pow_mul_of_deep_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:40:50.916474+00:00
 -- url     : https://prove2.me/theorems/decd2696-5f9b-5f10-a6e0-f6d3db3587fc

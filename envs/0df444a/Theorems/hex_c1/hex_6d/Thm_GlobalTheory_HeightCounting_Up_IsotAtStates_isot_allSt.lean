@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_6d.Thm_GlobalTheory_HeightCounting_Up_IsotAtStates_isot_allSt
 -- name    : GlobalTheory.HeightCounting.Up.IsotAtStates.isot_allSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T09:44:39.132976+00:00
 -- url     : https://prove2.me/theorems/c16de699-4668-537e-8d58-18a959f7f241

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_4a.Thm_GlobalTheory_NeatUni_exists_trivial_stabiliser
 -- name    : GlobalTheory.NeatUni.exists_trivial_stabiliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:30:08.207045+00:00
 -- url     : https://prove2.me/theorems/a74a90fa-a7e4-585c-983e-d42777aaa403

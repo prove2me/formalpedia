@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ba.Thm_MeloHernandez2026_cor_const
 -- name    : MeloHernandez2026.cor_const
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T10:33:39.562559+00:00
 -- url     : https://prove2.me/theorems/78ba258a-1f1c-533d-9387-22970d2e576a

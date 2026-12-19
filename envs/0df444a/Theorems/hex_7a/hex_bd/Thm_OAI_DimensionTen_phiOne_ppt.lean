@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_bd.Thm_OAI_DimensionTen_phiOne_ppt
 -- name    : OAI.DimensionTen.phiOne_ppt
--- status  : Open
+-- status  : Proved
 -- author  : @elem
 -- created : 2026-10-10T10:58:49.210186+00:00
 -- url     : https://prove2.me/theorems/7abd62fb-0f48-4115-8549-52c00462f4aa

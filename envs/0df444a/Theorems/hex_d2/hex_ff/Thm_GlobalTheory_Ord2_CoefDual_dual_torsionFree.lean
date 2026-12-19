@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ff.Thm_GlobalTheory_Ord2_CoefDual_dual_torsionFree
 -- name    : GlobalTheory.Ord2.CoefDual.dual_torsionFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:16:08.327643+00:00
 -- url     : https://prove2.me/theorems/d2ffd311-6ed4-50d4-b75a-f8eb4c0b2277

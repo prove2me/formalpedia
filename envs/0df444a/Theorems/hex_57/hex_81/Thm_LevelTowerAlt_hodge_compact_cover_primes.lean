@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_81.Thm_LevelTowerAlt_hodge_compact_cover_primes
 -- name    : LevelTowerAlt.hodge_compact_cover_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:59:00.555569+00:00
 -- url     : https://prove2.me/theorems/57814e06-6d4b-5bf8-8906-0534d919c1c6

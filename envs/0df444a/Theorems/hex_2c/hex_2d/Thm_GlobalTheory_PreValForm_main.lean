@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_2d.Thm_GlobalTheory_PreValForm_main
 -- name    : GlobalTheory.PreValForm.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:12:13.12811+00:00
 -- url     : https://prove2.me/theorems/2c2d4b1e-34a5-5205-867c-f50a35dadf97

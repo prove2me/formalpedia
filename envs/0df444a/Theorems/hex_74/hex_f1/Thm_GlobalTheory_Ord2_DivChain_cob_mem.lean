@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f1.Thm_GlobalTheory_Ord2_DivChain_cob_mem
 -- name    : GlobalTheory.Ord2.DivChain.cob_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:48:44.617906+00:00
 -- url     : https://prove2.me/theorems/74f1460b-ef27-5036-a6d3-0af06174ce7f

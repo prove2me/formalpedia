@@ -1,0 +1,43 @@
+-- Prove2me | Theorems.hex_36.hex_76.Thm_UpperTheory_Gal_Int_Geo_CovMain_ksCover_holds
+-- name    : UpperTheory.Gal.Int.Geo.CovMain.ksCover_holds
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-18T14:00:58.05221+00:00
+-- url     : https://prove2.me/theorems/3676ed55-032b-53b1-aea5-a10b623d3948
+-- title:
+--   Cov Main: ks Cover holds
+-- statement:
+--   The Cov Main construction uses the ks Cover holds property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/GeometricFlagBases/CovLink.lean#L33-L33
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/GeometricFlagBases/CovLink.lean#L33-L33
+
+import Mathlib
+import Definitions.hex_fb.hex_d9.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IntegralStructures_GeometricFlagBases_CovMain
+import Definitions.hex_5b.hex_a6.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_QuotObjLink
+import Definitions.hex_59.hex_a3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HarrisTaylorIntegralModelNonemptyStatement
+import Definitions.hex_06.hex_c7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsProjOverOfCompactB
+import Definitions.hex_c0.hex_28.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GenModelEqGenericFibreStatement
+import Definitions.hex_73.hex_33.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_FiniteEtaleModels_PFinModel
+import Definitions.hex_3b.hex_b3.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_FiniteEtaleModels_PFinCover
+import Definitions.hex_83.hex_af.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_FiniteEtaleModels_PRepAll
+import Definitions.hex_1f.hex_e0.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_FiniteEtaleModels_PRepMul
+import Definitions.hex_bb.hex_67.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_FiniteEtaleModels_PPtAll
+import Definitions.hex_ab.hex_36.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_FiniteEtaleModels_PGrpFin
+import Definitions.hex_ad.hex_c0.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_FiniteEtaleModels_PCrtMul
+import Definitions.hex_df.hex_7d.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_FiniteEtaleModels_PCrtProj
+import Definitions.hex_df.hex_06.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_FiniteEtaleModels_PIdealInd
+import Definitions.hex_d0.hex_f9.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_FiniteEtaleModels_PPlaceOf
+import Definitions.hex_e1.hex_df.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IntegralStructures_GeometricFlagBases_CovLink
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.Gal UpperTheory.Gal.Int UpperTheory.Gal.Int.Geo UpperTheory.Gal.Int.Geo.CovMain
+
+theorem UpperTheory.Gal.Int.Geo.CovMain.ksCover_holds : KSCover := by sorry

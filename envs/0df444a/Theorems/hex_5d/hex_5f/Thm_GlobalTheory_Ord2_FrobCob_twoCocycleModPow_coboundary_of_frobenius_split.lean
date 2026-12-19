@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5f.Thm_GlobalTheory_Ord2_FrobCob_twoCocycleModPow_coboundary_of_frobenius_split
 -- name    : GlobalTheory.Ord2.FrobCob.twoCocycleModPow_coboundary_of_frobenius_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:31:48.450316+00:00
 -- url     : https://prove2.me/theorems/5d5f4a4e-7811-5df5-838f-c94483963f97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_91.Thm_DecompCommonAgency_proposition_3
 -- name    : DecompCommonAgency.proposition_3
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:44:10.762486+00:00
 -- url     : https://prove2.me/theorems/1791c2b7-19e2-5ef5-a281-5ea8280addd1

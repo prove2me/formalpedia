@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_12.Thm_InterviewSched_lemma_20
 -- name    : InterviewSched.lemma_20
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:09:39.395227+00:00
 -- url     : https://prove2.me/theorems/8d120c3c-b0bd-539b-842d-c05eebc0e6e7

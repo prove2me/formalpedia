@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_21.Thm_RobustTrust_lemma_6
 -- name    : RobustTrust.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:41:24.654806+00:00
 -- url     : https://prove2.me/theorems/35219c00-6e8c-5723-98b5-dc88a1d39cb9

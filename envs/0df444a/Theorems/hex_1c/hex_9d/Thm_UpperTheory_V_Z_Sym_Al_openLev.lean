@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_9d.Thm_UpperTheory_V_Z_Sym_Al_openLev
 -- name    : UpperTheory.V.Z.Sym.Al.openLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:30:47.84254+00:00
 -- url     : https://prove2.me/theorems/1c9dcd41-f04f-5c68-b03a-6f4bc1d48036

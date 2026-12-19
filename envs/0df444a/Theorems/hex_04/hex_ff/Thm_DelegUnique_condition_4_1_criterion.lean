@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ff.Thm_DelegUnique_condition_4_1_criterion
 -- name    : DelegUnique.condition_4_1_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:57:29.652823+00:00
 -- url     : https://prove2.me/theorems/04ff7970-b650-5a5d-b8df-422e3e21be9d

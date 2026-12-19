@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_03.Thm_GlobalTheory_T_rationalForms_linkedConstructionStates_identified
 -- name    : GlobalTheory.T.rationalForms_linkedConstructionStates_identified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:20:49.567263+00:00
 -- url     : https://prove2.me/theorems/e20397ab-0137-5d37-a3dc-b8ab50576cb8

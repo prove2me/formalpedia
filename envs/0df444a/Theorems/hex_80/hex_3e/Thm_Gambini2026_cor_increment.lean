@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_3e.Thm_Gambini2026_cor_increment
 -- name    : Gambini2026.cor_increment
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T02:24:39.613081+00:00
 -- url     : https://prove2.me/theorems/803e6ed7-e81f-572d-8099-4547323d7161

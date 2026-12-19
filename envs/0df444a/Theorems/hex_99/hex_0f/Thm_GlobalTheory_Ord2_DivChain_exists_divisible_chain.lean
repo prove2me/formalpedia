@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_0f.Thm_GlobalTheory_Ord2_DivChain_exists_divisible_chain
 -- name    : GlobalTheory.Ord2.DivChain.exists_divisible_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:31:35.938378+00:00
 -- url     : https://prove2.me/theorems/990f0365-05ee-5a1b-9593-ef3328d5f1ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c0.Thm_GlobalTheory_OddInvolution_card_fixed_eq
 -- name    : GlobalTheory.OddInvolution.card_fixed_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T10:31:14.662245+00:00
 -- url     : https://prove2.me/theorems/64c07917-2875-51e6-9a2a-b2edd6e84240

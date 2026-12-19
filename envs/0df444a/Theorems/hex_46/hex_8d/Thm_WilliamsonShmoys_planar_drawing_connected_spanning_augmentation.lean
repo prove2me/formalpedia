@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_8d.Thm_WilliamsonShmoys_planar_drawing_connected_spanning_augmentation
 -- name    : WilliamsonShmoys.planar_drawing_connected_spanning_augmentation
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T11:58:39.125191+00:00
 -- url     : https://prove2.me/theorems/468dfd4c-ca00-435a-b628-f50b25f40cec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_38.Thm_GlobalTheory_ConsEta_eta_eq_infSign
 -- name    : GlobalTheory.ConsEta.eta_eq_infSign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:31:05.397222+00:00
 -- url     : https://prove2.me/theorems/fd38e372-9548-53ec-b72b-45c1b7fbc453

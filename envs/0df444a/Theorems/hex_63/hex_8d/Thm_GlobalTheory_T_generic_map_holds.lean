@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_8d.Thm_GlobalTheory_T_generic_map_holds
 -- name    : GlobalTheory.T.generic_map_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:58:38.772239+00:00
 -- url     : https://prove2.me/theorems/638d2acc-6690-5683-9a58-3a6a94e04419

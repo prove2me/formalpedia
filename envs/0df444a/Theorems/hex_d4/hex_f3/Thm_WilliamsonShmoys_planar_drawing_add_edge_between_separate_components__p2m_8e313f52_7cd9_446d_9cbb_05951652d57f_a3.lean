@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f3.Thm_WilliamsonShmoys_planar_drawing_add_edge_between_separate_components__p2m_8e313f52_7cd9_446d_9cbb_05951652d57f_a3
 -- name    : WilliamsonShmoys.planar_drawing_add_edge_between_separate_components__p2m_8e313f52_7cd9_446d_9cbb_05951652d57f_a3
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T11:57:44.477216+00:00
 -- url     : https://prove2.me/theorems/d4f3926c-49e7-4844-9217-e73e41032d89

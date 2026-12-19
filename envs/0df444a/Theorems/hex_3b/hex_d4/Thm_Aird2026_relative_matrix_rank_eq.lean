@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_d4.Thm_Aird2026_relative_matrix_rank_eq
 -- name    : Aird2026.relative_matrix_rank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T20:33:38.962383+00:00
 -- url     : https://prove2.me/theorems/3bd465c7-648a-5761-b46b-14f650235fc8

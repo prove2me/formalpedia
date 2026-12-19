@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_6d.Thm_GlobalTheory_ChartForm_exists_balanced_formAt
 -- name    : GlobalTheory.ChartForm.exists_balanced_formAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:10:44.277378+00:00
 -- url     : https://prove2.me/theorems/896d5e82-0f7c-5623-bc25-0a31accc4b38

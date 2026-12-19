@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_2d.Thm_DecompCommonAgency_lemma_1
 -- name    : DecompCommonAgency.lemma_1
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:44:20.887065+00:00
 -- url     : https://prove2.me/theorems/9a2dc9a7-c813-59fe-87af-371d48b22b33

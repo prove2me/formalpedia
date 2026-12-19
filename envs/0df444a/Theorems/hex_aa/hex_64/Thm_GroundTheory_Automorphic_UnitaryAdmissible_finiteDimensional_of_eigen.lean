@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_64.Thm_GroundTheory_Automorphic_UnitaryAdmissible_finiteDimensional_of_eigen
 -- name    : GroundTheory.Automorphic.UnitaryAdmissible.finiteDimensional_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:48.370858+00:00
 -- url     : https://prove2.me/theorems/aa640cea-8ff2-52eb-976a-353cb7eaef11

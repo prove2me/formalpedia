@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_34.Thm_GlobalTheory_HeightCounting_SerMove_forms_corr_link
 -- name    : GlobalTheory.HeightCounting.SerMove.forms_corr_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:06:02.365836+00:00
 -- url     : https://prove2.me/theorems/cd34e80b-1147-5355-8064-7088ebbd5692

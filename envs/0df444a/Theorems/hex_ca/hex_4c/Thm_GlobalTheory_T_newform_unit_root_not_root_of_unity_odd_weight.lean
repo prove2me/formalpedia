@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_4c.Thm_GlobalTheory_T_newform_unit_root_not_root_of_unity_odd_weight
 -- name    : GlobalTheory.T.newform_unit_root_not_root_of_unity_odd_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:53:01.878493+00:00
 -- url     : https://prove2.me/theorems/ca4c0245-3394-5915-91ab-fcbcf298fc78

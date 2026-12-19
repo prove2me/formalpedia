@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_8d.Thm_GlobalTheory_T_arith_nef_volume_upper_bound
 -- name    : GlobalTheory.T.arith_nef_volume_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T09:46:33.851294+00:00
 -- url     : https://prove2.me/theorems/b58d9c44-e501-51ec-bd56-ccf4ff3ffdb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b0.Thm_GlobalTheory_Ord2_FrobCob_Tr_periods
 -- name    : GlobalTheory.Ord2.FrobCob.Tr_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:17:05.64593+00:00
 -- url     : https://prove2.me/theorems/79b09dcc-1019-5cbe-a2ff-e12588a74552

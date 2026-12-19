@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f2.Thm_GlobalTheory_ChainPts_SysB_sysCoverSt
 -- name    : GlobalTheory.ChainPts.SysB.sysCoverSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:25:59.518944+00:00
 -- url     : https://prove2.me/theorems/faf2b4b0-bd90-58c8-be09-2aa62096197f

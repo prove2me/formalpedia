@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_1b.Thm_WilliamsonShmoys_planar_edge_extension
 -- name    : WilliamsonShmoys.planar_edge_extension
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T15:59:13.237335+00:00
 -- url     : https://prove2.me/theorems/661bd63e-8977-41b2-ad5e-663a3d9c3727

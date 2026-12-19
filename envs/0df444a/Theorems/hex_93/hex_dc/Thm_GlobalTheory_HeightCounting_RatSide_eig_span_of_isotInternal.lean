@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_dc.Thm_GlobalTheory_HeightCounting_RatSide_eig_span_of_isotInternal
 -- name    : GlobalTheory.HeightCounting.RatSide.eig_span_of_isotInternal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:28:00.320531+00:00
 -- url     : https://prove2.me/theorems/93dc2620-ecf4-5f2f-aee4-3b666f9e2b8c

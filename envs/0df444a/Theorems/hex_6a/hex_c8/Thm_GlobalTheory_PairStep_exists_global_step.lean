@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_c8.Thm_GlobalTheory_PairStep_exists_global_step
 -- name    : GlobalTheory.PairStep.exists_global_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-17T23:26:10.096434+00:00
 -- url     : https://prove2.me/theorems/6ac8470e-15d3-51ac-993e-a6dd1344ce45

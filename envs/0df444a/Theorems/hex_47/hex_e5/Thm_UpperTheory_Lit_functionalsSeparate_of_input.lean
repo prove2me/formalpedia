@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e5.Thm_UpperTheory_Lit_functionalsSeparate_of_input
 -- name    : UpperTheory.Lit.functionalsSeparate_of_input
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T04:46:52.770956+00:00
 -- url     : https://prove2.me/theorems/47e5ffdd-3fa1-539f-9d6b-e5b2a289d034

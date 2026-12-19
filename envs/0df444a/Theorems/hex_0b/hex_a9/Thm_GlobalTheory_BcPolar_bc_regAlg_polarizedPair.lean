@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_a9.Thm_GlobalTheory_BcPolar_bc_regAlg_polarizedPair
 -- name    : GlobalTheory.BcPolar.bc_regAlg_polarizedPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:56:00.808163+00:00
 -- url     : https://prove2.me/theorems/0ba9d096-4e95-55dc-ae20-51150fefe88e

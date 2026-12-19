@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_74.Thm_UpperTheory_TNZ_step_artinIne
 -- name    : UpperTheory.TNZ.step_artinIne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T10:17:08.902159+00:00
 -- url     : https://prove2.me/theorems/4d74cf17-596a-512e-9550-941ca9bec086

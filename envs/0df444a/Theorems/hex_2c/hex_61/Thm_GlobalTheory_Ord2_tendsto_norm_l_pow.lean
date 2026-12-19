@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_61.Thm_GlobalTheory_Ord2_tendsto_norm_l_pow
 -- name    : GlobalTheory.Ord2.tendsto_norm_l_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:27:01.240255+00:00
 -- url     : https://prove2.me/theorems/2c61bc57-4f62-56c7-b671-258daf7f41c5

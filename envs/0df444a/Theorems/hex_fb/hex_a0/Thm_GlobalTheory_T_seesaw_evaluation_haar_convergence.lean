@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_a0.Thm_GlobalTheory_T_seesaw_evaluation_haar_convergence
 -- name    : GlobalTheory.T.seesaw_evaluation_haar_convergence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:00:36.315412+00:00
 -- url     : https://prove2.me/theorems/fba053d2-01e7-5e4a-ba81-5cdf020ac1c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_37.Thm_UpperTheory_V_Loc_laGlob
 -- name    : UpperTheory.V.Loc.laGlob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:18:15.630695+00:00
 -- url     : https://prove2.me/theorems/4637ee2c-22a1-5b01-ba52-36d439ec5e34

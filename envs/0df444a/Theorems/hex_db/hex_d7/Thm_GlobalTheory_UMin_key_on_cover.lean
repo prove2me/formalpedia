@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d7.Thm_GlobalTheory_UMin_key_on_cover
 -- name    : GlobalTheory.UMin.key_on_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:13:10.757501+00:00
 -- url     : https://prove2.me/theorems/dbd762f8-e27f-53ba-8479-55248b148efe

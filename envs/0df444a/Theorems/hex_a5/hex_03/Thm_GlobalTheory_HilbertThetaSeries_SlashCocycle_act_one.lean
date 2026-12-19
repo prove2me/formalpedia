@@ -1,0 +1,46 @@
+-- Prove2me | Theorems.hex_a5.hex_03.Thm_GlobalTheory_HilbertThetaSeries_SlashCocycle_act_one
+-- name    : GlobalTheory.HilbertThetaSeries.SlashCocycle.act_one
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-12-18T15:22:09.410562+00:00
+-- url     : https://prove2.me/theorems/a503710e-f682-5b3a-b3b8-4eacd4dd052d
+-- title:
+--   Slash Cocycle: act one
+-- statement:
+--   The Slash Cocycle construction uses the act one property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/GaussSumFiltrations/HilbertSlashUnnormalizedConstMul.lean#L37-L40
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/GaussSumFiltrations/HilbertSlashUnnormalizedConstMul.lean#L37-L40
+
+import Definitions.hex_f7.hex_f7.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_EvenPos
+import Definitions.hex_29.hex_f2.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_HilbertSlashUnnormalizedConstMul
+import Theorems.hex_4e.hex_17.Thm_Formalism_FourierDecayAlt_P_GramProductIdentities_act_one
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_fc.hex_34.Thm_Formalism_FourierDecayAlt_P_MAx2_J0_act_one
+import Theorems.hex_98.hex_ef.Thm_Formalism_FourierDecayAlt_P_MAx2_R2_act_one
+import Theorems.hex_52.hex_8d.Thm_Formalism_FourierDecayAlt_P_NFx4_NO_B1
+import Theorems.hex_4b.hex_d7.Thm_Formalism_L2_SG_Saturated_act_one
+import Theorems.hex_a3.hex_db.Thm_GlobalTheory_FlagAction_act_one
+import Theorems.hex_ef.hex_17.Thm_GlobalTheory_Harm_IsPerp_act
+import Theorems.hex_a2.hex_18.Thm_GlobalTheory_IndefiniteRowSideFullHecke_HeisenbergWeilMatrices_act_one
+import Theorems.hex_65.hex_10.Thm_GlobalTheory_RatAut_act_one
+import Theorems.hex_04.hex_4f.Thm_GlobalTheory_ThetaFn_HasAnConst_act
+import Theorems.hex_0a.hex_b8.Thm_PI_UnitaryGroupMassFormula_LocDensCorank_act_one
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Neutral.B1 Formalism.L2.Host Formalism.ConjugateSelfDual GlobalTheory.CuspRep UpperTheory.V UpperTheory.V.Af UpperTheory.V.Sd GlobalTheory.HilbertThetaSeries
+open scoped Matrix
+open GlobalTheory GlobalTheory.HilbertThetaSeries GlobalTheory.HilbertThetaSeries.SlashCocycle
+open UpperHalfPlane hiding I
+variable {F : Type} [Field F] [NumberField F]
+
+theorem GlobalTheory.HilbertThetaSeries.SlashCocycle.act_one (z : Hn F) : act (1 : GL (Fin 2) (InfinitePlace F → ℝ)) z = z := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e9.Thm_P2M_GroundTheory_Heights__Heights_Inter_DiagFormDiv_full_079440f4a828
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_DiagFormDiv_full_079440f4a828
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:35:34.289249+00:00
 -- url     : https://prove2.me/theorems/eae91fa7-4318-52a0-b938-cf76ff995c9d

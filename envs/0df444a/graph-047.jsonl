@@ -21905,7 +21905,7 @@
 {"parent": "SketchAttr.LOO.Supplement.proposition_C_1", "child": "SketchAttr_LOO_Supplement_Quadratic", "via": ["solution", "statement"]}
 {"parent": "SketchAttr.LOO.Supplement.theorem_5_3", "child": "SketchAttr_LOO_Supplement_Quadratic", "via": ["statement"]}
 {"parent": "SketchAttr.LOO.Supplement.theorem_A_1", "child": "SketchAttr_LOO_Supplement_Forward", "via": ["statement"]}
-{"parent": "SketchAttr.LOO.backward_forward_identity", "child": "SketchAttr_LOO_Taylor", "via": ["statement"]}
+{"parent": "SketchAttr.LOO.backward_forward_identity", "child": "SketchAttr_LOO_Taylor", "via": ["solution", "statement"]}
 {"parent": "SketchAttr.LOO.lemma_4_2", "child": "SketchAttr_LOO_Sampling", "via": ["statement"]}
 {"parent": "SketchAttr.LOO.lemma_4_6", "child": "SketchAttr_LOO_Stability", "via": ["statement"]}
 {"parent": "SketchAttr.LOO.proposition_4_3", "child": "SketchAttr_LOO_Taylor", "via": ["statement"]}
@@ -49842,8 +49842,8 @@
 {"parent": "SteinerShortcuts_Main_TestFunctions", "child": "SteinerShortcuts_Main_Construction", "via": ["statement"]}
 {"parent": "SteinerSystem.keevash", "child": "SteinerSystem", "via": ["statement"]}
 {"parent": "SteinerSystem.param_dvd", "child": "SteinerSystem", "via": ["solution", "statement"]}
-{"parent": "SteinerSystem.quadruple_existence", "child": "SteinerSystem", "via": ["statement"]}
-{"parent": "SteinerSystem.triple_existence", "child": "SteinerSystem", "via": ["statement"]}
+{"parent": "SteinerSystem.quadruple_existence", "child": "SteinerSystem", "via": ["solution", "statement"]}
+{"parent": "SteinerSystem.triple_existence", "child": "SteinerSystem", "via": ["solution", "statement"]}
 {"parent": "SteinitzExchange.Duality.Supplement.characteristic_criterion_corrected", "child": "SteinitzExchange_Duality_Conjugate", "via": ["solution", "statement"]}
 {"parent": "SteinitzExchange.Duality.Supplement.characteristic_criterion_corrected", "child": "SteinitzExchange_Duality_Exchange", "via": ["solution", "statement"]}
 {"parent": "SteinitzExchange.Duality.Supplement.characteristic_criterion_corrected", "child": "SteinitzExchange_Duality_IntegralBaseSet", "via": ["solution", "statement"]}
@@ -56144,7 +56144,7 @@
 {"parent": "SturtRobustStop.Structure.claim_ec6", "child": "SturtRobustStop_Structure_Pruning", "via": ["solution", "statement"]}
 {"parent": "SturtRobustStop.Structure.claim_ec7", "child": "SturtRobustStop_Structure_Pruning", "via": ["solution", "statement"]}
 {"parent": "SturtRobustStop.Structure.lemma_1", "child": "SturtRobustStop_Structure_Pruning", "via": ["solution", "statement"]}
-{"parent": "SturtRobustStop.Structure.lemma_2", "child": "SturtRobustStop_Structure_Pruning", "via": ["statement"]}
+{"parent": "SturtRobustStop.Structure.lemma_2", "child": "SturtRobustStop_Structure_Pruning", "via": ["solution", "statement"]}
 {"parent": "SturtRobustStop.Structure.lemma_3", "child": "SturtRobustStop_Structure_Pruning", "via": ["statement"]}
 {"parent": "SturtRobustStop.Structure.lemma_4", "child": "SturtRobustStop_Structure_Pruning", "via": ["solution", "statement"]}
 {"parent": "SturtRobustStop.Structure.theorem_4", "child": "SturtRobustStop_Structure_Pruning", "via": ["solution", "statement"]}
@@ -70964,7 +70964,7 @@
 {"parent": "SzemerediTrotter_Incidence_squares", "child": "SzemerediTrotter_Incidence_incidences", "via": ["statement"]}
 {"parent": "TBSGStrategyIteration.action_eliminated", "child": "TBSGStrategyIteration_IsOptimal", "via": ["statement"]}
 {"parent": "TBSGStrategyIteration.action_eliminated", "child": "TBSGStrategyIteration_IsRun", "via": ["statement"]}
-{"parent": "TBSGStrategyIteration.exists_optimal_profile", "child": "TBSGStrategyIteration_IsOptimal", "via": ["statement"]}
+{"parent": "TBSGStrategyIteration.exists_optimal_profile", "child": "TBSGStrategyIteration_IsOptimal", "via": ["solution", "statement"]}
 {"parent": "TBSGStrategyIteration.flux_sum", "child": "TBSGStrategyIteration_flux", "via": ["solution", "statement"]}
 {"parent": "TBSGStrategyIteration.isOptimal_iff_modCost", "child": "TBSGStrategyIteration_IsOptimal", "via": ["statement"]}
 {"parent": "TBSGStrategyIteration.isOptimal_iff_modCost", "child": "TBSGStrategyIteration_modCost", "via": ["statement"]}
@@ -87472,9 +87472,9 @@
 {"parent": "TenChallenges.caccettaHaggkvist_dense", "child": "TenChallenges_Challenge_03", "via": ["solution", "statement"]}
 {"parent": "TenChallenges.challenge_02", "child": "TenChallenges_Challenge_02", "via": ["statement"]}
 {"parent": "TenChallenges.challenge_02_r1", "child": "TenChallenges_Challenge_02", "via": ["solution", "statement"]}
-{"parent": "TenChallenges.challenge_02_r2_B1", "child": "TenChallenges_Challenge_02", "via": ["statement"]}
-{"parent": "TenChallenges.challenge_02_r3_B4", "child": "TenChallenges_Challenge_02", "via": ["statement"]}
-{"parent": "TenChallenges.challenge_02_r4_B7", "child": "TenChallenges_Challenge_02", "via": ["statement"]}
+{"parent": "TenChallenges.challenge_02_r2_B1", "child": "TenChallenges_Challenge_02", "via": ["solution", "statement"]}
+{"parent": "TenChallenges.challenge_02_r3_B4", "child": "TenChallenges_Challenge_02", "via": ["solution", "statement"]}
+{"parent": "TenChallenges.challenge_02_r4_B7", "child": "TenChallenges_Challenge_02", "via": ["solution", "statement"]}
 {"parent": "TenChallenges.challenge_03", "child": "TenChallenges_Challenge_03", "via": ["statement"]}
 {"parent": "TenChallenges.challenge_03_r1", "child": "TenChallenges_Challenge_03", "via": ["solution", "statement"]}
 {"parent": "TenChallenges.challenge_03_r2", "child": "TenChallenges_Challenge_03", "via": ["solution", "statement"]}

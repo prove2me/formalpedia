@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_b9.Thm_UpperTheory_V_Hi_Pu_l_iff
 -- name    : UpperTheory.V.Hi.Pu.l_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:06:56.489232+00:00
 -- url     : https://prove2.me/theorems/8ab9462e-ce5c-5ce5-be3d-633a0e76bfe1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_0b.Thm_QAlgorithms_Papers_Independent_Information100_P67_coherentLift
 -- name    : QAlgorithms.Papers.Independent.Information100.P67.coherentLift
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:50:46.943971+00:00
 -- url     : https://prove2.me/theorems/b00b52a1-daf7-4c55-946b-0f56bc429498

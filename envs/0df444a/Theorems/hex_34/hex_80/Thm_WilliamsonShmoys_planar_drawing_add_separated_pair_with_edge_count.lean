@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_80.Thm_WilliamsonShmoys_planar_drawing_add_separated_pair_with_edge_count
 -- name    : WilliamsonShmoys.planar_drawing_add_separated_pair_with_edge_count
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T16:00:03.97683+00:00
 -- url     : https://prove2.me/theorems/3480872b-769d-4abc-84c1-7439f4db55a0

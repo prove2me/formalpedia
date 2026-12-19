@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_04.Thm_UpperTheory_V_Th_Sp_close
 -- name    : UpperTheory.V.Th.Sp.close
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:00:13.388636+00:00
 -- url     : https://prove2.me/theorems/ad042d83-ed35-570b-b621-91793edd299c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_34.Thm_GlobalTheory_UPoinc_uMinSt_holds
 -- name    : GlobalTheory.UPoinc.uMinSt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T03:14:11.569678+00:00
 -- url     : https://prove2.me/theorems/66341edb-f9fe-523c-bc75-e17e422f3494

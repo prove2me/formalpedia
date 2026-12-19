@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b7.Thm_PlaceboDiscontinuity_lemma_F_10
 -- name    : PlaceboDiscontinuity.lemma_F_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:58:58.745897+00:00
 -- url     : https://prove2.me/theorems/f1b7949a-ddb7-54b6-948c-6d99fbf17795

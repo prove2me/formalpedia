@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_64.Thm_UpperTheory_V_Z_J_D_zEq
 -- name    : UpperTheory.V.Z.J.D.zEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:31:16.019797+00:00
 -- url     : https://prove2.me/theorems/5464e5e5-1459-5ace-8ab2-0daac7bef9a9

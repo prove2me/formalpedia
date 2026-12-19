@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f5.Thm_GlobalTheory_T_cyclotomicChar_congruent_one_on_decompositionGroup
 -- name    : GlobalTheory.T.cyclotomicChar_congruent_one_on_decompositionGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:34:09.016134+00:00
 -- url     : https://prove2.me/theorems/8af56f28-f4d1-5c6e-8440-f18ba5e58112

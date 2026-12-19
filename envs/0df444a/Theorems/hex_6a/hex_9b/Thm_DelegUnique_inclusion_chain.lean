@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_9b.Thm_DelegUnique_inclusion_chain
 -- name    : DelegUnique.inclusion_chain
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:57:18.866639+00:00
 -- url     : https://prove2.me/theorems/6a9b3677-d03b-5fb1-9e33-4b45a4b90c99

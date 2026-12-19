@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d2.Thm_UpperTheory_V_Ws_auPsi
 -- name    : UpperTheory.V.Ws.auPsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:42:12.270474+00:00
 -- url     : https://prove2.me/theorems/32d2e205-7cad-5f11-9620-3cc2ec580378

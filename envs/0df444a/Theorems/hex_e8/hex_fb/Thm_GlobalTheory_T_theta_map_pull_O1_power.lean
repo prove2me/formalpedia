@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_fb.Thm_GlobalTheory_T_theta_map_pull_O1_power
 -- name    : GlobalTheory.T.theta_map_pull_O1_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T00:12:30.570482+00:00
 -- url     : https://prove2.me/theorems/e8fb48e5-60f4-5c92-92c9-e1ae4d5bd10a

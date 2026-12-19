@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d1.Thm_UpperTheory_finiteAdelicUnitary_mem_nhds_one_of_trivial_at_places
 -- name    : UpperTheory.finiteAdelicUnitary_mem_nhds_one_of_trivial_at_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:01:02.144679+00:00
 -- url     : https://prove2.me/theorems/97d1ea1c-a940-5209-815d-7e59d8e63363

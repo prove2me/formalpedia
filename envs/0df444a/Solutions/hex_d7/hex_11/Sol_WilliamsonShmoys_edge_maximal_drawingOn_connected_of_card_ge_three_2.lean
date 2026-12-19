@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for WilliamsonShmoys.edge_maximal_drawingOn_connected_of_card_ge_three
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-10-26T07:43:01.239777+00:00
 -- url     : https://prove2.me/submissions/76170ad2-3b06-488e-ad9c-e4839a698dc8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_1d.hex_d7.Def_WilliamsonShmoys_PlanarDrawingOn

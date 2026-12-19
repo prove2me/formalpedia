@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_3c.Thm_GlobalTheory_UMin_KeySmall_key_unit_split
 -- name    : GlobalTheory.UMin.KeySmall.key_unit_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:00:04.1291+00:00
 -- url     : https://prove2.me/theorems/413cc915-ccba-55e5-8e29-74c10aa6ec24

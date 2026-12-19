@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_cb.Thm_GlobalTheory_Ord2_PrimeChar_eq_of_normV_eq
 -- name    : GlobalTheory.Ord2.PrimeChar.eq_of_normV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:32:06.294904+00:00
 -- url     : https://prove2.me/theorems/ebcbdfe8-88f6-5795-898d-3929953d9d2d

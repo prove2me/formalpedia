@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_19.Thm_GlobalTheory_Ord2_LocW_ident_fin
 -- name    : GlobalTheory.Ord2.LocW.ident_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:26:53.237487+00:00
 -- url     : https://prove2.me/theorems/03190d03-d52b-5c7d-99aa-48a5972d1494

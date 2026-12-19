@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e7.Thm_GlobalTheory_T_rational_lattice_fock_polys_span_integral_forms
 -- name    : GlobalTheory.T.rational_lattice_fock_polys_span_integral_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:43:26.950896+00:00
 -- url     : https://prove2.me/theorems/a4e75d6d-96b6-541d-8db3-f3d59bab70b2

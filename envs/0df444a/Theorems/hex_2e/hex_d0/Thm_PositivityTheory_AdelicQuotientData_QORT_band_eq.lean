@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d0.Thm_PositivityTheory_AdelicQuotientData_QORT_band_eq
 -- name    : PositivityTheory.AdelicQuotientData.QORT.band_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:39:25.46662+00:00
 -- url     : https://prove2.me/theorems/2ed0a56d-f0fe-5baf-850c-a41be7009d71

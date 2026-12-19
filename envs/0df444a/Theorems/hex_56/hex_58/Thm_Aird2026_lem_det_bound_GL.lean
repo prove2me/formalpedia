@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_58.Thm_Aird2026_lem_det_bound_GL
 -- name    : Aird2026.lem_det_bound_GL
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T20:25:12.563885+00:00
 -- url     : https://prove2.me/theorems/5658ae4a-64d6-566f-81ab-6e335cf0811d

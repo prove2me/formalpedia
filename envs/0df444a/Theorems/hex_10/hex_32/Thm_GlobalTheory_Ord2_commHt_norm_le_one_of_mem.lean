@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_32.Thm_GlobalTheory_Ord2_commHt_norm_le_one_of_mem
 -- name    : GlobalTheory.Ord2.commHt_norm_le_one_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:24:06.843062+00:00
 -- url     : https://prove2.me/theorems/10322505-ed58-5d1a-949e-d9cc3fbd32e0

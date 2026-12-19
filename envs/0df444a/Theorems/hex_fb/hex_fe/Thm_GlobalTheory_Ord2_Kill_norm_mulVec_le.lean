@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_fe.Thm_GlobalTheory_Ord2_Kill_norm_mulVec_le
 -- name    : GlobalTheory.Ord2.Kill.norm_mulVec_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:12:23.227602+00:00
 -- url     : https://prove2.me/theorems/fbfe0e7a-6441-51ad-bdf0-828cd2bd02d6

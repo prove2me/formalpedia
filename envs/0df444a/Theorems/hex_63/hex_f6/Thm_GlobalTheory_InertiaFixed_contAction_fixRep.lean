@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f6.Thm_GlobalTheory_InertiaFixed_contAction_fixRep
 -- name    : GlobalTheory.InertiaFixed.contAction_fixRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:11:21.304824+00:00
 -- url     : https://prove2.me/theorems/63f6de32-1a23-59cf-acad-978ed07072c5

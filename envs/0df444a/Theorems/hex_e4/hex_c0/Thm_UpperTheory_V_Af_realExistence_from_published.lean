@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c0.Thm_UpperTheory_V_Af_realExistence_from_published
 -- name    : UpperTheory.V.Af.realExistence_from_published
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:20:21.435096+00:00
 -- url     : https://prove2.me/theorems/e4c0057a-9b34-5fa4-b24e-d9a7f90c130a

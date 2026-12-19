@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_33.Thm_GlobalTheory_MBLow_KeyTop_transfer_of_rule4
 -- name    : GlobalTheory.MBLow.KeyTop.transfer_of_rule4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:37:40.38665+00:00
 -- url     : https://prove2.me/theorems/54338a37-f39c-5b0b-a322-d38dc364eca1

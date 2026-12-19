@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ec.Thm_GlobalTheory_BigOn_Exp_TwConj_hasTuples_of_conj
 -- name    : GlobalTheory.BigOn.Exp.TwConj.hasTuples_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:55:40.791921+00:00
 -- url     : https://prove2.me/theorems/9cece67b-4270-5fe3-8a22-b2c5a6ca9d65

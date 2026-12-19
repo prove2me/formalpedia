@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_de.Thm_GlobalTheory_T_padicHom_small_on_deep_congruence_subgroups
 -- name    : GlobalTheory.T.padicHom_small_on_deep_congruence_subgroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:01:37.689483+00:00
 -- url     : https://prove2.me/theorems/edde953e-7b27-5864-b225-f5d0791ecc8b

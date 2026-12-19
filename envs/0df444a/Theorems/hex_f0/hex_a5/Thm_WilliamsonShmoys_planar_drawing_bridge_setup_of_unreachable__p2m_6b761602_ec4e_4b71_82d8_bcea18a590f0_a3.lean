@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a5.Thm_WilliamsonShmoys_planar_drawing_bridge_setup_of_unreachable__p2m_6b761602_ec4e_4b71_82d8_bcea18a590f0_a3
 -- name    : WilliamsonShmoys.planar_drawing_bridge_setup_of_unreachable__p2m_6b761602_ec4e_4b71_82d8_bcea18a590f0_a3
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T12:43:22.158975+00:00
 -- url     : https://prove2.me/theorems/f0a53f14-3d07-482d-8483-9c70fdc17ecd

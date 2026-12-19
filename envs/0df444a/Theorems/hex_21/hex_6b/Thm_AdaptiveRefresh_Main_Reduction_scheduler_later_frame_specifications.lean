@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_6b.Thm_AdaptiveRefresh_Main_Reduction_scheduler_later_frame_specifications
 -- name    : AdaptiveRefresh.Main.Reduction.scheduler_later_frame_specifications
--- status  : Open
+-- status  : Proved
 -- author  : @diandian
 -- created : 2026-12-17T00:15:18.138483+00:00
 -- url     : https://prove2.me/theorems/216b8a9b-0979-5cc9-86fb-9e028867803e

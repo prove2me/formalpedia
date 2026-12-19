@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_41.Thm_GlobalTheory_Fam_miAt_of_truePack
 -- name    : GlobalTheory.Fam.miAt_of_truePack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T08:09:56.766486+00:00
 -- url     : https://prove2.me/theorems/8c414a55-d773-5b0a-8d31-23136e6faa4c

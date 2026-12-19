@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_67.Thm_GlobalTheory_MBLow_ring_of_deformation
 -- name    : GlobalTheory.MBLow.ring_of_deformation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:18:47.609891+00:00
 -- url     : https://prove2.me/theorems/a7670962-313c-5c92-933d-a7910085a150

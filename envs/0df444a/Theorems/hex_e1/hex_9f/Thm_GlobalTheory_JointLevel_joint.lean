@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_9f.Thm_GlobalTheory_JointLevel_joint
 -- name    : GlobalTheory.JointLevel.joint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T09:55:57.762436+00:00
 -- url     : https://prove2.me/theorems/e19f5b63-dde6-5ab8-a24f-9cdfdb7f07ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_48.Thm_GlobalTheory_ThK_LemF_coneLawA
 -- name    : GlobalTheory.ThK.LemF.coneLawA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:24:07.831856+00:00
 -- url     : https://prove2.me/theorems/04481d25-fbda-5607-b510-8cf59df76f77

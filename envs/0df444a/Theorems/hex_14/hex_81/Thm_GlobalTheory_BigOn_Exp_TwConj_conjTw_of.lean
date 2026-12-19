@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_81.Thm_GlobalTheory_BigOn_Exp_TwConj_conjTw_of
 -- name    : GlobalTheory.BigOn.Exp.TwConj.conjTw_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:17:54.646876+00:00
 -- url     : https://prove2.me/theorems/1481d04c-7d6d-5805-8457-c889864769b7

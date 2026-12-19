@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_cf.Thm_GlobalTheory_Ord2_LocW_det_dec
 -- name    : GlobalTheory.Ord2.LocW.det_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:32:00.095741+00:00
 -- url     : https://prove2.me/theorems/c4cf4046-9d5b-5e00-97ca-e480e5722dcd

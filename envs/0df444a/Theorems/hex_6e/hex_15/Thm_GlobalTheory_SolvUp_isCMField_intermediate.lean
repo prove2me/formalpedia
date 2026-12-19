@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_15.Thm_GlobalTheory_SolvUp_isCMField_intermediate
 -- name    : GlobalTheory.SolvUp.isCMField_intermediate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:29:55.766006+00:00
 -- url     : https://prove2.me/theorems/6e15bf9a-4343-54cb-bd8a-ccf15b6170a8

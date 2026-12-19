@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_3d.Thm_UpperTheory_V_Th_Nm_residPush
 -- name    : UpperTheory.V.Th.Nm.residPush
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:20:53.567843+00:00
 -- url     : https://prove2.me/theorems/c63d004c-209a-5241-b8bf-423b69ec3ff5

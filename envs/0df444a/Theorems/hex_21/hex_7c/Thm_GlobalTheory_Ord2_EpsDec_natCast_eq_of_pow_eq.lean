@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_7c.Thm_GlobalTheory_Ord2_EpsDec_natCast_eq_of_pow_eq
 -- name    : GlobalTheory.Ord2.EpsDec.natCast_eq_of_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:03:27.19158+00:00
 -- url     : https://prove2.me/theorems/217c0009-376c-5d6d-8c26-3cb0b8cabb93

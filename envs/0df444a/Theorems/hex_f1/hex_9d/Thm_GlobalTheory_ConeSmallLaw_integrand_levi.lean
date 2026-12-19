@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_9d.Thm_GlobalTheory_ConeSmallLaw_integrand_levi
 -- name    : GlobalTheory.ConeSmallLaw.integrand_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:03:24.254478+00:00
 -- url     : https://prove2.me/theorems/f19d2b08-891e-5056-a2cc-41c2f4900d60

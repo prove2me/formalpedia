@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3c.Thm_Sublemma_MO_mo_435945
 -- name    : Sublemma.MO.mo_435945
--- status  : Open
+-- status  : Disproved
 -- author  : @1-13rm0d
 -- created : 2026-12-17T01:23:41.021487+00:00
 -- url     : https://prove2.me/theorems/b53c5b39-1087-5d12-a803-af57607e3ba1

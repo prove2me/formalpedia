@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e7.Thm_UpperTheory_CBC_SConjSpaceC_holds
 -- name    : UpperTheory.CBC.SConjSpaceC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:29:27.878489+00:00
 -- url     : https://prove2.me/theorems/a8e70e22-2b03-5ece-82cd-e402307c5f76

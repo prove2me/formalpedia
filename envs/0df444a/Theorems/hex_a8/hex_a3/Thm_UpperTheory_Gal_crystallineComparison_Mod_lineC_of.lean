@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a3.Thm_UpperTheory_Gal_crystallineComparison_Mod_lineC_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.lineC_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:18:56.52728+00:00
 -- url     : https://prove2.me/theorems/a8a34f5a-6cbf-5896-a200-ee2d134ca770

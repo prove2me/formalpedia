@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_fa.Thm_GlobalTheory_T_divisibleOrdinarySelmerChain_exists_integral_representatives
 -- name    : GlobalTheory.T.divisibleOrdinarySelmerChain_exists_integral_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:21:29.11339+00:00
 -- url     : https://prove2.me/theorems/81fa6c71-8fd8-554c-a4fb-e93e6bfbb5c8

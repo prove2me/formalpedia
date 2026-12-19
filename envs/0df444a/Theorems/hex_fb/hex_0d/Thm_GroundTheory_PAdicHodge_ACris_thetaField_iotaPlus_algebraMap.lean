@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_0d.Thm_GroundTheory_PAdicHodge_ACris_thetaField_iotaPlus_algebraMap
 -- name    : GroundTheory.PAdicHodge.ACris.thetaField_iotaPlus_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:04:14.656975+00:00
 -- url     : https://prove2.me/theorems/fb0de8b3-cd1e-597a-bed2-c72e211f1a90

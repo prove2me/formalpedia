@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_6f.Thm_GlobalTheory_Mem_R3_Rw_GeoTies_oneMapOf_of_span
 -- name    : GlobalTheory.Mem.R3.Rw.GeoTies.oneMapOf_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:23:30.439162+00:00
 -- url     : https://prove2.me/theorems/3c6f7c2e-b2ec-5ea0-b27b-6136187ffcf4

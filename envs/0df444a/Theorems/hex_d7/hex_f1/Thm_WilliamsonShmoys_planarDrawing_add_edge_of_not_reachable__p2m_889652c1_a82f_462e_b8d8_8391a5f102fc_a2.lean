@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f1.Thm_WilliamsonShmoys_planarDrawing_add_edge_of_not_reachable__p2m_889652c1_a82f_462e_b8d8_8391a5f102fc_a2
 -- name    : WilliamsonShmoys.planarDrawing_add_edge_of_not_reachable__p2m_889652c1_a82f_462e_b8d8_8391a5f102fc_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T12:53:06.041426+00:00
 -- url     : https://prove2.me/theorems/d7f1b006-c7a3-4d75-896f-59e453723319

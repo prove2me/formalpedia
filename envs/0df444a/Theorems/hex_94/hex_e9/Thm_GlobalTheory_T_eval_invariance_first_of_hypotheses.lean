@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e9.Thm_GlobalTheory_T_eval_invariance_first_of_hypotheses
 -- name    : GlobalTheory.T.eval_invariance_first_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:51:43.962153+00:00
 -- url     : https://prove2.me/theorems/94e9c304-fc6b-560d-a0cc-ee4181210ed0

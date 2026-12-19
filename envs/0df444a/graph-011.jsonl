@@ -42995,10 +42995,10 @@
 {"parent": "GaussMixGated.ExactReal.lemma_3_1", "child": "GaussMixGated_ExactReal_Jet", "via": ["solution", "statement"]}
 {"parent": "GaussMixGated.ExactReal.lemma_3_2", "child": "GaussMixGated_ExactReal_Jet", "via": ["solution", "statement"]}
 {"parent": "GaussMixGated.ExactReal.lemma_8_1", "child": "GaussMixGated_ExactReal_Filter", "via": ["statement"]}
-{"parent": "GaussMixGated.ExactReal.proposition_4_1", "child": "GaussMixGated_ExactReal_Compression", "via": ["statement"]}
-{"parent": "GaussMixGated.ExactReal.proposition_4_1", "child": "GaussMixGated_ExactReal_Jet", "via": ["statement"]}
-{"parent": "GaussMixGated.ExactReal.proposition_4_1", "child": "GaussMixGated_ExactReal_Machine", "via": ["statement"]}
-{"parent": "GaussMixGated.ExactReal.proposition_4_1", "child": "GaussMixGated_ExactReal_Mixture", "via": ["statement"]}
+{"parent": "GaussMixGated.ExactReal.proposition_4_1", "child": "GaussMixGated_ExactReal_Compression", "via": ["solution", "statement"]}
+{"parent": "GaussMixGated.ExactReal.proposition_4_1", "child": "GaussMixGated_ExactReal_Jet", "via": ["solution", "statement"]}
+{"parent": "GaussMixGated.ExactReal.proposition_4_1", "child": "GaussMixGated_ExactReal_Machine", "via": ["solution", "statement"]}
+{"parent": "GaussMixGated.ExactReal.proposition_4_1", "child": "GaussMixGated_ExactReal_Mixture", "via": ["solution", "statement"]}
 {"parent": "GaussMixGated.ExactReal.theorem_1_1", "child": "FoundationsRL_DECLower_tvDist", "via": ["statement"]}
 {"parent": "GaussMixGated.ExactReal.theorem_1_1", "child": "GaussMixGated_ExactReal_Machine", "via": ["statement"]}
 {"parent": "GaussMixGated.ExactReal.theorem_1_1", "child": "GaussMixGated_ExactReal_Mixture", "via": ["statement"]}

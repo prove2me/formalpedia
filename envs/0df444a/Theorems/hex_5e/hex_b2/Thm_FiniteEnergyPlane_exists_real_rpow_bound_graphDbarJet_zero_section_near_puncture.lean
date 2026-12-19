@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_b2.Thm_FiniteEnergyPlane_exists_real_rpow_bound_graphDbarJet_zero_section_near_puncture
 -- name    : FiniteEnergyPlane.exists_real_rpow_bound_graphDbarJet_zero_section_near_puncture
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-18T09:25:57.714027+00:00
 -- url     : https://prove2.me/theorems/5eb2e1e1-4fad-53ac-a597-a411091ba219

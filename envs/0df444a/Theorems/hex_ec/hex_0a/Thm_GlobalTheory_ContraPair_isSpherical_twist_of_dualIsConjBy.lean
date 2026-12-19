@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_0a.Thm_GlobalTheory_ContraPair_isSpherical_twist_of_dualIsConjBy
 -- name    : GlobalTheory.ContraPair.isSpherical_twist_of_dualIsConjBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:00:07.32565+00:00
 -- url     : https://prove2.me/theorems/ec0ab39a-9520-51d1-94ae-8b9c0ba564bd

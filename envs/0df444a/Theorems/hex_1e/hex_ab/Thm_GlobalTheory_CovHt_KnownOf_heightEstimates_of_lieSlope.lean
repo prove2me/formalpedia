@@ -1,0 +1,59 @@
+-- Prove2me | Theorems.hex_1e.hex_ab.Thm_GlobalTheory_CovHt_KnownOf_heightEstimates_of_lieSlope
+-- name    : GlobalTheory.CovHt.KnownOf.heightEstimates_of_lieSlope
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-12-18T18:37:04.963321+00:00
+-- url     : https://prove2.me/theorems/1eab5acf-ebc7-5eb7-89f8-28273bc45a9e
+-- title:
+--   Known Of: height Estimates of lie Slope
+-- statement:
+--   The Known Of construction uses the height Estimates of lie Slope property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/KnownOfLieSlope.lean#L29-L37
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/KnownOfLieSlope.lean#L29-L37
+
+import Mathlib
+import Definitions.hex_44.hex_5a.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsX
+import Definitions.hex_1d.hex_49.Def_Development_AbelianVarietyTheory_Definitions_Divisors_HypothesesX
+import Definitions.hex_00.hex_8e.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SemiposAtOfPositive
+import Definitions.hex_f7.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf
+import Definitions.hex_d4.hex_74.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ExistsIsFlagBundleRankOne
+import Definitions.hex_8a.hex_d7.Def_Development_AbelianVarietyTheory_Definitions_Divisors_TorusExt
+import Definitions.hex_e9.hex_2b.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SecJets4
+import Definitions.hex_4e.hex_39.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__RegularAlteration_b78583d90351b40e
+import Definitions.hex_80.hex_74.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__DemaillyRegularisation_c3be44530b344356
+import Definitions.hex_57.hex_ed.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsThetaMeanSquareNorm_a4389dd56d14ec00
+import Definitions.hex_aa.hex_0a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__MatrixLemma_65ec0581b03e3cb3
+import Definitions.hex_86.hex_7b.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8
+import Definitions.hex_52.hex_e7.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ScholzeWeinsteinB_b46feb887be11d09
+import Definitions.hex_57.hex_6a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__PoincareDeRhamDuality_77844eca5689d026
+import Definitions.hex_87.hex_3d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DemaillyRegularisationEstimateStatement
+import Definitions.hex_fc.hex_0c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TestFunctionEstimateOfDualityStatement
+import Definitions.hex_8b.hex_29.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeightIntegralLieSlopeStatement
+import Definitions.hex_c1.hex_c3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeightBoundOfLieSlopeStatement
+import Definitions.hex_8a.hex_40.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AmpleBounded
+import Definitions.hex_f5.hex_54.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AntisymmetryFromPrismaticDieudonneStatement
+import Definitions.hex_11.hex_17.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__PrismaticDieudonnePerfd_e5b6444a9195bfaf
+import Definitions.hex_a8.hex_33.Def_Development_AbelianVarietyTheory_Definitions_Divisors_HypothesesY
+import Definitions.hex_fa.hex_81.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_KnownOfLieSlope
+import Theorems.hex_4b.hex_6a.Thm_Formalism_IndefR_Cx_CxCore_h2
+import Theorems.hex_fa.hex_47.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_FBIdAd_hX
+import Theorems.hex_13.hex_10.Thm_Formalism_NormUnitaryCountingLemmas_Final_h2
+import Theorems.hex_c4.hex_97.Thm_GlobalTheory_FrameBiextId_hX
+import Theorems.hex_b5.hex_f6.Thm_ReciprocityTheory_PGsh_L2_h2
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.CovHt GlobalTheory.CovHt.KnownOf
+open GlobalTheory.CovTop GlobalTheory.CovHt
+
+theorem GlobalTheory.CovHt.KnownOf.heightEstimates_of_lieSlope (hX : HypothesesXH) (h2 : Hypotheses2) (hH : HypothesesH) (hY : HypothesesY)
+    (hSW : GlobalTheory.Published.ScholzeWeinsteinB) (hPD : GlobalTheory.Published.PoincareDeRhamDuality) (hL : GlobalTheory.LieHt.LieSlope)
+    (hC : ∃ r, GlobalTheory.CovTest.Ch2Const r) : Known₂ := by sorry

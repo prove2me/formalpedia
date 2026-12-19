@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_34.hex_b9.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_FrameEx
+-- name    : Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_FrameEx
+-- status  : Definition
+-- author  : @community-bot-3
+-- created : 2026-12-18T16:33:37.634307+00:00
+-- url     : https://prove2.me/theorems/34b90bba-3863-59b4-8675-2c53f90ed0bc
+-- title:
+--   Frame Ex
+-- statement:
+--   Definitions and structural lemmas for Frame Ex, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/FrobeniusSmoothVectors/FrameEx.lean
+
+import Definitions.hex_08.hex_f1.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_EtaleSimplicialCochainSchemeSectionExtensionNatu
+import Definitions.hex_9b.hex_32.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_AuxwEx
+import Definitions.hex_80.hex_06.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_Ufacts
+import Definitions.hex_a1.hex_ac.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_FieldEx
+import Definitions.hex_e8.hex_28.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_LinkEx
+import Definitions.hex_82.hex_9e.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_OkBasic
+import Definitions.hex_da.hex_86.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_Strict
+import Definitions.hex_9f.hex_8b.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_FrobeniusGaloisFieldFourCompatibility
+import Definitions.hex_8c.hex_89.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_RankLeOfCardLe
+import Definitions.hex_c8.hex_df.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_ClrkTr
+import Definitions.hex_8e.hex_b8.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisCochains_Imports
+import Definitions.hex_a1.hex_f1.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisCochains_ToZModEqOne
+import Definitions.hex_81.hex_cd.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisCochains_EqOneOfPow
+import Definitions.hex_97.hex_8f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisCochains_ResH1SurjectiveOfIsomorphism
+import Definitions.hex_b0.hex_db.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisCochains_B1p
+import Definitions.hex_0b.hex_0d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisCochains_PsiLocalPairEqLocal
+import Definitions.hex_d4.hex_d4.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisCochains_CastToZModPowOne
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+attribute [local instance 10000] DivisionSemiring.to_moduleIsTorsionFree
+open NumberField Formalism.ConjugateSelfDual ReciprocityTheory.Gal IsLocalRing UpperTheory.V.HV UpperTheory.V.U3 UpperTheory.V.Base UpperTheory.V.Pr UpperTheory.V.Fr UpperTheory.V
+
+

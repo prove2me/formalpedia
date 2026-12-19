@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.graphDbarJet_rescaled_bounds_puncturedDisk
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-16T11:01:54.159843+00:00
 -- url     : https://prove2.me/submissions/e4577ec3-abb0-450f-9d55-f46f8cd787fc
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Definitions.hex_6f.hex_ea.Def_FiniteEnergyPlane_ExpC1Close

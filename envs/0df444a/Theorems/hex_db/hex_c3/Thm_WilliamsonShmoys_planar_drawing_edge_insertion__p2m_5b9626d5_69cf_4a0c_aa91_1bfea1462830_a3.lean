@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_c3.Thm_WilliamsonShmoys_planar_drawing_edge_insertion__p2m_5b9626d5_69cf_4a0c_aa91_1bfea1462830_a3
 -- name    : WilliamsonShmoys.planar_drawing_edge_insertion__p2m_5b9626d5_69cf_4a0c_aa91_1bfea1462830_a3
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T10:04:06.274412+00:00
 -- url     : https://prove2.me/theorems/dbc3254b-5f5b-4582-961f-6a369cb67369

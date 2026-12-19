@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_aa.Thm_GlobalTheory_UMin_KeyOne_lbIso_pull_O1_hodge
 -- name    : GlobalTheory.UMin.KeyOne.lbIso_pull_O1_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-17T23:18:23.110452+00:00
 -- url     : https://prove2.me/theorems/52aaee62-50ca-5467-bb57-8cc3a918b3f6

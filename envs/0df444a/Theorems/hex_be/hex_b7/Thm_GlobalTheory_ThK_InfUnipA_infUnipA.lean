@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b7.Thm_GlobalTheory_ThK_InfUnipA_infUnipA
 -- name    : GlobalTheory.ThK.InfUnipA.infUnipA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:56:02.702365+00:00
 -- url     : https://prove2.me/theorems/beb7f5c9-292a-5f41-ab7f-497dc709b2aa

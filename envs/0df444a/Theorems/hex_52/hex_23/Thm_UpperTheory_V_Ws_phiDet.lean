@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_23.Thm_UpperTheory_V_Ws_phiDet
 -- name    : UpperTheory.V.Ws.phiDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:02:35.244567+00:00
 -- url     : https://prove2.me/theorems/5223af0e-166b-573a-9fc2-91f51efab3d1

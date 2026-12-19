@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_1e.Thm_GlobalTheory_LocCharAnn_approx_candidate
 -- name    : GlobalTheory.LocCharAnn.approx_candidate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:50:26.75877+00:00
 -- url     : https://prove2.me/theorems/1f1e7c6b-206f-5e64-88db-64381abe9124

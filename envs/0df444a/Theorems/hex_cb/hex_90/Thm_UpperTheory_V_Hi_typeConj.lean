@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_90.Thm_UpperTheory_V_Hi_typeConj
 -- name    : UpperTheory.V.Hi.typeConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:27:13.801763+00:00
 -- url     : https://prove2.me/theorems/cb90143f-d403-5b68-b425-b57cb6628716

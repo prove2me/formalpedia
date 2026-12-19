@@ -1,0 +1,41 @@
+-- Prove2me | Theorems.hex_b1.hex_a3.Thm_UpperTheory_V_Th_coreO
+-- name    : UpperTheory.V.Th.coreO
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-18T19:00:16.574726+00:00
+-- url     : https://prove2.me/theorems/b1a39267-f550-5708-982c-7511ee517073
+-- title:
+--   Th: core O
+-- statement:
+--   The Th construction uses the core O property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/TheoremsMuLinked/GaloisRepresentationTypes/MapOfRep.lean#L142-L172
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/TheoremsMuLinked/GaloisRepresentationTypes/MapOfRep.lean#L142-L172
+
+import Definitions.hex_41.hex_70.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_TheoremsMuLinked_OrdinaryHeckeAlgebraIntegral
+import Definitions.hex_38.hex_31.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_TheoremsMuLinked_GaloisRepresentationTypes_DerAdjoin
+import Definitions.hex_7f.hex_13.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_TheoremsMuLinked_GaloisRepresentationTypes_MapRingHomSingleMulPartialCharpoly
+import Definitions.hex_d8.hex_dd.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_TheoremsMuLinked_GaloisRepresentationTypes_HasOp
+import Definitions.hex_e2.hex_28.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_TheoremsMuLinked_GaloisRepresentationTypes_OrdinaryHeckeAlgebraIntegral
+import Definitions.hex_b7.hex_f4.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_AutomorphicDetection_ArPl
+import Definitions.hex_f7.hex_89.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ChebotarevFamilies_IpEq
+import Definitions.hex_49.hex_e3.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_WeilGroupCharacters_WeilCharactersModular_LocCFT
+import Definitions.hex_0e.hex_87.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CommutativeAlgebraHeight_ExistsAdjoinCoeffCharacterSubMemMaximalIdealPow
+import Definitions.hex_b1.hex_b9.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_LocalRingsCompletion_dvrFinite
+import Definitions.hex_fb.hex_04.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalLanglandsOfHyp
+import Definitions.hex_8b.hex_b2.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__ExistsCoprimePowOfMemIneKer_d346f247f6a3e155
+import Definitions.hex_45.hex_2f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_TheoremsMuLinked_GaloisRepresentationTypes_MapOfRep
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory.V UpperTheory.V.Th
+open UpperTheory.V.Th.NormTraceLemmas UpperTheory.V.Pa UpperTheory.V.W UpperTheory.V.Alg
+
+theorem UpperTheory.V.Th.coreO :
+    GlobalTheory.Mem.LiteralAutomorphy.LitN → CoreO := by sorry

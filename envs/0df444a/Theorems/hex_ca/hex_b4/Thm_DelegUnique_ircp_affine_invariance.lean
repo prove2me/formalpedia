@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b4.Thm_DelegUnique_ircp_affine_invariance
 -- name    : DelegUnique.ircp_affine_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:57:28.895808+00:00
 -- url     : https://prove2.me/theorems/cab4db49-8ce2-53fd-978a-d32550c699e3

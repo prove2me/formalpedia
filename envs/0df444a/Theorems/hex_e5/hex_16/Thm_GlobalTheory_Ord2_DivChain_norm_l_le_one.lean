@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_16.Thm_GlobalTheory_Ord2_DivChain_norm_l_le_one
 -- name    : GlobalTheory.Ord2.DivChain.norm_l_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:42:10.13004+00:00
 -- url     : https://prove2.me/theorems/e5162bdc-34ba-5d4c-9715-efdf32ae1e7a

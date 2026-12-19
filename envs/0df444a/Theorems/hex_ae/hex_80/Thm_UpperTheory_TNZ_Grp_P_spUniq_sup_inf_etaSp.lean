@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_80.Thm_UpperTheory_TNZ_Grp_P_spUniq_sup_inf_etaSp
 -- name    : UpperTheory.TNZ.Grp.P_spUniq.sup_inf_etaSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:01:34.600662+00:00
 -- url     : https://prove2.me/theorems/ae80edd8-a9ab-577b-9b92-8ea1c50eff6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c4.Thm_P2M_GroundTheory_Heights__Heights_Inter_PullbackVanishingOfNullCycle_full_0b6770e8327c
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_PullbackVanishingOfNullCycle_full_0b6770e8327c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:35:34.247915+00:00
 -- url     : https://prove2.me/theorems/b2c41a84-f890-53fb-8ae8-48160fd8d80e

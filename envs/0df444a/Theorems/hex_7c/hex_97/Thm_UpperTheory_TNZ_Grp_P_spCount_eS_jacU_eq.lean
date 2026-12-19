@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_97.Thm_UpperTheory_TNZ_Grp_P_spCount_eS_jacU_eq
 -- name    : UpperTheory.TNZ.Grp.P_spCount.eS_jacU_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:29:47.983339+00:00
 -- url     : https://prove2.me/theorems/7c97b3f4-d16e-576d-bf69-020a9257acc9

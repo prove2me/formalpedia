@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ce.Thm_GlobalTheory_FieldPair_klt_of_isEtTower
 -- name    : GlobalTheory.FieldPair.klt_of_isEtTower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:41:30.094737+00:00
 -- url     : https://prove2.me/theorems/65ce4986-583e-5f1d-bebe-0a1efb0a5994

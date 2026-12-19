@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_3b.Thm_GlobalTheory_T_isMixedHeightByInduction_succ
 -- name    : GlobalTheory.T.isMixedHeightByInduction_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:56:56.769199+00:00
 -- url     : https://prove2.me/theorems/943b2848-07ff-55f2-ade8-48b78a208a1a

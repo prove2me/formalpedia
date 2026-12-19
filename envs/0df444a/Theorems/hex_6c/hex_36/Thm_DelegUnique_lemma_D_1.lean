@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_36.Thm_DelegUnique_lemma_D_1
 -- name    : DelegUnique.lemma_D_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:58:31.088107+00:00
 -- url     : https://prove2.me/theorems/6c36adb5-80e6-55c6-b38e-7a30bcb614ba

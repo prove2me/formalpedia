@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_cf.Thm_GlobalTheory_T_nonempty_thetaLiftGridData_unit_gap_all_states
 -- name    : GlobalTheory.T.nonempty_thetaLiftGridData_unit_gap_all_states
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:24:05.478073+00:00
 -- url     : https://prove2.me/theorems/accf5e17-69df-5665-a48f-6bcec3a5480a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c5.Thm_GlobalTheory_T_rank_growth_bound_small_scale_alt_alt
 -- name    : GlobalTheory.T.rank_growth_bound_small_scale_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:52:23.180211+00:00
 -- url     : https://prove2.me/theorems/36c5dd5a-0cf7-57d6-b908-3aaddb7af0ce

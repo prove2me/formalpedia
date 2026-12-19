@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_cd.Thm_GlobalTheory_ConeSmallLaw_act_shiftB
 -- name    : GlobalTheory.ConeSmallLaw.act_shiftB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:14:17.258225+00:00
 -- url     : https://prove2.me/theorems/2ccd20d5-0d80-515b-bf15-dc4ecfdc2391

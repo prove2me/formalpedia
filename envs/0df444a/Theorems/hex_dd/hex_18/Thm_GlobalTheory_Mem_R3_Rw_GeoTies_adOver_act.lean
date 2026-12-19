@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_18.Thm_GlobalTheory_Mem_R3_Rw_GeoTies_adOver_act
 -- name    : GlobalTheory.Mem.R3.Rw.GeoTies.adOver_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:30:09.612277+00:00
 -- url     : https://prove2.me/theorems/dd18bfcc-c259-5b27-81fe-01ef38f024af

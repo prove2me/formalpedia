@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_bf.Thm_EqualPay_observation_4_1
 -- name    : EqualPay.observation_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:41:22.661142+00:00
 -- url     : https://prove2.me/theorems/6ebf92da-f7ad-5cbc-affe-3026bdcbd154

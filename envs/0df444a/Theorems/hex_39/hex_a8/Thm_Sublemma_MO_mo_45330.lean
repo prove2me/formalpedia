@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_a8.Thm_Sublemma_MO_mo_45330
 -- name    : Sublemma.MO.mo_45330
--- status  : Open
+-- status  : Disproved
 -- author  : @1-13rm0d
 -- created : 2026-12-17T03:00:48.467088+00:00
 -- url     : https://prove2.me/theorems/39a86706-1043-5993-9262-f83d774dbc59

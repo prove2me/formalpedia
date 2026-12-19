@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_7e.Thm_GlobalTheory_Ord2_FrobCob_Tr_mod
 -- name    : GlobalTheory.Ord2.FrobCob.Tr_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:12:50.826958+00:00
 -- url     : https://prove2.me/theorems/527ecd86-ba48-52ce-83be-54772328a6d6

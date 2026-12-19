@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d0.Thm_UpperTheory_V_Hi_Pu_RU_form
 -- name    : UpperTheory.V.Hi.Pu.RU_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:32:11.820495+00:00
 -- url     : https://prove2.me/theorems/4dd06083-45c0-5683-9589-c5b0312256a5

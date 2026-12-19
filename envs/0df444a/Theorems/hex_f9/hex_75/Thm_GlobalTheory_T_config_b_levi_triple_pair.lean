@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_75.Thm_GlobalTheory_T_config_b_levi_triple_pair
 -- name    : GlobalTheory.T.config_b_levi_triple_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:04:01.692059+00:00
 -- url     : https://prove2.me/theorems/f9752ca7-7faf-5ffa-b87d-ac3c3853089f

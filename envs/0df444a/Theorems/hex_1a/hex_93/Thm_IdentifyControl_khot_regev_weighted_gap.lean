@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_93.Thm_IdentifyControl_khot_regev_weighted_gap
 -- name    : IdentifyControl.khot_regev_weighted_gap
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T09:47:20.988736+00:00
 -- url     : https://prove2.me/theorems/1a9384ae-ec61-5b09-8e68-68d817f8506f

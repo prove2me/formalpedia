@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_b2.Thm_GlobalTheory_CompanionTheory_Ar_SliceBranch_sliceBranchInt
 -- name    : GlobalTheory.CompanionTheory.Ar.SliceBranch.sliceBranchInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:18:33.471625+00:00
 -- url     : https://prove2.me/theorems/d8b2445c-45d6-5e6b-ad82-1d19f8d4b102

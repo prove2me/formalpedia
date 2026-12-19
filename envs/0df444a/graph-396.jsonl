@@ -28314,9 +28314,6 @@
 {"parent": "GlobalTheory.finiteAlg_fieldPoint_factors_through_base", "child": "Reformulated.AutPerF.Ainf.theta_xi", "via": ["solution"]}
 {"parent": "GlobalTheory.finiteAlg_fieldPoint_factors_through_base", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_cc", "via": ["solution"]}
 {"parent": "GlobalTheory.finiteAlg_fieldPoint_factors_through_base", "child": "ReciprocityTheory.PGsh.L2.h1", "via": ["solution"]}
-{"parent": "SelDisclosure.theorem_14", "child": "SelDisclosure_poolValue", "via": ["solution"]}
-{"parent": "SelDisclosure.theorem_14", "child": "SelDisclosure_burden", "via": ["solution"]}
-{"parent": "SelDisclosure.theorem_14", "child": "SelDisclosure_GeneralData", "via": ["solution"]}
 {"parent": "GlobalTheory.Poinc.DescentPow.val_comp_of_centre", "child": "GlobalTheory.ShFam.Pad.Pull.Tri.symm", "via": ["solution"]}
 {"parent": "GlobalTheory.Poinc.DescentPow.val_comp_of_centre", "child": "GlobalTheory.Poinc.GalTrans.val_comp", "via": ["solution"]}
 {"parent": "GlobalTheory.Poinc.DescentPow.val_comp_of_centre", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["solution"]}
@@ -73502,8 +73499,6 @@
 {"parent": "GlobalTheory.RingChain.Exist.exists_qt_bij", "child": "Reformulated.AutPerF.Bst.frob_algebraMap", "via": ["solution"]}
 {"parent": "GlobalTheory.RingChain.Exist.exists_qt_bij", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_cc", "via": ["solution"]}
 {"parent": "GlobalTheory.RingChain.Exist.exists_qt_bij", "child": "Reformulated.AutPerF.Ainf.theta_xi", "via": ["solution"]}
-{"parent": "SelDisclosure.theorem_3", "child": "SelDisclosure_poolValue", "via": ["solution"]}
-{"parent": "SelDisclosure.theorem_3", "child": "SelDisclosure_GeneralData", "via": ["solution"]}
 {"parent": "EFXMultigraph.lemma_G_3_step", "child": "EFXMultigraph.observation_2_1", "via": ["solution"]}
 {"parent": "EFXMultigraph.lemma_G_3_step", "child": "EFXMultigraph.reduceTrees_progress_43g", "via": ["solution"]}
 {"parent": "EFXMultigraph.lemma_G_3_step", "child": "EFXMultigraph.observation_2_12", "via": ["solution"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_cd.Thm_GlobalTheory_T_tame_cochain_cocycle_extension
 -- name    : GlobalTheory.T.tame_cochain_cocycle_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:18:48.962482+00:00
 -- url     : https://prove2.me/theorems/fdcdd316-78ea-5b18-a4be-2a7d7a07748f

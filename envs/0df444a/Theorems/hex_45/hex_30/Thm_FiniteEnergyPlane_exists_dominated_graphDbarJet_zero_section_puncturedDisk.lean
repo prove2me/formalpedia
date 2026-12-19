@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_30.Thm_FiniteEnergyPlane_exists_dominated_graphDbarJet_zero_section_puncturedDisk
 -- name    : FiniteEnergyPlane.exists_dominated_graphDbarJet_zero_section_puncturedDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-16T10:24:38.660114+00:00
 -- url     : https://prove2.me/theorems/45301441-36fd-53d7-8ec9-dc4183bcfbb5

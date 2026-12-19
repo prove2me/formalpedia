@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_86.Thm_DialARideBC_Valid_handle_bound
 -- name    : DialARideBC.Valid.handle_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T07:51:39.381993+00:00
 -- url     : https://prove2.me/theorems/ef869973-cf61-43aa-a9e1-dcc3a6fbc7df

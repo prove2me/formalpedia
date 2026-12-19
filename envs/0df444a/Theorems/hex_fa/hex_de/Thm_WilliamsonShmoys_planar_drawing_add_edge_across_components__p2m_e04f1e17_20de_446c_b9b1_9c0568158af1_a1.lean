@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_de.Thm_WilliamsonShmoys_planar_drawing_add_edge_across_components__p2m_e04f1e17_20de_446c_b9b1_9c0568158af1_a1
 -- name    : WilliamsonShmoys.planar_drawing_add_edge_across_components__p2m_e04f1e17_20de_446c_b9b1_9c0568158af1_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T06:49:05.896215+00:00
 -- url     : https://prove2.me/theorems/fade06b1-32b8-4a53-aa89-cdc16dd3ccec

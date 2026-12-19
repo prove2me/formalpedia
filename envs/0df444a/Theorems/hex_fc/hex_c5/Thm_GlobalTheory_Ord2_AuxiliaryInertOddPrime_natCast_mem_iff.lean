@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_c5.Thm_GlobalTheory_Ord2_AuxiliaryInertOddPrime_natCast_mem_iff
 -- name    : GlobalTheory.Ord2.AuxiliaryInertOddPrime.natCast_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:12:41.783842+00:00
 -- url     : https://prove2.me/theorems/fcc5f3cd-3e24-516f-ad7a-2334fc6961ff

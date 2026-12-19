@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c7.Thm_GlobalTheory_T_exists_integral_limit_compatible_modPrimePow
 -- name    : GlobalTheory.T.exists_integral_limit_compatible_modPrimePow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:49:57.098512+00:00
 -- url     : https://prove2.me/theorems/54c7092b-e2d9-5a1b-a5ad-d08ef2402a8f

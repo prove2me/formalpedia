@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_97.Thm_WilliamsonShmoys_planar_drawing_bridge_between_components__p2m_399eeee6_4234_4eb0_9aa5_260fcba2f92a_a1
 -- name    : WilliamsonShmoys.planar_drawing_bridge_between_components__p2m_399eeee6_4234_4eb0_9aa5_260fcba2f92a_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T23:49:46.898715+00:00
 -- url     : https://prove2.me/theorems/bb97e785-1890-4d14-88f3-dc79ef1d3e81

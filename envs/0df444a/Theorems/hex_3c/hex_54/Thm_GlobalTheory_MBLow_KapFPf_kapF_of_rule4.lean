@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_54.Thm_GlobalTheory_MBLow_KapFPf_kapF_of_rule4
 -- name    : GlobalTheory.MBLow.KapFPf.kapF_of_rule4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:50:26.887122+00:00
 -- url     : https://prove2.me/theorems/3c548813-c9e5-5403-81db-d86ef6944e68

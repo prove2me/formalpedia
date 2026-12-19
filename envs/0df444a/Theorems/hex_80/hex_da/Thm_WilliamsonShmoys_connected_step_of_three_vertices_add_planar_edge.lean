@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_da.Thm_WilliamsonShmoys_connected_step_of_three_vertices_add_planar_edge
 -- name    : WilliamsonShmoys.connected_step_of_three_vertices_add_planar_edge
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T10:24:57.960434+00:00
 -- url     : https://prove2.me/theorems/80dabbbc-9d8d-43a8-b554-c184d71f70b7

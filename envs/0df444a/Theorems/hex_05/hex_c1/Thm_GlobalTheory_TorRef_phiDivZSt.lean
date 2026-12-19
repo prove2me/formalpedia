@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_c1.Thm_GlobalTheory_TorRef_phiDivZSt
 -- name    : GlobalTheory.TorRef.phiDivZSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:33:17.301636+00:00
 -- url     : https://prove2.me/theorems/05c1dbf6-cf4f-5821-9acd-b5427ef9dd92

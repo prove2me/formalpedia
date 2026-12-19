@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c7.Thm_GlobalTheory_UnipThetaTerm_incM_injective
 -- name    : GlobalTheory.UnipThetaTerm.incM_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:26:20.338323+00:00
 -- url     : https://prove2.me/theorems/cfc764d1-0168-5f20-8ff7-721a30b67ac0

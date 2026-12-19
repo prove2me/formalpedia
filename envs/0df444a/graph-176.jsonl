@@ -11681,14 +11681,14 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MatrixCoeffRightTranslateDefiniteFormScalarStatement", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_PairwiseDisjointCell", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MatrixCoeffRightTranslateDefiniteFormScalarStatement", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PrinInf", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MatrixCoeffRightTranslateDefiniteFormScalarStatement", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_TransferOn", "via": ["statement"]}
-{"parent": "GlobalTheory.SnFam.familyRowWeightSumUnfoldingIdentity_proof", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_FamilyGroupSumFactorsWeightAmplitude", "via": ["statement"]}
-{"parent": "GlobalTheory.SnFam.familyRowWeightSumUnfoldingIdentity_proof", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_AtBase", "via": ["statement"]}
-{"parent": "GlobalTheory.SnFam.familyRowWeightSumUnfoldingIdentity_proof", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyRowWeightSumUnfoldingIdentityProof", "via": ["statement"]}
-{"parent": "GlobalTheory.SnFam.familyRowWeightSumUnfoldingIdentity_proof", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermAtBasePointOfFramesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SnFam.familyRowWeightSumUnfoldingIdentity_proof", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LocClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.SnFam.familyRowWeightSumUnfoldingIdentity_proof", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LocalisedBaseFramesRelevantPairStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SnFam.familyRowWeightSumUnfoldingIdentity_proof", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_UnfoldingIdentityMatchedFamilyClosedTermsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SnFam.familyRowWeightSumUnfoldingIdentity_proof", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NonGenericGenericTermsClosedUnderLocalUnitaryStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.SnFam.familyRowWeightSumUnfoldingIdentity_proof", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_FamilyGroupSumFactorsWeightAmplitude", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SnFam.familyRowWeightSumUnfoldingIdentity_proof", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_AtBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SnFam.familyRowWeightSumUnfoldingIdentity_proof", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyRowWeightSumUnfoldingIdentityProof", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SnFam.familyRowWeightSumUnfoldingIdentity_proof", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermAtBasePointOfFramesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SnFam.familyRowWeightSumUnfoldingIdentity_proof", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LocClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SnFam.familyRowWeightSumUnfoldingIdentity_proof", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LocalisedBaseFramesRelevantPairStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SnFam.familyRowWeightSumUnfoldingIdentity_proof", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_UnfoldingIdentityMatchedFamilyClosedTermsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SnFam.familyRowWeightSumUnfoldingIdentity_proof", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NonGenericGenericTermsClosedUnderLocalUnitaryStatement", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.TP.Skew.ordEmb", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_CartanIdeles_SpacesExOf", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.TP.Skew.ordEmb", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.TP.Skew.ordEmb", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_CartanIdeles_OrdEmb", "via": ["solution", "statement"]}
@@ -48531,11 +48531,11 @@
 {"parent": "GlobalTheory.FlatFrameLaw.exOf_flatWt_none", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HtValOnSubset", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k3910", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_k4572", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.unfolding_identity_matched_family_closed_terms", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FamDefs", "via": ["statement"]}
-{"parent": "GlobalTheory.T.unfolding_identity_matched_family_closed_terms", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_UnfoldingIdentityMatchedFamilyClosedTerms", "via": ["statement"]}
-{"parent": "GlobalTheory.T.unfolding_identity_matched_family_closed_terms", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LocClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.T.unfolding_identity_matched_family_closed_terms", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_TermLoc", "via": ["statement"]}
-{"parent": "GlobalTheory.T.unfolding_identity_matched_family_closed_terms", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_UnfoldingIdentityMatchedFamilyClosedTermsStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.unfolding_identity_matched_family_closed_terms", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FamDefs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.unfolding_identity_matched_family_closed_terms", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_UnfoldingIdentityMatchedFamilyClosedTerms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.unfolding_identity_matched_family_closed_terms", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LocClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.unfolding_identity_matched_family_closed_terms", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_TermLoc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.unfolding_identity_matched_family_closed_terms", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_UnfoldingIdentityMatchedFamilyClosedTermsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StdHalfLat.actO_eq_self_of_half", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ActOMemLatOOfHat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StdHalfLat.actO_eq_self_of_half", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_OmVacuumEqSplitFacSmulSum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StdHalfLat.actO_eq_self_of_half", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
@@ -54181,14 +54181,14 @@
 {"parent": "GlobalTheory.T.dualNumberSpec_affineOpen_functions_bijective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DualNumberSpecAffineOpenFunctionsBijectiveStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.dualNumberSpec_affineOpen_functions_bijective", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsIsoQuotToImOmegaLieOfSplit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.dualNumberSpec_affineOpen_functions_bijective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DualNumberSpecAffineOpenFunctionsBijective", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Unfold.Tied.unfold_tied", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MassGenusLocalDataProductLocalWeightsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.Tied.unfold_tied", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FamDefs", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.Tied.unfold_tied", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_AtBase", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.Tied.unfold_tied", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_UnfoldingIdentityMatchedFamilyClosedTerms", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.Tied.unfold_tied", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LocClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.Tied.unfold_tied", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RowWeightsLocalOrbitsSumEqGenusMassStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.Tied.unfold_tied", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LocalisedBaseFramesRelevantPairStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unfold.Tied.unfold_tied", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_TermLoc", "via": ["statement"]}
+{"parent": "GlobalTheory.Unfold.Tied.unfold_tied", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MassGenusLocalDataProductLocalWeightsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.Tied.unfold_tied", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FamDefs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.Tied.unfold_tied", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_AtBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.Tied.unfold_tied", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_UnfoldingIdentityMatchedFamilyClosedTerms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.Tied.unfold_tied", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LocClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.Tied.unfold_tied", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RowWeightsLocalOrbitsSumEqGenusMassStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.Tied.unfold_tied", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LocalisedBaseFramesRelevantPairStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unfold.Tied.unfold_tied", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_TermLoc", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MaxCompactBlockLeviSecond", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsBlockEmb", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MaxCompactBlockLeviSecond", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MeasureFundDomLtTop", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MaxCompactBlockLeviSecond", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsRealLineBlockEmbeddingExpInfinitePlaceStatement", "via": ["statement"]}
@@ -62793,10 +62793,10 @@
 {"parent": "UpperTheory.Gal.TP.Skew.invFun", "child": "GroundTheory_GlobalFields_Artin_Places", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.TP.Skew.invFun", "child": "GroundTheory_GlobalFields_IdeleGroups_ClassGroup", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.TP.Skew.invFun", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_CartanIdeles_InvFun", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.familyRowWeightSumUnfoldingIdentity", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyRowWeightSumUnfoldingIdentityProof", "via": ["statement"]}
-{"parent": "GlobalTheory.T.familyRowWeightSumUnfoldingIdentity", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_FamilyGroupSumFactorsWeightAmplitude", "via": ["statement"]}
-{"parent": "GlobalTheory.T.familyRowWeightSumUnfoldingIdentity", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LocClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.T.familyRowWeightSumUnfoldingIdentity", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyRowWeightSumUnfoldingIdentityProofStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.familyRowWeightSumUnfoldingIdentity", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyRowWeightSumUnfoldingIdentityProof", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.familyRowWeightSumUnfoldingIdentity", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_FamilyGroupSumFactorsWeightAmplitude", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.familyRowWeightSumUnfoldingIdentity", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LocClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.familyRowWeightSumUnfoldingIdentity", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyRowWeightSumUnfoldingIdentityProofStatement", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspFormsFiniteDimensionalStatement", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_MeanLogSupNormLowerBoundCmFrameNonvanishingStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspFormsFiniteDimensionalStatement", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspFormsFiniteDimensionalStatement", "child": "Development_AbelianVarietyTheory_Definitions_RegularCharts_BaseNorm", "via": ["statement"]}
@@ -78226,22 +78226,22 @@
 {"parent": "GlobalTheory.T.det_order_bounded_hecke_support", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsIntZero", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k0298", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "SscVisitBuffers", "child": "SscFrameUsage", "via": ["statement"]}
-{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_FamilyGroupSumFactorsWeightAmplitude", "via": ["statement"]}
-{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MassGenusLocalDataProductLocalWeightsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FamDefs", "via": ["statement"]}
-{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_LocalDiscriminantIsUnit", "via": ["statement"]}
-{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MatchedFamilyMassLawBaseSituation", "via": ["statement"]}
-{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GlobSet", "via": ["statement"]}
-{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_LatticeGluingRadicals", "via": ["statement"]}
-{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LocalisedBaseFramesRelevantPairStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_InVolumesAtOfSWS", "via": ["statement"]}
-{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NGAnalytic", "via": ["statement"]}
-{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_BruhatCellsKronecker_SplittingAdmissibleOfTermData", "via": ["statement"]}
-{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Formalism.NormUnitaryCountingLemmas.Final.cb", "via": ["statement"]}
-{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RowWeightsLocalOrbitsSumEqGenusMassStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RelativeWeightTermDatumPosStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_DataInst", "via": ["statement"]}
-{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NonGenericGenericTermsClosedUnderLocalUnitaryStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_FamilyGroupSumFactorsWeightAmplitude", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MassGenusLocalDataProductLocalWeightsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FamDefs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_LocalDiscriminantIsUnit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MatchedFamilyMassLawBaseSituation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GlobSet", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_LatticeGluingRadicals", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LocalisedBaseFramesRelevantPairStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_InVolumesAtOfSWS", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NGAnalytic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_BruhatCellsKronecker_SplittingAdmissibleOfTermData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Formalism.NormUnitaryCountingLemmas.Final.cb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RowWeightsLocalOrbitsSumEqGenusMassStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RelativeWeightTermDatumPosStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_DataInst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinitePlaceMassFactors.tied_mass_law", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NonGenericGenericTermsClosedUnderLocalUnitaryStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.model_evaluation_bijective_schwartz", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.model_evaluation_bijective_schwartz", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.model_evaluation_bijective_schwartz", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}

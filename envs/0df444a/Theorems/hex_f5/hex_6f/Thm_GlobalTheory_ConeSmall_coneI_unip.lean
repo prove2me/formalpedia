@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_6f.Thm_GlobalTheory_ConeSmall_coneI_unip
 -- name    : GlobalTheory.ConeSmall.coneI_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:06:52.677137+00:00
 -- url     : https://prove2.me/theorems/f56f65dd-7b7b-5c9c-ad3e-c395271d3e23

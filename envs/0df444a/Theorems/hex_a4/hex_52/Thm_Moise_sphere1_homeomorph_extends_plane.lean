@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_52.Thm_Moise_sphere1_homeomorph_extends_plane
 -- name    : Moise.sphere1_homeomorph_extends_plane
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T20:58:25.795784+00:00
 -- url     : https://prove2.me/theorems/a452dff7-e65f-5ea2-aa0c-076ce37780dc

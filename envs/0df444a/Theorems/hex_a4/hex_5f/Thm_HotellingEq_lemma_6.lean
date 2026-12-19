@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_5f.Thm_HotellingEq_lemma_6
 -- name    : HotellingEq.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:10:33.406514+00:00
 -- url     : https://prove2.me/theorems/a45f9921-300b-5b92-ba42-3f32445a38cc

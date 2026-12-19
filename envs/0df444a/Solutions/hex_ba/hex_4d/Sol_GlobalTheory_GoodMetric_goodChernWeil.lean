@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for GlobalTheory.GoodMetric.goodChernWeil
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-18T13:45:35.782893+00:00
+-- url     : https://prove2.me/submissions/fc6a334a-7753-47d5-a594-b88019f340ea
+
+import Mathlib
+import Definitions.hex_5a.hex_af.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__MumfordProportionality_1c657ce3df292e7e
+import Definitions.hex_b6.hex_ef.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GoodChernWeilOfGoodTopChernForm
+import Definitions.hex_23.hex_13.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChernNumbersEqIntegralChernFormsSmoothMetricStatement
+import Definitions.hex_af.hex_bb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FullFlagBundlePushForwardFormulaStatement
+import Definitions.hex_b2.hex_83.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GoodMetricTopChernFormIntegralEqSmoothStatement
+import Definitions.hex_e4.hex_11.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GoodChernWeil
+import Theorems.hex_b2.hex_3e.Thm_GlobalTheory_GoodMetric_goodChernWeil_of_goodTopChernForm
+import Theorems.hex_de.hex_d8.Thm_GlobalTheory_T_chernNumbers_eq_integral_chernForms_smoothMetric
+import Theorems.hex_29.hex_11.Thm_GlobalTheory_T_fullFlagBundle_pushForward_formula
+import Theorems.hex_f2.hex_0d.Thm_GlobalTheory_T_goodMetric_topChernForm_integral_eq_smooth
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.GoodMetric
+namespace GlobalTheory.GoodMetric
+theorem _root_.solution : GlobalTheory.Published.GoodChernWeil :=
+  goodChernWeil_of_goodTopChernForm GlobalTheory.T.goodMetric_topChernForm_integral_eq_smooth GlobalTheory.T.chernNumbers_eq_integral_chernForms_smoothMetric GlobalTheory.T.fullFlagBundle_pushForward_formula
+end GlobalTheory.GoodMetric

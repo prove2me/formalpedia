@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_1a.Thm_GlobalTheory_CovTest_hh_testF
 -- name    : GlobalTheory.CovTest.hh_testF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T02:59:13.694478+00:00
 -- url     : https://prove2.me/theorems/a61aba8e-ff46-5a32-969b-95741a741f62

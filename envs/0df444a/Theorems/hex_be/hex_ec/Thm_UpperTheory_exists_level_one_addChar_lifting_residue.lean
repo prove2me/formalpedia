@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ec.Thm_UpperTheory_exists_level_one_addChar_lifting_residue
 -- name    : UpperTheory.exists_level_one_addChar_lifting_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:28:42.545769+00:00
 -- url     : https://prove2.me/theorems/beec6be7-3010-57ae-92cc-5b925aea0567

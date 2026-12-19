@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_87.Thm_GlobalTheory_OddInvolution_exists_anticommuting
 -- name    : GlobalTheory.OddInvolution.exists_anticommuting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T10:35:26.706883+00:00
 -- url     : https://prove2.me/theorems/0f87263c-a636-5ea3-9c5e-1cec0cafbae3

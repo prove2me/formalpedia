@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_68.Thm_GlobalTheory_Ord2_hom_lipschitz_of_ker_le
 -- name    : GlobalTheory.Ord2.hom_lipschitz_of_ker_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:08:12.809595+00:00
 -- url     : https://prove2.me/theorems/06683632-bc4a-5743-9312-f0d8a1031a02

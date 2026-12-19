@@ -1,0 +1,46 @@
+-- Prove2me | Theorems.hex_85.hex_a0.Thm_UpperTheory_GalN_V_Win_rootSum
+-- name    : UpperTheory.GalN.V.Win.rootSum
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-12-18T15:38:20.898785+00:00
+-- url     : https://prove2.me/theorems/85a0c879-c2ce-5558-8557-ea9a22510c52
+-- title:
+--   Win: root Sum
+-- statement:
+--   The Win construction uses the root Sum property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/AdmissibleResidues/FrobeniusTraceCountBoundOfRatEigensystemCount.lean#L523-L588
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/AdmissibleResidues/FrobeniusTraceCountBoundOfRatEigensystemCount.lean#L523-L588
+
+import Definitions.hex_2a.hex_f2.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AdmissibleResidues_WinDefs
+import Definitions.hex_f0.hex_88.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_Classifies
+import Definitions.hex_5a.hex_fe.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_CongruenceNumberRankThree
+import Definitions.hex_30.hex_05.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_ExistsIntEqProdOfGaloisPermutedIntegral
+import Definitions.hex_72.hex_28.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_AdicNormProdLeProdOfInjectiveClasses
+import Definitions.hex_26.hex_03.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_MapTraceEqSumRootsOfCharpolyMap
+import Definitions.hex_3c.hex_74.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_FrobeniusPowResDegPlaceNorm
+import Definitions.hex_71.hex_5c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_AdmissibleOfNewformAttached
+import Definitions.hex_e7.hex_06.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_BlockConjugateRankThreeRep
+import Definitions.hex_a1.hex_4d.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LadicCharacterRestrictCmFieldEqCyclotomicPow
+import Definitions.hex_ce.hex_78.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_LevelTwistCyclotomicPow
+import Definitions.hex_6b.hex_e3.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_IsIrrTwistAndRepIsoOfTwistRepIso
+import Definitions.hex_4c.hex_ab.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_CrystallineBaseChange_CqStmt
+import Definitions.hex_5a.hex_33.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AdmissibleResidues_FrobeniusTraceCountBoundOfRatEigensystemCount
+import Theorems.hex_32.hex_4f.Thm_Formalism_HermitianLattices_Ext_PrimesInProgressions_T2_rootSum
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory.V UpperTheory.V.Af UpperTheory.V.Br
+open UpperTheory UpperTheory.GalN UpperTheory.GalN.V UpperTheory.GalN.V.Win
+open UpperTheory.V.Af
+open UpperTheory.V.Br
+
+theorem UpperTheory.GalN.V.Win.rootSum :
+    RootSum := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_85.Thm_GlobalTheory_LiftPolar_normV_under
 -- name    : GlobalTheory.LiftPolar.normV_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:31:50.822802+00:00
 -- url     : https://prove2.me/theorems/f0858243-9ce3-5eb7-b836-e553884b4bf1

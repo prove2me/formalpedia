@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_37.Thm_WilliamsonShmoys_single_edge_planar_drawing_extension
 -- name    : WilliamsonShmoys.single_edge_planar_drawing_extension
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T11:14:10.411379+00:00
 -- url     : https://prove2.me/theorems/9d37d8c6-716c-49ee-8c01-aa1e1ffeec68

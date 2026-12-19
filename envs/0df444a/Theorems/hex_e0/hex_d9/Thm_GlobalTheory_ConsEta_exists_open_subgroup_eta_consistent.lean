@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d9.Thm_GlobalTheory_ConsEta_exists_open_subgroup_eta_consistent
 -- name    : GlobalTheory.ConsEta.exists_open_subgroup_eta_consistent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:22:40.055757+00:00
 -- url     : https://prove2.me/theorems/e0d90230-fe88-5d9a-b7bb-134d99aec6df

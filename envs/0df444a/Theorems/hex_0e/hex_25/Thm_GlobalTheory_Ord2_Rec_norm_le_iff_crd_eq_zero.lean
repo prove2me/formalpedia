@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_25.Thm_GlobalTheory_Ord2_Rec_norm_le_iff_crd_eq_zero
 -- name    : GlobalTheory.Ord2.Rec.norm_le_iff_crd_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T10:10:55.265516+00:00
 -- url     : https://prove2.me/theorems/0e2519c7-6d2d-5ea1-a034-cc527e20f7a1

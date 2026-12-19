@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_15.Thm_GlobalTheory_RealGal_locCompR_of_admissibleReal
 -- name    : GlobalTheory.RealGal.locCompR_of_admissibleReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T10:14:00.97547+00:00
 -- url     : https://prove2.me/theorems/4815728c-4b28-591c-aa5b-6eeaa345e68a

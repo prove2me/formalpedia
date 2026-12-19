@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_5f.Thm_GlobalTheory_HeckeFamilyMatrices_Semi_gamma_le_lev
 -- name    : GlobalTheory.HeckeFamilyMatrices.Semi.gamma_le_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:30:07.739036+00:00
 -- url     : https://prove2.me/theorems/dd5f3be7-4102-5570-b835-8643a5fc6055

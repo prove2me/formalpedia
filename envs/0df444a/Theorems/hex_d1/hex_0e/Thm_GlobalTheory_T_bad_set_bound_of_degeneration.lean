@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_0e.Thm_GlobalTheory_T_bad_set_bound_of_degeneration
 -- name    : GlobalTheory.T.bad_set_bound_of_degeneration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T02:25:54.05256+00:00
 -- url     : https://prove2.me/theorems/d10e6256-bff2-5f8c-8609-6bcd640bf09c

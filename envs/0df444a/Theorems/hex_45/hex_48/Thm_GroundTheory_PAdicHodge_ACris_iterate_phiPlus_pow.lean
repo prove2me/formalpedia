@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_48.Thm_GroundTheory_PAdicHodge_ACris_iterate_phiPlus_pow
 -- name    : GroundTheory.PAdicHodge.ACris.iterate_phiPlus_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:33:15.677992+00:00
 -- url     : https://prove2.me/theorems/45480b99-7648-5f8b-bc6e-b51a1130088a

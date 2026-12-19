@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ec.Thm_GlobalTheory_Ord2_XiCoc_om_sm
 -- name    : GlobalTheory.Ord2.XiCoc.om_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:17:59.839905+00:00
 -- url     : https://prove2.me/theorems/14eca82f-90cc-5bde-b37c-775bd1ce58a2

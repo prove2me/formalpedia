@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_cb.Thm_EqualPay_lemma_5_5
 -- name    : EqualPay.lemma_5_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:42:54.205726+00:00
 -- url     : https://prove2.me/theorems/4ccb39ee-7a23-515b-b5b9-d4d7906fa52c

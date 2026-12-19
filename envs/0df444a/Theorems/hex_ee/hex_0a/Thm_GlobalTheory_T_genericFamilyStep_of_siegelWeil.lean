@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_0a.Thm_GlobalTheory_T_genericFamilyStep_of_siegelWeil
 -- name    : GlobalTheory.T.genericFamilyStep_of_siegelWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:22:09.188191+00:00
 -- url     : https://prove2.me/theorems/ee0a6611-965c-5a21-acc5-8cf898ec3c47

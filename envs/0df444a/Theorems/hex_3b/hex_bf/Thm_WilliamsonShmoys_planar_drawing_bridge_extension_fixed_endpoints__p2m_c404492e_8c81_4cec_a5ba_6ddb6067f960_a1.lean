@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_bf.Thm_WilliamsonShmoys_planar_drawing_bridge_extension_fixed_endpoints__p2m_c404492e_8c81_4cec_a5ba_6ddb6067f960_a1
 -- name    : WilliamsonShmoys.planar_drawing_bridge_extension_fixed_endpoints__p2m_c404492e_8c81_4cec_a5ba_6ddb6067f960_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T07:39:34.973095+00:00
 -- url     : https://prove2.me/theorems/3bbfcf99-0ca1-4812-915c-8a51d6332e64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_8e.Thm_GlobalTheory_DeepLevel_level_iff
 -- name    : GlobalTheory.DeepLevel.level_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:52:02.442094+00:00
 -- url     : https://prove2.me/theorems/ea8edd9b-e195-5128-bb06-be7ec4e1c52c

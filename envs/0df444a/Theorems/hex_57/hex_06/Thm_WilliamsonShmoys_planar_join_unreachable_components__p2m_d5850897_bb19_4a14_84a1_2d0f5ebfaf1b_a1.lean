@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_06.Thm_WilliamsonShmoys_planar_join_unreachable_components__p2m_d5850897_bb19_4a14_84a1_2d0f5ebfaf1b_a1
 -- name    : WilliamsonShmoys.planar_join_unreachable_components__p2m_d5850897_bb19_4a14_84a1_2d0f5ebfaf1b_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T10:12:52.727971+00:00
 -- url     : https://prove2.me/theorems/5706fb97-513c-4058-b58a-e83be5bb134e

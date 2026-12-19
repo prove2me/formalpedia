@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_7e.Thm_GlobalTheory_AnisRatInv_form_smul_left
 -- name    : GlobalTheory.AnisRatInv.form_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:32:12.092376+00:00
 -- url     : https://prove2.me/theorems/2c7e59c1-db4f-5910-b56a-c9a76eb02eec

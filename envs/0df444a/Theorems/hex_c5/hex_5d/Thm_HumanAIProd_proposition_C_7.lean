@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_5d.Thm_HumanAIProd_proposition_C_7
 -- name    : HumanAIProd.proposition_C_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T20:49:52.517833+00:00
 -- url     : https://prove2.me/theorems/c55d12dc-07a4-59a5-8922-5cf4f91391a4

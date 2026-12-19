@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_0c.Thm_GlobalTheory_Fc_RL_DefSide_definiteSideCondition_of_nprimeDef_of_nuFull
 -- name    : GlobalTheory.Fc.RL.DefSide.definiteSideCondition_of_nprimeDef_of_nuFull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T01:19:03.417882+00:00
 -- url     : https://prove2.me/theorems/380c23cb-3ac9-5a2f-acea-41f90f51d7f7

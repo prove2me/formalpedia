@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ac.Thm_GlobalTheory_ThK_EvLawLoc_evLaw_isoA_unip
 -- name    : GlobalTheory.ThK.EvLawLoc.evLaw_isoA_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:05:47.007161+00:00
 -- url     : https://prove2.me/theorems/b5ac9b82-e814-5285-a27e-e2714e1c7aa0

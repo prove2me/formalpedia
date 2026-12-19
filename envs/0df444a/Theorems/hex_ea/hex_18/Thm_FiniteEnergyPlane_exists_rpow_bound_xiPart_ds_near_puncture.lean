@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_18.Thm_FiniteEnergyPlane_exists_rpow_bound_xiPart_ds_near_puncture
 -- name    : FiniteEnergyPlane.exists_rpow_bound_xiPart_ds_near_puncture
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-18T10:13:05.273986+00:00
 -- url     : https://prove2.me/theorems/ea189f2a-db57-5456-871a-3f2440090fd2

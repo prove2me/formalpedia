@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_08.Thm_P2M_GroundTheory_Heights__Heights_Inter_RegularityLocalPrime_full_c4fb53567639
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_RegularityLocalPrime_full_c4fb53567639
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:35:57.915569+00:00
 -- url     : https://prove2.me/theorems/ea089959-e6b4-5136-a558-4db440b93a66

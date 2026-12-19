@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e7.Thm_GlobalTheory_T_arith_calc_swap_regular
 -- name    : GlobalTheory.T.arith_calc_swap_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T01:54:44.014577+00:00
 -- url     : https://prove2.me/theorems/94e75211-f0c7-59c9-b771-1beb658468a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_81.Thm_GlobalTheory_T_square_top_statements_of_inputs
 -- name    : GlobalTheory.T.square_top_statements_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T05:07:33.514485+00:00
 -- url     : https://prove2.me/theorems/b881a3b6-eb8f-54c3-ac02-b74bfccc35cf

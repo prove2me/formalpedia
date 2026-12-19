@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_66.Thm_GlobalTheory_Ord2_LocW_eps_dec
 -- name    : GlobalTheory.Ord2.LocW.eps_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:29:22.472339+00:00
 -- url     : https://prove2.me/theorems/2166e03e-1207-55fa-a60e-0ffb03759ec3

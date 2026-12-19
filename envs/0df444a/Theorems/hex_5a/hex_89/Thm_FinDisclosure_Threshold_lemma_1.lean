@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_89.Thm_FinDisclosure_Threshold_lemma_1
 -- name    : FinDisclosure.Threshold.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T22:20:24.711152+00:00
 -- url     : https://prove2.me/theorems/5a8930fa-4581-4789-8808-295e45d6b075

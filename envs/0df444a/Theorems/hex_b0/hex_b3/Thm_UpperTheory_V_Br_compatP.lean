@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b3.Thm_UpperTheory_V_Br_compatP
 -- name    : UpperTheory.V.Br.compatP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:26:48.67242+00:00
 -- url     : https://prove2.me/theorems/b0b374f6-a68b-5f9c-921e-30a9d1120d3b

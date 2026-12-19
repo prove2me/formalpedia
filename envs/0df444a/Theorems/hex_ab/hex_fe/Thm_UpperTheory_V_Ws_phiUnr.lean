@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_fe.Thm_UpperTheory_V_Ws_phiUnr
 -- name    : UpperTheory.V.Ws.phiUnr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:30:34.569481+00:00
 -- url     : https://prove2.me/theorems/abfe9ec1-889b-54b1-b04f-7250ccdf6211

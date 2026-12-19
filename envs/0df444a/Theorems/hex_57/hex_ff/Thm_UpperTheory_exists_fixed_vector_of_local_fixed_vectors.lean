@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ff.Thm_UpperTheory_exists_fixed_vector_of_local_fixed_vectors
 -- name    : UpperTheory.exists_fixed_vector_of_local_fixed_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:04:35.4337+00:00
 -- url     : https://prove2.me/theorems/57ff6da6-aef1-5160-89d9-db397d3b9083

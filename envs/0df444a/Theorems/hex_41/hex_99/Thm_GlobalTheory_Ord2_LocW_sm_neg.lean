@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_99.Thm_GlobalTheory_Ord2_LocW_sm_neg
 -- name    : GlobalTheory.Ord2.LocW.sm_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:31:12.815695+00:00
 -- url     : https://prove2.me/theorems/419948e5-60b7-5942-aa66-ade3b3851ac5

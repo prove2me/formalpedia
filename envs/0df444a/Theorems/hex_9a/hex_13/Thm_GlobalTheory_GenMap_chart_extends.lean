@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_13.Thm_GlobalTheory_GenMap_chart_extends
 -- name    : GlobalTheory.GenMap.chart_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:47:53.248202+00:00
 -- url     : https://prove2.me/theorems/9a1336da-00c5-5008-bed3-fec04b189245

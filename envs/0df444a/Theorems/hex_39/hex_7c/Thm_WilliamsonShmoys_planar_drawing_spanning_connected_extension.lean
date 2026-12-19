@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7c.Thm_WilliamsonShmoys_planar_drawing_spanning_connected_extension
 -- name    : WilliamsonShmoys.planar_drawing_spanning_connected_extension
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T22:45:50.621969+00:00
 -- url     : https://prove2.me/theorems/397c4eb7-7155-4bc0-b8ca-57f1ddf01afa

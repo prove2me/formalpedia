@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_78.Thm_GlobalTheory_T_lattice_half_of_hypotheses
 -- name    : GlobalTheory.T.lattice_half_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:26:30.905159+00:00
 -- url     : https://prove2.me/theorems/2b78af2f-4a9e-5cc9-bbe8-45accf6d2241

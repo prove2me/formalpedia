@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_7f.Thm_Gabric2026_lem_center_spacing
 -- name    : Gabric2026.lem_center_spacing
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T21:10:10.051763+00:00
 -- url     : https://prove2.me/theorems/9b7fe523-c200-5302-ab4c-69ec788b77e5

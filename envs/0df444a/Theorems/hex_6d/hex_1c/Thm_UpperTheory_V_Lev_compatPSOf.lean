@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_1c.Thm_UpperTheory_V_Lev_compatPSOf
 -- name    : UpperTheory.V.Lev.compatPSOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:04:17.391026+00:00
 -- url     : https://prove2.me/theorems/6d1c3b3d-de23-5429-aeae-33af24a18f4c

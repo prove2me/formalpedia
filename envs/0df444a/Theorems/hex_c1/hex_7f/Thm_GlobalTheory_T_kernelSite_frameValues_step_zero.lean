@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_7f.Thm_GlobalTheory_T_kernelSite_frameValues_step_zero
 -- name    : GlobalTheory.T.kernelSite_frameValues_step_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:16:50.367729+00:00
 -- url     : https://prove2.me/theorems/c17f2bc9-fc90-5a8c-bdef-6f5c8ff87b6a

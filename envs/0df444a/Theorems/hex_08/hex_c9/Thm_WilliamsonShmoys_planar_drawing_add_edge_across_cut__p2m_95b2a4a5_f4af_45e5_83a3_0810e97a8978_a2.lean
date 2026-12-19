@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c9.Thm_WilliamsonShmoys_planar_drawing_add_edge_across_cut__p2m_95b2a4a5_f4af_45e5_83a3_0810e97a8978_a2
 -- name    : WilliamsonShmoys.planar_drawing_add_edge_across_cut__p2m_95b2a4a5_f4af_45e5_83a3_0810e97a8978_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T12:57:18.845131+00:00
 -- url     : https://prove2.me/theorems/08c93e25-271f-4f67-ba1c-b227be2357fa

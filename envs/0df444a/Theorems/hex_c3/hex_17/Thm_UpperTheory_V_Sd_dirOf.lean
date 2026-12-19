@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_17.Thm_UpperTheory_V_Sd_dirOf
 -- name    : UpperTheory.V.Sd.dirOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:32:29.774529+00:00
 -- url     : https://prove2.me/theorems/c317808e-4dd9-559f-b126-3b0eab6a85d6

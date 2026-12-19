@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_97.Thm_P2M_UpperTheory_GalN_V_mkQ__77a36130f1cb
 -- name    : P2M_UpperTheory_GalN_V_mkQ__77a36130f1cb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:27:28.329106+00:00
 -- url     : https://prove2.me/theorems/ac975443-bad4-50fd-ab78-6bb7dfe71bdb

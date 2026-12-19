@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_04.Thm_GlobalTheory_Mem_R3_Rw_StdTr_std_copy_and_ext_trans
 -- name    : GlobalTheory.Mem.R3.Rw.StdTr.std_copy_and_ext_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T09:15:12.057641+00:00
 -- url     : https://prove2.me/theorems/7004fb44-4098-589b-99e4-bc584bac9537

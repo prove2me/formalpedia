@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_8d.Thm_GlobalTheory_TorRef_fineData_of_inCone
 -- name    : GlobalTheory.TorRef.fineData_of_inCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:36:21.580488+00:00
 -- url     : https://prove2.me/theorems/e48d6fa4-bebc-5858-bd3d-531a393ec215

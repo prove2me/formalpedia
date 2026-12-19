@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_73.Thm_WilliamsonShmoys_planar_drawing_insert_nonreachable_pair__p2m_8cea35d0_1902_4066_a769_e5349d5dbcd7_a1
 -- name    : WilliamsonShmoys.planar_drawing_insert_nonreachable_pair__p2m_8cea35d0_1902_4066_a769_e5349d5dbcd7_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T21:04:44.851705+00:00
 -- url     : https://prove2.me/theorems/977349e9-5ccc-4485-876d-167ab0b783a0

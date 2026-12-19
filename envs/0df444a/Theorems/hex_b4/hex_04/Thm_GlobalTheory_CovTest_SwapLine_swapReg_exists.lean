@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_04.Thm_GlobalTheory_CovTest_SwapLine_swapReg_exists
 -- name    : GlobalTheory.CovTest.SwapLine.swapReg_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T02:00:45.523797+00:00
 -- url     : https://prove2.me/theorems/b40408c9-cead-593e-ac8e-2843d7641b0b

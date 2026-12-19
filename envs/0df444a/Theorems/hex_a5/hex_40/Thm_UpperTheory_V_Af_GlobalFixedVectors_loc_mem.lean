@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_40.Thm_UpperTheory_V_Af_GlobalFixedVectors_loc_mem
 -- name    : UpperTheory.V.Af.GlobalFixedVectors.loc_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:31:34.709083+00:00
 -- url     : https://prove2.me/theorems/a5404cfa-61da-5711-8fa9-a16ebf86a26d

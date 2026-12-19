@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a6.Thm_GlobalTheory_T_config_b_triple_constant_term
 -- name    : GlobalTheory.T.config_b_triple_constant_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:48:45.620419+00:00
 -- url     : https://prove2.me/theorems/04a60d16-1f6b-55b3-b1cf-4c2a232ad9fe

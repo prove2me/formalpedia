@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_b6.Thm_DecompCommonAgency_corollary_3
 -- name    : DecompCommonAgency.corollary_3
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:43:52.001545+00:00
 -- url     : https://prove2.me/theorems/c1b6ee7d-5980-52d4-9d96-6081229e15af

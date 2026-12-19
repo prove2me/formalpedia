@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_4d.Thm_GlobalTheory_T_regular_base_rank_two_metric_family
 -- name    : GlobalTheory.T.regular_base_rank_two_metric_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T01:32:49.496602+00:00
 -- url     : https://prove2.me/theorems/fc4d83b9-9ec5-590c-8bf9-d2e44491f3ab

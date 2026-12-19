@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_75.Thm_GlobalTheory_NGRowClose_rowNGP_of_formNGVanish
 -- name    : GlobalTheory.NGRowClose.rowNGP_of_formNGVanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:48:48.454872+00:00
 -- url     : https://prove2.me/theorems/87759377-240d-5dd9-a406-a069dc632537

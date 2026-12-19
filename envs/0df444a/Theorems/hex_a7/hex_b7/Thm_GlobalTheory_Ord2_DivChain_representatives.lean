@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b7.Thm_GlobalTheory_Ord2_DivChain_representatives
 -- name    : GlobalTheory.Ord2.DivChain.representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:46:09.116138+00:00
 -- url     : https://prove2.me/theorems/a7b7519c-8631-5737-bd12-8c5be02d180b

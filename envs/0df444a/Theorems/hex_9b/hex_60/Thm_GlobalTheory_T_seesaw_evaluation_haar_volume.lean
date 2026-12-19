@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_60.Thm_GlobalTheory_T_seesaw_evaluation_haar_volume
 -- name    : GlobalTheory.T.seesaw_evaluation_haar_volume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:06:59.397824+00:00
 -- url     : https://prove2.me/theorems/9b601a2b-6094-5020-b76e-2563da3199d8

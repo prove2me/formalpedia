@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_75.Thm_GlobalTheory_HeightCounting_Up_GridLg_lamOf_ok
 -- name    : GlobalTheory.HeightCounting.Up.GridLg.lamOf_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:07:34.352826+00:00
 -- url     : https://prove2.me/theorems/d2754d86-cdc9-5b41-b326-da83c92728ec

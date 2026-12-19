@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_64.Thm_GlobalTheory_Discrepancy_exists_logRes_subsingleton_cohOn_one
 -- name    : GlobalTheory.Discrepancy.exists_logRes_subsingleton_cohOn_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:02:26.89307+00:00
 -- url     : https://prove2.me/theorems/d064e71a-1435-5e92-b556-ddc8c38020d0

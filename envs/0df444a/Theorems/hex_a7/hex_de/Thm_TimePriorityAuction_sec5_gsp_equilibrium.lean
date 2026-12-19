@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_de.Thm_TimePriorityAuction_sec5_gsp_equilibrium
 -- name    : TimePriorityAuction.sec5_gsp_equilibrium
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:18:50.739673+00:00
 -- url     : https://prove2.me/theorems/a7de9f5f-fd97-5f64-9c1f-b9fb3cca494c

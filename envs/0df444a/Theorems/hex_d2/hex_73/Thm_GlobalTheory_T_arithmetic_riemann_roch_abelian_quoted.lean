@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_73.Thm_GlobalTheory_T_arithmetic_riemann_roch_abelian_quoted
 -- name    : GlobalTheory.T.arithmetic_riemann_roch_abelian_quoted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:01:08.643264+00:00
 -- url     : https://prove2.me/theorems/d273825e-2f02-5f61-80cd-79830e402396

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_7a.Thm_GlobalTheory_AbelianRR_main
 -- name    : GlobalTheory.AbelianRR.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:22:46.200422+00:00
 -- url     : https://prove2.me/theorems/1c7af059-7e54-5de0-8592-e25e4e903062

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b4.Thm_UpperTheory_V_Hi_Pu_raF_eq
 -- name    : UpperTheory.V.Hi.Pu.raF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:11:02.978093+00:00
 -- url     : https://prove2.me/theorems/1fb4f46c-3253-5358-9515-235515baa131

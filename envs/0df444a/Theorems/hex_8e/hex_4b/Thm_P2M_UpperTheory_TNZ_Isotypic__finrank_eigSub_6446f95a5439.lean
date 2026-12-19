@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4b.Thm_P2M_UpperTheory_TNZ_Isotypic__finrank_eigSub_6446f95a5439
 -- name    : P2M_UpperTheory_TNZ_Isotypic__finrank_eigSub_6446f95a5439
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:05:05.538033+00:00
 -- url     : https://prove2.me/theorems/8e4b8823-1b60-5d3a-bbb7-46100c9419af

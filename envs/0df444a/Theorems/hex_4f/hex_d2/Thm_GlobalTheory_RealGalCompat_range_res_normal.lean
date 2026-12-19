@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_d2.Thm_GlobalTheory_RealGalCompat_range_res_normal
 -- name    : GlobalTheory.RealGalCompat.range_res_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:15:40.691235+00:00
 -- url     : https://prove2.me/theorems/4fd2b6d4-25eb-5989-a13a-246529f20321

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e8.Thm_GlobalTheory_Ord2_root_facts_of_bound
 -- name    : GlobalTheory.Ord2.root_facts_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:01:04.768958+00:00
 -- url     : https://prove2.me/theorems/9ae83e77-9569-51eb-987e-2eebcc8b39ec

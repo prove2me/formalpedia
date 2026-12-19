@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_fc.Thm_GlobalTheory_Ord2_Test_om_add_right
 -- name    : GlobalTheory.Ord2.Test.om_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:27:56.188757+00:00
 -- url     : https://prove2.me/theorems/32fc64a0-c89b-5c67-89ac-c13e246611a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_cc.Thm_GlobalTheory_T_memCoefRingInvertPrime_inv_of_mem_ne_zero
 -- name    : GlobalTheory.T.memCoefRingInvertPrime_inv_of_mem_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:16:19.006262+00:00
 -- url     : https://prove2.me/theorems/93cca074-4564-55de-81d0-a6facadfa98f

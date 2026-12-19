@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_7f.Thm_TrapClifford_inverse_composition
 -- name    : TrapClifford.inverse_composition
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:28:30.963921+00:00
 -- url     : https://prove2.me/theorems/f07fa198-4b3c-59db-a41e-4a1e1cbab989

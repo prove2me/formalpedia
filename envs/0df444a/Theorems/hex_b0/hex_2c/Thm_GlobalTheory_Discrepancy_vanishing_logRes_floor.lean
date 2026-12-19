@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_2c.Thm_GlobalTheory_Discrepancy_vanishing_logRes_floor
 -- name    : GlobalTheory.Discrepancy.vanishing_logRes_floor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:38:35.732486+00:00
 -- url     : https://prove2.me/theorems/b02ce291-89cf-563b-ad7d-cca087f05be2

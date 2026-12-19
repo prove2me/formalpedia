@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_0b.Thm_GlobalTheory_T_indefinite_at_bad_places
 -- name    : GlobalTheory.T.indefinite_at_bad_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T01:22:18.896487+00:00
 -- url     : https://prove2.me/theorems/030be564-6d07-5d3f-8b24-1d72e1f9b415

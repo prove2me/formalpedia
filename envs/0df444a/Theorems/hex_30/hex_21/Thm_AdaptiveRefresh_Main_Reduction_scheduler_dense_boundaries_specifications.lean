@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_21.Thm_AdaptiveRefresh_Main_Reduction_scheduler_dense_boundaries_specifications
 -- name    : AdaptiveRefresh.Main.Reduction.scheduler_dense_boundaries_specifications
--- status  : Open
+-- status  : Proved
 -- author  : @diandian
 -- created : 2026-12-17T00:00:56.927839+00:00
 -- url     : https://prove2.me/theorems/3021e6d0-126c-53f0-91fc-ab289ae77cbe

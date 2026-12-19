@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f7.Thm_GlobalTheory_ThK_EvLawBLeft_globalLaw
 -- name    : GlobalTheory.ThK.EvLawBLeft.globalLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:51:58.085369+00:00
 -- url     : https://prove2.me/theorems/0af74cbe-9e10-563a-ae62-7de75e88b36a

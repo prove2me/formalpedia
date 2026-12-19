@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_48.Thm_GlobalTheory_CenAtLoc_zlStable_of_allT
 -- name    : GlobalTheory.CenAtLoc.zlStable_of_allT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:22:27.103483+00:00
 -- url     : https://prove2.me/theorems/e548767d-262a-5ad1-9349-3fcb14d86eb8

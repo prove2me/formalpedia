@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_cc.Thm_GlobalTheory_T_exists_symmetric_form_along_dvr
 -- name    : GlobalTheory.T.exists_symmetric_form_along_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:03.452426+00:00
 -- url     : https://prove2.me/theorems/9bcc4a6c-e21a-5338-b374-f6e0fee7402c

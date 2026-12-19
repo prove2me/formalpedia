@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_be.Thm_GlobalTheory_FlagCh2Ring_deg_twiceCh_succ
 -- name    : GlobalTheory.FlagCh2Ring.deg_twiceCh_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:45:00.641279+00:00
 -- url     : https://prove2.me/theorems/cdbe2438-d4fe-5f39-b79d-c57982de4e3a

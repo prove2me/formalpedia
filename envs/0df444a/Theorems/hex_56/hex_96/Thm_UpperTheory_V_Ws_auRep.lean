@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_96.Thm_UpperTheory_V_Ws_auRep
 -- name    : UpperTheory.V.Ws.auRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:44:33.917666+00:00
 -- url     : https://prove2.me/theorems/5696b0f2-f57f-5420-b22a-1b5770ecb17b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a3.Thm_GlobalTheory_HSApp_exists_space_order_le_phi
 -- name    : GlobalTheory.HSApp.exists_space_order_le_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:13:16.681534+00:00
 -- url     : https://prove2.me/theorems/afa38c49-e876-558b-92c4-eee7449449db

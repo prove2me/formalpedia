@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ed.Thm_GlobalTheory_Mem_R3_Rw_EqvMove_equivAll_enl
 -- name    : GlobalTheory.Mem.R3.Rw.EqvMove.equivAll_enl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:12:06.940329+00:00
 -- url     : https://prove2.me/theorems/17ed2cc9-f762-57e6-89aa-504d63b5b923

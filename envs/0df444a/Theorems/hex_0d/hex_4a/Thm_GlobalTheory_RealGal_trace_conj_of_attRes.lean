@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_4a.Thm_GlobalTheory_RealGal_trace_conj_of_attRes
 -- name    : GlobalTheory.RealGal.trace_conj_of_attRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:17:11.865248+00:00
 -- url     : https://prove2.me/theorems/0d4a5c76-b116-5ebb-b904-d2e8d328e9bb

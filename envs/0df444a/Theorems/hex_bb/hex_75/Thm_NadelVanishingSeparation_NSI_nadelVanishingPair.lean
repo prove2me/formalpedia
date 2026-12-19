@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_75.Thm_NadelVanishingSeparation_NSI_nadelVanishingPair
 -- name    : NadelVanishingSeparation.NSI.nadelVanishingPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:56:08.369668+00:00
 -- url     : https://prove2.me/theorems/bb75617a-1805-56c8-9945-8c8260175ef0

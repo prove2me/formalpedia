@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_08.Thm_GlobalTheory_FrameTypes_main_alt_alt
 -- name    : GlobalTheory.FrameTypes.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:30:14.253626+00:00
 -- url     : https://prove2.me/theorems/d608e0d3-ef7b-555f-9485-3f03cdb668e1

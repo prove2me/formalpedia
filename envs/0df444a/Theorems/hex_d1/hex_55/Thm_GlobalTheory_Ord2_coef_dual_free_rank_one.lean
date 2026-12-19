@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_55.Thm_GlobalTheory_Ord2_coef_dual_free_rank_one
 -- name    : GlobalTheory.Ord2.coef_dual_free_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:19:41.273484+00:00
 -- url     : https://prove2.me/theorems/d155412b-2242-55b5-bfbd-5f6110ddc044

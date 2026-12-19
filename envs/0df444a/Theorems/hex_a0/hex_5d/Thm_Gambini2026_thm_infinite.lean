@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_5d.Thm_Gambini2026_thm_infinite
 -- name    : Gambini2026.thm_infinite
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T02:25:00.602971+00:00
 -- url     : https://prove2.me/theorems/a05d96ff-70f3-5d00-ad3e-2285cab77826

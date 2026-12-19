@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_11.Thm_UpperTheory_V_Z_J_D_Dc_autProj
 -- name    : UpperTheory.V.Z.J.D.Dc.autProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:25:11.705953+00:00
 -- url     : https://prove2.me/theorems/2311196d-79f7-5ba2-99e3-231d2797f594

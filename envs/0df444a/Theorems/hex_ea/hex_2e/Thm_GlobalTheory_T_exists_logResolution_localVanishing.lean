@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_2e.Thm_GlobalTheory_T_exists_logResolution_localVanishing
 -- name    : GlobalTheory.T.exists_logResolution_localVanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:33:56.134329+00:00
 -- url     : https://prove2.me/theorems/ea2e7ec3-d811-5f7d-8ac5-42135fddc976

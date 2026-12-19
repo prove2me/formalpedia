@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_78.Thm_GlobalTheory_T_trait_chart_generic_fibres_same
 -- name    : GlobalTheory.T.trait_chart_generic_fibres_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T05:19:33.732651+00:00
 -- url     : https://prove2.me/theorems/0278dddd-1135-5553-9d6a-7a5469fd651a

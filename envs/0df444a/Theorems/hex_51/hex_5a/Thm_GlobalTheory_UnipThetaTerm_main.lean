@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_5a.Thm_GlobalTheory_UnipThetaTerm_main
 -- name    : GlobalTheory.UnipThetaTerm.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:27:51.209406+00:00
 -- url     : https://prove2.me/theorems/515aec2e-bbd8-5d61-87f4-d048097d0818

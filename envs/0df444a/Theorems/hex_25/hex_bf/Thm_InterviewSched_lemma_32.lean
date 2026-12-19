@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_bf.Thm_InterviewSched_lemma_32
 -- name    : InterviewSched.lemma_32
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:13:19.375006+00:00
 -- url     : https://prove2.me/theorems/25bf2bfb-8e6f-5fe9-9052-41c06c62f8b4

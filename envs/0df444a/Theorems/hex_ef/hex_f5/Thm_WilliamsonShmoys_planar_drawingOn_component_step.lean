@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f5.Thm_WilliamsonShmoys_planar_drawingOn_component_step
 -- name    : WilliamsonShmoys.planar_drawingOn_component_step
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T12:49:42.004399+00:00
 -- url     : https://prove2.me/theorems/eff5c04a-7241-4689-905d-e9ab1995eb40

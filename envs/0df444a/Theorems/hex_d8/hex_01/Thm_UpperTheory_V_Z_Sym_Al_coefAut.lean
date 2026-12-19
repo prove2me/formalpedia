@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_01.Thm_UpperTheory_V_Z_Sym_Al_coefAut
 -- name    : UpperTheory.V.Z.Sym.Al.coefAut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:59:02.309623+00:00
 -- url     : https://prove2.me/theorems/d8016616-5149-5c92-a83b-08ada5c58607

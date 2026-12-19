@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c5.Thm_GlobalTheory_FrameTypes_main
 -- name    : GlobalTheory.FrameTypes.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:20:55.53424+00:00
 -- url     : https://prove2.me/theorems/54c5ed48-afc6-57c3-9ca5-7d001e92e723

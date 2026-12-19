@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_1c.Thm_GlobalTheory_Ord2_DivChain_mem_of_memE
 -- name    : GlobalTheory.Ord2.DivChain.mem_of_memE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:38:54.907873+00:00
 -- url     : https://prove2.me/theorems/221ce42f-17d0-52f6-8e6c-a4b4f6dec490

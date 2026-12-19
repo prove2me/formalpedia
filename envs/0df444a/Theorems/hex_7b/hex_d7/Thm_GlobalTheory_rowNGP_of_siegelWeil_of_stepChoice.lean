@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d7.Thm_GlobalTheory_rowNGP_of_siegelWeil_of_stepChoice
 -- name    : GlobalTheory.rowNGP_of_siegelWeil_of_stepChoice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:18:09.366124+00:00
 -- url     : https://prove2.me/theorems/7bd7cabc-235e-5915-a222-5bc6ad8d6203

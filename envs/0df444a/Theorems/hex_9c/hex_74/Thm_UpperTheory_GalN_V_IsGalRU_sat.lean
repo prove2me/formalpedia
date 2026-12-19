@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_74.Thm_UpperTheory_GalN_V_IsGalRU_sat
 -- name    : UpperTheory.GalN.V.IsGalRU.sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:29:46.553035+00:00
 -- url     : https://prove2.me/theorems/9c74999a-d878-543d-bd16-c056209fcee7

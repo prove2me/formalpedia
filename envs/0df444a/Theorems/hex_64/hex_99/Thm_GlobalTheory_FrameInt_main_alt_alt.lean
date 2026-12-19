@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_99.Thm_GlobalTheory_FrameInt_main_alt_alt
 -- name    : GlobalTheory.FrameInt.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T10:06:02.986096+00:00
 -- url     : https://prove2.me/theorems/6499d17d-e6a8-5020-bec5-82cdfa74e2db

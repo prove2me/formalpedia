@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_67.Thm_GlobalTheory_RealGal_unrAt_of_isoTwist
 -- name    : GlobalTheory.RealGal.unrAt_of_isoTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:21:34.588615+00:00
 -- url     : https://prove2.me/theorems/27676905-80b1-5010-9654-4bacba11d875

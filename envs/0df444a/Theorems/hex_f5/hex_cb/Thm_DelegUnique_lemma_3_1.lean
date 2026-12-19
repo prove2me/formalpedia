@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_cb.Thm_DelegUnique_lemma_3_1
 -- name    : DelegUnique.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:57:32.59515+00:00
 -- url     : https://prove2.me/theorems/f5cb314b-2418-5230-bddd-af7b2cdf62f7

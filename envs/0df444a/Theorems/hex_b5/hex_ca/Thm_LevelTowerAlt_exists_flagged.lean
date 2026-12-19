@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ca.Thm_LevelTowerAlt_exists_flagged
 -- name    : LevelTowerAlt.exists_flagged
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:59:00.423052+00:00
 -- url     : https://prove2.me/theorems/b5caa226-3351-546b-9a57-a5137ac3ee6a

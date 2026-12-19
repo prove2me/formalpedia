@@ -1,0 +1,148 @@
+-- Prove2me | solution 1 for GlobalTheory.T.exists_adelic_lift_of_hilbert_system
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-18T18:16:59.557514+00:00
+-- url     : https://prove2.me/submissions/503ceba5-05bb-41d0-abe6-523a362ae9a5
+
+import Mathlib
+import Definitions.hex_f7.hex_f7.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_EvenPos
+import Definitions.hex_29.hex_f2.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_HilbertSlashUnnormalizedConstMul
+import Definitions.hex_47.hex_fe.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_HilbertSlashRationalMatrixProperties
+import Definitions.hex_fb.hex_8f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_RationalGL2InfiniteFiniteFactor
+import Definitions.hex_ff.hex_f0.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ExistsAdelicLiftOfHilbertSystem
+import Theorems.hex_92.hex_90.Thm_GlobalTheory_HilbertThetaSeries_AdelicLift_exists_lift
+import Theorems.hex_38.hex_02.Thm_Formalism_FourierDecayAlt_P_A5x2_exists_lift
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_e0.hex_81.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_IsPoly_scalar
+import Theorems.hex_f8.hex_18.Thm_Formalism_FourierDecayAlt_P_Mx7_IsPoly_scalar
+import Theorems.hex_52.hex_8d.Thm_Formalism_FourierDecayAlt_P_NFx4_NO_B1
+import Theorems.hex_9e.hex_2c.Thm_Formalism_FourierDecayAlt_P_Qx6_HatData_Rep_apply
+import Theorems.hex_5b.hex_60.Thm_Formalism_FrobeniusOrbits_Galois_exists_lift
+import Theorems.hex_d3.hex_11.Thm_Formalism_HC_Der_exists_lift
+import Theorems.hex_4a.hex_5f.Thm_Formalism_HermitianLattices_Ext_L3_D2_RedC_exists_lift
+import Theorems.hex_07.hex_5f.Thm_Formalism_HermitianLattices_Ext_L3_reductionMapsOfForms_exists_lift
+import Theorems.hex_f6.hex_6a.Thm_Formalism_IrreducibleCountingLemmas_Z_BN_exists_lift
+import Theorems.hex_ec.hex_13.Thm_Formalism_L2_Ker_exists_lift
+import Theorems.hex_53.hex_aa.Thm_Formalism_L2_SG_Pf_RedBasicsPf_exists_lift
+import Theorems.hex_aa.hex_cf.Thm_Formalism_L2_Th1_A_Q1_first
+import Theorems.hex_90.hex_db.Thm_Formalism_MainNotions_G_Joints_PlaneGramSpan_exists_lift
+import Theorems.hex_ec.hex_bc.Thm_Formalism_MainNotions_InterlacingSignCuts_Gm_WeilData_scalar
+import Theorems.hex_e1.hex_ff.Thm_GlobalTheory_AbelianImage_exists_lift
+import Theorems.hex_39.hex_49.Thm_GlobalTheory_AlgTower_exists_lift
+import Theorems.hex_b0.hex_5b.Thm_GlobalTheory_ArcQ_NormalForm_ExFr_exists_lift
+import Theorems.hex_ce.hex_de.Thm_GlobalTheory_CMSpreadCompare_exists_lift
+import Theorems.hex_a9.hex_5a.Thm_GlobalTheory_ChooseForms_exists_lift
+import Theorems.hex_1f.hex_70.Thm_GlobalTheory_CosetCrit_exists_lift
+import Theorems.hex_32.hex_77.Thm_GlobalTheory_CoverGlue_exists_lift
+import Theorems.hex_fe.hex_90.Thm_GlobalTheory_CuspRep_CuspSub_HasCentral_apply
+import Theorems.hex_36.hex_37.Thm_GlobalTheory_Degen_FormOnto_exists_lift
+import Theorems.hex_34.hex_39.Thm_GlobalTheory_DenseBasis_exists_lift
+import Theorems.hex_d2.hex_4a.Thm_GlobalTheory_DepthExt_exists_lift
+import Theorems.hex_20.hex_c1.Thm_GlobalTheory_Ex_ArcLift_exists_lift
+import Theorems.hex_61.hex_6c.Thm_GlobalTheory_Ex_QStr_exists_lift
+import Theorems.hex_cb.hex_7d.Thm_GlobalTheory_Ex_RecPeriods_exists_lift
+import Theorems.hex_00.hex_bd.Thm_GlobalTheory_Ex_StepInh_exists_lift
+import Theorems.hex_7d.hex_6c.Thm_GlobalTheory_ExtLB_exists_lift
+import Theorems.hex_06.hex_9b.Thm_GlobalTheory_FibreLinInd_exists_lift
+import Theorems.hex_5f.hex_c3.Thm_GlobalTheory_FitSquare_exists_lift
+import Theorems.hex_5f.hex_f5.Thm_GlobalTheory_FlagTan_exists_lift
+import Theorems.hex_84.hex_47.Thm_GlobalTheory_FlatRoots_exists_lift
+import Theorems.hex_6d.hex_5e.Thm_GlobalTheory_FrameCmp_exists_lift
+import Theorems.hex_02.hex_f5.Thm_GlobalTheory_FrameEval_ChartCover_exists_lift
+import Theorems.hex_6f.hex_e9.Thm_GlobalTheory_FrameGen_exists_lift
+import Theorems.hex_4a.hex_6b.Thm_GlobalTheory_FrameLift_exists_lift
+import Theorems.hex_4c.hex_b3.Thm_GlobalTheory_Frames_ChartCover_exists_lift
+import Theorems.hex_ae.hex_ff.Thm_GlobalTheory_Frames_Glue_exists_lift
+import Theorems.hex_e1.hex_06.Thm_GlobalTheory_FullDescent_exists_lift
+import Theorems.hex_77.hex_9d.Thm_GlobalTheory_GLp_OneLabel_exists_lift
+import Theorems.hex_87.hex_3a.Thm_GlobalTheory_GenericExtend_exists_lift
+import Theorems.hex_ad.hex_ec.Thm_GlobalTheory_GenericHom_exists_lift
+import Theorems.hex_95.hex_63.Thm_GlobalTheory_GenericPol_exists_lift
+import Theorems.hex_e5.hex_34.Thm_GlobalTheory_GroupGlue_exists_lift
+import Theorems.hex_66.hex_54.Thm_GlobalTheory_HasFields_exists_lift
+import Theorems.hex_eb.hex_55.Thm_GlobalTheory_HilbertModel_exists_lift
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_27.hex_94.Thm_GlobalTheory_IsSymplecticBasis_exists_lift
+import Theorems.hex_4c.hex_ff.Thm_GlobalTheory_IsoDesc_exists_lift
+import Theorems.hex_ba.hex_3c.Thm_GlobalTheory_LN_ArcClause_exists_lift
+import Theorems.hex_5e.hex_ab.Thm_GlobalTheory_LocM_Per_exists_lift
+import Theorems.hex_ce.hex_21.Thm_GlobalTheory_MatKerCokernel_exists_lift
+import Theorems.hex_00.hex_47.Thm_GlobalTheory_MemLoc_CrisMap_exists_lift
+import Theorems.hex_12.hex_ab.Thm_GlobalTheory_MemLoc_FitsEx_exists_lift
+import Theorems.hex_84.hex_7b.Thm_GlobalTheory_MemLoc_SecEx_exists_lift
+import Theorems.hex_1d.hex_46.Thm_GlobalTheory_Mem_Chr_AntiExist_exists_lift
+import Theorems.hex_19.hex_ab.Thm_GlobalTheory_Mem_DetClass_exists_lift
+import Theorems.hex_5b.hex_8d.Thm_GlobalTheory_Mem_ZeroGrp_exists_lift
+import Theorems.hex_15.hex_45.Thm_GlobalTheory_Member_Arch_exists_lift
+import Theorems.hex_2d.hex_dd.Thm_GlobalTheory_Models_Cpt_Above_exists_lift
+import Theorems.hex_80.hex_97.Thm_GlobalTheory_NewPrime_LocalRing_exists_lift
+import Theorems.hex_12.hex_24.Thm_GlobalTheory_OneBasis_Calc_exists_lift
+import Theorems.hex_57.hex_25.Thm_GlobalTheory_OneBasis_Places_exists_lift
+import Theorems.hex_53.hex_30.Thm_GlobalTheory_PointDescent_exists_lift
+import Theorems.hex_a9.hex_21.Thm_GlobalTheory_PointQuot_exists_lift
+import Theorems.hex_65.hex_4f.Thm_GlobalTheory_PushInv_exists_lift
+import Theorems.hex_4f.hex_b9.Thm_GlobalTheory_QuasiAffineTorus_exists_lift
+import Theorems.hex_80.hex_3a.Thm_GlobalTheory_RelExp_exists_lift
+import Theorems.hex_a2.hex_af.Thm_GlobalTheory_SS_ArcInf_exists_lift
+import Theorems.hex_67.hex_44.Thm_GlobalTheory_SS_Dil_exists_lift
+import Theorems.hex_c4.hex_a8.Thm_GlobalTheory_SS_OrdProd_exists_lift
+import Theorems.hex_c9.hex_04.Thm_GlobalTheory_SS_PowLocus_exists_lift
+import Theorems.hex_fb.hex_dc.Thm_GlobalTheory_SS_Smoothening_exists_lift
+import Theorems.hex_bd.hex_91.Thm_GlobalTheory_SS_Weight_exists_lift
+import Theorems.hex_c8.hex_11.Thm_GlobalTheory_SecAff_exists_lift
+import Theorems.hex_fa.hex_22.Thm_GlobalTheory_SecFieldChange_exists_lift
+import Theorems.hex_2c.hex_76.Thm_GlobalTheory_SecLiftClosed_exists_lift
+import Theorems.hex_4f.hex_b2.Thm_GlobalTheory_SecLift_exists_lift
+import Theorems.hex_cc.hex_f8.Thm_GlobalTheory_SecLimit_exists_lift
+import Theorems.hex_f5.hex_93.Thm_GlobalTheory_SelLeftExact_exists_lift
+import Theorems.hex_f9.hex_55.Thm_GlobalTheory_SemiAbelianDescent_exists_lift
+import Theorems.hex_73.hex_95.Thm_GlobalTheory_SerreLemma_exists_lift
+import Theorems.hex_63.hex_c0.Thm_GlobalTheory_SharpPull_exists_lift
+import Theorems.hex_1c.hex_e2.Thm_GlobalTheory_SmallExtLift_exists_lift
+import Theorems.hex_35.hex_34.Thm_GlobalTheory_SmallThetaModules_exists_lift
+import Theorems.hex_91.hex_6c.Thm_GlobalTheory_SmoothDescent_exists_lift
+import Theorems.hex_8f.hex_32.Thm_GlobalTheory_SpecialTorsion_exists_lift
+import Theorems.hex_b3.hex_95.Thm_GlobalTheory_Specialise_exists_lift
+import Theorems.hex_38.hex_3a.Thm_GlobalTheory_TUniq_exists_lift
+import Theorems.hex_0a.hex_be.Thm_GlobalTheory_TestLat_WeylLocal_exists_lift
+import Theorems.hex_c1.hex_36.Thm_GlobalTheory_ThetaExtend_exists_lift
+import Theorems.hex_f2.hex_e7.Thm_GlobalTheory_ToricFactor_exists_lift
+import Theorems.hex_bc.hex_9d.Thm_GlobalTheory_TorsionGenus_exists_lift
+import Theorems.hex_08.hex_be.Thm_GlobalTheory_TorsionTranslate_exists_lift
+import Theorems.hex_16.hex_b8.Thm_GlobalTheory_TorusExt_exists_lift
+import Theorems.hex_ea.hex_02.Thm_GlobalTheory_TorusLift_exists_lift
+import Theorems.hex_d1.hex_a1.Thm_GlobalTheory_TorusQuotientLift_Graded_exists_lift
+import Theorems.hex_a7.hex_93.Thm_GlobalTheory_TripleGlue_exists_lift
+import Theorems.hex_79.hex_61.Thm_GlobalTheory_UU_BiLift_exists_lift
+import Theorems.hex_79.hex_0e.Thm_GlobalTheory_UU_TQ_exists_lift
+import Theorems.hex_cd.hex_20.Thm_GlobalTheory_UU_TowerEx_exists_lift
+import Theorems.hex_de.hex_fd.Thm_GlobalTheory_Unif_PolyStep_exists_lift
+import Theorems.hex_69.hex_60.Thm_GlobalTheory_VacInert_exists_lift
+import Theorems.hex_88.hex_b1.Thm_GlobalTheory_ZH_ClosLift_exists_lift
+import Theorems.hex_0b.hex_10.Thm_GlobalTheory_ZH_ClosureLifting_exists_lift
+import Theorems.hex_2e.hex_af.Thm_GlobalTheory_ZH_SecCoord_exists_lift
+import Theorems.hex_86.hex_80.Thm_GlobalTheory_ZH_TorsionValue_exists_lift
+import Theorems.hex_74.hex_6a.Thm_GlobalTheory_ZJ_TestNorm_exists_lift
+import Theorems.hex_1c.hex_80.Thm_PI_CharIdemW_scalar
+import Theorems.hex_f4.hex_c9.Thm_PI_QmIndepW_scalar
+import Theorems.hex_f1.hex_6c.Thm_ReciprocityTheory_ChartRestriction_G_DVR_TWO_exists_lift
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Neutral.B1 Formalism.L2.Host Formalism.ConjugateSelfDual GlobalTheory.CuspRep UpperTheory.V UpperTheory.V.Af UpperTheory.V.Sd GlobalTheory.HilbertThetaSeries
+open scoped Matrix
+open NumberField IsDedekindDomain Neutral.B1 Formalism.L2.Host Formalism.ConjugateSelfDual GlobalTheory.CuspRep UpperTheory.V UpperTheory.V.Af UpperTheory.V.Sd GlobalTheory.HilbertThetaSeries
+open scoped Matrix
+set_option maxHeartbeats 1000000
+namespace _root_.GlobalTheory.T
+theorem _root_.solution : ∀ (F : Type) [Field F] [NumberField F] [IsTotallyReal F] (k : ℕ), Even k → ∀ (Ψ : GL (Fin 2) (Af F) → Hn F → ℂ), Sys k Ψ → ∃ φ : GA F 2 → ℂ, IsLift k Ψ φ ∧ (∀ u ∈ KLev F 2 1, ∀ g, φ (g * finGL F 2 u) = φ g) ∧ ∀ (z : Ideles F) (g : GA F 2), φ (Matrix.GeneralLinearGroup.scalar (Fin 2) z * g) = φ g := by
+  first | exact @GlobalTheory.HilbertThetaSeries.AdelicLift.exists_lift | exact GlobalTheory.HilbertThetaSeries.AdelicLift.exists_lift | (intros; apply GlobalTheory.HilbertThetaSeries.AdelicLift.exists_lift <;> assumption)
+end _root_.GlobalTheory.T

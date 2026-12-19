@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_18.Thm_AxiomaticProportionality_proposition_1_party_list_coincide
 -- name    : AxiomaticProportionality.proposition_1_party_list_coincide
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:37:19.51248+00:00
 -- url     : https://prove2.me/theorems/ec187e68-51e6-5c30-b466-0a72145aebbd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_84.Thm_GlobalTheory_T_gPlaces_of_levelA
 -- name    : GlobalTheory.T.gPlaces_of_levelA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T10:41:06.129591+00:00
 -- url     : https://prove2.me/theorems/85844d6b-301d-58c8-b4cb-bdcafc392c50

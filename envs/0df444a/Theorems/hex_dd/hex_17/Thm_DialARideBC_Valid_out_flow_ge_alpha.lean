@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_17.Thm_DialARideBC_Valid_out_flow_ge_alpha
 -- name    : DialARideBC.Valid.out_flow_ge_alpha
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T07:51:37.087136+00:00
 -- url     : https://prove2.me/theorems/dd17fc8e-1422-497f-a614-e4597c891686

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_58.Thm_GlobalTheory_T_branch_proper_at_point_holds
 -- name    : GlobalTheory.T.branch_proper_at_point_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:59:34.721282+00:00
 -- url     : https://prove2.me/theorems/2b589fde-5e8f-52a6-b8dd-f59d4d1b01a2

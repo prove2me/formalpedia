@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_36.Thm_GlobalTheory_ThK_EvInvBPf_isPair_small
 -- name    : GlobalTheory.ThK.EvInvBPf.isPair_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:13:39.005847+00:00
 -- url     : https://prove2.me/theorems/2d362cb7-4489-51f1-b67e-d2eee377171d

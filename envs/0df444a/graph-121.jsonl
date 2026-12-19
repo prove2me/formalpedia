@@ -66792,10 +66792,10 @@
 {"parent": "CrossDiaZero.pr_tr", "child": "Formalism_LocalToGlobal_GroupLattices_Joint0", "via": ["solution", "statement"]}
 {"parent": "CrossDiaZero.pr_tr", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CrossDiagonalMatching_Common", "via": ["solution", "statement"]}
 {"parent": "CrossDiaZero.pr_tr", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_DiagonalSlopes_NaturalTranslateAdelicFunction", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Mem.SRe.keep_pu_vol_aR", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RowDict", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.SRe.keep_pu_vol_aR", "child": "Formalism_LocalToGlobal_IndefiniteReal_HeckeNonvanishing_Imports", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.SRe.keep_pu_vol_aR", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ECure", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.SRe.keep_pu_vol_aR", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KeepPuVolAR", "via": ["statement"]}
+{"parent": "GlobalTheory.Mem.SRe.keep_pu_vol_aR", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RowDict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.SRe.keep_pu_vol_aR", "child": "Formalism_LocalToGlobal_IndefiniteReal_HeckeNonvanishing_Imports", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.SRe.keep_pu_vol_aR", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ECure", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.SRe.keep_pu_vol_aR", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KeepPuVolAR", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaneSkew.isLattice_lowLat", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaneSkew.isLattice_lowLat", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemLowLat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaneSkew.isLattice_lowLat", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ImportsBisRest", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_29.Thm_GlobalTheory_HeckeFamilyMatrices_Semi_key
 -- name    : GlobalTheory.HeckeFamilyMatrices.Semi.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:25:03.700535+00:00
 -- url     : https://prove2.me/theorems/a2294b14-fefb-5bfd-832a-14c190df76cd

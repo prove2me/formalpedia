@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c7.Thm_TimePriorityAuction_footnote_10
 -- name    : TimePriorityAuction.footnote_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:19:14.702082+00:00
 -- url     : https://prove2.me/theorems/45c70bcd-6a6b-598d-a8ca-dec07bd11420

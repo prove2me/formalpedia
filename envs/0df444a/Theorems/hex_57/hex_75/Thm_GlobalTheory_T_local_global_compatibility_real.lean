@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_75.Thm_GlobalTheory_T_local_global_compatibility_real
 -- name    : GlobalTheory.T.local_global_compatibility_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:52:54.610858+00:00
 -- url     : https://prove2.me/theorems/5775183d-662a-58a4-a384-164f29a2d069

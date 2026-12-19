@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ac.Thm_GlobalTheory_T_hodge_cpt_good_reduction_degree
 -- name    : GlobalTheory.T.hodge_cpt_good_reduction_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:27:40.169081+00:00
 -- url     : https://prove2.me/theorems/b1ac5162-916e-5699-8005-d09d8d2ebee1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_36.Thm_UpperTheory_TNZ_Grp_step_lamUnip
 -- name    : UpperTheory.TNZ.Grp.step_lamUnip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:25:58.492304+00:00
 -- url     : https://prove2.me/theorems/e936408f-7f4e-5c61-8ba4-cdff288a6db2

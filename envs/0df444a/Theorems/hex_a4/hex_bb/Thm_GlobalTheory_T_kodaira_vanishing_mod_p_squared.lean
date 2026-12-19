@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_bb.Thm_GlobalTheory_T_kodaira_vanishing_mod_p_squared
 -- name    : GlobalTheory.T.kodaira_vanishing_mod_p_squared
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:33.04949+00:00
 -- url     : https://prove2.me/theorems/a4bbe2c7-a9d5-52de-992f-02f132e9142d

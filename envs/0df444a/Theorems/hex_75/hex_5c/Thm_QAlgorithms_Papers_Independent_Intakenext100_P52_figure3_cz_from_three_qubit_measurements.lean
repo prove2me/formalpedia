@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_5c.Thm_QAlgorithms_Papers_Independent_Intakenext100_P52_figure3_cz_from_three_qubit_measurements
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P52.figure3_cz_from_three_qubit_measurements
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T23:34:23.511328+00:00
 -- url     : https://prove2.me/theorems/755cf5c5-05d3-4dd0-963c-1fd4cdae76ba

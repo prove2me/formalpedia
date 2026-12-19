@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_fe.Thm_GlobalTheory_Ord2_FrobCob_Tr_key
 -- name    : GlobalTheory.Ord2.FrobCob.Tr_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:06:44.738119+00:00
 -- url     : https://prove2.me/theorems/3dfe674b-7f60-56bf-9cc6-fd4082336750

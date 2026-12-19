@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_c4.Thm_GlobalTheory_Ord2_Rec_norm_le_one_of_mem
 -- name    : GlobalTheory.Ord2.Rec.norm_le_one_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:01:41.262506+00:00
 -- url     : https://prove2.me/theorems/d6c47593-2fd1-593d-9a20-6b7bcfd5ef44

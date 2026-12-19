@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_0f.Thm_GlobalTheory_T_point_bound_statement
 -- name    : GlobalTheory.T.point_bound_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T06:55:37.197363+00:00
 -- url     : https://prove2.me/theorems/4a0f96f0-c855-5035-9cf1-382aeee2055e

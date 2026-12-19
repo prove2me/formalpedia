@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_3b.Thm_GlobalTheory_KillsMuOrd_pow_fixes
 -- name    : GlobalTheory.KillsMuOrd.pow_fixes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:33:01.119238+00:00
 -- url     : https://prove2.me/theorems/cb3b2886-c59d-542b-8c0f-d44d2942e504

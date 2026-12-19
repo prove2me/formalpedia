@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_71.Thm_GlobalTheory_T_local_cone_form_order
 -- name    : GlobalTheory.T.local_cone_form_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:34:22.592549+00:00
 -- url     : https://prove2.me/theorems/1f711baf-62af-544c-80b4-1b5dba8b9589

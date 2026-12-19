@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_8e.Thm_GlobalTheory_T_triple_descends_to_smaller_geometry
 -- name    : GlobalTheory.T.triple_descends_to_smaller_geometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:01:26.40416+00:00
 -- url     : https://prove2.me/theorems/2d8e9317-f7fd-5347-97ba-06eef3a1e522

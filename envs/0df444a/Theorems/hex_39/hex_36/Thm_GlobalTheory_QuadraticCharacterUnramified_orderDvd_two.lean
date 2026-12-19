@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_36.Thm_GlobalTheory_QuadraticCharacterUnramified_orderDvd_two
 -- name    : GlobalTheory.QuadraticCharacterUnramified.orderDvd_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:56:34.476722+00:00
 -- url     : https://prove2.me/theorems/39368757-c31d-5cce-aa67-b3813ce792ef

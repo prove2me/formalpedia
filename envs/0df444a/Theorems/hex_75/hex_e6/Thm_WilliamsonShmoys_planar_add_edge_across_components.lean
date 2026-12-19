@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e6.Thm_WilliamsonShmoys_planar_add_edge_across_components
 -- name    : WilliamsonShmoys.planar_add_edge_across_components
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T08:33:56.490968+00:00
 -- url     : https://prove2.me/theorems/75e69d1e-0bf0-4546-b559-b03915650135

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_de.Thm_GlobalTheory_FlagCh2Ring_bcInt_eq
 -- name    : GlobalTheory.FlagCh2Ring.bcInt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:30.364306+00:00
 -- url     : https://prove2.me/theorems/98ded15e-5449-5579-8eab-93898ada99a6

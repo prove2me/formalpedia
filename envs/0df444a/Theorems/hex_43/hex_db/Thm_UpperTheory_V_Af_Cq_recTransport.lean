@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_db.Thm_UpperTheory_V_Af_Cq_recTransport
 -- name    : UpperTheory.V.Af.Cq.recTransport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T10:19:00.796485+00:00
 -- url     : https://prove2.me/theorems/43db2def-5072-5779-ba2d-91ffb1654785

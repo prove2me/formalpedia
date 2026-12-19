@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_06.Thm_GlobalTheory_SqStep_step_small
 -- name    : GlobalTheory.SqStep.step_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T04:37:05.238501+00:00
 -- url     : https://prove2.me/theorems/9006d580-7c43-5de0-b8d7-2ebc6d686c52

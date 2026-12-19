@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_49.Thm_UpperTheory_V_Th_Coc_flagA
 -- name    : UpperTheory.V.Th.Coc.flagA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:26:55.995257+00:00
 -- url     : https://prove2.me/theorems/104940a3-0ff7-5ab6-953f-daf918c8f19e

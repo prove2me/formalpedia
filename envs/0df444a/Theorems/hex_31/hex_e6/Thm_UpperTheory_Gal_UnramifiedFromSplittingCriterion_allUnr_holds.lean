@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e6.Thm_UpperTheory_Gal_UnramifiedFromSplittingCriterion_allUnr_holds
 -- name    : UpperTheory.Gal.UnramifiedFromSplittingCriterion.allUnr_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:27:24.758056+00:00
 -- url     : https://prove2.me/theorems/31e69ac7-4ba9-5779-919d-866d2c7f13fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_62.Thm_GlobalTheory_T_standardReading_transport_and_extension_trans
 -- name    : GlobalTheory.T.standardReading_transport_and_extension_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T09:17:57.338625+00:00
 -- url     : https://prove2.me/theorems/1962d4fc-831f-58f8-a7b0-0d4d3b140ad1

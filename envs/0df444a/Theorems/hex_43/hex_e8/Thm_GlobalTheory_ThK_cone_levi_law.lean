@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e8.Thm_GlobalTheory_ThK_cone_levi_law
 -- name    : GlobalTheory.ThK.cone_levi_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:31:46.527408+00:00
 -- url     : https://prove2.me/theorems/43e85245-89bd-5934-9cbf-9a535a51754e

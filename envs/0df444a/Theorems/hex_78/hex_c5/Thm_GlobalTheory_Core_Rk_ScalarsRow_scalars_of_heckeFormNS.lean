@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c5.Thm_GlobalTheory_Core_Rk_ScalarsRow_scalars_of_heckeFormNS
 -- name    : GlobalTheory.Core.Rk.ScalarsRow.scalars_of_heckeFormNS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T20:26:59.996508+00:00
 -- url     : https://prove2.me/theorems/78c5e6db-0ebd-530c-be2b-8c1de2568a40

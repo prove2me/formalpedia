@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_48.Thm_GlobalTheory_Ord2_Rec_exists_eq_pow_mul_of_norm_le
 -- name    : GlobalTheory.Ord2.Rec.exists_eq_pow_mul_of_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:39:03.561721+00:00
 -- url     : https://prove2.me/theorems/284801e4-849d-5d97-b0a1-6a119c9050cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_28.Thm_GlobalTheory_TwV_Xc_smul_mulVec_mem_hatL_of_oneOff
 -- name    : GlobalTheory.TwV.Xc.smul_mulVec_mem_hatL_of_oneOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:51:03.628197+00:00
 -- url     : https://prove2.me/theorems/b9283dde-ba0f-5f65-a440-642fe392432c

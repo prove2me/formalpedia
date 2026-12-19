@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e0.Thm_UpperTheory_V_Lev_recMove
 -- name    : UpperTheory.V.Lev.recMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:55:43.469558+00:00
 -- url     : https://prove2.me/theorems/1de0becf-579b-5f1a-9575-2c6f71c4ff2b

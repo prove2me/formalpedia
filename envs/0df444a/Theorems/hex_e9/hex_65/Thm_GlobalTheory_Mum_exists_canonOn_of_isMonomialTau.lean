@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_65.Thm_GlobalTheory_Mum_exists_canonOn_of_isMonomialTau
 -- name    : GlobalTheory.Mum.exists_canonOn_of_isMonomialTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T05:11:33.492184+00:00
 -- url     : https://prove2.me/theorems/e9653569-b559-5055-949c-98302850119b

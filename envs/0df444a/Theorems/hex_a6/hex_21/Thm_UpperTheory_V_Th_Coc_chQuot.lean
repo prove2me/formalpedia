@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_21.Thm_UpperTheory_V_Th_Coc_chQuot
 -- name    : UpperTheory.V.Th.Coc.chQuot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:31:53.112456+00:00
 -- url     : https://prove2.me/theorems/a62191a4-9ab9-54e3-9f42-85e769b784ed

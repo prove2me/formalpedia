@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_2f.Thm_GlobalTheory_T_attached_galois_rep_unique
 -- name    : GlobalTheory.T.attached_galois_rep_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:53:11.430931+00:00
 -- url     : https://prove2.me/theorems/382f5ed8-0784-5ba9-ae4b-093a9d4be645

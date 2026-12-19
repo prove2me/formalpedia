@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f3.Thm_GlobalTheory_CovTop_covering_bad_locus_of_descent_steps_alt
 -- name    : GlobalTheory.CovTop.covering_bad_locus_of_descent_steps_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T03:04:05.943304+00:00
 -- url     : https://prove2.me/theorems/d5f3bc85-ba1d-5609-b635-e6dd28dd021e

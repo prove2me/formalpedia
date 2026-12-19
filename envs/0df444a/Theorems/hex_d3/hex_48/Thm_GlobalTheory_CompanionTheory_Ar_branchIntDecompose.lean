@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_48.Thm_GlobalTheory_CompanionTheory_Ar_branchIntDecompose
 -- name    : GlobalTheory.CompanionTheory.Ar.branchIntDecompose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:14:52.684361+00:00
 -- url     : https://prove2.me/theorems/d3484910-0ca2-546e-8d5c-e8cd2719ce9d

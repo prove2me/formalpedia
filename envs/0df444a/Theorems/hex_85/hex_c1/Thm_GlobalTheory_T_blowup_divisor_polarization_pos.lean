@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c1.Thm_GlobalTheory_T_blowup_divisor_polarization_pos
 -- name    : GlobalTheory.T.blowup_divisor_polarization_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-17T23:06:53.833818+00:00
 -- url     : https://prove2.me/theorems/85c178b7-490d-54ae-8492-a4c574d411e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_12.Thm_WilliamsonShmoys_planar_connected_augmentation
 -- name    : WilliamsonShmoys.planar_connected_augmentation
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T10:49:51.127988+00:00
 -- url     : https://prove2.me/theorems/6c12478a-58d5-4cf0-93dc-a04ced5ee05e

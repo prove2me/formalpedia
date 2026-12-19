@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_57.Thm_UpperTheory_V_Hi_Up_pt_ext
 -- name    : UpperTheory.V.Hi.Up.pt_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:20:37.787484+00:00
 -- url     : https://prove2.me/theorems/8057b417-b391-556a-ba2f-1fc431c382fd

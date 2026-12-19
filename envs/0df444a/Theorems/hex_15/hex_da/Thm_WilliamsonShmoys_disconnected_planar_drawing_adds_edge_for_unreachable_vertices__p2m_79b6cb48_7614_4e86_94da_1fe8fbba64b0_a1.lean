@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_da.Thm_WilliamsonShmoys_disconnected_planar_drawing_adds_edge_for_unreachable_vertices__p2m_79b6cb48_7614_4e86_94da_1fe8fbba64b0_a1
 -- name    : WilliamsonShmoys.disconnected_planar_drawing_adds_edge_for_unreachable_vertices__p2m_79b6cb48_7614_4e86_94da_1fe8fbba64b0_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T23:54:17.394843+00:00
 -- url     : https://prove2.me/theorems/15da0770-e3a8-4254-a232-e3dedad6c114

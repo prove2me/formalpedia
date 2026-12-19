@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_db.Thm_P2M_GlobalTheory_CenAtLoc_mapCoef_mem_center__a7ebe2f703e6
 -- name    : P2M_GlobalTheory_CenAtLoc_mapCoef_mem_center__a7ebe2f703e6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:18:57.495456+00:00
 -- url     : https://prove2.me/theorems/a5db6db0-2205-59d2-ba07-b44d983be249

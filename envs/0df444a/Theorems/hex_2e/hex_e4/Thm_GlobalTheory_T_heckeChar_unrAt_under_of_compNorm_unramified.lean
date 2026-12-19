@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_e4.Thm_GlobalTheory_T_heckeChar_unrAt_under_of_compNorm_unramified
 -- name    : GlobalTheory.T.heckeChar_unrAt_under_of_compNorm_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:43:55.701171+00:00
 -- url     : https://prove2.me/theorems/2ee4992d-f556-5319-a24c-85165dd5f545

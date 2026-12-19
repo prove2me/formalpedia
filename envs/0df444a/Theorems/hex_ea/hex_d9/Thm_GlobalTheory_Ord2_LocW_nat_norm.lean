@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d9.Thm_GlobalTheory_Ord2_LocW_nat_norm
 -- name    : GlobalTheory.Ord2.LocW.nat_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:26:16.482015+00:00
 -- url     : https://prove2.me/theorems/ead9e148-60d4-506c-b8e6-451d132911eb

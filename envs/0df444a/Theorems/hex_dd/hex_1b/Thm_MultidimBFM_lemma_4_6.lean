@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_1b.Thm_MultidimBFM_lemma_4_6
 -- name    : MultidimBFM.lemma_4_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:11:03.644461+00:00
 -- url     : https://prove2.me/theorems/dd1bad89-65fe-5555-ac9a-8090c8fce9a4

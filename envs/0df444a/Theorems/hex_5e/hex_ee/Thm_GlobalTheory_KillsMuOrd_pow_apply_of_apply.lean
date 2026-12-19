@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ee.Thm_GlobalTheory_KillsMuOrd_pow_apply_of_apply
 -- name    : GlobalTheory.KillsMuOrd.pow_apply_of_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:26:10.769013+00:00
 -- url     : https://prove2.me/theorems/5eeeb143-d464-50d0-8e20-70a823c050ee

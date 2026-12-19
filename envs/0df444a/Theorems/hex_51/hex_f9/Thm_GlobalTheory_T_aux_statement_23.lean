@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_f9.Thm_GlobalTheory_T_aux_statement_23
 -- name    : GlobalTheory.T.aux_statement_23
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T10:46:23.922722+00:00
 -- url     : https://prove2.me/theorems/51f97386-1aa7-56ab-a9f4-f4e8014de481

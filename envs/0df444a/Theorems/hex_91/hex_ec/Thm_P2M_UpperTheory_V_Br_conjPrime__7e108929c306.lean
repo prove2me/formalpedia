@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ec.Thm_P2M_UpperTheory_V_Br_conjPrime__7e108929c306
 -- name    : P2M_UpperTheory_V_Br_conjPrime__7e108929c306
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:21:08.45714+00:00
 -- url     : https://prove2.me/theorems/91ecd3c0-1527-571a-b259-97d69abb140f

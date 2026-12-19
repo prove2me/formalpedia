@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_04.Thm_WilliamsonShmoys_planar_drawing_bridge_extension_nonempty__p2m_711af4b4_5214_45eb_bc71_e82c24cc238b_a3
 -- name    : WilliamsonShmoys.planar_drawing_bridge_extension_nonempty__p2m_711af4b4_5214_45eb_bc71_e82c24cc238b_a3
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T07:27:29.178591+00:00
 -- url     : https://prove2.me/theorems/c404492e-8c81-4cec-a5ba-6ddb6067f960

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e0.Thm_GlobalTheory_Coef_isCompact_O
 -- name    : GlobalTheory.Coef.isCompact_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:02:36.691267+00:00
 -- url     : https://prove2.me/theorems/1ae009e3-20e9-50f7-aa12-8de72ccce47f

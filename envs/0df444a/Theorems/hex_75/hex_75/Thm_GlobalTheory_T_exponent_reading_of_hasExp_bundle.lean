@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_75.Thm_GlobalTheory_T_exponent_reading_of_hasExp_bundle
 -- name    : GlobalTheory.T.exponent_reading_of_hasExp_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T10:43:30.138601+00:00
 -- url     : https://prove2.me/theorems/75758c98-5965-55e8-8eb7-b2cdaa647544

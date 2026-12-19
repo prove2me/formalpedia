@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_fa.Thm_UpperTheory_V_Pr_marks_of_link
 -- name    : UpperTheory.V.Pr.marks_of_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:22:15.896853+00:00
 -- url     : https://prove2.me/theorems/f1fad7e4-d4d8-52f2-aa1a-40fa8e3d3d34

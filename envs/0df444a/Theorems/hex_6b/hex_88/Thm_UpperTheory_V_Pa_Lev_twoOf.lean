@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_88.Thm_UpperTheory_V_Pa_Lev_twoOf
 -- name    : UpperTheory.V.Pa.Lev.twoOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:44:47.35197+00:00
 -- url     : https://prove2.me/theorems/6b884f79-e2f0-5aab-9e91-7fb6f439aefc

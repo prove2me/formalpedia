@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b4.Thm_GlobalTheory_Ord2_CobConj_sm_mulVec
 -- name    : GlobalTheory.Ord2.CobConj.sm_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:18:12.899538+00:00
 -- url     : https://prove2.me/theorems/65b45cd8-5d3b-5325-88a0-c924945df6be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_92.Thm_GlobalTheory_SqStepBig_step_identity
 -- name    : GlobalTheory.SqStepBig.step_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T04:10:53.793031+00:00
 -- url     : https://prove2.me/theorems/a79225f9-e263-5524-a2fc-2f339f4a2ebe

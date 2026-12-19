@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_f1.Thm_QAlgorithms_Papers_Independent_Advance50_P29_quantumCoding
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.quantumCoding
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:02:59.576968+00:00
 -- url     : https://prove2.me/theorems/0cf1d634-49fc-4e0e-8a5a-6e0e5190cb8a

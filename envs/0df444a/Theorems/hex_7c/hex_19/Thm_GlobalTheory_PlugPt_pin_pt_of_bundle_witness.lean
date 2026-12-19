@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_19.Thm_GlobalTheory_PlugPt_pin_pt_of_bundle_witness
 -- name    : GlobalTheory.PlugPt.pin_pt_of_bundle_witness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T10:23:11.525999+00:00
 -- url     : https://prove2.me/theorems/7c19b48b-0279-5e6d-bf41-391cc7162fa6

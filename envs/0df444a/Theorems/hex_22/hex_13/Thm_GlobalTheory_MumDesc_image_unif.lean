@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_13.Thm_GlobalTheory_MumDesc_image_unif
 -- name    : GlobalTheory.MumDesc.image_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T04:57:15.067759+00:00
 -- url     : https://prove2.me/theorems/2213c0db-f6fe-5630-8e9e-59d9ccf8798b

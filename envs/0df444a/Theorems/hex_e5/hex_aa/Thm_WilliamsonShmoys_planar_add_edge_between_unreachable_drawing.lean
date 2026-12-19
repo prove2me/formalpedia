@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_aa.Thm_WilliamsonShmoys_planar_add_edge_between_unreachable_drawing
 -- name    : WilliamsonShmoys.planar_add_edge_between_unreachable_drawing
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T07:16:25.45445+00:00
 -- url     : https://prove2.me/theorems/e5aa426e-598c-4d11-af3b-d931b1b9f6c6

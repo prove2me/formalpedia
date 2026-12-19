@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_99.Thm_UpperTheory_ConvolutionTheory_R_partB_of_decomposition
 -- name    : UpperTheory.ConvolutionTheory.R.partB_of_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:15:14.25098+00:00
 -- url     : https://prove2.me/theorems/fb99a5c4-7e43-5b9a-b650-30bd8c406669

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_23.Thm_GlobalTheory_ThetaPullback_theta_pull_O1_pow
 -- name    : GlobalTheory.ThetaPullback.theta_pull_O1_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T00:03:41.226937+00:00
 -- url     : https://prove2.me/theorems/33238a0a-091b-5d21-bf5d-a718c47fc8a8

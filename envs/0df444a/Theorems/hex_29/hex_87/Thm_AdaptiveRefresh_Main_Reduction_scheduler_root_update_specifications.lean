@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_87.Thm_AdaptiveRefresh_Main_Reduction_scheduler_root_update_specifications
 -- name    : AdaptiveRefresh.Main.Reduction.scheduler_root_update_specifications
--- status  : Open
+-- status  : Proved
 -- author  : @diandian
 -- created : 2026-12-17T00:29:36.634451+00:00
 -- url     : https://prove2.me/theorems/29878541-88ee-5829-b789-d3d62403c21e

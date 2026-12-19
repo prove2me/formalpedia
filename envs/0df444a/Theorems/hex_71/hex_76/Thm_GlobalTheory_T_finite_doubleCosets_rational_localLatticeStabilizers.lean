@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_76.Thm_GlobalTheory_T_finite_doubleCosets_rational_localLatticeStabilizers
 -- name    : GlobalTheory.T.finite_doubleCosets_rational_localLatticeStabilizers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:07.98337+00:00
 -- url     : https://prove2.me/theorems/7176234d-0f27-5965-b7cf-00a004618f8e

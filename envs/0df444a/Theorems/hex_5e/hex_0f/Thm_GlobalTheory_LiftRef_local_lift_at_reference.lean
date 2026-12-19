@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_0f.Thm_GlobalTheory_LiftRef_local_lift_at_reference
 -- name    : GlobalTheory.LiftRef.local_lift_at_reference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:36:19.203826+00:00
 -- url     : https://prove2.me/theorems/5e0f9298-0651-50d3-b6c1-ee3218a35602

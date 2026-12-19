@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_92.Thm_DelegUnique_corollary_4_1
 -- name    : DelegUnique.corollary_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:57:36.29792+00:00
 -- url     : https://prove2.me/theorems/2392dcb1-4372-5043-8de6-ca2a6b9bd230

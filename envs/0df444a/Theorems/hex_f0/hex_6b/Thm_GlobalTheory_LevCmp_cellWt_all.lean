@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_6b.Thm_GlobalTheory_LevCmp_cellWt_all
 -- name    : GlobalTheory.LevCmp.cellWt_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:02:12.275954+00:00
 -- url     : https://prove2.me/theorems/f06bde58-7119-5f75-be5d-67d007fefeb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_f3.Thm_GlobalTheory_Unfold_mass_genus_local_weights
 -- name    : GlobalTheory.Unfold.mass_genus_local_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:59:01.631705+00:00
 -- url     : https://prove2.me/theorems/80f3c931-8251-5512-b6f3-8531d6d90dfb

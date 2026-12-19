@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_fa.Thm_GlobalTheory_T_cones_of_phi_divisor
 -- name    : GlobalTheory.T.cones_of_phi_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:44:45.207675+00:00
 -- url     : https://prove2.me/theorems/93fa3e63-9979-5301-a5c5-5b7d2e1d3c3c

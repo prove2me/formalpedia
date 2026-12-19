@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_35.Thm_UpperTheory_V_Af_intK
 -- name    : UpperTheory.V.Af.intK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:08:23.096944+00:00
 -- url     : https://prove2.me/theorems/8535cc3c-ffdb-5158-81d1-e142be8f45f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_28.Thm_P2M_GroundTheory_Heights__Heights_Inter_DiagOrdOne_full_a906f0a36e5f
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_DiagOrdOne_full_a906f0a36e5f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:35:57.963643+00:00
 -- url     : https://prove2.me/theorems/44289961-e9ab-5f74-ab80-dd181f4a7317

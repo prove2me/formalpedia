@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_5e.Thm_GlobalTheory_T_eta_eventually_agrees
 -- name    : GlobalTheory.T.eta_eventually_agrees
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:05:24.558029+00:00
 -- url     : https://prove2.me/theorems/a45ec8e0-6474-53bb-a80a-b5dd4853bc58

@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutBP.CompactFormNormalFormDomination.nfTopDomAllJ_of_open
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-18T23:49:50.733754+00:00
+-- url     : https://prove2.me/submissions/8ebc94b4-d6de-4770-be36-c750e849cda6
+
+import Definitions.hex_da.hex_2e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CptCopy2
+import Definitions.hex_69.hex_20.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSETopFinal
+import Definitions.hex_fe.hex_d5.Def_CompanionTheory_AutomorphicTheory_CompactTopologicalForms_JacobiFieldSquareIntegrable
+import Definitions.hex_83.hex_b5.Def_CompanionTheory_AutomorphicTheory_DiscreteGroupWaves_NFTopFormCpt
+import Definitions.hex_f8.hex_2e.Def_CompanionTheory_AutomorphicTheory_CompactTopologicalForms_FinalS
+import Theorems.hex_41.hex_8d.Thm_Formalism_FourierDecayAlt_P_CutBP_CompactFormNormalFormDomination_nfTopDomAllJ_of_cut
+import Theorems.hex_24.hex_f6.Thm_Formalism_FourierDecayAlt_P_CutBP_dominated_L2_operator_bound_holds
+import Theorems.hex_81.hex_8d.Thm_Formalism_FourierDecayAlt_P_CutBP_domination_at_zero_holds
+import Theorems.hex_8c.hex_97.Thm_Formalism_FourierDecayAlt_P_CutBP_domination_measurability_holds
+import Theorems.hex_5b.hex_e9.Thm_Formalism_FourierDecayAlt_P_CutBP_leibniz_vector_estimate_holds
+import Theorems.hex_79.hex_f4.Thm_Formalism_FourierDecayAlt_P_CutBP_nFCoreNS_of_open
+import Theorems.hex_3b.hex_a7.Thm_Formalism_FourierDecayAlt_P_CutBP_nfDomPtwS_of_open
+import Theorems.hex_74.hex_6c.Thm_Formalism_FourierDecayAlt_P_MAx2_R2_hT
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutBP Formalism.FourierDecayAlt.P.CutBP.CompactFormNormalFormDomination
+open Formalism.FourierDecayAlt Formalism.QuantumDeterminants Filter Topology MeasureTheory
+noncomputable section
+namespace Formalism.FourierDecayAlt.P.CutBP.CompactFormNormalFormDomination
+theorem _root_.solution (hT : NFTieHatS) (hH : NFHatProdKBS) : NFTopDomAllJ :=
+  nfTopDomAllJ_of_cut domination_at_zero_holds (nfDomPtwS_of_open leibniz_vector_estimate_holds (nFCoreNS_of_open leibniz_vector_estimate_holds hT hH))
+    dominated_L2_operator_bound_holds domination_measurability_holds
+end Formalism.FourierDecayAlt.P.CutBP.CompactFormNormalFormDomination

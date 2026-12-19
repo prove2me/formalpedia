@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_fd.Thm_WilliamsonShmoys_drawable_extension_by_joining_components__p2m_10785777_128a_4e88_8513_e417451ea141_a2
 -- name    : WilliamsonShmoys.drawable_extension_by_joining_components__p2m_10785777_128a_4e88_8513_e417451ea141_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T08:11:06.102438+00:00
 -- url     : https://prove2.me/theorems/0dfd7289-30fc-4048-8084-2297688a9abc

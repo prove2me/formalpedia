@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_75.Thm_GlobalTheory_CenLocAt_frameAt_of_layer
 -- name    : GlobalTheory.CenLocAt.frameAt_of_layer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:34:59.308487+00:00
 -- url     : https://prove2.me/theorems/20757127-e296-592b-9937-68faf9fbe087

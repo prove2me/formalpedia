@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_fd.Thm_GlobalTheory_CovTop_DegProof_covering_degree_eq_alt
 -- name    : GlobalTheory.CovTop.DegProof.covering_degree_eq_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:09:47.587531+00:00
 -- url     : https://prove2.me/theorems/c0fde31f-613c-5dbd-ac84-6b9eb85d372d

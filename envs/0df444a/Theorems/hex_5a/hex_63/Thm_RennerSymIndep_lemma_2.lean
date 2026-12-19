@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_63.Thm_RennerSymIndep_lemma_2
 -- name    : RennerSymIndep.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:18:40.900694+00:00
 -- url     : https://prove2.me/theorems/5a630ae3-de5d-5406-b42f-dc842aa7b85c

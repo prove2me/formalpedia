@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_18.Thm_GlobalTheory_T_existsGoodGridFrames_of_depthFixed
 -- name    : GlobalTheory.T.existsGoodGridFrames_of_depthFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T04:11:41.466289+00:00
 -- url     : https://prove2.me/theorems/92184f4a-3c53-528b-a8cf-97d830085e3e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_6e.Thm_GlobalTheory_Ord2_root_facts
 -- name    : GlobalTheory.Ord2.root_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:00:30.170355+00:00
 -- url     : https://prove2.me/theorems/a66e6ed5-9b69-5697-9151-059a418cdc1f

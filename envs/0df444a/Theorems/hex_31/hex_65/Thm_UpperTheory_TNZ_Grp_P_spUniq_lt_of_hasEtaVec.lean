@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_65.Thm_UpperTheory_TNZ_Grp_P_spUniq_lt_of_hasEtaVec
 -- name    : UpperTheory.TNZ.Grp.P_spUniq.lt_of_hasEtaVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:48:31.118377+00:00
 -- url     : https://prove2.me/theorems/31658bb1-526f-511d-a5a7-8f6abdffbb44

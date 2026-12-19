@@ -24979,17 +24979,17 @@
 {"parent": "UpperTheory.Gal.Int.Div.satCent_of", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IntegralStructures_ZetaCharacterDivisibility_CharOfZeta", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.Int.Div.satCent_of", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.Int.Div.satCent_of", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IntegralStructures_ZetaCharacterDivisibility_PSatCent", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StSliceBranches", "via": ["statement"]}
-{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StSmallSetBallCover", "via": ["statement"]}
-{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BranchProperAtPointHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StBranchNormalisation", "via": ["statement"]}
-{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BranchProperAtPointHoldsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StSliceBranchInt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StBranchProperAtPoint", "via": ["statement"]}
-{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StCurveBranchLength", "via": ["statement"]}
-{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StRegBallMass", "via": ["statement"]}
-{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StBranchIntDecompose", "via": ["statement"]}
-{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StRegLelongMono", "via": ["statement"]}
+{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StSliceBranches", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StSmallSetBallCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BranchProperAtPointHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StBranchNormalisation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BranchProperAtPointHoldsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StSliceBranchInt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StBranchProperAtPoint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StCurveBranchLength", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StRegBallMass", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StBranchIntDecompose", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.branch_proper_at_point_holds", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StRegLelongMono", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RedCov.Levi.Fr.P_tlY", "child": "Formalism.L2.Pj.OverLa.bc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RedCov.Levi.Fr.P_tlY", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WittFrameReduceRank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RedCov.Levi.Fr.P_tlY", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RatVInjective", "via": ["solution", "statement"]}
@@ -62330,15 +62330,15 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SelfDualSkewIdealLatticeIsSelfDualStatement", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_ExistsPowPrincipalFractionalIdeal", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SelfDualSkewIdealLatticeIsSelfDualStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSplitInert", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k0136", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.LocInh.fund_onto", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "PositivityTheory.LocInh.fund_onto", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation", "via": ["statement"]}
-{"parent": "PositivityTheory.LocInh.fund_onto", "child": "GroundTheory_PAdicHodge_BCrisRegularFinal", "via": ["statement"]}
-{"parent": "PositivityTheory.LocInh.fund_onto", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_NonemptyThetaLOfTied", "via": ["statement"]}
-{"parent": "PositivityTheory.LocInh.fund_onto", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_FilQuot", "via": ["statement"]}
-{"parent": "PositivityTheory.LocInh.fund_onto", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_InvRestrictScalarsMem", "via": ["statement"]}
-{"parent": "PositivityTheory.LocInh.fund_onto", "child": "GroundTheory_PAdicHodge_FundamentalSeqBCris", "via": ["statement"]}
-{"parent": "PositivityTheory.LocInh.fund_onto", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocCoh", "via": ["statement"]}
-{"parent": "PositivityTheory.LocInh.fund_onto", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_AwayExistsSelf", "via": ["statement"]}
+{"parent": "PositivityTheory.LocInh.fund_onto", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.LocInh.fund_onto", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.LocInh.fund_onto", "child": "GroundTheory_PAdicHodge_BCrisRegularFinal", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.LocInh.fund_onto", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_NonemptyThetaLOfTied", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.LocInh.fund_onto", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_FilQuot", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.LocInh.fund_onto", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_InvRestrictScalarsMem", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.LocInh.fund_onto", "child": "GroundTheory_PAdicHodge_FundamentalSeqBCris", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.LocInh.fund_onto", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocCoh", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.LocInh.fund_onto", "child": "Development_WeilBound_CoreStatements_CrystallinePeriodRings_AwayExistsSelf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LkSegUniq.sum_concat_fst", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SquareIntegrableSegments_SegmentSubquotients_ExistsSocleSegmentProductStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LkSegUniq.sum_concat_fst", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeviIrreducibleTensorDecompositionStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LkSegUniq.sum_concat_fst", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IrreducibleAdmissibleGL_69e19a0de021488a", "via": ["solution", "statement"]}

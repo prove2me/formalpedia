@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a0.Thm_GlobalTheory_T_exists_grid_unit_gap_field_contains_values
 -- name    : GlobalTheory.T.exists_grid_unit_gap_field_contains_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:31:14.128102+00:00
 -- url     : https://prove2.me/theorems/e6a0ea06-f592-56cc-8a94-c5aef0b63455

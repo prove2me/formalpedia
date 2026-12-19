@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_df.Thm_GlobalTheory_T_thetaConstantBundle_pow_eight_iso_detHodge_pow_four
 -- name    : GlobalTheory.T.thetaConstantBundle_pow_eight_iso_detHodge_pow_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-17T21:54:56.085585+00:00
 -- url     : https://prove2.me/theorems/53df197d-ad5c-5a71-9bef-78d2108dd515

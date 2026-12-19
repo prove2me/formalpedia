@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ec.Thm_GlobalTheory_T_toricPeriodZeta_of_latticeValue_statements
 -- name    : GlobalTheory.T.toricPeriodZeta_of_latticeValue_statements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:21:09.019401+00:00
 -- url     : https://prove2.me/theorems/58ec32f2-667a-530e-a55e-2ecb188b67fe

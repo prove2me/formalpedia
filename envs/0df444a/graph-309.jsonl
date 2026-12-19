@@ -63742,7 +63742,7 @@
 {"parent": "GlobalTheory.GenTransport.trF_nest", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GenTransport.trF_nest", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GenTransport.trF_nest", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinHomIffLinEnd", "via": ["solution", "statement"]}
-{"parent": "Gabric2026.leaf_bounds", "child": "Gabric2026_Defs", "via": ["statement"]}
+{"parent": "Gabric2026.leaf_bounds", "child": "Gabric2026_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatModel.BaseChangeComb.bc_comb_eig", "child": "P2M_UpperTheory_Reformulated_B_Qe3b_measurePreserving_swapPi__572dad87e320", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatModel.BaseChangeComb.bc_comb_eig", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatModel.BaseChangeComb.bc_comb_eig", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["solution", "statement"]}
@@ -75224,8 +75224,8 @@
 {"parent": "GlobalTheory.FlagMod.FieldFlag.col_tri", "child": "GlobalTheory.ZJ.KerSubgroup.Rel.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagMod.FieldFlag.col_tri", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagMod.FieldFlag.col_tri", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["solution", "statement"]}
-{"parent": "Aird2026.lem_det_bound_GL", "child": "Aird2026_Defs", "via": ["statement"]}
-{"parent": "Aird2026.cor_proj_unit_rank_odd", "child": "Aird2026_Defs", "via": ["statement"]}
+{"parent": "Aird2026.lem_det_bound_GL", "child": "Aird2026_Defs", "via": ["solution", "statement"]}
+{"parent": "Aird2026.cor_proj_unit_rank_odd", "child": "Aird2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HodgeTateLatticeTangentCombinationStatement", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_AmpleOnAbelianBase", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HodgeTateLatticeTangentCombinationStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HodgeTateLatticeTangentCombination", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_CoveringLowDefectBound", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_TamagawaNumberSpecialUnitary", "via": ["statement"]}
@@ -77185,7 +77185,7 @@
 {"parent": "P2M_GlobalTheory_FlagEmb_LineNorm_exists_spMap__bc740137e0b7", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsFrameCover", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_FlagEmb_LineNorm_exists_spMap__bc740137e0b7", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PreModelChartGluing", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_FlagEmb_LineNorm_exists_spMap__bc740137e0b7", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsDominantSpMapOfInjective", "via": ["solution", "statement"]}
-{"parent": "Gabric2026.lem_binary", "child": "Gabric2026_Defs", "via": ["statement"]}
+{"parent": "Gabric2026.lem_binary", "child": "Gabric2026_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HTMap.FP.dom", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLocalFiniteTorsionSplittingStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HTMap.FP.dom", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HTMap.FP.dom", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TorsionCharacterCocycleDescentStatement", "via": ["solution", "statement"]}
@@ -84509,7 +84509,7 @@
 {"parent": "GlobalTheory.SeriesTie.UnivRat.exists_cover", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConjPlNeOfSplit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeriesTie.UnivRat.exists_cover", "child": "Formalism.FourierDecayAlt.P.GeometricRayBounds.nexp", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_warzone_52_b52065311", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Gabric2026.cor_complexity", "child": "Gabric2026_Defs", "via": ["statement"]}
+{"parent": "Gabric2026.cor_complexity", "child": "Gabric2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianSchemeDualNumberEndoEqTranslationStatement", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsHomOfDerivation", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianSchemeDualNumberEndoEqTranslationStatement", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ConstThickeningFieldStructure", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianSchemeDualNumberEndoEqTranslationStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ToroidalCompactificationBis_b38c45fba9756034", "via": ["statement"]}
@@ -89394,7 +89394,7 @@
 {"parent": "OAIQ844VE305", "child": "OAIQ844VE292", "via": ["statement"]}
 {"parent": "OAIQ844VE305", "child": "OAIQ844VE295", "via": ["statement"]}
 {"parent": "OAIQ844VE305", "child": "OAIQ844VE290", "via": ["statement"]}
-{"parent": "Aird2026.relative_matrix_rank_eq", "child": "Aird2026_Defs", "via": ["statement"]}
+{"parent": "Aird2026.relative_matrix_rank_eq", "child": "Aird2026_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VarFlagSpec.spMap_dualMap_id", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VarFlagSpec.spMap_dualMap_id", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VarFlagSpec.spMap_dualMap_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagModelCarriesSameFlagsSpecialiseValuationRing", "via": ["solution", "statement"]}
@@ -91110,7 +91110,7 @@
 {"parent": "GlobalTheory.FlatPairing.exists_primitive", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatPairing.exists_primitive", "child": "GlobalTheory.BadShare.exists_primitive", "via": ["statement"]}
 {"parent": "GlobalTheory.FlatPairing.exists_primitive", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
-{"parent": "Aird2026.prop_unit_rank", "child": "Aird2026_Defs", "via": ["statement"]}
+{"parent": "Aird2026.prop_unit_rank", "child": "Aird2026_Defs", "via": ["solution", "statement"]}
 {"parent": "OAIQ844VE302", "child": "OAIQ844VE294", "via": ["statement"]}
 {"parent": "OAIQ844VE302", "child": "OAIQ844VE291", "via": ["statement"]}
 {"parent": "OAIQ844VE302", "child": "OAIQ844VE290", "via": ["statement"]}
@@ -91699,7 +91699,7 @@
 {"parent": "GlobalTheory.CuspAllEmb.transfer", "child": "GlobalTheory.ShFam.Descent.Wit.transfer", "via": ["statement"]}
 {"parent": "GlobalTheory.CuspAllEmb.transfer", "child": "GlobalTheory.KeyBasis.transfer", "via": ["statement"]}
 {"parent": "GlobalTheory.CuspAllEmb.transfer", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RdIndepOfLawsM", "via": ["solution", "statement"]}
-{"parent": "Gabric2026.lower_bound_large", "child": "Gabric2026_Defs", "via": ["statement"]}
+{"parent": "Gabric2026.lower_bound_large", "child": "Gabric2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FlagSpaceUniqueLiftAnyFieldStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsLieBase", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FlagSpaceUniqueLiftAnyFieldStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FlagSpaceUniqueLiftAnyField", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FlagSpaceUniqueLiftAnyFieldStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EigenFrameBasePointLiftsUniqueFlagSpace", "via": ["statement"]}
@@ -96166,8 +96166,8 @@
 {"parent": "GlobalTheory.ThetaSquareIntegrable.form_ofWeight", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_DifferentiableOnOfTendstoLocallyUniformlyOn", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSquareIntegrable.form_ofWeight", "child": "GlobalTheory.Toroidal.IsMonomial.coord", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSquareIntegrable.form_ofWeight", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPeriodChartDualRiemannStatement", "via": ["solution", "statement"]}
-{"parent": "Moise.abstractComplex_realization", "child": "Moise_EuclideanComplex", "via": ["statement"]}
-{"parent": "Moise.abstractComplex_realization", "child": "Moise_AbstractComplex", "via": ["statement"]}
+{"parent": "Moise.abstractComplex_realization", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
+{"parent": "Moise.abstractComplex_realization", "child": "Moise_AbstractComplex", "via": ["solution", "statement"]}
 {"parent": "CVQC_StatePreparation_c577613c51", "child": "CVQC_QuantumCircuits_f14e465ba9", "via": ["statement"]}
 {"parent": "CVQC_StatePreparation_c577613c51", "child": "CVQC_StatePreparation_6d29aad93b", "via": ["statement"]}
 {"parent": "CVQC_StatePreparation_c577613c51", "child": "CVQC_StatePreparation_47516077c8", "via": ["statement"]}

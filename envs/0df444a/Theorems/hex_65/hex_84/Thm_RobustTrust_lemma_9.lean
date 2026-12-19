@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_84.Thm_RobustTrust_lemma_9
 -- name    : RobustTrust.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:41:14.491714+00:00
 -- url     : https://prove2.me/theorems/65844614-b701-5de2-b316-aeec464e11a4

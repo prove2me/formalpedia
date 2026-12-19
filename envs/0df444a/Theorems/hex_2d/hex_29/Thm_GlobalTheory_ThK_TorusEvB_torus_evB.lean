@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_29.Thm_GlobalTheory_ThK_TorusEvB_torus_evB
 -- name    : GlobalTheory.ThK.TorusEvB.torus_evB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:41:05.87162+00:00
 -- url     : https://prove2.me/theorems/2d299060-58df-55fe-b2d0-db9561a253f8

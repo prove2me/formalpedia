@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_0b.Thm_UpperTheory_V_Loc_laConv
 -- name    : UpperTheory.V.Loc.laConv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:19:57.750495+00:00
 -- url     : https://prove2.me/theorems/050b22df-a794-5d1c-8d5e-d4c10f9add2e

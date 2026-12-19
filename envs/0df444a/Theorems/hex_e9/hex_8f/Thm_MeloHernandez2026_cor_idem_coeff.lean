@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_8f.Thm_MeloHernandez2026_cor_idem_coeff
 -- name    : MeloHernandez2026.cor_idem_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T10:34:24.772557+00:00
 -- url     : https://prove2.me/theorems/e98f2b3d-f6b5-5a57-8093-375659b24f9a

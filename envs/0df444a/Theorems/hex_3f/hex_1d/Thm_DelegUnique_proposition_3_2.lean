@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_1d.Thm_DelegUnique_proposition_3_2
 -- name    : DelegUnique.proposition_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:57:46.620513+00:00
 -- url     : https://prove2.me/theorems/3f1d3e73-3709-5236-be49-820f753b1ed5

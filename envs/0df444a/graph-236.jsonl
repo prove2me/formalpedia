@@ -58350,7 +58350,7 @@
 {"parent": "TCS500.Atlas.TCS6676", "child": "TCS500_C_Circuits", "via": ["statement"]}
 {"parent": "QLSSimOpt_Compile", "child": "QLSSimOpt_Transducer", "via": ["statement"]}
 {"parent": "QLSSimOpt_Compile", "child": "QLSSimOpt_QueryModel", "via": ["statement"]}
-{"parent": "GMProbEnc.theorem_5_1", "child": "GMProbEnc_Security", "via": ["statement"]}
+{"parent": "GMProbEnc.theorem_5_1", "child": "GMProbEnc_Security", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3519", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2954", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GRHLean.IsRootChoice.classInner_eq_fibre_mean", "child": "GRHLeanT339", "via": ["solution", "statement"]}
@@ -77897,10 +77897,10 @@
 {"parent": "FaginSpectra.lemma_28", "child": "FaginSpectra_Logic", "via": ["statement"]}
 {"parent": "FaginSpectra.lemma_28", "child": "FaginSpectra_Binary", "via": ["statement"]}
 {"parent": "FaginSpectra.lemma_28", "child": "FaginSpectra_TM", "via": ["statement"]}
-{"parent": "MultiQHT.proposition_6_1", "child": "HayashiHoeffding_IsDensityOp", "via": ["statement"]}
-{"parent": "MultiQHT.proposition_6_1", "child": "MultiQHT_Operators", "via": ["statement"]}
-{"parent": "MultiQHT.proposition_6_1", "child": "QAlgorithms_Papers_Independent_Next46_P02", "via": ["statement"]}
-{"parent": "MultiQHT.proposition_6_1", "child": "MultiQHT_Testing", "via": ["statement"]}
+{"parent": "MultiQHT.proposition_6_1", "child": "HayashiHoeffding_IsDensityOp", "via": ["solution", "statement"]}
+{"parent": "MultiQHT.proposition_6_1", "child": "MultiQHT_Operators", "via": ["solution", "statement"]}
+{"parent": "MultiQHT.proposition_6_1", "child": "QAlgorithms_Papers_Independent_Next46_P02", "via": ["solution", "statement"]}
+{"parent": "MultiQHT.proposition_6_1", "child": "MultiQHT_Testing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.LocSrc.om_Phi", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SeeSawLocalSourceLevelCharacter", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.LocSrc.om_Phi", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.LocSrc.om_Phi", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["solution", "statement"]}
@@ -85563,7 +85563,7 @@
 {"parent": "Formalism.L2.Col.updn_den", "child": "Formalism_LocalToGlobal_Columns_TiedUpDnLoc", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.updn_den", "child": "Formalism_LocalToGlobal_Columns_TiedLv", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.updn_den", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
-{"parent": "Prove2MeClawPathPerfect.claw_counterexample", "child": "Prove2MeClawPathPerfect", "via": ["statement"]}
+{"parent": "Prove2MeClawPathPerfect.claw_counterexample", "child": "Prove2MeClawPathPerfect", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3201", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BotMatch.exists_pure", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BoxGraphGraphHeis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BotMatch.exists_pure", "child": "Development_AutomorphicArithmetic_LocalEmbeddings_BotPure", "via": ["solution", "statement"]}
@@ -89286,7 +89286,7 @@
 {"parent": "GlobalTheory.T.besselLink_kappa_preserves_supported_matrices", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SmallPair", "via": ["solution", "statement"]}
 {"parent": "QMACollapse_Crypto", "child": "QMACollapse_Registers", "via": ["statement"]}
 {"parent": "TCS500.Atlas.TCS5773", "child": "TCS500_A_Automata", "via": ["statement"]}
-{"parent": "Prove2MeLassalleStrictLogConcavity.strict_log_concavity", "child": "Prove2MeLassalleStrictLogConcavity", "via": ["statement"]}
+{"parent": "Prove2MeLassalleStrictLogConcavity.strict_log_concavity", "child": "Prove2MeLassalleStrictLogConcavity", "via": ["solution", "statement"]}
 {"parent": "TriangleMagic.theorem_10", "child": "TriangleMagic_Basic", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LintegralConjNormalizerEqConstMulHaarStatement", "child": "Formalism.L2.Pj.OverLa.bc", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LintegralConjNormalizerEqConstMulHaarStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLv", "via": ["statement"]}
@@ -91954,10 +91954,10 @@
 {"parent": "PositivityTheory.Rg.Sw.Glob.DHolH.aestronglyMeasurable_thS", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_IntegrableAbsThetaToReal", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.Glob.DHolH.aestronglyMeasurable_thS", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.Glob.DHolH.aestronglyMeasurable_thS", "child": "ReciprocityTheory.ChartRestriction.G.I2.DimB.descend", "via": ["solution", "statement"]}
-{"parent": "MultiQHT.proposition_6_3", "child": "HayashiHoeffding_IsDensityOp", "via": ["statement"]}
-{"parent": "MultiQHT.proposition_6_3", "child": "MultiQHT_Operators", "via": ["statement"]}
-{"parent": "MultiQHT.proposition_6_3", "child": "QAlgorithms_Papers_Independent_Next46_P02", "via": ["statement"]}
-{"parent": "MultiQHT.proposition_6_3", "child": "MultiQHT_Testing", "via": ["statement"]}
+{"parent": "MultiQHT.proposition_6_3", "child": "HayashiHoeffding_IsDensityOp", "via": ["solution", "statement"]}
+{"parent": "MultiQHT.proposition_6_3", "child": "MultiQHT_Operators", "via": ["solution", "statement"]}
+{"parent": "MultiQHT.proposition_6_3", "child": "QAlgorithms_Papers_Independent_Next46_P02", "via": ["solution", "statement"]}
+{"parent": "MultiQHT.proposition_6_3", "child": "MultiQHT_Testing", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3303", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Prove2MeFeldheimWeightedTail.unbounded_weighted_tail_ratio", "child": "Prove2MeFeldheimWeightedTail", "via": ["statement"]}
 {"parent": "InfoCausalityTLM.eq_9_10", "child": "InfoCausalityTLM_Box", "via": ["solution", "statement"]}

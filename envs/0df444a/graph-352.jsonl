@@ -3968,10 +3968,6 @@
 {"parent": "BKMultiUnit.proposition_3_1", "child": "BKMultiUnit.proposition_4_1", "via": ["solution"]}
 {"parent": "BKMultiUnit.proposition_3_1", "child": "BKMultiUnit.balanced_truncExp_opt", "via": ["solution"]}
 {"parent": "BKMultiUnit.proposition_3_1", "child": "BKMultiUnit.balanced_reserve_revenue", "via": ["solution"]}
-{"parent": "FairCoreImputations.theorem_8", "child": "AssignmentGame.CoreLP.coalition_rational_of_dual_feasible", "via": ["solution"]}
-{"parent": "FairCoreImputations.theorem_8", "child": "AssignmentGame.CoreLP.core_eq_dual_optimal", "via": ["solution"]}
-{"parent": "MultidimBFM.theorem_4_7", "child": "SantaClausNSW_MaxMin_Machine", "via": ["solution"]}
-{"parent": "MultidimBFM.theorem_4_7", "child": "MechanismDesign.IncentiveCompat.revenue_equivalence", "via": ["solution"]}
 {"parent": "BKMultiUnit.lemma_E_5", "child": "BKMultiUnit.order_statistic_quantile_law", "via": ["solution"]}
 {"parent": "BKMultiUnit.lemma_E_5", "child": "BKMultiUnit.order_statistic_moments", "via": ["solution"]}
 {"parent": "GlobalTheory.SecQuot.valR_secM_eq_mul_pow", "child": "GlobalTheory.SecQuot.mem_of_top_le", "via": ["solution"]}
@@ -9013,8 +9009,6 @@
 {"parent": "GlobalTheory.FlatModel.glueSt_of", "child": "GlobalTheory.AbLaw.SecKernel.Computes.refine", "via": ["solution"]}
 {"parent": "GlobalTheory.FlatModel.glueSt_of", "child": "GlobalTheory.ZH.TwSec.Cob.refine", "via": ["solution"]}
 {"parent": "GlobalTheory.FlatModel.glueSt_of", "child": "GlobalTheory.T.restriction_statement_holds", "via": ["solution"]}
-{"parent": "FairCoreImputations.theorem_11", "child": "AssignmentGame.CoreLP.coalition_rational_of_dual_feasible", "via": ["solution"]}
-{"parent": "FairCoreImputations.theorem_11", "child": "AssignmentGame.CoreLP.core_eq_dual_optimal", "via": ["solution"]}
 {"parent": "GlobalTheory.PotIso.conn_of_iso", "child": "GlobalTheory.fracKaehlerBasis_apply", "via": ["solution"]}
 {"parent": "GlobalTheory.PotIso.conn_of_iso", "child": "GlobalTheory.KuennethOne.rs_self", "via": ["solution"]}
 {"parent": "GlobalTheory.PotIso.conn_of_iso", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537", "via": ["solution"]}
@@ -67161,8 +67155,6 @@
 {"parent": "CCProphetSec.theorem_C_1", "child": "CCProphetSec.theorem_C_1_lower", "via": ["solution"]}
 {"parent": "CCProphetSec.theorem_C_1", "child": "CCProphetSec_Achieves", "via": ["solution"]}
 {"parent": "CCProphetSec.theorem_C_1", "child": "CCProphetSec_alpha41", "via": ["solution"]}
-{"parent": "FairCoreImputations.theorem_10", "child": "AssignmentGame.CoreLP.coalition_rational_of_dual_feasible", "via": ["solution"]}
-{"parent": "FairCoreImputations.theorem_10", "child": "AssignmentGame.CoreLP.core_eq_dual_optimal", "via": ["solution"]}
 {"parent": "CarbonPricingTraffic.corollary_4_3", "child": "CarbonPricingTraffic.theorem_4_1", "via": ["solution"]}
 {"parent": "CarbonPricingTraffic.corollary_4_3", "child": "CarbonPricingTraffic_Smoothness", "via": ["solution"]}
 {"parent": "CarbonPricingTraffic.corollary_4_3", "child": "Kakutani1941.FixedPoint.kakutani_fixed_point", "via": ["solution"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_6d.Thm_GlobalTheory_T_theta_triple_local_part_case_b_fourth
 -- name    : GlobalTheory.T.theta_triple_local_part_case_b_fourth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:31:32.42808+00:00
 -- url     : https://prove2.me/theorems/b36d269c-f946-5658-8f6c-2e970bc6ea58

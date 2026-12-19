@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_fe.Thm_UpperTheory_V_Af_satR
 -- name    : UpperTheory.V.Af.satR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:03:38.583875+00:00
 -- url     : https://prove2.me/theorems/e1fe327c-13e7-5175-989b-c5b5b70ed9b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_3d.Thm_GlobalTheory_Mum_exists_secs_of_intFam
 -- name    : GlobalTheory.Mum.exists_secs_of_intFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T03:00:06.826408+00:00
 -- url     : https://prove2.me/theorems/4b3d7364-d189-5b23-bb2a-fde98dd53168

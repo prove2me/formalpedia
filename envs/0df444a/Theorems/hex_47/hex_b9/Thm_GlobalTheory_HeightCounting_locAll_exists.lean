@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_b9.Thm_GlobalTheory_HeightCounting_locAll_exists
 -- name    : GlobalTheory.HeightCounting.locAll_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:04:20.878267+00:00
 -- url     : https://prove2.me/theorems/47b97c05-7400-53e3-bc64-8bea88b4bcbc

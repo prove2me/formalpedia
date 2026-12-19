@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_fa.Thm_WilliamsonShmoys_planar_disconnected_edge_augmentation__p2m_5d6c09bb_0ad5_47bc_b88e_37408079b780_a1
 -- name    : WilliamsonShmoys.planar_disconnected_edge_augmentation__p2m_5d6c09bb_0ad5_47bc_b88e_37408079b780_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T02:50:33.275811+00:00
 -- url     : https://prove2.me/theorems/1efa1232-6c19-4874-b61b-a7d00db43bc9

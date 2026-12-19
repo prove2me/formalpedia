@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_0e.Thm_UpperTheory_cusp_sections_over_coefficient_extension
 -- name    : UpperTheory.cusp_sections_over_coefficient_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:30:54.728755+00:00
 -- url     : https://prove2.me/theorems/fb0e7cc5-0c3a-56ce-9980-77efb7e89129

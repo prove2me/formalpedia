@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_3a.Thm_GlobalTheory_MixHt_StepVal_recVal_eq_of_same
 -- name    : GlobalTheory.MixHt.StepVal.recVal_eq_of_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:43:50.762247+00:00
 -- url     : https://prove2.me/theorems/e43a291b-c102-509e-be99-1c007731e72a

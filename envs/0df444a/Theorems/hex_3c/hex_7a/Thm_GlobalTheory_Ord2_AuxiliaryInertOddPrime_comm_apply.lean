@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_7a.Thm_GlobalTheory_Ord2_AuxiliaryInertOddPrime_comm_apply
 -- name    : GlobalTheory.Ord2.AuxiliaryInertOddPrime.comm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:07:16.576867+00:00
 -- url     : https://prove2.me/theorems/3c7a8e1f-90c7-5da2-b1c4-7800cffd2f7f

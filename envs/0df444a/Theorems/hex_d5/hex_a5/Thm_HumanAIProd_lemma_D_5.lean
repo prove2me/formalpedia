@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a5.Thm_HumanAIProd_lemma_D_5
 -- name    : HumanAIProd.lemma_D_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T20:56:05.78949+00:00
 -- url     : https://prove2.me/theorems/d5a5a761-3bc9-56cd-a6a7-89f53d905f27

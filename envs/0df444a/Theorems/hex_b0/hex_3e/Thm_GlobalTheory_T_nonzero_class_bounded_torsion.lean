@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_3e.Thm_GlobalTheory_T_nonzero_class_bounded_torsion
 -- name    : GlobalTheory.T.nonzero_class_bounded_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:58:32.154793+00:00
 -- url     : https://prove2.me/theorems/b03e43de-278c-5ba0-a03b-81d5dc0f02df

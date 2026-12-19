@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_62.Thm_GlobalTheory_Ord2_galoisRepRankTwoTateDual_upperTriangular_decompGroup
 -- name    : GlobalTheory.Ord2.galoisRepRankTwoTateDual_upperTriangular_decompGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:57:54.872676+00:00
 -- url     : https://prove2.me/theorems/4b62d1e4-158c-5db7-9017-247f28800979

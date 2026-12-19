@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ec.Thm_GlobalTheory_ThK_LemF_InfLevi_ei_levi
 -- name    : GlobalTheory.ThK.LemF.InfLevi.ei_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:52:59.530128+00:00
 -- url     : https://prove2.me/theorems/82ecb8cd-e419-5926-847a-59e994588a3b

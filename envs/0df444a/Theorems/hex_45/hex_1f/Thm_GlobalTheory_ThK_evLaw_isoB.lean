@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_1f.Thm_GlobalTheory_ThK_evLaw_isoB
 -- name    : GlobalTheory.ThK.evLaw_isoB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:37:05.740465+00:00
 -- url     : https://prove2.me/theorems/451f602f-9911-55b2-b45b-e24635683eec

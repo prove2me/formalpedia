@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_c1.Thm_UpperTheory_V_Hi_Up_pt_unit
 -- name    : UpperTheory.V.Hi.Up.pt_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:20:54.874488+00:00
 -- url     : https://prove2.me/theorems/d6c19381-99b2-5e6b-b937-a5c0e519b92e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_f0.Thm_GlobalTheory_T_finite_rationalIsometries_fixing_frames_conjStabilizer
 -- name    : GlobalTheory.T.finite_rationalIsometries_fixing_frames_conjStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:50.361654+00:00
 -- url     : https://prove2.me/theorems/68f0dfbd-9901-5c53-8088-f4edc039ec6d

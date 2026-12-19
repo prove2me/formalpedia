@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_35.Thm_SelfIntersectionVolumeEstimates_height_lower_bound_general
 -- name    : SelfIntersectionVolumeEstimates.height_lower_bound_general
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T04:18:01.698538+00:00
 -- url     : https://prove2.me/theorems/cc358bda-81e7-5711-8558-4fe3e5d043ad

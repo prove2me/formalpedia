@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e2.Thm_UpperTheory_V_Ws_phiIsPsi
 -- name    : UpperTheory.V.Ws.phiIsPsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:05:24.143085+00:00
 -- url     : https://prove2.me/theorems/2de2a4f6-0d03-5d5c-afe6-5c9805c18d71

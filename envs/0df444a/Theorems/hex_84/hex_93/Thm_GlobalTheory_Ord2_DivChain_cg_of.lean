@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_93.Thm_GlobalTheory_Ord2_DivChain_cg_of
 -- name    : GlobalTheory.Ord2.DivChain.cg_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:33:23.932778+00:00
 -- url     : https://prove2.me/theorems/8493a950-ce0e-5f37-a9c8-3444150e8692

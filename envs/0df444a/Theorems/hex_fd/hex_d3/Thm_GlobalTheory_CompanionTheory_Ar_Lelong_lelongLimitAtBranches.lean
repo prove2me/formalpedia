@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d3.Thm_GlobalTheory_CompanionTheory_Ar_Lelong_lelongLimitAtBranches
 -- name    : GlobalTheory.CompanionTheory.Ar.Lelong.lelongLimitAtBranches
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:39:19.298403+00:00
 -- url     : https://prove2.me/theorems/fdd3ca80-96e7-5b3a-b34c-99694d550c9e

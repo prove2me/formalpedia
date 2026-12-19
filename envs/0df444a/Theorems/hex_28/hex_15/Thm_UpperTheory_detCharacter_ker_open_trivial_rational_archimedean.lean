@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_15.Thm_UpperTheory_detCharacter_ker_open_trivial_rational_archimedean
 -- name    : UpperTheory.detCharacter_ker_open_trivial_rational_archimedean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:09:23.485757+00:00
 -- url     : https://prove2.me/theorems/28151041-5aa8-580b-8845-31a1c1302c46

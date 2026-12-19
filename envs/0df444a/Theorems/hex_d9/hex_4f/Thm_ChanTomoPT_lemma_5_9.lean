@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_4f.Thm_ChanTomoPT_lemma_5_9
 -- name    : ChanTomoPT.lemma_5_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:54:38.710285+00:00
 -- url     : https://prove2.me/theorems/d94f1015-9175-59e0-a7ce-69d30db96875

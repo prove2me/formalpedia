@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_0b.Thm_P2M_GroundTheory_Heights__Heights_Inter_LineFibreBlocks_full_fad06207f465
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_LineFibreBlocks_full_fad06207f465
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:36.257249+00:00
 -- url     : https://prove2.me/theorems/3b0b24bd-5559-57d6-a926-6ee68e30e4e8

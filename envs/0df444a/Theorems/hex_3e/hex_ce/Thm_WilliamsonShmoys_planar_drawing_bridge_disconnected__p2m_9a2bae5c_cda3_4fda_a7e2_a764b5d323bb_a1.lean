@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ce.Thm_WilliamsonShmoys_planar_drawing_bridge_disconnected__p2m_9a2bae5c_cda3_4fda_a7e2_a764b5d323bb_a1
 -- name    : WilliamsonShmoys.planar_drawing_bridge_disconnected__p2m_9a2bae5c_cda3_4fda_a7e2_a764b5d323bb_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T21:02:16.677267+00:00
 -- url     : https://prove2.me/theorems/3eced331-e15d-452f-ac43-a684696313f5

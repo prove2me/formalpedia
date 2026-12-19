@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_7c.Thm_NetTraffic_OnOffStable_lemma_3
 -- name    : NetTraffic.OnOffStable.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T02:14:41.882716+00:00
 -- url     : https://prove2.me/theorems/017cc982-c4bc-4049-aba6-efad558ea7aa

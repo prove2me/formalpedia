@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_99.Thm_P2M_UpperTheory_GalN_V_mkCsd__c498ab64796d
 -- name    : P2M_UpperTheory_GalN_V_mkCsd__c498ab64796d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:30:51.675707+00:00
 -- url     : https://prove2.me/theorems/14994627-b410-53c1-a245-526b7e668ec9

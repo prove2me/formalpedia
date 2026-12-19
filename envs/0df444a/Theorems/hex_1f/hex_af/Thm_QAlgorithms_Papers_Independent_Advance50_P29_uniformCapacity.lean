@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_af.Thm_QAlgorithms_Papers_Independent_Advance50_P29_uniformCapacity
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.uniformCapacity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:10:54.312118+00:00
 -- url     : https://prove2.me/theorems/1fafa79f-bf3b-469e-a698-0668df024c19

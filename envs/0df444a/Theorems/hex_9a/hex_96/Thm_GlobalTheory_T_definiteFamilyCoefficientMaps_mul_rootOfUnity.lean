@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_96.Thm_GlobalTheory_T_definiteFamilyCoefficientMaps_mul_rootOfUnity
 -- name    : GlobalTheory.T.definiteFamilyCoefficientMaps_mul_rootOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:09:43.168903+00:00
 -- url     : https://prove2.me/theorems/9a966ac1-7d32-527e-b70e-5f09b9968173

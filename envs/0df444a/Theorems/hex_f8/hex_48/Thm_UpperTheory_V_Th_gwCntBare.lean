@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_48.Thm_UpperTheory_V_Th_gwCntBare
 -- name    : UpperTheory.V.Th.gwCntBare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:07:20.550619+00:00
 -- url     : https://prove2.me/theorems/f8483d9b-953f-5fd1-a8d2-f4e83610b97f

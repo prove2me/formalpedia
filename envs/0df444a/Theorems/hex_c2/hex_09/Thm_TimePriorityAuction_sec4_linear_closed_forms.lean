@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_09.Thm_TimePriorityAuction_sec4_linear_closed_forms
 -- name    : TimePriorityAuction.sec4_linear_closed_forms
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:17:53.957996+00:00
 -- url     : https://prove2.me/theorems/c20942f6-0a91-5ead-985f-c978f5aa7060

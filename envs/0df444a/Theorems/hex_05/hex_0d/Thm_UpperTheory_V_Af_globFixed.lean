@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_0d.Thm_UpperTheory_V_Af_globFixed
 -- name    : UpperTheory.V.Af.globFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T10:19:00.342151+00:00
 -- url     : https://prove2.me/theorems/050d992c-2fb0-50d6-a9e7-0fb2aba2b52a

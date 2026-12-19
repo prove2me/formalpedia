@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_58.Thm_GlobalTheory_StabLawA_evalA_stab_law
 -- name    : GlobalTheory.StabLawA.evalA_stab_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:45:39.722007+00:00
 -- url     : https://prove2.me/theorems/a45806ac-2534-5188-989e-9092c5d00996

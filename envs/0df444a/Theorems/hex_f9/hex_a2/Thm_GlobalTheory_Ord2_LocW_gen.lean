@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a2.Thm_GlobalTheory_Ord2_LocW_gen
 -- name    : GlobalTheory.Ord2.LocW.gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:29:20.325154+00:00
 -- url     : https://prove2.me/theorems/f9a279cd-240c-583a-be7c-046c7d4e149b

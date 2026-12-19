@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_98.Thm_UpperTheory_TNZ_Grp_P_TzE_step_TzE_of
 -- name    : UpperTheory.TNZ.Grp.P_TzE.step_TzE_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:17:40.832249+00:00
 -- url     : https://prove2.me/theorems/519851ef-c1f4-503b-94f8-a573a90ec843

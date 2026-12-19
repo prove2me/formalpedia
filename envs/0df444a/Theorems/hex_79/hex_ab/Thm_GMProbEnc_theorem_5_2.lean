@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ab.Thm_GMProbEnc_theorem_5_2
 -- name    : GMProbEnc.theorem_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:23:19.914512+00:00
 -- url     : https://prove2.me/theorems/79abc9b6-d5e9-5cae-8d92-20e5f82b38b7

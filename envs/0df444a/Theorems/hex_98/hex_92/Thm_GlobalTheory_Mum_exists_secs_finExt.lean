@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_92.Thm_GlobalTheory_Mum_exists_secs_finExt
 -- name    : GlobalTheory.Mum.exists_secs_finExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T03:09:14.173587+00:00
 -- url     : https://prove2.me/theorems/989271ee-ad92-5dd0-90e6-67bec20bc585

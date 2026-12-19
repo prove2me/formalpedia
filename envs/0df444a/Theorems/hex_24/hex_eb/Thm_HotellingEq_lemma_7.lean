@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_eb.Thm_HotellingEq_lemma_7
 -- name    : HotellingEq.lemma_7
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:11:32.31328+00:00
 -- url     : https://prove2.me/theorems/24ebb8c6-3188-5fbb-b95a-28e376150c6c

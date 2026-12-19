@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a3.Thm_UpperTheory_TNZ_Grp_step_ccBasic
 -- name    : UpperTheory.TNZ.Grp.step_ccBasic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:24:07.521717+00:00
 -- url     : https://prove2.me/theorems/52a3f9f7-58f5-5e2d-bd6f-f12f4d52de92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ff.Thm_GlobalTheory_TwAtt_normV_injective
 -- name    : GlobalTheory.TwAtt.normV_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:12:38.84757+00:00
 -- url     : https://prove2.me/theorems/29ffe104-b9ec-5c44-b71f-383ce04f94c0

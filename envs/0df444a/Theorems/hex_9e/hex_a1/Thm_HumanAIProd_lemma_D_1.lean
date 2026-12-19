@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a1.Thm_HumanAIProd_lemma_D_1
 -- name    : HumanAIProd.lemma_D_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T20:49:55.922714+00:00
 -- url     : https://prove2.me/theorems/9ea1aef1-af64-5a04-941d-815115a7c514

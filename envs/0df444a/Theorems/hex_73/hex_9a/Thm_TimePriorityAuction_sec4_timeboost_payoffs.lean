@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_9a.Thm_TimePriorityAuction_sec4_timeboost_payoffs
 -- name    : TimePriorityAuction.sec4_timeboost_payoffs
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:14:33.07727+00:00
 -- url     : https://prove2.me/theorems/739a15d8-b65d-5def-8222-5dd3bad667ae

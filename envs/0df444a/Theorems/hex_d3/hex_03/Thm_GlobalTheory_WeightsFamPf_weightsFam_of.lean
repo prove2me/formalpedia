@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_03.Thm_GlobalTheory_WeightsFamPf_weightsFam_of
 -- name    : GlobalTheory.WeightsFamPf.weightsFam_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T01:08:29.497638+00:00
 -- url     : https://prove2.me/theorems/d30325c6-1d25-59d4-af6f-bb1c7e88d1d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_f7.Thm_GlobalTheory_ThK_IsoZero_iso_zero
 -- name    : GlobalTheory.ThK.IsoZero.iso_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:15:36.608336+00:00
 -- url     : https://prove2.me/theorems/9bf7e4ca-0e27-558e-b02b-0056ee708c01

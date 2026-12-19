@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e7.Thm_UpperTheory_V_Br_bcAtt0
 -- name    : UpperTheory.V.Br.bcAtt0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:07:55.501157+00:00
 -- url     : https://prove2.me/theorems/0ee78c55-e923-5acc-8a58-4cbbe4f9812c

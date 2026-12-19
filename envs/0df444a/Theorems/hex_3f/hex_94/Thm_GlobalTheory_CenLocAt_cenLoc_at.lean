@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_94.Thm_GlobalTheory_CenLocAt_cenLoc_at
 -- name    : GlobalTheory.CenLocAt.cenLoc_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:00:54.853854+00:00
 -- url     : https://prove2.me/theorems/3f94284d-85ac-5b18-97db-b217d226040a

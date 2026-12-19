@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d1.Thm_GlobalTheory_T_galoisHom_zl_lipschitz_of_ker_le_linearGroup
 -- name    : GlobalTheory.T.galoisHom_zl_lipschitz_of_ker_le_linearGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:17:13.026978+00:00
 -- url     : https://prove2.me/theorems/ebd17917-2996-55cb-a3d8-5aa7e015ee31

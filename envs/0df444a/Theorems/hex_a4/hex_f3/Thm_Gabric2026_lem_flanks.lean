@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f3.Thm_Gabric2026_lem_flanks
 -- name    : Gabric2026.lem_flanks
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T21:04:55.745514+00:00
 -- url     : https://prove2.me/theorems/a4f3336d-a536-5989-a9de-3b6513d4bfb8

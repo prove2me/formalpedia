@@ -89064,25 +89064,25 @@
 {"parent": "GlobalTheory.QHalfLat.isIntM_adj_iff_mem_latP", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_PrimeDvdAbsNormHalfDifferent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QHalfLat.isIntM_adj_iff_mem_latP", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QHalfLat.isIntM_adj_iff_mem_latP", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_FamilyGroupSumFactorsWeightAmplitude", "via": ["statement"]}
-{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GlobSet", "via": ["statement"]}
+{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_FamilyGroupSumFactorsWeightAmplitude", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GlobSet", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NGRowClose.close", "child": "MassDataMassesW.NLev.close", "via": ["statement"]}
-{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyGroupSumFactorsRowWeightAmplitudeProofStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CorankOnePairsNonGenericRowBoundOfRemainingPremiStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyLocalObjectsExistAtTermsProofStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NongenericRowStatementsOfFamilyStatementsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.NGRowClose.close", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.NGRowClose.close", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_DataInst", "via": ["statement"]}
-{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NonGenericCorankOneTermsFamilyCutByDefectStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CorankOneNonGenericRowBoundClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.NGRowClose.close", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.NGRowClose.close", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_InVolumesAtOfSWS", "via": ["statement"]}
-{"parent": "GlobalTheory.NGRowClose.close", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NGVanish", "via": ["statement"]}
-{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyRowWeightSumUnfoldingIdentityProofStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyGenericMassPositiveBoundedProofStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.NGRowClose.close", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NGAnalytic", "via": ["statement"]}
-{"parent": "GlobalTheory.NGRowClose.close", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FamDefs", "via": ["statement"]}
-{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_StepAnalyticConstantsP", "via": ["statement"]}
+{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyGroupSumFactorsRowWeightAmplitudeProofStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CorankOnePairsNonGenericRowBoundOfRemainingPremiStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyLocalObjectsExistAtTermsProofStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NongenericRowStatementsOfFamilyStatementsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NGRowClose.close", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NGRowClose.close", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_DataInst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NonGenericCorankOneTermsFamilyCutByDefectStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CorankOneNonGenericRowBoundClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NGRowClose.close", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NGRowClose.close", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_InVolumesAtOfSWS", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NGRowClose.close", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NGVanish", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyRowWeightSumUnfoldingIdentityProofStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FamilyGenericMassPositiveBoundedProofStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NGRowClose.close", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NGAnalytic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NGRowClose.close", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FamDefs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NGRowClose.close", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_StepAnalyticConstantsP", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.PointSurjectivity.isZero_homology_supp_singleton", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_IsAffineOpenBiInfOfLe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.PointSurjectivity.isZero_homology_supp_singleton", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.PointSurjectivity.isZero_homology_supp_singleton", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_CechSliceAcyclicOfTruncation", "via": ["solution", "statement"]}

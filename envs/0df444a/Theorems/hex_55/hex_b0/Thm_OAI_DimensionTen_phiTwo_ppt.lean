@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_b0.Thm_OAI_DimensionTen_phiTwo_ppt
 -- name    : OAI.DimensionTen.phiTwo_ppt
--- status  : Open
+-- status  : Proved
 -- author  : @elem
 -- created : 2026-10-10T10:56:26.266054+00:00
 -- url     : https://prove2.me/theorems/55b081a5-99f6-442a-8b16-29da627d15a9

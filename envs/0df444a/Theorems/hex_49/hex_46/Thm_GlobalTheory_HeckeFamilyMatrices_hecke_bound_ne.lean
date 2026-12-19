@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_46.Thm_GlobalTheory_HeckeFamilyMatrices_hecke_bound_ne
 -- name    : GlobalTheory.HeckeFamilyMatrices.hecke_bound_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:56:03.406906+00:00
 -- url     : https://prove2.me/theorems/49465e89-f6ee-559e-86c6-e9cf308543f0

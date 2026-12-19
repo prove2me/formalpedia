@@ -13891,7 +13891,7 @@
 {"parent": "GlobalTheory.FlagTri.dens_scale", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TopDegreeDensityBlockTriangularDiagonalBlocks", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagTri.dens_scale", "child": "GlobalTheory.ZM.Coord.scale", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagTri.dens_scale", "child": "GlobalTheory.RigidGeneric.Pulls.scale", "via": ["solution", "statement"]}
-{"parent": "Sublemma.OEIS.oeis_a257839", "child": "Sublemma_Rem_oeis_a257839", "via": ["statement"]}
+{"parent": "Sublemma.OEIS.oeis_a257839", "child": "Sublemma_Rem_oeis_a257839", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovHt.HtTop.heightAt_of", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovHt.HtTop.heightAt_of", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ImageHeightAddLogNonneg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovHt.HtTop.heightAt_of", "child": "ReciprocityTheory.PGsh.Up.u1", "via": ["solution", "statement"]}
@@ -19199,15 +19199,15 @@
 {"parent": "GlobalTheory.FlagOverField.sum_smul_pullCol", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux1__46bcffb5dcdc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagOverField.sum_smul_pullCol", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFramePullbackSections", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagOverField.sum_smul_pullCol", "child": "GlobalTheory.resG_resG", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HSApp.exists_space_order_le_phi", "child": "GlobalTheory.EX.TieCoreAt.space", "via": ["statement"]}
-{"parent": "GlobalTheory.HSApp.exists_space_order_le_phi", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.HSApp.exists_space_order_le_phi", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralFrameStalkCompatibilityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HSApp.exists_space_order_le_phi", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.HSApp.exists_space_order_le_phi", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["statement"]}
-{"parent": "GlobalTheory.HSApp.exists_space_order_le_phi", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PhiAt", "via": ["statement"]}
-{"parent": "GlobalTheory.HSApp.exists_space_order_le_phi", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.HSApp.exists_space_order_le_phi", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CentredPointPhiPositiveWeights", "via": ["statement"]}
-{"parent": "GlobalTheory.HSApp.exists_space_order_le_phi", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspValueLePhiComplementStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.HSApp.exists_space_order_le_phi", "child": "GlobalTheory.EX.TieCoreAt.space", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HSApp.exists_space_order_le_phi", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HSApp.exists_space_order_le_phi", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralFrameStalkCompatibilityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HSApp.exists_space_order_le_phi", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HSApp.exists_space_order_le_phi", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HSApp.exists_space_order_le_phi", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PhiAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HSApp.exists_space_order_le_phi", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HSApp.exists_space_order_le_phi", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CentredPointPhiPositiveWeights", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HSApp.exists_space_order_le_phi", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspValueLePhiComplementStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeatUniq.comb_kills_weight_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RaynaudCechRelationDlogDescendsToAbelianPartStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeatUniq.comb_kills_weight_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TangentVectorEqZeroOfLogDerivCoboundaryStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeatUniq.comb_kills_weight_zero", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HasRigidChart", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ba.Thm_GlobalTheory_Ord2_IntNorm_not_cg_int_mul_pow
 -- name    : GlobalTheory.Ord2.IntNorm.not_cg_int_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:27:37.787437+00:00
 -- url     : https://prove2.me/theorems/41ba0c22-26ac-520b-91d9-80d0460f5687

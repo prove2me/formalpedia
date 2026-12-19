@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_8d.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_finite_cechH
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.finite_cechH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:19:10.760471+00:00
 -- url     : https://prove2.me/theorems/c08d3f00-935e-5fed-94be-2201c371917b

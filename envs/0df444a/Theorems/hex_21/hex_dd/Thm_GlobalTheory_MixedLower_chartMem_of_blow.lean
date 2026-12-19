@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_dd.Thm_GlobalTheory_MixedLower_chartMem_of_blow
 -- name    : GlobalTheory.MixedLower.chartMem_of_blow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:23:56.174705+00:00
 -- url     : https://prove2.me/theorems/21ddec8c-e35f-51be-8f5e-3d81797bf041

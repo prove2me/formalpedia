@@ -1,0 +1,52 @@
+-- Prove2me | solution 1 for GlobalTheory.Asc.ascent_of_depFixed
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-18T13:24:25.011497+00:00
+-- url     : https://prove2.me/submissions/65190243-c4ca-4c58-8847-f899d2e6c49c
+
+import Mathlib
+import Definitions.hex_18.hex_56.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_PartFixed
+import Definitions.hex_9c.hex_88.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsVacFOfIsVacVec
+import Definitions.hex_63.hex_de.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsAuxiliaryVectorWittDec
+import Definitions.hex_bd.hex_14.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselPeriodAscentOfTowerRungsStatement
+import Definitions.hex_8a.hex_36.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FirstRowDataHaveDepthStatement
+import Definitions.hex_ba.hex_d0.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockConjugatesSpanDepthDataStatement
+import Definitions.hex_91.hex_14.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_GridLiftsFixedByCongruenceDepthOfDepthDataStatement
+import Definitions.hex_d8.hex_62.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_NonvanishingThetaTowerBottomRungStatement
+import Definitions.hex_47.hex_74.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FourierJacobiToBesselNonvanishingTowerStatement
+import Definitions.hex_12.hex_1a.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselToFourierJacobiNonvanishingTowerStatement
+import Definitions.hex_d8.hex_ed.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsGoodGridFramesOfDepthFixedStatement
+import Definitions.hex_51.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselPeriodNonvanishingAscentOfDepthData
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_91.hex_6a.Thm_GlobalTheory_T_besselPeriod_ascent_of_tower_rungs
+import Theorems.hex_5e.hex_a8.Thm_GlobalTheory_T_bessel_to_fourierJacobi_nonvanishing_tower
+import Theorems.hex_92.hex_18.Thm_GlobalTheory_T_existsGoodGridFrames_of_depthFixed
+import Theorems.hex_4c.hex_7a.Thm_GlobalTheory_T_firstRow_data_have_depth
+import Theorems.hex_6c.hex_79.Thm_GlobalTheory_T_fockConjugates_span_depth_data
+import Theorems.hex_76.hex_48.Thm_GlobalTheory_T_fourierJacobi_to_bessel_nonvanishing_tower
+import Theorems.hex_60.hex_c2.Thm_GlobalTheory_T_gridLiftsFixedByCongruenceDepth_of_depthData
+import Theorems.hex_ee.hex_98.Thm_GlobalTheory_T_nonvanishing_thetaTower_bottom_rung
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Datum Formalism.IndefR.Links MeasureTheory IsDedekindDomain NumberField Matrix
+open GlobalTheory.MixModel GlobalTheory.MixPer GlobalTheory.Grow GlobalTheory.Unf GlobalTheory.ChiGrid GlobalTheory.FunObj GlobalTheory.SepRows
+open scoped TensorProduct
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.Asc
+open GlobalTheory GlobalTheory.Asc
+namespace GlobalTheory.Asc
+theorem _root_.solution : DepFixed → Ascent := fun hD =>
+  have hTot : FockTot := GlobalTheory.T.fockConjugates_span_depth_data
+  have hPart : PartFixed := GlobalTheory.T.gridLiftsFixedByCongruenceDepth_of_depthData hD GlobalTheory.T.firstRow_data_have_depth
+  GlobalTheory.T.besselPeriod_ascent_of_tower_rungs (GlobalTheory.T.existsGoodGridFrames_of_depthFixed hD) (GlobalTheory.T.nonvanishing_thetaTower_bottom_rung hTot) (GlobalTheory.T.fourierJacobi_to_bessel_nonvanishing_tower hTot hPart)
+    (GlobalTheory.T.bessel_to_fourierJacobi_nonvanishing_tower hTot hPart)
+end GlobalTheory.Asc

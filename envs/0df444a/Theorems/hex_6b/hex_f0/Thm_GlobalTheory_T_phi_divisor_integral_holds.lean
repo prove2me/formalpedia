@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f0.Thm_GlobalTheory_T_phi_divisor_integral_holds
 -- name    : GlobalTheory.T.phi_divisor_integral_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:11:38.941198+00:00
 -- url     : https://prove2.me/theorems/6bf0bab2-4174-52a3-bfd1-09c7a740d7d4

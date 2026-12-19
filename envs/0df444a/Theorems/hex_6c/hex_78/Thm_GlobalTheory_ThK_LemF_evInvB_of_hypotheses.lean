@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_78.Thm_GlobalTheory_ThK_LemF_evInvB_of_hypotheses
 -- name    : GlobalTheory.ThK.LemF.evInvB_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:12:10.773305+00:00
 -- url     : https://prove2.me/theorems/6c78eb19-2fee-54cd-a5f6-745f47553d7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_da.Thm_QAlgorithms_Papers_Independent_Advance50_P29_unitalCapacity
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.unitalCapacity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:09:20.567048+00:00
 -- url     : https://prove2.me/theorems/42daaf37-fb78-4416-9532-3acfc211de76

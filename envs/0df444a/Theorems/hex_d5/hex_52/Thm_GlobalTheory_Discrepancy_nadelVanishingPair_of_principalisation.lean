@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_52.Thm_GlobalTheory_Discrepancy_nadelVanishingPair_of_principalisation
 -- name    : GlobalTheory.Discrepancy.nadelVanishingPair_of_principalisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:46:07.657674+00:00
 -- url     : https://prove2.me/theorems/d5523b24-4e77-5c3b-b6f7-72dd39d8abb5

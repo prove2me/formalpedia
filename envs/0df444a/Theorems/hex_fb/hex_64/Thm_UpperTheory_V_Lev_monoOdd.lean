@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_64.Thm_UpperTheory_V_Lev_monoOdd
 -- name    : UpperTheory.V.Lev.monoOdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:12:16.89489+00:00
 -- url     : https://prove2.me/theorems/fb64c49c-8106-5ac8-bcb4-266796b62859

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_48.Thm_GlobalTheory_T_kawamata_viehweg_vanishing
 -- name    : GlobalTheory.T.kawamata_viehweg_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:47:04.281697+00:00
 -- url     : https://prove2.me/theorems/1c4819bc-a840-5b6d-98aa-9e16f050d790

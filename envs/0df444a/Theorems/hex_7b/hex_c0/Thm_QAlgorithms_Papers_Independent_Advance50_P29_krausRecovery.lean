@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_c0.Thm_QAlgorithms_Papers_Independent_Advance50_P29_krausRecovery
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.krausRecovery
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:05:47.425332+00:00
 -- url     : https://prove2.me/theorems/7bc03e55-8aaa-4eb1-a776-2f580e1635d6

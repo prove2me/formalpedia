@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_e2.Thm_GlobalTheory_Ord2_CupCob_om_mulVec
 -- name    : GlobalTheory.Ord2.CupCob.om_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T10:55:07.206347+00:00
 -- url     : https://prove2.me/theorems/f8e2cf13-f50a-5364-ae51-1049ba204eba

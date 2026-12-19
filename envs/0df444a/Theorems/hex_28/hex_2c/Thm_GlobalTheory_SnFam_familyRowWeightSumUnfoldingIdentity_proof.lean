@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_2c.Thm_GlobalTheory_SnFam_familyRowWeightSumUnfoldingIdentity_proof
 -- name    : GlobalTheory.SnFam.familyRowWeightSumUnfoldingIdentity_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:03:42.358494+00:00
 -- url     : https://prove2.me/theorems/282c536f-e42b-5ed2-b7d2-5b0a4eeb7c06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d2.Thm_GlobalTheory_T_exists_global_section_angehrnSiu_inductive_step
 -- name    : GlobalTheory.T.exists_global_section_angehrnSiu_inductive_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T00:07:58.552482+00:00
 -- url     : https://prove2.me/theorems/f3d25a3d-b12e-5ecc-9100-121328e5e60f

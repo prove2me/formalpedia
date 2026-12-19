@@ -78945,19 +78945,19 @@
 {"parent": "OppReturns.Menu.upper_bounds", "child": "OppReturns_Menu_Model", "via": ["solution", "statement"]}
 {"parent": "OppReturns_Menu_Model", "child": "LariviereIGFR_Char_Setting", "via": ["statement"]}
 {"parent": "OppReturns_Menu_Model", "child": "SupplyChainTheory_contracts", "via": ["statement"]}
-{"parent": "OppenheimRelay.charlie_leftover_qubits", "child": "OppenheimRelay_miA_B", "via": ["statement"]}
-{"parent": "OppenheimRelay.charlie_leftover_qubits", "child": "OppenheimRelay_miA_C", "via": ["statement"]}
-{"parent": "OppenheimRelay.charlie_leftover_qubits", "child": "OppenheimRelay_miA_RB", "via": ["statement"]}
-{"parent": "OppenheimRelay.charlie_leftover_qubits", "child": "OppenheimRelay_miA_RC", "via": ["statement"]}
-{"parent": "OppenheimRelay.charlie_leftover_qubits", "child": "QAlgorithms_Papers_Independent_Gap48_P20", "via": ["statement"]}
-{"parent": "OppenheimRelay.cmi_eq_mi_sub_mi", "child": "OppenheimRelay_cmiA_R_B", "via": ["statement"]}
-{"parent": "OppenheimRelay.cmi_eq_mi_sub_mi", "child": "OppenheimRelay_miA_C", "via": ["statement"]}
-{"parent": "OppenheimRelay.cmi_eq_mi_sub_mi", "child": "OppenheimRelay_miA_RC", "via": ["statement"]}
-{"parent": "OppenheimRelay.cmi_eq_mi_sub_mi", "child": "QAlgorithms_Papers_Independent_Gap48_P20", "via": ["statement"]}
-{"parent": "OppenheimRelay.merging_ebit_gain", "child": "OppenheimRelay_mergeCondEntropy", "via": ["statement"]}
-{"parent": "OppenheimRelay.merging_ebit_gain", "child": "OppenheimRelay_mergeMiA_B", "via": ["statement"]}
-{"parent": "OppenheimRelay.merging_ebit_gain", "child": "OppenheimRelay_mergeMiA_R", "via": ["statement"]}
-{"parent": "OppenheimRelay.merging_ebit_gain", "child": "QAlgorithms_Papers_Independent_Gap48_P20", "via": ["statement"]}
+{"parent": "OppenheimRelay.charlie_leftover_qubits", "child": "OppenheimRelay_miA_B", "via": ["solution", "statement"]}
+{"parent": "OppenheimRelay.charlie_leftover_qubits", "child": "OppenheimRelay_miA_C", "via": ["solution", "statement"]}
+{"parent": "OppenheimRelay.charlie_leftover_qubits", "child": "OppenheimRelay_miA_RB", "via": ["solution", "statement"]}
+{"parent": "OppenheimRelay.charlie_leftover_qubits", "child": "OppenheimRelay_miA_RC", "via": ["solution", "statement"]}
+{"parent": "OppenheimRelay.charlie_leftover_qubits", "child": "QAlgorithms_Papers_Independent_Gap48_P20", "via": ["solution", "statement"]}
+{"parent": "OppenheimRelay.cmi_eq_mi_sub_mi", "child": "OppenheimRelay_cmiA_R_B", "via": ["solution", "statement"]}
+{"parent": "OppenheimRelay.cmi_eq_mi_sub_mi", "child": "OppenheimRelay_miA_C", "via": ["solution", "statement"]}
+{"parent": "OppenheimRelay.cmi_eq_mi_sub_mi", "child": "OppenheimRelay_miA_RC", "via": ["solution", "statement"]}
+{"parent": "OppenheimRelay.cmi_eq_mi_sub_mi", "child": "QAlgorithms_Papers_Independent_Gap48_P20", "via": ["solution", "statement"]}
+{"parent": "OppenheimRelay.merging_ebit_gain", "child": "OppenheimRelay_mergeCondEntropy", "via": ["solution", "statement"]}
+{"parent": "OppenheimRelay.merging_ebit_gain", "child": "OppenheimRelay_mergeMiA_B", "via": ["solution", "statement"]}
+{"parent": "OppenheimRelay.merging_ebit_gain", "child": "OppenheimRelay_mergeMiA_R", "via": ["solution", "statement"]}
+{"parent": "OppenheimRelay.merging_ebit_gain", "child": "QAlgorithms_Papers_Independent_Gap48_P20", "via": ["solution", "statement"]}
 {"parent": "OppenheimRelay.relay_redistribution", "child": "OppenheimRelay_RelayAchievable", "via": ["statement"]}
 {"parent": "OppenheimRelay.relay_redistribution", "child": "OppenheimRelay_cmiA_R_B", "via": ["statement"]}
 {"parent": "OppenheimRelay.relay_redistribution", "child": "OppenheimRelay_miA_B", "via": ["statement"]}

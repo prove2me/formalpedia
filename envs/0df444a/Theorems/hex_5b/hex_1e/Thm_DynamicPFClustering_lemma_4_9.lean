@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_1e.Thm_DynamicPFClustering_lemma_4_9
 -- name    : DynamicPFClustering.lemma_4_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:58:04.836641+00:00
 -- url     : https://prove2.me/theorems/5b1e682d-fe33-5585-bcf6-970dcfcd4d4b

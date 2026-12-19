@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_27.Thm_GlobalTheory_Unfold_ClFin_classes_finite
 -- name    : GlobalTheory.Unfold.ClFin.classes_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:48:31.612189+00:00
 -- url     : https://prove2.me/theorems/9027614c-7be1-5bf1-92f0-87b6711bb719

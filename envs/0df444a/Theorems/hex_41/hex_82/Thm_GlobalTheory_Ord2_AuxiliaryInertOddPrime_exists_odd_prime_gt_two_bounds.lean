@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_82.Thm_GlobalTheory_Ord2_AuxiliaryInertOddPrime_exists_odd_prime_gt_two_bounds
 -- name    : GlobalTheory.Ord2.AuxiliaryInertOddPrime.exists_odd_prime_gt_two_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:51:00.129731+00:00
 -- url     : https://prove2.me/theorems/418269ba-0b83-540c-a7a5-3592c613a58e

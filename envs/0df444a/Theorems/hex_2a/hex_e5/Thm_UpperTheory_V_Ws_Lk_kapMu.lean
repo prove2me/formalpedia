@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e5.Thm_UpperTheory_V_Ws_Lk_kapMu
 -- name    : UpperTheory.V.Ws.Lk.kapMu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:14:24.853233+00:00
 -- url     : https://prove2.me/theorems/2ae51a16-84d6-5aed-a174-c7b57837deb5

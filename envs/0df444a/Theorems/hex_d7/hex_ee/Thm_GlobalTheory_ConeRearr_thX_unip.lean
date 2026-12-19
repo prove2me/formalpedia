@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ee.Thm_GlobalTheory_ConeRearr_thX_unip
 -- name    : GlobalTheory.ConeRearr.thX_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:07:43.207243+00:00
 -- url     : https://prove2.me/theorems/d7ee7e81-f0ca-55fb-bfef-e559293876ca

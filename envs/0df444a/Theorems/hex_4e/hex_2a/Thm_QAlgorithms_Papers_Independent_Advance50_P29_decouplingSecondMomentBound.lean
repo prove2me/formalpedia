@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_2a.Thm_QAlgorithms_Papers_Independent_Advance50_P29_decouplingSecondMomentBound
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.decouplingSecondMomentBound
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:08:04.712505+00:00
 -- url     : https://prove2.me/theorems/4e2aa99a-bb41-4068-8437-f4b8a5364d53

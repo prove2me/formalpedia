@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e1.Thm_OAI_DimensionTen_compositeChoi_range_criterion
 -- name    : OAI.DimensionTen.compositeChoi_range_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @elem
 -- created : 2026-10-10T10:56:32.149112+00:00
 -- url     : https://prove2.me/theorems/f1e193bd-92f7-41c2-aa7d-4c09514d7b70

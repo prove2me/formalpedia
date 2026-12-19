@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_fd.Thm_UpperTheory_TNZ_Grp_P_TzE_iota_inj
 -- name    : UpperTheory.TNZ.Grp.P_TzE.iota_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T09:50:22.127427+00:00
 -- url     : https://prove2.me/theorems/16fd587a-b4a3-5911-b483-fdd168519e37

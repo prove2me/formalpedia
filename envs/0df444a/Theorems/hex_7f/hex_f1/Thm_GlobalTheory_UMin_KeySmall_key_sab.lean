@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f1.Thm_GlobalTheory_UMin_KeySmall_key_sab
 -- name    : GlobalTheory.UMin.KeySmall.key_sab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T20:59:16.767603+00:00
 -- url     : https://prove2.me/theorems/7ff1c808-0c7c-5164-ae06-55a3dbd1a489

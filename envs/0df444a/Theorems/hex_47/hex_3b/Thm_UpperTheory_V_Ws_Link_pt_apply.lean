@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_3b.Thm_UpperTheory_V_Ws_Link_pt_apply
 -- name    : UpperTheory.V.Ws.Link.pt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:00:31.113481+00:00
 -- url     : https://prove2.me/theorems/473bfbec-4c91-5fbd-9120-20e136f1a4f9

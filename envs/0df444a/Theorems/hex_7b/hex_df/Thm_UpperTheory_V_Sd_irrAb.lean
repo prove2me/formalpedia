@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_df.Thm_UpperTheory_V_Sd_irrAb
 -- name    : UpperTheory.V.Sd.irrAb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:30:17.825693+00:00
 -- url     : https://prove2.me/theorems/7bdf789a-5fce-5724-bea2-c976115ba3d6

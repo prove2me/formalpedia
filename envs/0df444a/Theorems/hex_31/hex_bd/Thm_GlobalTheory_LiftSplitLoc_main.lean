@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_bd.Thm_GlobalTheory_LiftSplitLoc_main
 -- name    : GlobalTheory.LiftSplitLoc.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:58:37.883018+00:00
 -- url     : https://prove2.me/theorems/31bd8d13-a2d7-5012-8c9a-c135d11c3280

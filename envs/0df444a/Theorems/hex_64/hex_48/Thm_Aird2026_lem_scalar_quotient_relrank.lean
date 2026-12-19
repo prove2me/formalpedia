@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_48.Thm_Aird2026_lem_scalar_quotient_relrank
 -- name    : Aird2026.lem_scalar_quotient_relrank
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T20:30:02.070036+00:00
 -- url     : https://prove2.me/theorems/6448f313-7d5a-5bcf-ac44-b07016f63442

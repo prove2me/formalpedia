@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_1f.Thm_GlobalTheory_Mem_RsCoef_coef_of_iso
 -- name    : GlobalTheory.Mem.RsCoef.coef_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:29:16.281527+00:00
 -- url     : https://prove2.me/theorems/c31f36fe-2e02-555c-bf06-8624ed89306e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a1.Thm_GlobalTheory_ThK_EvInvALoc_evInvA
 -- name    : GlobalTheory.ThK.EvInvALoc.evInvA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:49:35.944937+00:00
 -- url     : https://prove2.me/theorems/bfa1e158-3083-5b48-bff8-af24c214564b

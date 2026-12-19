@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_4f.Thm_WilliamsonShmoys_planar_drawing_disconnected_extension__p2m_29b7bd89_c713_464d_96d1_5b54a307b779_a3
 -- name    : WilliamsonShmoys.planar_drawing_disconnected_extension__p2m_29b7bd89_c713_464d_96d1_5b54a307b779_a3
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T11:57:51.41781+00:00
 -- url     : https://prove2.me/theorems/834fbbd6-f11e-4933-84c3-a729cabab29e

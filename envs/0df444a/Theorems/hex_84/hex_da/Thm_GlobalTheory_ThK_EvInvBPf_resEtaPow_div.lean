@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_da.Thm_GlobalTheory_ThK_EvInvBPf_resEtaPow_div
 -- name    : GlobalTheory.ThK.EvInvBPf.resEtaPow_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:16:48.66514+00:00
 -- url     : https://prove2.me/theorems/84da4bb3-f7a7-5d55-be5b-a8e183b7efa9

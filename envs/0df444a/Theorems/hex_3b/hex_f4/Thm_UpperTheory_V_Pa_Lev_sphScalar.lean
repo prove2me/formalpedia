@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_f4.Thm_UpperTheory_V_Pa_Lev_sphScalar
 -- name    : UpperTheory.V.Pa.Lev.sphScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:12:35.884868+00:00
 -- url     : https://prove2.me/theorems/3bf4f94d-6f36-58b8-8a91-2a9078e2e733

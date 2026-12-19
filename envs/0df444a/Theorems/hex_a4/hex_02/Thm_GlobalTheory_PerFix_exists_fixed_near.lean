@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_02.Thm_GlobalTheory_PerFix_exists_fixed_near
 -- name    : GlobalTheory.PerFix.exists_fixed_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:23:00.83738+00:00
 -- url     : https://prove2.me/theorems/a4022059-7eb7-54d6-adc0-1fe784d5ada9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_19.Thm_UpperTheory_V_Ws_Lk_ccOf
 -- name    : UpperTheory.V.Ws.Lk.ccOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:14:55.415561+00:00
 -- url     : https://prove2.me/theorems/3419dbd2-b3ad-57bc-b100-d8dd8c735a51

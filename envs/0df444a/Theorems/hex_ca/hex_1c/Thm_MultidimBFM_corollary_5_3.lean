@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_1c.Thm_MultidimBFM_corollary_5_3
 -- name    : MultidimBFM.corollary_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:26:47.657558+00:00
 -- url     : https://prove2.me/theorems/ca1ca802-1b39-5667-b545-6ecdd36e16d1

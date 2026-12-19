@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a4.Thm_P2M_PositivityTheory_Rg_BcB_F_MatchAll_matchLMB2__a5380ca1e0a2
 -- name    : P2M_PositivityTheory_Rg_BcB_F_MatchAll_matchLMB2__a5380ca1e0a2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T00:37:46.412482+00:00
 -- url     : https://prove2.me/theorems/1da41114-f5ac-55d0-bf9b-8aba14e8340c

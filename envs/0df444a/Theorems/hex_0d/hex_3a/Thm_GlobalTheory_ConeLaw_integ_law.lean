@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_3a.Thm_GlobalTheory_ConeLaw_integ_law
 -- name    : GlobalTheory.ConeLaw.integ_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:06:51.859751+00:00
 -- url     : https://prove2.me/theorems/0d3aa421-9cec-55e4-81e7-21c72f02fe47

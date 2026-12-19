@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_59.Thm_GlobalTheory_T_minimalBlowup_smooth_with_semiAbelianCharts
 -- name    : GlobalTheory.T.minimalBlowup_smooth_with_semiAbelianCharts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T05:48:52.306482+00:00
 -- url     : https://prove2.me/theorems/5c599b38-9b5c-5372-8dd4-0c8adaee7631

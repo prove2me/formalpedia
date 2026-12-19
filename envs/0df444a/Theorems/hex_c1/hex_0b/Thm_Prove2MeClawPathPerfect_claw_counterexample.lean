@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_0b.Thm_Prove2MeClawPathPerfect_claw_counterexample
 -- name    : Prove2MeClawPathPerfect.claw_counterexample
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:13:22.897153+00:00
 -- url     : https://prove2.me/theorems/c10bf69c-4223-56cf-ac48-122868bea5af

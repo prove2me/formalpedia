@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_7c.Thm_GlobalTheory_T_local_matching_assembly
 -- name    : GlobalTheory.T.local_matching_assembly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T04:08:31.079792+00:00
 -- url     : https://prove2.me/theorems/207ca6cc-09a8-5c12-8364-daa418ef588e

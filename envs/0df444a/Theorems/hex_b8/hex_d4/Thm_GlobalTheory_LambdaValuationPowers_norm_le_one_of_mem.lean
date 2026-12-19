@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_d4.Thm_GlobalTheory_LambdaValuationPowers_norm_le_one_of_mem
 -- name    : GlobalTheory.LambdaValuationPowers.norm_le_one_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:53:54.171934+00:00
 -- url     : https://prove2.me/theorems/b8d43e97-720c-571f-a201-de5c6b665a0a

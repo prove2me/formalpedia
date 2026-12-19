@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_03.Thm_GlobalTheory_T_config_a_local_triple_place
 -- name    : GlobalTheory.T.config_a_local_triple_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:03:05.553117+00:00
 -- url     : https://prove2.me/theorems/c2033e89-ea60-50ad-bd63-8b625fe44bb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_cf.Thm_Monodromy_ReversibleCompilation_cycle_step
 -- name    : Monodromy.ReversibleCompilation.cycle_step
--- status  : Open
+-- status  : Proved
 -- author  : @nonlocally
 -- created : 2026-11-05T23:17:54.930647+00:00
 -- url     : https://prove2.me/theorems/27cf04f6-35a1-47db-92b7-694d5bebc2ef

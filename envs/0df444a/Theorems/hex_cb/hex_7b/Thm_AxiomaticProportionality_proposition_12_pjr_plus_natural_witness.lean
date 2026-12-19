@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_7b.Thm_AxiomaticProportionality_proposition_12_pjr_plus_natural_witness
 -- name    : AxiomaticProportionality.proposition_12_pjr_plus_natural_witness
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:37:50.805898+00:00
 -- url     : https://prove2.me/theorems/cb7b4766-682c-5d04-be6f-2b6bccb838df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_2e.Thm_UpperTheory_GalN_V_RatioW_of_pol
 -- name    : UpperTheory.GalN.V.RatioW.of_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:30:37.703605+00:00
 -- url     : https://prove2.me/theorems/f12ebfda-2277-5568-90dd-355681cfb421

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_09.Thm_GlobalTheory_T_exists_prime_pow_mul_deep_congruenceLevel
 -- name    : GlobalTheory.T.exists_prime_pow_mul_deep_congruenceLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:48:23.690968+00:00
 -- url     : https://prove2.me/theorems/da09571b-c3d9-58ed-9814-0a843fa16e09

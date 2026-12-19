@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_72.Thm_UpperTheory_V_Hi_Pu_RU_fin
 -- name    : UpperTheory.V.Hi.Pu.RU_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:43:21.562136+00:00
 -- url     : https://prove2.me/theorems/94723b8d-8784-5858-a90c-38f819e09993

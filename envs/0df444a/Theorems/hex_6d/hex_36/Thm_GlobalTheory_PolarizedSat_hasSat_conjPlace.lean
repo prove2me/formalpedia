@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_36.Thm_GlobalTheory_PolarizedSat_hasSat_conjPlace
 -- name    : GlobalTheory.PolarizedSat.hasSat_conjPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:00:46.886395+00:00
 -- url     : https://prove2.me/theorems/6d364806-b124-5f0d-b9d0-d89790e47c9b

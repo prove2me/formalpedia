@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_57.Thm_GlobalTheory_T_minimalSiegelCompactification_exists
 -- name    : GlobalTheory.T.minimalSiegelCompactification_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-17T23:56:28.874783+00:00
 -- url     : https://prove2.me/theorems/4a57cae9-59d0-5975-967e-279f56bb45a3

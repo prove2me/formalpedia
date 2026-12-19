@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f6.Thm_GlobalTheory_SqTop_join_claims
 -- name    : GlobalTheory.SqTop.join_claims
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T05:05:31.861704+00:00
 -- url     : https://prove2.me/theorems/3af60e6e-6395-5172-ab61-1a8426cec84e

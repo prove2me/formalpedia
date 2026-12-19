@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_eb.Thm_GlobalTheory_T_level_finE_mem_divisor_standard
 -- name    : GlobalTheory.T.level_finE_mem_divisor_standard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T09:56:31.092934+00:00
 -- url     : https://prove2.me/theorems/d0ebb3d2-fc39-50bb-848c-518942d12d8e

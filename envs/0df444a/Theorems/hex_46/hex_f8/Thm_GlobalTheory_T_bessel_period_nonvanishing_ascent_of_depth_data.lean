@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f8.Thm_GlobalTheory_T_bessel_period_nonvanishing_ascent_of_depth_data
 -- name    : GlobalTheory.T.bessel_period_nonvanishing_ascent_of_depth_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T04:29:33.919843+00:00
 -- url     : https://prove2.me/theorems/46f82025-89d9-5adf-a56c-fd153db1d0d9

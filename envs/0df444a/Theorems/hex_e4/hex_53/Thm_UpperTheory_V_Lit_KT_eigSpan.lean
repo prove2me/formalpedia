@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_53.Thm_UpperTheory_V_Lit_KT_eigSpan
 -- name    : UpperTheory.V.Lit.KT.eigSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:15:09.169947+00:00
 -- url     : https://prove2.me/theorems/e4530425-b0c8-5c14-94e3-c48c0aa8de79

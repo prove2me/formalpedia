@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d8.Thm_GlobalTheory_T_degree_bound_of_deep_good
 -- name    : GlobalTheory.T.degree_bound_of_deep_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:41:51.221794+00:00
 -- url     : https://prove2.me/theorems/2ed8330e-0dbe-55e6-9203-a23d29b2dedb

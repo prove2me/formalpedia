@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_34.Thm_GlobalTheory_Ord2_exists_om_ne_swap_on_N0g
 -- name    : GlobalTheory.Ord2.exists_om_ne_swap_on_N0g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T10:48:24.621165+00:00
 -- url     : https://prove2.me/theorems/1134f7d3-7299-5c33-ac9b-d953cdfd5fe1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_63.Thm_UpperTheory_TNZ_Grp_step_subq
 -- name    : UpperTheory.TNZ.Grp.step_subq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:35:31.439766+00:00
 -- url     : https://prove2.me/theorems/ff63aeb7-23ee-53ca-a029-c90d1e938332

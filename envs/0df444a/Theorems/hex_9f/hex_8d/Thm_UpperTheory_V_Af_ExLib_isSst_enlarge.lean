@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_8d.Thm_UpperTheory_V_Af_ExLib_isSst_enlarge
 -- name    : UpperTheory.V.Af.ExLib.isSst_enlarge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:40:01.634127+00:00
 -- url     : https://prove2.me/theorems/9f8df2c2-fd7d-52e4-a34f-9705978ed8a2

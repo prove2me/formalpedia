@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_28.Thm_Aird2026_cor_rank_SL
 -- name    : Aird2026.cor_rank_SL
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T19:19:17.93759+00:00
 -- url     : https://prove2.me/theorems/1f28abb2-483d-5046-b80e-382ae08f86d7

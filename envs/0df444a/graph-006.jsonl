@@ -43751,11 +43751,11 @@
 {"parent": "DiagonalizationGeneral", "child": "Tablet_psi", "via": ["solution", "statement"]}
 {"parent": "DiagonalizationGeneral", "child": "Tablet_psiTilde", "via": ["solution", "statement"]}
 {"parent": "DialARideBC.Valid.degree_identities", "child": "DialARideBC_Valid_Model", "via": ["solution", "statement"]}
-{"parent": "DialARideBC.Valid.handle_bound", "child": "DialARideBC_Valid_Model", "via": ["statement"]}
-{"parent": "DialARideBC.Valid.out_flow_ge_alpha", "child": "DialARideBC_Valid_Model", "via": ["statement"]}
+{"parent": "DialARideBC.Valid.handle_bound", "child": "DialARideBC_Valid_Model", "via": ["solution", "statement"]}
+{"parent": "DialARideBC.Valid.out_flow_ge_alpha", "child": "DialARideBC_Valid_Model", "via": ["solution", "statement"]}
 {"parent": "DialARideBC.Valid.proposition_5", "child": "DialARideBC_Valid_Model", "via": ["solution", "statement"]}
-{"parent": "DialARideBC.Valid.subtour_bound", "child": "DialARideBC_Valid_Model", "via": ["statement"]}
-{"parent": "DialARideBC.Valid.tight_tooth_path", "child": "DialARideBC_Valid_Model", "via": ["statement"]}
+{"parent": "DialARideBC.Valid.subtour_bound", "child": "DialARideBC_Valid_Model", "via": ["solution", "statement"]}
+{"parent": "DialARideBC.Valid.tight_tooth_path", "child": "DialARideBC_Valid_Model", "via": ["solution", "statement"]}
 {"parent": "Diaz.Exp0_add", "child": "Diaz_Exponential", "via": ["solution", "statement"]}
 {"parent": "Diaz.Exp0_ne_zero", "child": "Diaz_Exponential", "via": ["solution", "statement"]}
 {"parent": "Diaz.Exp0_pow_eq_one_iff", "child": "Diaz_Exponential", "via": ["solution", "statement"]}
@@ -85956,7 +85956,7 @@
 {"parent": "EntrepChoice.TestChoice.A1_equiv", "child": "EntrepChoice_TestChoice_Setting", "via": ["solution", "statement"]}
 {"parent": "EntrepChoice.TestChoice.V0_display", "child": "EntrepChoice_TestChoice_Setting", "via": ["solution", "statement"]}
 {"parent": "EntrepChoice.TestChoice.case3_HB", "child": "EntrepChoice_TestChoice_Setting", "via": ["statement"]}
-{"parent": "EntrepChoice.TestChoice.case4_LG", "child": "EntrepChoice_TestChoice_Setting", "via": ["statement"]}
+{"parent": "EntrepChoice.TestChoice.case4_LG", "child": "EntrepChoice_TestChoice_Setting", "via": ["solution", "statement"]}
 {"parent": "EntrepChoice.TestChoice.posteriors", "child": "EntrepChoice_TestChoice_Setting", "via": ["solution", "statement"]}
 {"parent": "EntrepChoice.TestChoice.proposition_1", "child": "EntrepChoice_TestChoice_Setting", "via": ["statement"]}
 {"parent": "EntrepChoice.TestChoice.proposition_2", "child": "EntrepChoice_TestChoice_Setting", "via": ["solution", "statement"]}
@@ -96066,7 +96066,7 @@
 {"parent": "EulerMascheroni.P2.int_linear_forms_of_primitive_saving", "child": "eulerMascheroni_p2PrimitiveNormalization", "via": ["solution", "statement"]}
 {"parent": "EulerMascheroni.P2.model_rate", "child": "eulerMascheroni_p2Approximation", "via": ["solution", "statement"]}
 {"parent": "EulerMascheroni.P2.oscillatory_transfer", "child": "eulerMascheroni_p2Approximation", "via": ["statement"]}
-{"parent": "EulerMascheroni.P2.phase_compatible_primitive_saving", "child": "eulerMascheroni_p2PrimitiveNormalization", "via": ["statement"]}
+{"parent": "EulerMascheroni.P2.phase_compatible_primitive_saving", "child": "eulerMascheroni_p2PrimitiveNormalization", "via": ["solution", "statement"]}
 {"parent": "EulerMascheroni.P2.phase_noncancellation", "child": "eulerMascheroni_p2Approximation", "via": ["solution", "statement"]}
 {"parent": "EulerMascheroni.P2.primitive_normalization", "child": "eulerMascheroni_p2PrimitiveNormalization", "via": ["solution", "statement"]}
 {"parent": "EulerMascheroni.P2.q_saddle_limit", "child": "eulerMascheroni_p2Approximation", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a2.Thm_GlobalTheory_T_good_places_all_states
 -- name    : GlobalTheory.T.good_places_all_states
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:29:58.796971+00:00
 -- url     : https://prove2.me/theorems/8aa2d9a7-5d56-5a31-ba92-ac0e3cb4b361

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_43.Thm_GlobalTheory_T_exists_labelledCover_embedding_closedFibre
 -- name    : GlobalTheory.T.exists_labelledCover_embedding_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T03:28:59.342828+00:00
 -- url     : https://prove2.me/theorems/e4430e14-db95-586f-8403-e6b179e96d75

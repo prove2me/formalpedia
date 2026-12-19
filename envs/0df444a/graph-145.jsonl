@@ -60909,9 +60909,9 @@
 {"parent": "GlobalTheory.Chain.RealIt.SwapFock.swapEquiv_apply", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FockSignTransposeExchangesLocalGlActions", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Chain.RealIt.SwapFock.swapEquiv_apply", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Chain.RealIt.SwapFock.swapEquiv_apply", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.iterate_phiPlus_pow", "child": "GroundTheory_PAdicHodge_FontaineLemmaInvariants", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.iterate_phiPlus_pow", "child": "GroundTheory_PAdicHodge_BCrisRegular", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.iterate_phiPlus_pow", "child": "GroundTheory_PAdicHodge_FontaineLemma", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.iterate_phiPlus_pow", "child": "GroundTheory_PAdicHodge_FontaineLemmaInvariants", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.iterate_phiPlus_pow", "child": "GroundTheory_PAdicHodge_BCrisRegular", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.iterate_phiPlus_pow", "child": "GroundTheory_PAdicHodge_FontaineLemma", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_SepReal_RealAsm_isUnit_Jm__649e644ac03e", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_CapelliComatrixPicksSplitCasimirEigencomponent", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_SepReal_RealAsm_isUnit_Jm__649e644ac03e", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_SplitCasimirEigenvalueOnDualTensorSummand", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_SepReal_RealAsm_isUnit_Jm__649e644ac03e", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RealInputOfBranching", "via": ["solution", "statement"]}

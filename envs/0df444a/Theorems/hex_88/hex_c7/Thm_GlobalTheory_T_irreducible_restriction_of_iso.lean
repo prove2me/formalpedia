@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c7.Thm_GlobalTheory_T_irreducible_restriction_of_iso
 -- name    : GlobalTheory.T.irreducible_restriction_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:02:50.430606+00:00
 -- url     : https://prove2.me/theorems/88c7daee-9802-548a-b103-7fba33d07862

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_1c.Thm_GlobalTheory_ConeSmallMidJBInner_coneI_levi_pt
 -- name    : GlobalTheory.ConeSmallMidJBInner.coneI_levi_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:24:26.762265+00:00
 -- url     : https://prove2.me/theorems/ca1c4327-ebca-5436-9887-0817c98a3268

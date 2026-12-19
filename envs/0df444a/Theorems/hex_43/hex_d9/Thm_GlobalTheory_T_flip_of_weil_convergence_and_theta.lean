@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_d9.Thm_GlobalTheory_T_flip_of_weil_convergence_and_theta
 -- name    : GlobalTheory.T.flip_of_weil_convergence_and_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:06:12.061281+00:00
 -- url     : https://prove2.me/theorems/43d9e9ea-e89c-5b0b-abee-1b5d846b005b

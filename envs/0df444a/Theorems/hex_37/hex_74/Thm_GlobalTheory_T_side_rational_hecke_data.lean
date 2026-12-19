@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_74.Thm_GlobalTheory_T_side_rational_hecke_data
 -- name    : GlobalTheory.T.side_rational_hecke_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:29:38.72403+00:00
 -- url     : https://prove2.me/theorems/37741a88-f49a-5816-a4f8-cce18fdb88e4

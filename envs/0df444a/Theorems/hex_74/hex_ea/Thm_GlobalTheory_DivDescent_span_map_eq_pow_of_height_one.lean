@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ea.Thm_GlobalTheory_DivDescent_span_map_eq_pow_of_height_one
 -- name    : GlobalTheory.DivDescent.span_map_eq_pow_of_height_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:57:09.314355+00:00
 -- url     : https://prove2.me/theorems/74ea290c-e103-5c64-9ced-3e66c967d2e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_38.Thm_DistPrefMarket_lemma_3
 -- name    : DistPrefMarket.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:37:22.186917+00:00
 -- url     : https://prove2.me/theorems/ac381847-243d-5464-8934-31f6f503945b

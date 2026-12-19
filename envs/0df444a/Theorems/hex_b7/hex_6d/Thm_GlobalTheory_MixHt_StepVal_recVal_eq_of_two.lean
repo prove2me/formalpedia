@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_6d.Thm_GlobalTheory_MixHt_StepVal_recVal_eq_of_two
 -- name    : GlobalTheory.MixHt.StepVal.recVal_eq_of_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:46:42.230002+00:00
 -- url     : https://prove2.me/theorems/b76d77a7-ed71-5bbe-8a0a-d23e3f69b776

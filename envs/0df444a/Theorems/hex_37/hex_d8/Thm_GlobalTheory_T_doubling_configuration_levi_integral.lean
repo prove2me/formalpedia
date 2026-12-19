@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d8.Thm_GlobalTheory_T_doubling_configuration_levi_integral
 -- name    : GlobalTheory.T.doubling_configuration_levi_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:11:00.922604+00:00
 -- url     : https://prove2.me/theorems/37d8a966-7381-590c-ac5b-b788a62588ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_9d.Thm_GlobalTheory_StEta_sEta
 -- name    : GlobalTheory.StEta.sEta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:25:38.028569+00:00
 -- url     : https://prove2.me/theorems/329dd0f2-cb78-52d4-942c-91a3ff47c67e

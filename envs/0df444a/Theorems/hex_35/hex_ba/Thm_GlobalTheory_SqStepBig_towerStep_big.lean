@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_ba.Thm_GlobalTheory_SqStepBig_towerStep_big
 -- name    : GlobalTheory.SqStepBig.towerStep_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T04:05:58.775564+00:00
 -- url     : https://prove2.me/theorems/35bafdae-4d68-5e64-91b7-ad8deb8b2d8e

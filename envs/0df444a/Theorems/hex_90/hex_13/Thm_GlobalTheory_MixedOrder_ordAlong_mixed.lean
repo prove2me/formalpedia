@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_13.Thm_GlobalTheory_MixedOrder_ordAlong_mixed
 -- name    : GlobalTheory.MixedOrder.ordAlong_mixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T00:03:19.572503+00:00
 -- url     : https://prove2.me/theorems/90133eea-6053-5998-aacc-5a9f5a5c5d67

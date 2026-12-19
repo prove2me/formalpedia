@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_fd.Thm_InterviewSched_corollary_25_1
 -- name    : InterviewSched.corollary_25_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:10:48.894677+00:00
 -- url     : https://prove2.me/theorems/defdaccc-7e7d-5289-83bc-cda94a8fa5e2

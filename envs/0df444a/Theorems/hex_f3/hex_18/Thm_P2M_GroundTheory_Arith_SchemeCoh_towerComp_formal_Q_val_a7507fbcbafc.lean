@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_18.Thm_P2M_GroundTheory_Arith_SchemeCoh_towerComp_formal_Q_val_a7507fbcbafc
 -- name    : P2M_GroundTheory_Arith_SchemeCoh_towerComp_formal_Q_val_a7507fbcbafc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:20:06.114992+00:00
 -- url     : https://prove2.me/theorems/f3182d03-0a9a-5fff-9234-1ff71d73848a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_bc.Thm_UpperTheory_TNZ_Grp_step_jacKer
 -- name    : UpperTheory.TNZ.Grp.step_jacKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:29:20.102696+00:00
 -- url     : https://prove2.me/theorems/6cbc4129-ab66-50fc-9706-3e00b7ca3647

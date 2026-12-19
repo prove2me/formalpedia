@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_24.Thm_MultiQHT_proposition_6_3
 -- name    : MultiQHT.proposition_6_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:07:34.166478+00:00
 -- url     : https://prove2.me/theorems/fb24e194-0492-5d4e-850e-7cf5dc379cfa

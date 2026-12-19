@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_91.Thm_DelegUnique_unique_ircp_iff_strict_fractional_gue
 -- name    : DelegUnique.unique_ircp_iff_strict_fractional_gue
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:58:28.024961+00:00
 -- url     : https://prove2.me/theorems/6491d9fe-7b7d-5593-b77b-f5b3ab3193ba

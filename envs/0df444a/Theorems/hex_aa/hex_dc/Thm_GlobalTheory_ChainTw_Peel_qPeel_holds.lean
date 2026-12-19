@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_dc.Thm_GlobalTheory_ChainTw_Peel_qPeel_holds
 -- name    : GlobalTheory.ChainTw.Peel.qPeel_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:44:42.131074+00:00
 -- url     : https://prove2.me/theorems/aadced7d-bd07-5158-8246-49e58fba3207

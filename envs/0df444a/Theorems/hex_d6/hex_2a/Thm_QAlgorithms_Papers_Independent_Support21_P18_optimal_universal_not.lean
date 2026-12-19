@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_2a.Thm_QAlgorithms_Papers_Independent_Support21_P18_optimal_universal_not
 -- name    : QAlgorithms.Papers.Independent.Support21.P18.optimal_universal_not
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T04:46:35.623975+00:00
 -- url     : https://prove2.me/theorems/d62a1a5e-8917-4404-b5a1-abd2ce67c8ff

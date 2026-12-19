@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_dc.Thm_GlobalTheory_BcEigen_bcFlag_eq_chern
 -- name    : GlobalTheory.BcEigen.bcFlag_eq_chern
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T07:03:59.038306+00:00
 -- url     : https://prove2.me/theorems/18dc9adb-12d2-5ad4-9006-72e53af743fe

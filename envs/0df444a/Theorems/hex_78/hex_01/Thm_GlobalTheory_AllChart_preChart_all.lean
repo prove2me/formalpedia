@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_01.Thm_GlobalTheory_AllChart_preChart_all
 -- name    : GlobalTheory.AllChart.preChart_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T05:42:45.552135+00:00
 -- url     : https://prove2.me/theorems/7801aad0-67ec-5212-b7a2-47e0cb319b84

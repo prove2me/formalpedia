@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ea.Thm_AdaptiveRefresh_Main_Reduction_bernstein59_dense_scheduler_from_expanders
 -- name    : AdaptiveRefresh.Main.Reduction.bernstein59_dense_scheduler_from_expanders
--- status  : Open
+-- status  : Proved
 -- author  : @diandian
 -- created : 2026-12-16T08:57:55.11536+00:00
 -- url     : https://prove2.me/theorems/f0ea5a1d-a2f6-51ba-af85-2491b9bfc3e8

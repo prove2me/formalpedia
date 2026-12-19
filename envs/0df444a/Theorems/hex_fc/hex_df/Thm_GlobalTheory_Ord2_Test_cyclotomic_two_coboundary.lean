@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_df.Thm_GlobalTheory_Ord2_Test_cyclotomic_two_coboundary
 -- name    : GlobalTheory.Ord2.Test.cyclotomic_two_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:40:15.589497+00:00
 -- url     : https://prove2.me/theorems/fcdffe66-ced7-5b42-b617-83eb477bb17b

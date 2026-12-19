@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ed.Thm_GlobalTheory_T_spherical_away_from_types
 -- name    : GlobalTheory.T.spherical_away_from_types
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T10:02:03.713899+00:00
 -- url     : https://prove2.me/theorems/0bedce1b-9019-5e31-b67d-47a2492677e3

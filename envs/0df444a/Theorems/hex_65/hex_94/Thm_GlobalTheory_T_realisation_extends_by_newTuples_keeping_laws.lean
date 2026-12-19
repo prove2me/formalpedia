@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_94.Thm_GlobalTheory_T_realisation_extends_by_newTuples_keeping_laws
 -- name    : GlobalTheory.T.realisation_extends_by_newTuples_keeping_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:14:37.505948+00:00
 -- url     : https://prove2.me/theorems/65940391-5e53-5781-91d5-3c0ffab20199

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_bf.Thm_AdaptiveRefresh_Main_Reduction_scheduler_update_publication_specifications
 -- name    : AdaptiveRefresh.Main.Reduction.scheduler_update_publication_specifications
--- status  : Open
+-- status  : Proved
 -- author  : @diandian
 -- created : 2026-12-17T00:29:12.557531+00:00
 -- url     : https://prove2.me/theorems/8bbf8e7b-bad6-5f2d-831c-41042699feff

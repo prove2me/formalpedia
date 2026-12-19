@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a7.Thm_GlobalTheory_T_nadel_vanishing_pairs_of_principalisation
 -- name    : GlobalTheory.T.nadel_vanishing_pairs_of_principalisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:48:36.458934+00:00
 -- url     : https://prove2.me/theorems/3fa7e8a9-7910-5b3c-aae0-66a38dc4607d

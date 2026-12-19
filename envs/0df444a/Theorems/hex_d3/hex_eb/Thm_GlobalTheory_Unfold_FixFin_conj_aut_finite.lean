@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_eb.Thm_GlobalTheory_Unfold_FixFin_conj_aut_finite
 -- name    : GlobalTheory.Unfold.FixFin.conj_aut_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:49:15.657538+00:00
 -- url     : https://prove2.me/theorems/d3eb186f-a03d-5433-ad83-528f7787a77d

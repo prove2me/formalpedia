@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_2e.Thm_GlobalTheory_Mum_has_of_base
 -- name    : GlobalTheory.Mum.has_of_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T04:49:55.547328+00:00
 -- url     : https://prove2.me/theorems/fd2e9cb7-283a-5717-bd4f-87bf7917df4c

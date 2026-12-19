@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_8d.Thm_GlobalTheory_ThK_EvInvBPf_one_mem_UAt
 -- name    : GlobalTheory.ThK.EvInvBPf.one_mem_UAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:29:39.71452+00:00
 -- url     : https://prove2.me/theorems/068d5598-1e71-536c-9bb4-8409b65d648b

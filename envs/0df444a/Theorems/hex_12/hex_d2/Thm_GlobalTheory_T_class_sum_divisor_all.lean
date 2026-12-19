@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d2.Thm_GlobalTheory_T_class_sum_divisor_all
 -- name    : GlobalTheory.T.class_sum_divisor_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:18:01.056715+00:00
 -- url     : https://prove2.me/theorems/12d2f208-e06e-5271-a958-86f5537ce8fd

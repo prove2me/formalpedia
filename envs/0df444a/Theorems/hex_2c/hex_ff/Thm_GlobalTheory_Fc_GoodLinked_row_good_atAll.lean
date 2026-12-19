@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ff.Thm_GlobalTheory_Fc_GoodLinked_row_good_atAll
 -- name    : GlobalTheory.Fc.GoodLinked.row_good_atAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T09:44:53.439761+00:00
 -- url     : https://prove2.me/theorems/2cff6498-3d52-5044-b03f-34691ecb1c20

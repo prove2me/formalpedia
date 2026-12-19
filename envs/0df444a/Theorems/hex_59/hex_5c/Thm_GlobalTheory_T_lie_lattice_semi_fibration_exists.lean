@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_5c.Thm_GlobalTheory_T_lie_lattice_semi_fibration_exists
 -- name    : GlobalTheory.T.lie_lattice_semi_fibration_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T06:47:48.50966+00:00
 -- url     : https://prove2.me/theorems/595c2964-591a-5ea9-af9b-561f40909b59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_c5.Thm_WilliamsonShmoys_planar_bridge_for_unreachable_pair__p2m_353b61e0_8cec_4373_8be0_6e3443fc0711_a4
 -- name    : WilliamsonShmoys.planar_bridge_for_unreachable_pair__p2m_353b61e0_8cec_4373_8be0_6e3443fc0711_a4
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T05:53:43.854795+00:00
 -- url     : https://prove2.me/theorems/dbc5095c-8a05-4997-bdea-b8bd096a5e58

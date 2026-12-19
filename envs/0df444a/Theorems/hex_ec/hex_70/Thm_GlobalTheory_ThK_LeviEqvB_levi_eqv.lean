@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_70.Thm_GlobalTheory_ThK_LeviEqvB_levi_eqv
 -- name    : GlobalTheory.ThK.LeviEqvB.levi_eqv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:52:33.984508+00:00
 -- url     : https://prove2.me/theorems/ec7007f2-bf38-5a36-9220-9d9ae14d647d

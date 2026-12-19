@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c4.Thm_GlobalTheory_ValMultRun_valuation_multiplicity_of_consecutive_run_alt
 -- name    : GlobalTheory.ValMultRun.valuation_multiplicity_of_consecutive_run_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:10:27.35022+00:00
 -- url     : https://prove2.me/theorems/78c4b843-9666-53b0-8ab3-05e4e6f03f80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_18.Thm_WilliamsonShmoys_planar_add_bridge_between_components__p2m_820a0dbc_c2b9_49d9_bf22_c9c2683d46a8_a2
 -- name    : WilliamsonShmoys.planar_add_bridge_between_components__p2m_820a0dbc_c2b9_49d9_bf22_c9c2683d46a8_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T12:08:02.339118+00:00
 -- url     : https://prove2.me/theorems/a01887ab-b605-44b6-af24-b6696d8b1f6b

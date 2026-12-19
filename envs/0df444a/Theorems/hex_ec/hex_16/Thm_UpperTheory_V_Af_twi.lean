@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_16.Thm_UpperTheory_V_Af_twi
 -- name    : UpperTheory.V.Af.twi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T10:52:36.249683+00:00
 -- url     : https://prove2.me/theorems/ec167786-929f-5bc4-8751-804ba5e531aa

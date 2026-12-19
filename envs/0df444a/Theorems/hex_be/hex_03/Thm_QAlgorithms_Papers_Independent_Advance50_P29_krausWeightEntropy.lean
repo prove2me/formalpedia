@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_03.Thm_QAlgorithms_Papers_Independent_Advance50_P29_krausWeightEntropy
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.krausWeightEntropy
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:16:24.335311+00:00
 -- url     : https://prove2.me/theorems/be037924-f3b0-40bb-bb7f-711fe6b86f4d

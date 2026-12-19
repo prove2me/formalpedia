@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_3c.Thm_GlobalTheory_Ord2_GwCount_exists_bound_multiplier
 -- name    : GlobalTheory.Ord2.GwCount.exists_bound_multiplier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T10:57:49.337101+00:00
 -- url     : https://prove2.me/theorems/373cddcb-6272-5a64-892c-19fc315ed2ce

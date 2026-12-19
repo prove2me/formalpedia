@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f6.Thm_GlobalTheory_T_exists_class_trivial_stabiliser_at_typePlace
 -- name    : GlobalTheory.T.exists_class_trivial_stabiliser_at_typePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T10:19:32.515873+00:00
 -- url     : https://prove2.me/theorems/6ef69b75-a2cf-5b67-a397-af3431961c15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_98.Thm_GlobalTheory_nadelVanishing
 -- name    : GlobalTheory.nadelVanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:27:52.467545+00:00
 -- url     : https://prove2.me/theorems/6498de14-89f3-511a-bbe4-3284836086f7

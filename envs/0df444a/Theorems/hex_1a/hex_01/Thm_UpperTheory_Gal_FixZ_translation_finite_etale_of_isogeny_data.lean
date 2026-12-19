@@ -1,0 +1,51 @@
+-- Prove2me | Theorems.hex_1a.hex_01.Thm_UpperTheory_Gal_FixZ_translation_finite_etale_of_isogeny_data
+-- name    : UpperTheory.Gal.FixZ.translation_finite_etale_of_isogeny_data
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-12-18T17:51:44.125006+00:00
+-- url     : https://prove2.me/theorems/1a015cfc-9143-595f-a29c-6a2427c1e512
+-- title:
+--   Fix Z: translation finite etale of isogeny data
+-- statement:
+--   The Fix Z construction uses the translation finite etale of isogeny data property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IsogenyEtaleTranslation/TranslationFiniteEtaleOfIsogenyData.lean#L21-L22
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IsogenyEtaleTranslation/TranslationFiniteEtaleOfIsogenyData.lean#L21-L22
+
+import Mathlib
+import Definitions.hex_a4.hex_dc.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_SphericalCoordinates_FixedPointsIntBaseHolds
+import Definitions.hex_ce.hex_51.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IsogenyEtaleTranslation_PScalEx
+import Definitions.hex_7e.hex_a4.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IsogenyEtaleTranslation_PWitScal
+import Definitions.hex_91.hex_07.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IsogenyEtaleTranslation_PPowFEt
+import Definitions.hex_93.hex_0e.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IsogenyEtaleTranslation_PTrScal
+import Definitions.hex_4a.hex_d0.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IsogenyEtaleTranslation_PEtCancel
+import Definitions.hex_f8.hex_1e.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IsogenyEtaleTranslation_PDescEt
+import Definitions.hex_98.hex_7f.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IsogenyEtaleTranslation_PDescFin
+import Definitions.hex_05.hex_6e.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IsogenyEtaleTranslation_PTrFEt
+import Definitions.hex_f1.hex_1f.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IsogenyEtaleTranslation_PAlFEt
+import Definitions.hex_8b.hex_52.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IsogenyEtaleTranslation_PLegOf
+import Definitions.hex_b4.hex_7f.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IsogenyEtaleTranslation_TrEqRe
+import Definitions.hex_8d.hex_36.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IsogenyEtaleTranslation_PTanIso
+import Definitions.hex_fb.hex_6a.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IsogenyEtaleTranslation_PDimUniq
+import Definitions.hex_a5.hex_f7.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IsogenyEtaleTranslation_PCxFinOf
+import Definitions.hex_8e.hex_cb.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IsogenyEtaleTranslation_PBridge
+import Definitions.hex_e5.hex_ad.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IsogenyEtaleTranslation_TranslationFiniteEtaleOfIsogenyData
+import Theorems.hex_4b.hex_6a.Thm_Formalism_IndefR_Cx_CxCore_h2
+import Theorems.hex_93.hex_0e.Thm_Formalism_NormUnitaryCountingLemmas_Final_h1
+import Theorems.hex_13.hex_10.Thm_Formalism_NormUnitaryCountingLemmas_Final_h2
+import Theorems.hex_2a.hex_32.Thm_ReciprocityTheory_PGsh_L2_h1
+import Theorems.hex_b5.hex_f6.Thm_ReciprocityTheory_PGsh_L2_h2
+import Theorems.hex_18.hex_1d.Thm_ReciprocityTheory_PGsh_L2_h3
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.Gal UpperTheory.Gal.FixZ
+
+theorem UpperTheory.Gal.FixZ.translation_finite_etale_of_isogeny_data (h1 : G3.SysOf) (h2 : G3.RelComp) (h3 : G3.WitUniq) (h4 : G3.IsogFEt) (h5 : G3.PowSm) : TrFEt := by sorry

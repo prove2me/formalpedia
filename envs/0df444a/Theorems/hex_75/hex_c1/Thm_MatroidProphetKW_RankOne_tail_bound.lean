@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c1.Thm_MatroidProphetKW_RankOne_tail_bound
 -- name    : MatroidProphetKW.RankOne.tail_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T11:24:40.490956+00:00
 -- url     : https://prove2.me/theorems/75c1adb6-8e48-404a-a7cf-74db98623d1c

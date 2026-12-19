@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_4c.Thm_GlobalTheory_HermitianSkewAdaptation_tower_stage_successor_relation
 -- name    : GlobalTheory.HermitianSkewAdaptation.tower_stage_successor_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T04:19:26.712737+00:00
 -- url     : https://prove2.me/theorems/914c80dc-3522-5537-b301-24b7e6975094

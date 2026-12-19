@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_6a.Thm_GlobalTheory_LKTorus_KerOneLoc_sigmaA_tmul
 -- name    : GlobalTheory.LKTorus.KerOneLoc.sigmaA_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:53:57.627691+00:00
 -- url     : https://prove2.me/theorems/b66a48bd-c431-58db-af40-fc8327391358

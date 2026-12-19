@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_2b.Thm_WilliamsonShmoys_planar_drawing_cut_bridge__p2m_0b5c6abe_9063_498b_b66b_6e8d4f2b2880_a2
 -- name    : WilliamsonShmoys.planar_drawing_cut_bridge__p2m_0b5c6abe_9063_498b_b66b_6e8d4f2b2880_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T20:57:56.758093+00:00
 -- url     : https://prove2.me/theorems/9a2bae5c-cda3-4fda-a7e2-a764b5d323bb

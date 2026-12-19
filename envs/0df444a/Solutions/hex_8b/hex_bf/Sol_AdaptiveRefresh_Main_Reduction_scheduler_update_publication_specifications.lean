@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AdaptiveRefresh.Main.Reduction.scheduler_update_publication_specifications
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @diandian
 -- created : 2026-12-17T00:29:23.104167+00:00
 -- url     : https://prove2.me/submissions/843b320a-f58f-41bd-bbc8-1b7f1d570323
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_89.hex_50.Def_AdaptiveRefresh_Main_Reduction_SchedulerUpdatePublication
 import Theorems.hex_21.hex_6b.Thm_AdaptiveRefresh_Main_Reduction_scheduler_later_frame_specifications

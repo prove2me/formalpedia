@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_73.Thm_P2M_GlobalTheory_Mem_R3_Rw_OmExt_levOver_cast__a4420bad9a15
 -- name    : P2M_GlobalTheory_Mem_R3_Rw_OmExt_levOver_cast__a4420bad9a15
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:32:06.326423+00:00
 -- url     : https://prove2.me/theorems/9d738b00-219f-5137-ac83-4ba00b702c72

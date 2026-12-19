@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e3.Thm_UpperTheory_V_Z_J_D_ord1
 -- name    : UpperTheory.V.Z.J.D.ord1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:28:19.799173+00:00
 -- url     : https://prove2.me/theorems/0fe39177-a1ec-572b-b4fe-1efa26d487ab

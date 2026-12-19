@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_8e.Thm_PlaceboDiscontinuity_lemma_F_11
 -- name    : PlaceboDiscontinuity.lemma_F_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:58:55.407235+00:00
 -- url     : https://prove2.me/theorems/b18ebe7e-32ea-5e72-8ab5-cf5166c530d0

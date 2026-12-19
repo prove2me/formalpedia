@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d9.Thm_GlobalTheory_ThK_LemF_leviPointB
 -- name    : GlobalTheory.ThK.LemF.leviPointB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:09:20.755495+00:00
 -- url     : https://prove2.me/theorems/06d944bd-7bb9-5479-8be2-e8882cffa8a2

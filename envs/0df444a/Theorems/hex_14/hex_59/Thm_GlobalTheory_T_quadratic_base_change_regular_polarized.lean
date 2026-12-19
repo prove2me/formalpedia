@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_59.Thm_GlobalTheory_T_quadratic_base_change_regular_polarized
 -- name    : GlobalTheory.T.quadratic_base_change_regular_polarized
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:14:56.909842+00:00
 -- url     : https://prove2.me/theorems/14590c70-17df-5da2-9dcd-4ec944e33d73

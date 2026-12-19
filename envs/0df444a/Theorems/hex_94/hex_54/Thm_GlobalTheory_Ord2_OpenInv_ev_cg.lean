@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_54.Thm_GlobalTheory_Ord2_OpenInv_ev_cg
 -- name    : GlobalTheory.Ord2.OpenInv.ev_cg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:27:24.640488+00:00
 -- url     : https://prove2.me/theorems/9454fd6b-c655-5d5a-9a2b-a66a5ec4b9f9

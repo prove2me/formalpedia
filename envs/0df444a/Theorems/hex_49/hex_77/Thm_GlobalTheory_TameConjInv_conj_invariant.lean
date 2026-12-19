@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_77.Thm_GlobalTheory_TameConjInv_conj_invariant
 -- name    : GlobalTheory.TameConjInv.conj_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T10:40:22.264697+00:00
 -- url     : https://prove2.me/theorems/49779961-63be-50c0-a106-fa42fad33520

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_32.Thm_UpperTheory_theta_pair_plane_compat
 -- name    : UpperTheory.theta_pair_plane_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:30:48.753075+00:00
 -- url     : https://prove2.me/theorems/0a326a98-11f9-5215-9f0b-e625c79ed417

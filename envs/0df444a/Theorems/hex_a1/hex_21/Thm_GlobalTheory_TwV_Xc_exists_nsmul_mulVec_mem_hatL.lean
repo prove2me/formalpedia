@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_21.Thm_GlobalTheory_TwV_Xc_exists_nsmul_mulVec_mem_hatL
 -- name    : GlobalTheory.TwV.Xc.exists_nsmul_mulVec_mem_hatL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:50:29.392013+00:00
 -- url     : https://prove2.me/theorems/a12190be-fabb-5a2a-b2ce-657636f4d62b

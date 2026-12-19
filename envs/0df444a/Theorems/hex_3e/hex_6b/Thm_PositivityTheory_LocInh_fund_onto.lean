@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_6b.Thm_PositivityTheory_LocInh_fund_onto
 -- name    : PositivityTheory.LocInh.fund_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:28:20.213065+00:00
 -- url     : https://prove2.me/theorems/3e6b9fe0-9db9-5290-84a1-4bf44fc37d14

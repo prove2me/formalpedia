@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_53.Thm_AxiomaticProportionality_proposition_37_sub_core_fpjr
 -- name    : AxiomaticProportionality.proposition_37_sub_core_fpjr
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:39:24.604346+00:00
 -- url     : https://prove2.me/theorems/3a53148a-ce7f-5718-a97a-f5f3f8e1ebd0

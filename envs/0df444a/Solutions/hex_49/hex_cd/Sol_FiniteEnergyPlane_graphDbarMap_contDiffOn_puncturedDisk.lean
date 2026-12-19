@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.graphDbarMap_contDiffOn_puncturedDisk
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-15T23:28:54.841745+00:00
 -- url     : https://prove2.me/submissions/3259a772-2a7b-4ceb-a316-aa9e17506ef9
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Definitions.hex_6f.hex_ea.Def_FiniteEnergyPlane_ExpC1Close

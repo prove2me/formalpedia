@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_34.Thm_WilliamsonShmoys_planar_disconnected_has_drawable_strict_supergraph__p2m_85d53c0c_737c_477f_b1f6_79b2d9e304de_a1
 -- name    : WilliamsonShmoys.planar_disconnected_has_drawable_strict_supergraph__p2m_85d53c0c_737c_477f_b1f6_79b2d9e304de_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T18:24:35.118988+00:00
 -- url     : https://prove2.me/theorems/f334ebf7-af6a-4731-b73d-7440fcdb3338

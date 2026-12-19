@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_2e.Thm_GlobalTheory_HeightCounting_SerMove_FormsMove_formsCl_of_link
 -- name    : GlobalTheory.HeightCounting.SerMove.FormsMove.formsCl_of_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:14:55.230057+00:00
 -- url     : https://prove2.me/theorems/0b2e8b18-2087-5aa6-a026-50b511f615cc

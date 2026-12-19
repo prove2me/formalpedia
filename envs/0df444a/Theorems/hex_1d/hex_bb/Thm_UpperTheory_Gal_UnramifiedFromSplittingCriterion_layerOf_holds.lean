@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_bb.Thm_UpperTheory_Gal_UnramifiedFromSplittingCriterion_layerOf_holds
 -- name    : UpperTheory.Gal.UnramifiedFromSplittingCriterion.layerOf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:42:00.597105+00:00
 -- url     : https://prove2.me/theorems/1dbb512a-2662-5f62-9c03-695c55dffcce

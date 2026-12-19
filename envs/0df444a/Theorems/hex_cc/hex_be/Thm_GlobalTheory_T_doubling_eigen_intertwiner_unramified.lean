@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_be.Thm_GlobalTheory_T_doubling_eigen_intertwiner_unramified
 -- name    : GlobalTheory.T.doubling_eigen_intertwiner_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:55:51.545234+00:00
 -- url     : https://prove2.me/theorems/ccbef9e5-8f64-515a-924d-3508b936a4fe

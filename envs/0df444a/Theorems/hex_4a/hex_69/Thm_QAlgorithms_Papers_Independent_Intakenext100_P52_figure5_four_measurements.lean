@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_69.Thm_QAlgorithms_Papers_Independent_Intakenext100_P52_figure5_four_measurements
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P52.figure5_four_measurements
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T23:39:38.129046+00:00
 -- url     : https://prove2.me/theorems/4a692b63-e477-4325-986e-f8128a60bdad

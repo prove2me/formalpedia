@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_1a.Thm_GlobalTheory_StageKer_kern_stage
 -- name    : GlobalTheory.StageKer.kern_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T03:17:46.27284+00:00
 -- url     : https://prove2.me/theorems/021a2425-e0ad-5aa0-aae1-e1e1b21093e8

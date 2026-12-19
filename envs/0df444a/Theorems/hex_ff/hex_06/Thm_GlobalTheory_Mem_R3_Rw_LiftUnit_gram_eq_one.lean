@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_06.Thm_GlobalTheory_Mem_R3_Rw_LiftUnit_gram_eq_one
 -- name    : GlobalTheory.Mem.R3.Rw.LiftUnit.gram_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:10:53.758923+00:00
 -- url     : https://prove2.me/theorems/ff066588-c676-55d1-8baf-162f8b2b1d37

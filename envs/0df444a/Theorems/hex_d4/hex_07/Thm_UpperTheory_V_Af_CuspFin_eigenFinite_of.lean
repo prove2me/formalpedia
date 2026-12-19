@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_07.Thm_UpperTheory_V_Af_CuspFin_eigenFinite_of
 -- name    : UpperTheory.V.Af.CuspFin.eigenFinite_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:20:58.799553+00:00
 -- url     : https://prove2.me/theorems/d407b3ee-ced3-59fa-8d8d-dcca14e06ff3

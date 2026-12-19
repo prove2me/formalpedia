@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_f9.Thm_GlobalTheory_WildCob_eq_one_of_pow_near
 -- name    : GlobalTheory.WildCob.eq_one_of_pow_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:50:27.732055+00:00
 -- url     : https://prove2.me/theorems/ebf9defc-cb63-5320-a6d4-b2f9c39b4e7d

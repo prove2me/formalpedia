@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_e7.Thm_SelectiveDisclosure_theorem_3
 -- name    : SelectiveDisclosure.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:39:23.366779+00:00
 -- url     : https://prove2.me/theorems/1ee7cd77-7b40-545e-adfb-09a6659f316c

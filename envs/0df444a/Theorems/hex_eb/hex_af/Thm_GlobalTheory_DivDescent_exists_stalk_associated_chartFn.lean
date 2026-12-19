@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_af.Thm_GlobalTheory_DivDescent_exists_stalk_associated_chartFn
 -- name    : GlobalTheory.DivDescent.exists_stalk_associated_chartFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:47:52.047517+00:00
 -- url     : https://prove2.me/theorems/ebaf2f27-9006-50a4-840b-2aec333e0921

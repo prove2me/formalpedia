@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_71.Thm_GlobalTheory_Ord2_Unbounded_inv_mul_sub_mem
 -- name    : GlobalTheory.Ord2.Unbounded.inv_mul_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:25:33.48961+00:00
 -- url     : https://prove2.me/theorems/a171dba4-bcb2-5a6e-8006-d7abb44e213e

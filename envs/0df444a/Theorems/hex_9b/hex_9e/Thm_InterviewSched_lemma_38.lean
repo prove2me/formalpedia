@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_9e.Thm_InterviewSched_lemma_38
 -- name    : InterviewSched.lemma_38
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:13:38.724094+00:00
 -- url     : https://prove2.me/theorems/9b9edf5c-f740-523a-bd38-ac504bac03bf

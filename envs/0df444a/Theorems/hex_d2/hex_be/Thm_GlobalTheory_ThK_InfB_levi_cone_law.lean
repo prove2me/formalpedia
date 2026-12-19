@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_be.Thm_GlobalTheory_ThK_InfB_levi_cone_law
 -- name    : GlobalTheory.ThK.InfB.levi_cone_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:14:34.600471+00:00
 -- url     : https://prove2.me/theorems/d2bec9d7-c822-593a-a1aa-d99d67e665dd

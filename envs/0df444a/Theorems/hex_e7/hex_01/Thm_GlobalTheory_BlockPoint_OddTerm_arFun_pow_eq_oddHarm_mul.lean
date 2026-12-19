@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_01.Thm_GlobalTheory_BlockPoint_OddTerm_arFun_pow_eq_oddHarm_mul
 -- name    : GlobalTheory.BlockPoint.OddTerm.arFun_pow_eq_oddHarm_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T00:52:06.86554+00:00
 -- url     : https://prove2.me/theorems/e701335e-9f93-5beb-b5a2-bd4cd0ed80de

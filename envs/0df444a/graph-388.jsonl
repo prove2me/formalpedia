@@ -78260,8 +78260,6 @@
 {"parent": "GlobalTheory.ThKTransSq.isMulRightInvariant_skew", "child": "GlobalTheory.Doubling.unitFin_ideleAt_self", "via": ["solution"]}
 {"parent": "GlobalTheory.ThKTransSq.isMulRightInvariant_skew", "child": "Formalism.MainNotions.Gaps.LevGap.vecAt_same", "via": ["solution"]}
 {"parent": "GlobalTheory.ThKTransSq.isMulRightInvariant_skew", "child": "Formalism.FourierDecayAlt.P.S3x3.block11_levi_embedding", "via": ["solution"]}
-{"parent": "SFTvsICL.proposition_f_3", "child": "SFTvsICL.theorem_d_4", "via": ["solution"]}
-{"parent": "SFTvsICL.proposition_f_3", "child": "SFTvsICL.proposition_f_2", "via": ["solution"]}
 {"parent": "EFXMultigraph.lemma_F_1", "child": "EFXMultigraph.lemma_D_1", "via": ["solution"]}
 {"parent": "EFXMultigraph.lemma_F_1", "child": "EFXMultigraph_OracleLib", "via": ["solution"]}
 {"parent": "GlobalTheory.CoverHom.exists_lift", "child": "Formalism.MainNotions.GL3Theta.lift_eq", "via": ["solution"]}

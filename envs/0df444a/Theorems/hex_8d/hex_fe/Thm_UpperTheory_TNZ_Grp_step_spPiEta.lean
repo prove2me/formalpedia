@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_fe.Thm_UpperTheory_TNZ_Grp_step_spPiEta
 -- name    : UpperTheory.TNZ.Grp.step_spPiEta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:58:36.338531+00:00
 -- url     : https://prove2.me/theorems/8dfe66d7-6656-581e-aff0-0d7b5c31f8bd

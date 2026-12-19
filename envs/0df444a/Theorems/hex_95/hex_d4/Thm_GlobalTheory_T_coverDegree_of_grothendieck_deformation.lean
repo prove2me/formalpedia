@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d4.Thm_GlobalTheory_T_coverDegree_of_grothendieck_deformation
 -- name    : GlobalTheory.T.coverDegree_of_grothendieck_deformation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:09:10.189302+00:00
 -- url     : https://prove2.me/theorems/95d420bb-4608-5ba8-b387-7c647555abbd

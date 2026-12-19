@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a6.Thm_HumanAIProd_proposition_D_3
 -- name    : HumanAIProd.proposition_D_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T20:56:03.369983+00:00
 -- url     : https://prove2.me/theorems/7ca62f5d-eeac-56cd-92d3-21c13dc0bfc3

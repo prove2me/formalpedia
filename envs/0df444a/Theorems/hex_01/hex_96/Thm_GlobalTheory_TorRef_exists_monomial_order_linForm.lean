@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_96.Thm_GlobalTheory_TorRef_exists_monomial_order_linForm
 -- name    : GlobalTheory.TorRef.exists_monomial_order_linForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:32:14.764677+00:00
 -- url     : https://prove2.me/theorems/01969daa-fa1f-5403-ac17-1c792d705eb3

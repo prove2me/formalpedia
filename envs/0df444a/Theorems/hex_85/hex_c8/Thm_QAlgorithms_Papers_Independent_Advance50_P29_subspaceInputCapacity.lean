@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c8.Thm_QAlgorithms_Papers_Independent_Advance50_P29_subspaceInputCapacity
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.subspaceInputCapacity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:22:19.733988+00:00
 -- url     : https://prove2.me/theorems/85c86007-43c7-4d79-ad76-558f5597d040

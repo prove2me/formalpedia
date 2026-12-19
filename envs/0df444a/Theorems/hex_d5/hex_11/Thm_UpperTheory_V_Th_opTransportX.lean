@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_11.Thm_UpperTheory_V_Th_opTransportX
 -- name    : UpperTheory.V.Th.opTransportX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:58:04.339237+00:00
 -- url     : https://prove2.me/theorems/d5115a5d-d615-55b3-8939-a4da1c41e154

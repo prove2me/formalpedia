@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a6.Thm_GlobalTheory_T_adelicLattice_smul_mem_of_agree_away_from_place
 -- name    : GlobalTheory.T.adelicLattice_smul_mem_of_agree_away_from_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:15:25.123764+00:00
 -- url     : https://prove2.me/theorems/49a6856d-7c34-5da4-a64a-1cab35ceac94

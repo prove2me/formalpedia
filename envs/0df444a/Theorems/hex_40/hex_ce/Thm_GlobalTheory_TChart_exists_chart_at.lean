@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ce.Thm_GlobalTheory_TChart_exists_chart_at
 -- name    : GlobalTheory.TChart.exists_chart_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T05:36:46.696492+00:00
 -- url     : https://prove2.me/theorems/40ceba96-fd12-506e-bdce-dfb72865e878

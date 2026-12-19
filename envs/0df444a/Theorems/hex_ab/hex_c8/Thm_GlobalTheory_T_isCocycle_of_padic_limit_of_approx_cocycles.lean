@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c8.Thm_GlobalTheory_T_isCocycle_of_padic_limit_of_approx_cocycles
 -- name    : GlobalTheory.T.isCocycle_of_padic_limit_of_approx_cocycles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:08:15.672842+00:00
 -- url     : https://prove2.me/theorems/abc8f939-5510-5961-932f-5186a7e9cc23

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_8b.Thm_GlobalTheory_T_mass_genus_local_data_product_local_weights
 -- name    : GlobalTheory.T.mass_genus_local_data_product_local_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:11:02.494524+00:00
 -- url     : https://prove2.me/theorems/7a8bf45c-923b-54c4-972a-1c69f62b01e1

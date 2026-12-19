@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_29.Thm_GlobalTheory_DRRead_termW_read
 -- name    : GlobalTheory.DRRead.termW_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:16:23.142885+00:00
 -- url     : https://prove2.me/theorems/6d297d96-366f-5afa-993b-bbec4a266bd8

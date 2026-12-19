@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b2.Thm_GlobalTheory_TwoLat_ramModelDR
 -- name    : GlobalTheory.TwoLat.ramModelDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:10:02.321544+00:00
 -- url     : https://prove2.me/theorems/3db2daca-efd6-5968-8740-803823fafeaf

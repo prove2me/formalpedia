@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_1b.Thm_GlobalTheory_ESOrdM_stalk_normal_of_smooth
 -- name    : GlobalTheory.ESOrdM.stalk_normal_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:10:14.67026+00:00
 -- url     : https://prove2.me/theorems/791b52ad-eab9-5b79-b50b-eda7a705b6cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_2b.Thm_UpperTheory_TNZ_Grp_P_spUniq_exists_U
 -- name    : UpperTheory.TNZ.Grp.P_spUniq.exists_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:19:37.648483+00:00
 -- url     : https://prove2.me/theorems/352b4dea-162c-5df0-ace1-95978fd6e1c8

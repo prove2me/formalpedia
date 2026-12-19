@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a0.Thm_P2M_GroundTheory_Heights__Heights_Inter_LocRingDimOne_full_3b30dc992fe3
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_LocRingDimOne_full_3b30dc992fe3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:37:31.155435+00:00
 -- url     : https://prove2.me/theorems/2fa0979f-fe6b-5b68-9421-1e7743d85f36

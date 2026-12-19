@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_72.Thm_GlobalTheory_Core_One_rowGen1P_of_siegelWeil_of_points
 -- name    : GlobalTheory.Core.One.rowGen1P_of_siegelWeil_of_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:10:00.71653+00:00
 -- url     : https://prove2.me/theorems/bb7219f6-7583-504c-a3de-72377c6739b4

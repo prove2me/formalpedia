@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_7e.Thm_WilliamsonShmoys_exists_connected_planar_extension
 -- name    : WilliamsonShmoys.exists_connected_planar_extension
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T13:23:37.418306+00:00
 -- url     : https://prove2.me/theorems/507e8611-70ee-46cb-a474-e2db832a8f1e

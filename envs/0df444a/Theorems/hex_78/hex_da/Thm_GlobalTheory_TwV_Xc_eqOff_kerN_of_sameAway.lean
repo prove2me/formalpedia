@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_da.Thm_GlobalTheory_TwV_Xc_eqOff_kerN_of_sameAway
 -- name    : GlobalTheory.TwV.Xc.eqOff_kerN_of_sameAway
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-17T23:52:37.208583+00:00
 -- url     : https://prove2.me/theorems/78da72d0-8936-57c7-bcee-04087b532d20

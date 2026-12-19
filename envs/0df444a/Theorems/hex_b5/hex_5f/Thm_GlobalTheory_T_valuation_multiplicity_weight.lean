@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_5f.Thm_GlobalTheory_T_valuation_multiplicity_weight
 -- name    : GlobalTheory.T.valuation_multiplicity_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:36:30.408329+00:00
 -- url     : https://prove2.me/theorems/b55f4fd6-7145-5471-94f7-8a143113f5d6

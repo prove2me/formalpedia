@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_6d.Thm_GlobalTheory_T_tower_stage_successor_coefficients
 -- name    : GlobalTheory.T.tower_stage_successor_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T04:26:44.118888+00:00
 -- url     : https://prove2.me/theorems/6c6d36a5-2e33-57be-859e-dfdb779e0fe9

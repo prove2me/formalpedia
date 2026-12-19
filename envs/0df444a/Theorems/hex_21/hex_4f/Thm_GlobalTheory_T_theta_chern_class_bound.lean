@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_4f.Thm_GlobalTheory_T_theta_chern_class_bound
 -- name    : GlobalTheory.T.theta_chern_class_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:17:55.330287+00:00
 -- url     : https://prove2.me/theorems/214ff11d-7cf0-5a89-a539-e3d3047442b1

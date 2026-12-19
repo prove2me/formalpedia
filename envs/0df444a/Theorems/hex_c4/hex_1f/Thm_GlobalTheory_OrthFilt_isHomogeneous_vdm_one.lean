@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_1f.Thm_GlobalTheory_OrthFilt_isHomogeneous_vdm_one
 -- name    : GlobalTheory.OrthFilt.isHomogeneous_vdm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:30:11.894649+00:00
 -- url     : https://prove2.me/theorems/c41f16dc-524e-5ab1-924b-2e2ec01b6ecf

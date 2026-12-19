@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_23.Thm_GlobalTheory_SmallMat_norm_natCast_le_one
 -- name    : GlobalTheory.SmallMat.norm_natCast_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:30:46.976599+00:00
 -- url     : https://prove2.me/theorems/f3233bc0-5311-5ee2-a0d6-b1a25918dc67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_70.Thm_GlobalTheory_HeightParts_lieLat_torusExt_at_boundary
 -- name    : GlobalTheory.HeightParts.lieLat_torusExt_at_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T06:48:47.135027+00:00
 -- url     : https://prove2.me/theorems/fd700b56-87b2-5746-8972-a8d4d8421078

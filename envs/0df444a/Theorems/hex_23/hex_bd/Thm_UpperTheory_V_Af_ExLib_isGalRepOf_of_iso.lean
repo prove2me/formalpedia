@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_bd.Thm_UpperTheory_V_Af_ExLib_isGalRepOf_of_iso
 -- name    : UpperTheory.V.Af.ExLib.isGalRepOf_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:40:08.179673+00:00
 -- url     : https://prove2.me/theorems/23bd106e-13c7-5555-86c7-5d2117ca2d16

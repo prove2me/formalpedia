@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d4.Thm_UpperTheory_TNZ_DeterminantVector_isSpherical_twist
 -- name    : UpperTheory.TNZ.DeterminantVector.isSpherical_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:04:22.57675+00:00
 -- url     : https://prove2.me/theorems/91d4c687-cfcc-56e0-9434-4565157b6d7b

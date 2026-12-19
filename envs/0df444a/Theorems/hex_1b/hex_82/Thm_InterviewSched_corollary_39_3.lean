@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_82.Thm_InterviewSched_corollary_39_3
 -- name    : InterviewSched.corollary_39_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:15:26.662645+00:00
 -- url     : https://prove2.me/theorems/1b82a22b-5620-5df0-aab5-511b8b07e427

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_23.Thm_UpperTheory_V_Af_ExLib_eventually_sat
 -- name    : UpperTheory.V.Af.ExLib.eventually_sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T10:39:23.158391+00:00
 -- url     : https://prove2.me/theorems/ef23b502-b7e3-5498-aa51-2b9c9a325545

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_24.Thm_GlobalTheory_HeckeFamilyMatrices_hecke_bound_main
 -- name    : GlobalTheory.HeckeFamilyMatrices.hecke_bound_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:02:04.335526+00:00
 -- url     : https://prove2.me/theorems/e2246331-7438-5d41-8515-3b22c92f9833

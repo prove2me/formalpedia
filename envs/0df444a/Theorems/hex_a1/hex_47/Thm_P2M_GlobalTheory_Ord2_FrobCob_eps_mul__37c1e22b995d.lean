@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_47.Thm_P2M_GlobalTheory_Ord2_FrobCob_eps_mul__37c1e22b995d
 -- name    : P2M_GlobalTheory_Ord2_FrobCob_eps_mul__37c1e22b995d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:23:16.925069+00:00
 -- url     : https://prove2.me/theorems/a147dc32-de12-5b92-aacc-6dff7c7c9d64

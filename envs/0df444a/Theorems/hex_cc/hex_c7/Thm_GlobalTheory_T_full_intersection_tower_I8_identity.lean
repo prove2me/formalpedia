@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c7.Thm_GlobalTheory_T_full_intersection_tower_I8_identity
 -- name    : GlobalTheory.T.full_intersection_tower_I8_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:15:47.818627+00:00
 -- url     : https://prove2.me/theorems/ccc7af5c-0f5a-5f1c-906f-f209cad924ad

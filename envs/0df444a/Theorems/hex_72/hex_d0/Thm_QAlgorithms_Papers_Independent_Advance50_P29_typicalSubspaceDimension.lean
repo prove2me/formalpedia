@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d0.Thm_QAlgorithms_Papers_Independent_Advance50_P29_typicalSubspaceDimension
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.typicalSubspaceDimension
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:14:44.257089+00:00
 -- url     : https://prove2.me/theorems/72d0d995-9a5c-4163-ba82-4b302b48c87b

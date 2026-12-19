@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b2.Thm_GMProbEnc_signed_output_tests
 -- name    : GMProbEnc.signed_output_tests
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-18T09:03:11.358834+00:00
 -- url     : https://prove2.me/theorems/c4b24533-0956-521d-9798-f7c14034d7b8

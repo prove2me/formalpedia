@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a9.Thm_UpperTheory_V_Th_Nm_spanO
 -- name    : UpperTheory.V.Th.Nm.spanO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:48:26.632663+00:00
 -- url     : https://prove2.me/theorems/f4a95914-d709-5ab8-bcb5-1d777315070c

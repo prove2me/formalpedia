@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_c8.Thm_GroundTheory_ProfCoh_CompactGroupDualityHypotheses_surjective_succ
 -- name    : GroundTheory.ProfCoh.CompactGroupDualityHypotheses.surjective_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:21.415651+00:00
 -- url     : https://prove2.me/theorems/dec831ac-8e31-5357-83f4-afce3bd599cd

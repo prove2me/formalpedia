@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_be.Thm_GlobalTheory_HeckeBd_hecke_identity
 -- name    : GlobalTheory.HeckeBd.hecke_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:39:07.334201+00:00
 -- url     : https://prove2.me/theorems/05be8317-40a8-5c42-8538-caf99e9fb7da

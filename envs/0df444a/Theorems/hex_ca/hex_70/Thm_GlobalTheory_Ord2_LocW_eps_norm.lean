@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_70.Thm_GlobalTheory_Ord2_LocW_eps_norm
 -- name    : GlobalTheory.Ord2.LocW.eps_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:24:24.342486+00:00
 -- url     : https://prove2.me/theorems/ca700621-d2c1-5c63-b8e8-30200e1aebcc

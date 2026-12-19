@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_9c.Thm_GlobalTheory_ThK_LemF_coneA_isLevi_one
 -- name    : GlobalTheory.ThK.LemF.coneA_isLevi_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:29:32.154702+00:00
 -- url     : https://prove2.me/theorems/cd9c6d4e-61fa-57d8-b194-850df9de82af

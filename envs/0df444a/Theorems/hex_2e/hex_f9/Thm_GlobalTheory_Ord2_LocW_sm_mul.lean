@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f9.Thm_GlobalTheory_Ord2_LocW_sm_mul
 -- name    : GlobalTheory.Ord2.LocW.sm_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:29:30.90121+00:00
 -- url     : https://prove2.me/theorems/2ef98bca-1ad8-58b3-86b9-0ff8720bba55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_72.Thm_GlobalTheory_T_exists_factor_of_stage_triangle
 -- name    : GlobalTheory.T.exists_factor_of_stage_triangle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T04:05:54.522832+00:00
 -- url     : https://prove2.me/theorems/61720a64-4f17-5a96-a631-29a620d0a620

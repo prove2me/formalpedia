@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_6b.Thm_GlobalTheory_ConeRearr_ev_law
 -- name    : GlobalTheory.ConeRearr.ev_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:12:58.837759+00:00
 -- url     : https://prove2.me/theorems/516be4a4-c7a7-5415-9571-d9c21dac3e9a

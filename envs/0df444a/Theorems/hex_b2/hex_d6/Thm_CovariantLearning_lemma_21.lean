@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_d6.Thm_CovariantLearning_lemma_21
 -- name    : CovariantLearning.lemma_21
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:57:48.049011+00:00
 -- url     : https://prove2.me/theorems/b2d6dfc5-0562-5a62-b667-309bcf194f8a

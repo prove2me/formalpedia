@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_8e.Thm_GlobalTheory_T_rank_bound_of_deep_good
 -- name    : GlobalTheory.T.rank_bound_of_deep_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:49:48.360834+00:00
 -- url     : https://prove2.me/theorems/f68e974c-b0e4-5b46-aae2-fc390108cadd

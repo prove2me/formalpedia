@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9a.Thm_GlobalTheory_TameConjInv_cycZ_toZModPow_of_mem_Dec
 -- name    : GlobalTheory.TameConjInv.cycZ_toZModPow_of_mem_Dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T09:51:25.823679+00:00
 -- url     : https://prove2.me/theorems/909a95f6-f427-5981-88ef-7d8cf8f195d9

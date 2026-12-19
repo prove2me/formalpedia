@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_c2.Thm_UpperTheory_V_Z_Bc_biQuad
 -- name    : UpperTheory.V.Z.Bc.biQuad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:10:00.176845+00:00
 -- url     : https://prove2.me/theorems/42c2223c-ba75-54a7-82df-0bb2665a3dd8

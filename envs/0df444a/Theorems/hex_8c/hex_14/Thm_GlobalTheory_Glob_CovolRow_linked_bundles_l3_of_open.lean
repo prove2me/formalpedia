@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_14.Thm_GlobalTheory_Glob_CovolRow_linked_bundles_l3_of_open
 -- name    : GlobalTheory.Glob.CovolRow.linked_bundles_l3_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:10:53.901543+00:00
 -- url     : https://prove2.me/theorems/8c14f09a-aee6-50dc-98a9-ed0e2ae0c783

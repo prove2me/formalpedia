@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a8.Thm_UpperTheory_ConvolutionTheory_R_count
 -- name    : UpperTheory.ConvolutionTheory.R.count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:15:23.007693+00:00
 -- url     : https://prove2.me/theorems/73a89dbf-9a2e-5754-b1d9-33833861680e

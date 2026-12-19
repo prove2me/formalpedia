@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_96.Thm_UpperTheory_CBC_SConjSpaceRAux_pInf_s_sFin_one
 -- name    : UpperTheory.CBC.SConjSpaceRAux.pInf_s_sFin_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:31:22.11288+00:00
 -- url     : https://prove2.me/theorems/2696f5ac-8e97-592e-aed8-3f223486872d

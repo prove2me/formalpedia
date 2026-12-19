@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_2a.Thm_WilliamsonShmoys_exists_planar_edge_extension_for_pair
 -- name    : WilliamsonShmoys.exists_planar_edge_extension_for_pair
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T03:23:05.355973+00:00
 -- url     : https://prove2.me/theorems/402aa87a-d0b9-47b0-93c9-98e38b99a8f6

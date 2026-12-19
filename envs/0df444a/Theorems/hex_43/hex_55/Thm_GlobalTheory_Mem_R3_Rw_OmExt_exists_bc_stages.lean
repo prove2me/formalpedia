@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_55.Thm_GlobalTheory_Mem_R3_Rw_OmExt_exists_bc_stages
 -- name    : GlobalTheory.Mem.R3.Rw.OmExt.exists_bc_stages
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:14:08.175465+00:00
 -- url     : https://prove2.me/theorems/435520a3-a9f0-50d4-b98e-bc751d4bc08a

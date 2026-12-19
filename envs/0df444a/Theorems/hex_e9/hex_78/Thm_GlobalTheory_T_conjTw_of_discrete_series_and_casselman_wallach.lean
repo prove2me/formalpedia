@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_78.Thm_GlobalTheory_T_conjTw_of_discrete_series_and_casselman_wallach
 -- name    : GlobalTheory.T.conjTw_of_discrete_series_and_casselman_wallach
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:14:02.364629+00:00
 -- url     : https://prove2.me/theorems/e97890f9-eaf9-5064-8e35-927aaba07008

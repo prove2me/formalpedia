@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_80.Thm_GlobalTheory_T_central_frame_split_place_nontrivial_alt
 -- name    : GlobalTheory.T.central_frame_split_place_nontrivial_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:31:38.239065+00:00
 -- url     : https://prove2.me/theorems/8e80b91f-7405-5043-b804-838dffe1ece4

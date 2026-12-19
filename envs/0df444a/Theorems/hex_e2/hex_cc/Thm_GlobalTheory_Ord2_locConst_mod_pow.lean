@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_cc.Thm_GlobalTheory_Ord2_locConst_mod_pow
 -- name    : GlobalTheory.Ord2.locConst_mod_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:27:12.984051+00:00
 -- url     : https://prove2.me/theorems/e2cc0bc1-8847-542e-a0b2-affdd64f4c2f

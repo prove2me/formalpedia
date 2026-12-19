@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_19.Thm_UpperTheory_CBC_SConjSpaceRAux_exists_perm_alt
 -- name    : UpperTheory.CBC.SConjSpaceRAux.exists_perm_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:24:26.674492+00:00
 -- url     : https://prove2.me/theorems/2c193d73-54b8-5d7f-b386-2ab0464eba7e

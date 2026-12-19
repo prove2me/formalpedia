@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a0.Thm_UpperTheory_V_Th_Nm_pairOfRep
 -- name    : UpperTheory.V.Th.Nm.pairOfRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:13:03.683257+00:00
 -- url     : https://prove2.me/theorems/f3a0c8f2-2a35-57d5-a1bf-52439f6fb9fe

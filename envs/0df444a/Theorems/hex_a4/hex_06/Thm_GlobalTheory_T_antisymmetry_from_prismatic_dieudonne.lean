@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_06.Thm_GlobalTheory_T_antisymmetry_from_prismatic_dieudonne
 -- name    : GlobalTheory.T.antisymmetry_from_prismatic_dieudonne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T07:13:39.79754+00:00
 -- url     : https://prove2.me/theorems/a406aee1-53ca-524b-882e-48b2f0443baf

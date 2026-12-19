@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d4.Thm_GlobalTheory_T_adapted_evaluation_nonvanishing
 -- name    : GlobalTheory.T.adapted_evaluation_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:31:56.530304+00:00
 -- url     : https://prove2.me/theorems/06d408b4-718f-531d-88e6-35d09bbcb906

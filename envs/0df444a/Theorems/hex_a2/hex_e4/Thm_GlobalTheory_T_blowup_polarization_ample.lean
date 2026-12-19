@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e4.Thm_GlobalTheory_T_blowup_polarization_ample
 -- name    : GlobalTheory.T.blowup_polarization_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T23:33:18.640485+00:00
 -- url     : https://prove2.me/theorems/a2e4917d-853f-5ad1-8326-f6efc1937d58

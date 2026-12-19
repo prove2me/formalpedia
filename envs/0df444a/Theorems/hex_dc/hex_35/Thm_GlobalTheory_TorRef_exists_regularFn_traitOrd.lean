@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_35.Thm_GlobalTheory_TorRef_exists_regularFn_traitOrd
 -- name    : GlobalTheory.TorRef.exists_regularFn_traitOrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:33:40.605817+00:00
 -- url     : https://prove2.me/theorems/dc356d03-8b42-552e-b299-17f1646bb472

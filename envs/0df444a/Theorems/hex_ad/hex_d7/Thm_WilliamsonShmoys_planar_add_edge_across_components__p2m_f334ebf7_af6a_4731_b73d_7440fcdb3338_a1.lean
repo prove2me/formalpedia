@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d7.Thm_WilliamsonShmoys_planar_add_edge_across_components__p2m_f334ebf7_af6a_4731_b73d_7440fcdb3338_a1
 -- name    : WilliamsonShmoys.planar_add_edge_across_components__p2m_f334ebf7_af6a_4731_b73d_7440fcdb3338_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T18:37:21.374386+00:00
 -- url     : https://prove2.me/theorems/add7ccdd-76cf-47f7-b68d-a9139c38be63

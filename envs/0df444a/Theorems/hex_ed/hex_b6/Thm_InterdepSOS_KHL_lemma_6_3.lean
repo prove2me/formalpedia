@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b6.Thm_InterdepSOS_KHL_lemma_6_3
 -- name    : InterdepSOS.KHL.lemma_6_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T10:59:39.520979+00:00
 -- url     : https://prove2.me/theorems/edb68132-4e5a-4705-9772-6d982d3cb356

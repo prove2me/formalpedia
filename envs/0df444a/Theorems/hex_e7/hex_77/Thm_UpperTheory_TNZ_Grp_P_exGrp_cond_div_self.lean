@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_77.Thm_UpperTheory_TNZ_Grp_P_exGrp_cond_div_self
 -- name    : UpperTheory.TNZ.Grp.P_exGrp.cond_div_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:23:24.466331+00:00
 -- url     : https://prove2.me/theorems/e777de7b-d704-50a9-a755-993a14bce74f

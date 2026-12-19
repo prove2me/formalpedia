@@ -45099,11 +45099,11 @@
 {"parent": "GlobalTheory.HatNF.RadBound.nv_pow", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_PointwiseBoundedOfMemBoundedFactorsMonoidStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HatNF.RadBound.nv_pow", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_WordOperatorRadialPointwiseBound", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HatNF.RadBound.nv_pow", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_HatLettersProdMulMultiplierLeibnizStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.rationalLatticeClasses_finite_localOrbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RationalLatticeClassesFiniteLocalOrbitsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.rationalLatticeClasses_finite_localOrbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RationalLatticeClassesFiniteLocalOrbits", "via": ["statement"]}
-{"parent": "GlobalTheory.T.rationalLatticeClasses_finite_localOrbits", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LocClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.T.rationalLatticeClasses_finite_localOrbits", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_NGData", "via": ["statement"]}
-{"parent": "GlobalTheory.T.rationalLatticeClasses_finite_localOrbits", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_TermLoc", "via": ["statement"]}
+{"parent": "GlobalTheory.T.rationalLatticeClasses_finite_localOrbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RationalLatticeClassesFiniteLocalOrbitsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.rationalLatticeClasses_finite_localOrbits", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RationalLatticeClassesFiniteLocalOrbits", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.rationalLatticeClasses_finite_localOrbits", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LocClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.rationalLatticeClasses_finite_localOrbits", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_NGData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.rationalLatticeClasses_finite_localOrbits", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_TermLoc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoefSpace.exists_dual_model", "child": "Formalism_LocalRingCardinality_DataExtra", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoefSpace.exists_dual_model", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HcParameterEAddHalfShiftLeBSucc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoefSpace.exists_dual_model", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqBotOrTopOfTensor", "via": ["solution", "statement"]}

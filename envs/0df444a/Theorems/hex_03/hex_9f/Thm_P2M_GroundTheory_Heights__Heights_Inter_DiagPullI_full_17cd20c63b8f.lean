@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_9f.Thm_P2M_GroundTheory_Heights__Heights_Inter_DiagPullI_full_17cd20c63b8f
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_DiagPullI_full_17cd20c63b8f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:08.968367+00:00
 -- url     : https://prove2.me/theorems/039fa69f-05df-524b-944c-46d3bb4cd3a6

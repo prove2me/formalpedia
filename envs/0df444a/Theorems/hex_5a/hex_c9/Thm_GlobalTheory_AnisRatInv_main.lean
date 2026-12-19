@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c9.Thm_GlobalTheory_AnisRatInv_main
 -- name    : GlobalTheory.AnisRatInv.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:31:18.771491+00:00
 -- url     : https://prove2.me/theorems/5ac9001d-43a2-513c-8e89-09cc46dbe3be

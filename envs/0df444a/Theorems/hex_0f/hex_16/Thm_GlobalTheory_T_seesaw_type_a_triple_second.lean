@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_16.Thm_GlobalTheory_T_seesaw_type_a_triple_second
 -- name    : GlobalTheory.T.seesaw_type_a_triple_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:54:44.165423+00:00
 -- url     : https://prove2.me/theorems/0f16c676-952b-590a-80ac-628011105288

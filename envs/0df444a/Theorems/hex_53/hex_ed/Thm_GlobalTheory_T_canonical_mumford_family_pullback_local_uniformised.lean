@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ed.Thm_GlobalTheory_T_canonical_mumford_family_pullback_local_uniformised
 -- name    : GlobalTheory.T.canonical_mumford_family_pullback_local_uniformised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T05:07:29.164701+00:00
 -- url     : https://prove2.me/theorems/53ed153c-f7cc-5b80-b8e0-3b9c96d9c8df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_50.Thm_GlobalTheory_T_mem_integers_of_norm_le_one
 -- name    : GlobalTheory.T.mem_integers_of_norm_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T10:29:46.296999+00:00
 -- url     : https://prove2.me/theorems/a7500add-1fc1-53e1-bb82-cb01f8b28e08

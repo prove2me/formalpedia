@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_49.Thm_GlobalTheory_T_thetaKeyFormula_normalCover_rational_thetaConstants
 -- name    : GlobalTheory.T.thetaKeyFormula_normalCover_rational_thetaConstants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:40:18.784487+00:00
 -- url     : https://prove2.me/theorems/9c4918ba-b9ed-5e86-89fd-e4e25ede5ffd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_dc.Thm_GlobalTheory_CompanionTheory_Relay_intersection_degree_lower
 -- name    : GlobalTheory.CompanionTheory.Relay.intersection_degree_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:41:21.322559+00:00
 -- url     : https://prove2.me/theorems/cddc13d0-a0df-5d31-81c2-83585a69dd57

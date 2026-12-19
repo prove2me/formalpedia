@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_00.Thm_GlobalTheory_T_exists_frobenius_pow_inv_mul_mem_open_subgroup
 -- name    : GlobalTheory.T.exists_frobenius_pow_inv_mul_mem_open_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:29:22.222889+00:00
 -- url     : https://prove2.me/theorems/1b00e2a2-2ba1-59ba-8df8-8e4ad44f8bdc

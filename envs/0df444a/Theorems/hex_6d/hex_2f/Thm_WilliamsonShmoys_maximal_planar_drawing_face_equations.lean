@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2f.Thm_WilliamsonShmoys_maximal_planar_drawing_face_equations
 -- name    : WilliamsonShmoys.maximal_planar_drawing_face_equations
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T20:08:46.047693+00:00
 -- url     : https://prove2.me/theorems/6d2f7054-b130-4af4-b15a-08ccb68a7c82

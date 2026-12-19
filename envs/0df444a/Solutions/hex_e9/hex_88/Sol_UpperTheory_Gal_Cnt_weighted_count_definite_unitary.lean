@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for UpperTheory.Gal.Cnt.weighted_count_definite_unitary
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-18T19:11:05.646103+00:00
+-- url     : https://prove2.me/submissions/99920590-56b8-407c-b381-f53ed4eb5fba
+
+import Mathlib
+import Definitions.hex_21.hex_de.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MarkedFieldPairsSumEqDefinitePairsSum
+import Definitions.hex_72.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MarkWeightedFixedPointDefinitePairOddOfCounts
+import Definitions.hex_f7.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinitelyManyMarkedClassesTermDegreeOne
+import Definitions.hex_38.hex_0b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LieModelBaseChangeMap
+import Definitions.hex_d8.hex_45.Def_Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_ComplexCountRegularMarkedPoints
+import Definitions.hex_80.hex_e6.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_DefiniteTraceForms_WeightedCountDefiniteUnitary
+import Theorems.hex_3e.hex_97.Thm_GlobalTheory_LKDef_marked_field_pairs_sum_eq_definite_pairs_sum
+import Theorems.hex_41.hex_18.Thm_GlobalTheory_RootSumWeights_finitely_many_marked_classes_term_degree_one
+import Theorems.hex_95.hex_f0.Thm_GlobalTheory_RootSumWeights_markWeightedFixedPoint_definitePair_odd_of_counts
+import Theorems.hex_4d.hex_be.Thm_UpperTheory_Cb_complex_count_regular_marked_points
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.Gal UpperTheory.Gal.Cnt
+namespace UpperTheory.Gal.Cnt
+theorem _root_.solution : GlobalTheory.RootSumWeights.MarkWeightedFixedPointEqDefinitePairOdd :=
+  GlobalTheory.RootSumWeights.markWeightedFixedPoint_definitePair_odd_of_counts GlobalTheory.LKDef.marked_field_pairs_sum_eq_definite_pairs_sum UpperTheory.Cb.complex_count_regular_marked_points GlobalTheory.RootSumWeights.finitely_many_marked_classes_term_degree_one
+end UpperTheory.Gal.Cnt

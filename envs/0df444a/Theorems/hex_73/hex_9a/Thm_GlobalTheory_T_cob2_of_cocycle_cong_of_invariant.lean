@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_9a.Thm_GlobalTheory_T_cob2_of_cocycle_cong_of_invariant
 -- name    : GlobalTheory.T.cob2_of_cocycle_cong_of_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:10:25.455769+00:00
 -- url     : https://prove2.me/theorems/739a60ae-334b-560a-abaf-92e656f3d07a

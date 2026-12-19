@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_48.Thm_GlobalTheory_Ord2_PrimeChar_exists_prime_char
 -- name    : GlobalTheory.Ord2.PrimeChar.exists_prime_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:38:38.841963+00:00
 -- url     : https://prove2.me/theorems/b948cbea-bd5b-5b2a-89c9-f6174f7eb548

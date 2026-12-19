@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a5.Thm_P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionHorizontal_full_69777cfba02c
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionHorizontal_full_69777cfba02c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:35:58.519237+00:00
 -- url     : https://prove2.me/theorems/66a5b00a-11ec-556d-93be-79c04263b894

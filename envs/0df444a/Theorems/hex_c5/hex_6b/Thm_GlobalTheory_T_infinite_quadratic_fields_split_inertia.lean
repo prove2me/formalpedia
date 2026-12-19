@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_6b.Thm_GlobalTheory_T_infinite_quadratic_fields_split_inertia
 -- name    : GlobalTheory.T.infinite_quadratic_fields_split_inertia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T10:35:26.448729+00:00
 -- url     : https://prove2.me/theorems/c56b8bac-ff6a-52c0-9cea-91f801139f2c

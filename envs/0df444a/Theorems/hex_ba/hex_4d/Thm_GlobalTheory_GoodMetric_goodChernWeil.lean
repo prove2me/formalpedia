@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_4d.Thm_GlobalTheory_GoodMetric_goodChernWeil
 -- name    : GlobalTheory.GoodMetric.goodChernWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T03:00:07.671419+00:00
 -- url     : https://prove2.me/theorems/ba4db038-4ded-590c-9a1c-af3b04c3b038

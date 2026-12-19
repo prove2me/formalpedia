@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_4a.Thm_GlobalTheory_TorRef_ChartHFun_exists_mul_den_eq_num
 -- name    : GlobalTheory.TorRef.ChartHFun.exists_mul_den_eq_num
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:33:49.824429+00:00
 -- url     : https://prove2.me/theorems/774a26a9-8142-5294-b831-5a0977911b84

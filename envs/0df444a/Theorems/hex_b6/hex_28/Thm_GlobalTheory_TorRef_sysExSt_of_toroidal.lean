@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_28.Thm_GlobalTheory_TorRef_sysExSt_of_toroidal
 -- name    : GlobalTheory.TorRef.sysExSt_of_toroidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T02:19:44.576893+00:00
 -- url     : https://prove2.me/theorems/b62864a2-0617-55e8-ac8b-ea45e3eba6c1

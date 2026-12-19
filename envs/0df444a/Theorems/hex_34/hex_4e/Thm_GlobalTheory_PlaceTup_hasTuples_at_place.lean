@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_4e.Thm_GlobalTheory_PlaceTup_hasTuples_at_place
 -- name    : GlobalTheory.PlaceTup.hasTuples_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:01:55.499543+00:00
 -- url     : https://prove2.me/theorems/344e155a-3312-5970-a2aa-bf82a4d572d6

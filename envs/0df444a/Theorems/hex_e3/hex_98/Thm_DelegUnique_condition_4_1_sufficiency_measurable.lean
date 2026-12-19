@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_98.Thm_DelegUnique_condition_4_1_sufficiency_measurable
 -- name    : DelegUnique.condition_4_1_sufficiency_measurable
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:57:41.43207+00:00
 -- url     : https://prove2.me/theorems/e39826d2-e0a4-5972-a8e9-1531a6d15bbb

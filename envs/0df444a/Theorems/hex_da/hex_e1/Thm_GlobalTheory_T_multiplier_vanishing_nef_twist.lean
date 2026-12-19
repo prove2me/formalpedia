@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e1.Thm_GlobalTheory_T_multiplier_vanishing_nef_twist
 -- name    : GlobalTheory.T.multiplier_vanishing_nef_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:47:54.519879+00:00
 -- url     : https://prove2.me/theorems/dae149cb-f35e-5df6-8855-a7832b04ec4e

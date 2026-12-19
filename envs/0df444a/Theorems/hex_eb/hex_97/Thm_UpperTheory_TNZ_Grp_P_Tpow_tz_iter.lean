@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_97.Thm_UpperTheory_TNZ_Grp_P_Tpow_tz_iter
 -- name    : UpperTheory.TNZ.Grp.P_Tpow.tz_iter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:08:16.198451+00:00
 -- url     : https://prove2.me/theorems/eb97e055-96d9-5970-855a-dc79baf73eb2

@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for Formalism.MainStatements.RowRest.uniform_restriction_bound
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-19T00:05:07.10557+00:00
+-- url     : https://prove2.me/submissions/2ec27a04-96cd-4b89-a0b0-471b7a6c897b
+
+import Definitions.hex_81.hex_c5.Def_CompanionTheory_AutomorphicTheory_UniformLocalFormulas_UniformRestrictionOfFiniteEnergy
+import Definitions.hex_7d.hex_6c.Def_CompanionTheory_AutomorphicTheory_LocalBesselUniqueness_BesselModels_RealObjInInfinityXJsz
+import Definitions.hex_88.hex_a9.Def_CompanionTheory_AutomorphicTheory_LocalBesselUniqueness_BesselModels_MultiplicityOneUnitaryBranchingOfGapHyp
+import Definitions.hex_d6.hex_41.Def_CompanionTheory_AutomorphicTheory_LocalBesselUniqueness_BesselModels_DoubleCosetBesselBoundOfGapConstantLe
+import Definitions.hex_27.hex_90.Def_CompanionTheory_AutomorphicTheory_UniformLocalFormulas_StepThmBPinnedCOfN
+import Definitions.hex_cb.hex_82.Def_CompanionTheory_AutomorphicTheory_BesselWaveGrids_ThmBFinal
+import Definitions.hex_e3.hex_13.Def_CompanionTheory_AutomorphicTheory_UniformLocalFormulas_Closed
+import Theorems.hex_a8.hex_e2.Thm_Formalism_MainStatements_RowRest_energyFin
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_f9.hex_e9.Thm_Formalism_MainStatements_RowRest_uniform_restriction_of_finite_energy
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.L2.SG Formalism.L2.SG.RealObj Formalism.L2.SG.Pf
+open Formalism Formalism.MainStatements Formalism.MainStatements.RowRest
+namespace Formalism.MainStatements.RowRest
+theorem _root_.solution : ThmBChain6.AmplitudeBoundsAllChoicesUniform := uniform_restriction_of_finite_energy energyFin
+end Formalism.MainStatements.RowRest

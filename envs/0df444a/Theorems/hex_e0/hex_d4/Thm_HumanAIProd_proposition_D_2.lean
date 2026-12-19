@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d4.Thm_HumanAIProd_proposition_D_2
 -- name    : HumanAIProd.proposition_D_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T20:55:25.251483+00:00
 -- url     : https://prove2.me/theorems/e0d4831f-8633-5e76-bcb5-5dfc2c95af2b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_9b.Thm_GlobalTheory_TorRef_exists_isPhiDiv
 -- name    : GlobalTheory.TorRef.exists_isPhiDiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:32:46.061659+00:00
 -- url     : https://prove2.me/theorems/ac9b137f-b66f-5299-9a8d-49dc4196ef10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_4a.Thm_GlobalTheory_T_quadratic_character_trivial_unit_ideles
 -- name    : GlobalTheory.T.quadratic_character_trivial_unit_ideles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:19:08.358134+00:00
 -- url     : https://prove2.me/theorems/894a42c3-5b1b-5a88-9c0e-f5898334f6c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_5a.Thm_GlobalTheory_T_exists_commutator_det_nonzero
 -- name    : GlobalTheory.T.exists_commutator_det_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:04:21.220481+00:00
 -- url     : https://prove2.me/theorems/065a56cd-a8dc-5b94-b5f0-221ac7c7296b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_6b.Thm_GlobalTheory_CocInt_coc_inv
 -- name    : GlobalTheory.CocInt.coc_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:31:08.938127+00:00
 -- url     : https://prove2.me/theorems/c26b1efd-44d1-5633-93dc-ca9c344c31cc

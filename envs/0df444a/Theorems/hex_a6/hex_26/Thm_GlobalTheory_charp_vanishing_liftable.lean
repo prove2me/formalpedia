@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_26.Thm_GlobalTheory_charp_vanishing_liftable
 -- name    : GlobalTheory.charp_vanishing_liftable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:24:30.406284+00:00
 -- url     : https://prove2.me/theorems/a626c381-a03e-5155-a33b-ab5c54fc8590

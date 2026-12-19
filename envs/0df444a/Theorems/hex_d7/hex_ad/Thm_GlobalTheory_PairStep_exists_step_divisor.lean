@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ad.Thm_GlobalTheory_PairStep_exists_step_divisor
 -- name    : GlobalTheory.PairStep.exists_step_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T00:41:11.93589+00:00
 -- url     : https://prove2.me/theorems/d7ade0c0-dfd0-5f01-82a6-7546c386a7fa

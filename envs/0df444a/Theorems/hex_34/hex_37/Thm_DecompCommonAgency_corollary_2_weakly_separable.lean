@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_37.Thm_DecompCommonAgency_corollary_2_weakly_separable
 -- name    : DecompCommonAgency.corollary_2_weakly_separable
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:44:10.192392+00:00
 -- url     : https://prove2.me/theorems/34378c62-33e1-58be-b55a-4a4ebb722c40

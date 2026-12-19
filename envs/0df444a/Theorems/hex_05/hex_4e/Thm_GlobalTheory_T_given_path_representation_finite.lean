@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_4e.Thm_GlobalTheory_T_given_path_representation_finite
 -- name    : GlobalTheory.T.given_path_representation_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:11:56.350176+00:00
 -- url     : https://prove2.me/theorems/054e624f-b5c6-5b8c-b0bb-9e514a2fa309

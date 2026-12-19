@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.DimensionTen.main_pair
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @elem
 -- created : 2026-10-10T11:00:56.443983+00:00
 -- url     : https://prove2.me/submissions/91686d55-159a-475f-88ba-ba77b152fd27
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_09.hex_dc.Def_DimensionTenPair

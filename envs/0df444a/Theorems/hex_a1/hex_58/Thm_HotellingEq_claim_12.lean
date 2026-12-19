@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_58.Thm_HotellingEq_claim_12
 -- name    : HotellingEq.claim_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:12:50.28649+00:00
 -- url     : https://prove2.me/theorems/a1588a31-29ae-5cf2-bdf1-c0f4f0a0c877

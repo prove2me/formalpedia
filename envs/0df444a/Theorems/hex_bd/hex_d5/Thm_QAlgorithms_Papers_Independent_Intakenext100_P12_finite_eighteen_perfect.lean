@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d5.Thm_QAlgorithms_Papers_Independent_Intakenext100_P12_finite_eighteen_perfect
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P12.finite_eighteen_perfect
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T23:44:10.067992+00:00
 -- url     : https://prove2.me/theorems/bdd5a1a6-b0ba-4413-aa60-7890f9063501

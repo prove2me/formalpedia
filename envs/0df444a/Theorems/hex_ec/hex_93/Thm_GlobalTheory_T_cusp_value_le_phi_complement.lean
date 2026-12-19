@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_93.Thm_GlobalTheory_T_cusp_value_le_phi_complement
 -- name    : GlobalTheory.T.cusp_value_le_phi_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:58:42.773605+00:00
 -- url     : https://prove2.me/theorems/ec93c374-780d-5fbd-9d9b-703a510e722f

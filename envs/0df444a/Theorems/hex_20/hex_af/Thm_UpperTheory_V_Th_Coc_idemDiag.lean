@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_af.Thm_UpperTheory_V_Th_Coc_idemDiag
 -- name    : UpperTheory.V.Th.Coc.idemDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:12:26.741298+00:00
 -- url     : https://prove2.me/theorems/20af5e36-8a84-5650-a20d-152e568364ac

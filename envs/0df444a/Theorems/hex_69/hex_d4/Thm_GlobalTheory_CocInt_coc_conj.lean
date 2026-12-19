@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d4.Thm_GlobalTheory_CocInt_coc_conj
 -- name    : GlobalTheory.CocInt.coc_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:30:55.929708+00:00
 -- url     : https://prove2.me/theorems/69d49adb-aac3-5074-a0d5-449cfcc887d3

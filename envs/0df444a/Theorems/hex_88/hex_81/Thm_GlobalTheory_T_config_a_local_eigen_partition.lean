@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_81.Thm_GlobalTheory_T_config_a_local_eigen_partition
 -- name    : GlobalTheory.T.config_a_local_eigen_partition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:19:29.312161+00:00
 -- url     : https://prove2.me/theorems/8881aef2-6a9b-5e2b-8fbf-e1db9683538c

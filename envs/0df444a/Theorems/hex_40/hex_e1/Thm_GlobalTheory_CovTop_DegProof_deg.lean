@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_e1.Thm_GlobalTheory_CovTop_DegProof_deg
 -- name    : GlobalTheory.CovTop.DegProof.deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:58:23.167464+00:00
 -- url     : https://prove2.me/theorems/40e19906-ce42-5947-a57b-8e7d40b19e92

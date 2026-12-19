@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_98.Thm_GlobalTheory_T_theta_integral_row_statements
 -- name    : GlobalTheory.T.theta_integral_row_statements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T04:30:44.765777+00:00
 -- url     : https://prove2.me/theorems/2d98fd2a-3b38-5b81-93c9-7e46be6c7b34

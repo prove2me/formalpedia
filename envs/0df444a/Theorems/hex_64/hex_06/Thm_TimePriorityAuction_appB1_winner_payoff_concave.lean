@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_06.Thm_TimePriorityAuction_appB1_winner_payoff_concave
 -- name    : TimePriorityAuction.appB1_winner_payoff_concave
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:15:05.492675+00:00
 -- url     : https://prove2.me/theorems/640644fb-073b-5a55-a064-94a947e09d61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6e.Thm_UpperTheory_V_Ws_P1_gspForm
 -- name    : UpperTheory.V.Ws.P1.gspForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:16:36.066223+00:00
 -- url     : https://prove2.me/theorems/726eaa17-796f-58be-82b5-dd0b38df8eb3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_43.Thm_GlobalTheory_Ord2_CupCob_norm_le_one_of_mem
 -- name    : GlobalTheory.Ord2.CupCob.norm_le_one_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:01:03.981502+00:00
 -- url     : https://prove2.me/theorems/25438815-6548-514f-a14a-88175132d8be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_b2.Thm_OAI_Computability_NearSquareRoot_FixedCandidate_CandidateParameters_permutationProcedure_inverse_degree_one
 -- name    : OAI.Computability.NearSquareRoot.FixedCandidate.CandidateParameters.permutationProcedure_inverse_degree_one
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-03T16:18:30.265957+00:00
 -- url     : https://prove2.me/theorems/c1b2f692-0608-5cb9-91dc-03820b19115e

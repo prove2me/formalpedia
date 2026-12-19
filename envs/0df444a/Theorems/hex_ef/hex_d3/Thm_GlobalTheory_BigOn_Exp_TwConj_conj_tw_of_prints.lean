@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_d3.Thm_GlobalTheory_BigOn_Exp_TwConj_conj_tw_of_prints
 -- name    : GlobalTheory.BigOn.Exp.TwConj.conj_tw_of_prints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:52:18.928489+00:00
 -- url     : https://prove2.me/theorems/efd3e466-2172-5fe8-b75b-08f0d0a371c6

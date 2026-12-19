@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b8.Thm_TimePriorityAuction_proposition_3_2
 -- name    : TimePriorityAuction.proposition_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:18:12.461684+00:00
 -- url     : https://prove2.me/theorems/7eb8373d-09fe-5452-a525-53ec6b55fab7

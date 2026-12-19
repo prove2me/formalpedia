@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f8.Thm_GlobalTheory_umin_theta_compactification_exists
 -- name    : GlobalTheory.umin_theta_compactification_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T02:54:17.469496+00:00
 -- url     : https://prove2.me/theorems/e9f8c9e8-fe52-5db2-9bfa-fb49ab33652c

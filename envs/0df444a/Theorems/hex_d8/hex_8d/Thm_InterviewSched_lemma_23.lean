@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_8d.Thm_InterviewSched_lemma_23
 -- name    : InterviewSched.lemma_23
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:12:03.86254+00:00
 -- url     : https://prove2.me/theorems/d88d9b29-b202-5d3d-bb4b-796ec797dc4d

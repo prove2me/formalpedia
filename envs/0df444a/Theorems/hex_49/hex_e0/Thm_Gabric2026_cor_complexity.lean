@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e0.Thm_Gabric2026_cor_complexity
 -- name    : Gabric2026.cor_complexity
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T19:46:09.912483+00:00
 -- url     : https://prove2.me/theorems/49e0a4ce-e5fb-56ea-9ee1-80706bf10acf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_84.Thm_UpperTheory_TNZ_Grp_CharacterConductor_cc_self
 -- name    : UpperTheory.TNZ.Grp.CharacterConductor.cc_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:25:36.594895+00:00
 -- url     : https://prove2.me/theorems/1c841ff5-9ff5-5579-812b-277f92f980d0

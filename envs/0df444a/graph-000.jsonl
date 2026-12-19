@@ -12271,7 +12271,7 @@
 {"parent": "AccelScal.UCMonopoly.cross_partial_beta", "child": "AccelScal_UCMonopoly_Setting", "via": ["solution", "statement"]}
 {"parent": "AccelScal.UCMonopoly.cross_partial_eta", "child": "AccelScal_UCMonopoly_Setting", "via": ["solution", "statement"]}
 {"parent": "AccelScal.UCMonopoly.cross_partial_r", "child": "AccelScal_UCMonopoly_Setting", "via": ["solution", "statement"]}
-{"parent": "AccelScal.UCMonopoly.lemma_1_uc", "child": "AccelScal_UCMonopoly_Setting", "via": ["statement"]}
+{"parent": "AccelScal.UCMonopoly.lemma_1_uc", "child": "AccelScal_UCMonopoly_Setting", "via": ["solution", "statement"]}
 {"parent": "AccelScal.UCMonopoly.proposition_1", "child": "AccelScal_UCMonopoly_Setting", "via": ["solution", "statement"]}
 {"parent": "AccelScal.UCMonopoly.rstar_closed_form_no_accel", "child": "AccelScal_UCMonopoly_Setting", "via": ["solution", "statement"]}
 {"parent": "AccelScal.UCRace.eq_A28", "child": "AccelScal_UCRace_Setting", "via": ["solution", "statement"]}
@@ -18850,10 +18850,10 @@
 {"parent": "AdDataSharing.Base.leave_deviation", "child": "AdDataSharing_Base_Model", "via": ["solution", "statement"]}
 {"parent": "AdDataSharing.Base.leave_snipe_deviation", "child": "AdDataSharing_Base_Model", "via": ["solution", "statement"]}
 {"parent": "AdDataSharing.Base.lemma_1", "child": "AdDataSharing_Base_Model", "via": ["solution", "statement"]}
-{"parent": "AdDataSharing.Base.lemma_2", "child": "AdDataSharing_Base_Model", "via": ["statement"]}
+{"parent": "AdDataSharing.Base.lemma_2", "child": "AdDataSharing_Base_Model", "via": ["solution", "statement"]}
 {"parent": "AdDataSharing.Base.lemma_3", "child": "AdDataSharing_Base_Model", "via": ["statement"]}
 {"parent": "AdDataSharing.Base.lemma_4", "child": "AdDataSharing_Base_Model", "via": ["solution", "statement"]}
-{"parent": "AdDataSharing.Base.lemma_5", "child": "AdDataSharing_Base_Model", "via": ["statement"]}
+{"parent": "AdDataSharing.Base.lemma_5", "child": "AdDataSharing_Base_Model", "via": ["solution", "statement"]}
 {"parent": "AdDataSharing.Base.proposition_1", "child": "AdDataSharing_Base_Model", "via": ["statement"]}
 {"parent": "AdDataSharing.Base.revenue_bound_open", "child": "AdDataSharing_Base_Model", "via": ["solution", "statement"]}
 {"parent": "AdDataSharing.Base.revenue_closed", "child": "AdDataSharing_Base_Model", "via": ["solution", "statement"]}

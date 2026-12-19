@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a8.Thm_TimePriorityAuction_sec4_race_win_probability
 -- name    : TimePriorityAuction.sec4_race_win_probability
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:14:44.187585+00:00
 -- url     : https://prove2.me/theorems/5fa865b3-e5f3-5ea9-a8a1-ec11f8516187

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_32.Thm_P2M_GroundTheory_Heights__Heights_Inter_IntClosureLocFinite_full_f5e5cc95228a
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_IntClosureLocFinite_full_f5e5cc95228a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:08.873566+00:00
 -- url     : https://prove2.me/theorems/6232657f-7c3b-5c0c-9dea-c8b11d66a7a5

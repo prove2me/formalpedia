@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f0.Thm_WilliamsonShmoys_planar_drawing_cross_component_edge_extension
 -- name    : WilliamsonShmoys.planar_drawing_cross_component_edge_extension
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T00:08:32.654921+00:00
 -- url     : https://prove2.me/theorems/8ef063d8-fc31-45fd-a274-8f1380d3dd88

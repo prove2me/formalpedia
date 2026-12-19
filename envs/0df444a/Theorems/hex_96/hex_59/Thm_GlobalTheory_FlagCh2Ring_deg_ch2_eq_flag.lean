@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_59.Thm_GlobalTheory_FlagCh2Ring_deg_ch2_eq_flag
 -- name    : GlobalTheory.FlagCh2Ring.deg_ch2_eq_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:46:00.840109+00:00
 -- url     : https://prove2.me/theorems/96592489-3149-5190-9d1d-8e770de57e35

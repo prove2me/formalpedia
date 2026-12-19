@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_30.Thm_GlobalTheory_ThK_ConeLinLevi_finLaw
 -- name    : GlobalTheory.ThK.ConeLinLevi.finLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:02:54.48126+00:00
 -- url     : https://prove2.me/theorems/7430385d-d52a-54d6-861a-594789256b58

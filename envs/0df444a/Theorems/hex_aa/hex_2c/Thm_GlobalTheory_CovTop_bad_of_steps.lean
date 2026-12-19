@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_2c.Thm_GlobalTheory_CovTop_bad_of_steps
 -- name    : GlobalTheory.CovTop.bad_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T01:42:49.521491+00:00
 -- url     : https://prove2.me/theorems/aa2c6c90-eb98-5bb9-b3fb-a5fa7ce0cd4c

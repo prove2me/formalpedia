@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_3c.Thm_NegAdPosition_CoLocate_eq_A6_corrected
 -- name    : NegAdPosition.CoLocate.eq_A6_corrected
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:36:28.954979+00:00
 -- url     : https://prove2.me/theorems/413ccac1-8e27-439c-9503-b701cbf6b9d0

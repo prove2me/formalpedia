@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e8.Thm_WilliamsonShmoys_extend_planar_drawing_connected_with_linear_edge_additions
 -- name    : WilliamsonShmoys.extend_planar_drawing_connected_with_linear_edge_additions
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T20:17:47.601459+00:00
 -- url     : https://prove2.me/theorems/d5e8d077-ab2c-43b0-b0c4-95893c04af1d

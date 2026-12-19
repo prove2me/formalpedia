@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_fb.Thm_GlobalTheory_T_phi_divisor_order_holds
 -- name    : GlobalTheory.T.phi_divisor_order_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:15:37.402613+00:00
 -- url     : https://prove2.me/theorems/5bfb82ce-e183-53ee-bc23-4f48f6844ba1

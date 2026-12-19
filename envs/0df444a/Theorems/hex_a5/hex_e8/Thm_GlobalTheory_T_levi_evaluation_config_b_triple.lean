@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e8.Thm_GlobalTheory_T_levi_evaluation_config_b_triple
 -- name    : GlobalTheory.T.levi_evaluation_config_b_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:05:23.050827+00:00
 -- url     : https://prove2.me/theorems/a5e89598-40a6-56b1-927f-256abf2e0a01

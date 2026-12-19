@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_62.Thm_FiniteEnergyPlane_graphDbarJet_rescaled_bounds_near_puncture
 -- name    : FiniteEnergyPlane.graphDbarJet_rescaled_bounds_near_puncture
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-16T11:00:07.243322+00:00
 -- url     : https://prove2.me/theorems/7a62bf57-d18c-5625-9333-3d51faba2c4d

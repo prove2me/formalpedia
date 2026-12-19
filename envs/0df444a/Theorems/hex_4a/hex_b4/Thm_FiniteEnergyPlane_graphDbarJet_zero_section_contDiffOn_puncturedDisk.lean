@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b4.Thm_FiniteEnergyPlane_graphDbarJet_zero_section_contDiffOn_puncturedDisk
 -- name    : FiniteEnergyPlane.graphDbarJet_zero_section_contDiffOn_puncturedDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-15T23:25:58.451773+00:00
 -- url     : https://prove2.me/theorems/4ab4885d-0418-5c69-b29f-b69ffa7ce337

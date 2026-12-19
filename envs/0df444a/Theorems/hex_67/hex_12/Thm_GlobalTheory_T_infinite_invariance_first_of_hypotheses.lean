@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_12.Thm_GlobalTheory_T_infinite_invariance_first_of_hypotheses
 -- name    : GlobalTheory.T.infinite_invariance_first_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:21:49.051435+00:00
 -- url     : https://prove2.me/theorems/6712362f-5aac-563a-a220-047089b1b337

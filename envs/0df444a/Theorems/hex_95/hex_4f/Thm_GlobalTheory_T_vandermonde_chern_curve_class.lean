@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_4f.Thm_GlobalTheory_T_vandermonde_chern_curve_class
 -- name    : GlobalTheory.T.vandermonde_chern_curve_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T07:06:36.767085+00:00
 -- url     : https://prove2.me/theorems/954f4f70-d1ee-55b2-b492-ab56ea388fe5

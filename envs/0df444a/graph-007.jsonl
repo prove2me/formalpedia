@@ -56690,7 +56690,7 @@
 {"parent": "FairFlows.beta_cap_reduction", "child": "FairFlows_DecMin", "via": ["statement"]}
 {"parent": "FairFlows.beta_cap_reduction", "child": "FairFlows_MaxMinimizer", "via": ["statement"]}
 {"parent": "FairFlows.claim_3_3", "child": "FairFlows_CoverLP", "via": ["statement"]}
-{"parent": "FairFlows.claim_5_4", "child": "FairFlows_Section5", "via": ["statement"]}
+{"parent": "FairFlows.claim_5_4", "child": "FairFlows_Section5", "via": ["solution", "statement"]}
 {"parent": "FairFlows.decMin_iff_narrow_box", "child": "FairFlows_DecMin", "via": ["statement"]}
 {"parent": "FairFlows.decMin_iff_narrow_box", "child": "FairFlows_Network", "via": ["statement"]}
 {"parent": "FairFlows.lemma_4_1", "child": "FairFlows_UpperMin", "via": ["statement"]}
@@ -61890,7 +61890,7 @@
 {"parent": "FastBestSubset.CDSS.lemma_2", "child": "FastBestSubset_CDSS_Setting", "via": ["solution", "statement"]}
 {"parent": "FastBestSubset.CDSS.lemma_3", "child": "FastBestSubset_CDSS_Setting", "via": ["statement"]}
 {"parent": "FastBestSubset.CDSS.lemma_5", "child": "FastBestSubset_CDSS_Setting", "via": ["solution", "statement"]}
-{"parent": "FastBestSubset.CDSS.lemma_6", "child": "FastBestSubset_CDSS_Setting", "via": ["statement"]}
+{"parent": "FastBestSubset.CDSS.lemma_6", "child": "FastBestSubset_CDSS_Setting", "via": ["solution", "statement"]}
 {"parent": "FastBestSubset.CDSS.lemma_8", "child": "FastBestSubset_CDSS_Setting", "via": ["statement"]}
 {"parent": "FastBestSubset.CDSS.lemma_9", "child": "FastBestSubset_CDSS_Setting", "via": ["statement"]}
 {"parent": "FastBestSubset.CDSS.theorem_2", "child": "FastBestSubset_CDSS_Setting", "via": ["statement"]}
@@ -63454,14 +63454,14 @@
 {"parent": "Fin.exists_forall_sub_sub_modEq_of_forall_flow_sum_mul_modEq_zero", "child": "P2M_Util", "via": ["solution"]}
 {"parent": "Fin.exists_forall_vertexLaw_and_edgeLaw_pow_of_pow_add_of_modEq_of_forall_flow_sum_mul_eq", "child": "P2M_Util", "via": ["solution"]}
 {"parent": "Fin.natCast_val_eq_zmodFinEquiv", "child": "ForbiddenMatrix_Mathlib_Data_ZMod_Basic", "via": ["solution", "statement"]}
-{"parent": "FinDisclosure.Threshold.lemma_1", "child": "FinDisclosure_Threshold_Model", "via": ["statement"]}
-{"parent": "FinDisclosure.Threshold.lemma_3", "child": "FinDisclosure_Threshold_Model", "via": ["statement"]}
+{"parent": "FinDisclosure.Threshold.lemma_1", "child": "FinDisclosure_Threshold_Model", "via": ["solution", "statement"]}
+{"parent": "FinDisclosure.Threshold.lemma_3", "child": "FinDisclosure_Threshold_Model", "via": ["solution", "statement"]}
 {"parent": "FinDisclosure.Threshold.lemma_4", "child": "FinDisclosure_Threshold_Model", "via": ["solution", "statement"]}
 {"parent": "FinDisclosure.Threshold.lemma_5", "child": "FinDisclosure_Threshold_Model", "via": ["solution", "statement"]}
-{"parent": "FinDisclosure.Threshold.lemma_6", "child": "FinDisclosure_Threshold_Model", "via": ["statement"]}
+{"parent": "FinDisclosure.Threshold.lemma_6", "child": "FinDisclosure_Threshold_Model", "via": ["solution", "statement"]}
 {"parent": "FinDisclosure.Threshold.proposition_1", "child": "FinDisclosure_Threshold_Model", "via": ["solution", "statement"]}
 {"parent": "FinDisclosure.Threshold.proposition_7", "child": "FinDisclosure_Threshold_Model", "via": ["solution", "statement"]}
-{"parent": "FinDisclosure.Threshold.proposition_8", "child": "FinDisclosure_Threshold_Model", "via": ["statement"]}
+{"parent": "FinDisclosure.Threshold.proposition_8", "child": "FinDisclosure_Threshold_Model", "via": ["solution", "statement"]}
 {"parent": "FinDisclosure_Threshold_Model", "child": "FinDisclosure_Threshold_BayesPlausible", "via": ["statement"]}
 {"parent": "FinFlatHopf.dualPoints_equiv_monoidHom", "child": "HopfAlgebra_CartierDual", "via": ["solution", "statement"]}
 {"parent": "FinFlatHopf.dualPoints_equiv_monoidHom", "child": "P2M_Util", "via": ["solution"]}

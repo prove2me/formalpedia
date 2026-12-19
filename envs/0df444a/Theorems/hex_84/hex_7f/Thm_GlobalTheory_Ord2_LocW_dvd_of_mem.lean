@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_7f.Thm_GlobalTheory_Ord2_LocW_dvd_of_mem
 -- name    : GlobalTheory.Ord2.LocW.dvd_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:28:58.437516+00:00
 -- url     : https://prove2.me/theorems/847fc6e5-e4c0-5d48-aa0e-b1bd27a7cc14

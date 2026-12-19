@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_64.Thm_GlobalTheory_XUni_levelUni_export
 -- name    : GlobalTheory.XUni.levelUni_export
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:02:59.129572+00:00
 -- url     : https://prove2.me/theorems/c5647d39-6f61-5fc6-998c-0fa174d70764

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_da.Thm_UpperTheory_GalN_V_pol_of_rel
 -- name    : UpperTheory.GalN.V.pol_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:31:38.301911+00:00
 -- url     : https://prove2.me/theorems/7fda71fd-4326-53d4-8bdb-8012672bff6c

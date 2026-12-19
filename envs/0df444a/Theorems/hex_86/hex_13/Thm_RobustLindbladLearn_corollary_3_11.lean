@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_13.Thm_RobustLindbladLearn_corollary_3_11
 -- name    : RobustLindbladLearn.corollary_3_11
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:25:19.052848+00:00
 -- url     : https://prove2.me/theorems/861374d0-eff0-5abf-a099-127340600643

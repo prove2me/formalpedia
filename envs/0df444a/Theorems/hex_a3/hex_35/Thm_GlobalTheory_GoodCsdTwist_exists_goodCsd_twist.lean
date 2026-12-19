@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_35.Thm_GlobalTheory_GoodCsdTwist_exists_goodCsd_twist
 -- name    : GlobalTheory.GoodCsdTwist.exists_goodCsd_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:19:40.902657+00:00
 -- url     : https://prove2.me/theorems/a33597a8-a2b7-5417-a33d-b83687c16859

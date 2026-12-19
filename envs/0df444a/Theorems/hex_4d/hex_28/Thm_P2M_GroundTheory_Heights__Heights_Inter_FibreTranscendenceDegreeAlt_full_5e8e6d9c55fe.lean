@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_28.Thm_P2M_GroundTheory_Heights__Heights_Inter_FibreTranscendenceDegreeAlt_full_5e8e6d9c55fe
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_FibreTranscendenceDegreeAlt_full_5e8e6d9c55fe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:35:25.841517+00:00
 -- url     : https://prove2.me/theorems/4d281d4c-41f8-516f-a917-f1bf27660d15

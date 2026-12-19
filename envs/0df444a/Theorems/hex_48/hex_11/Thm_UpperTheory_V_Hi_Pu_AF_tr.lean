@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_11.Thm_UpperTheory_V_Hi_Pu_AF_tr
 -- name    : UpperTheory.V.Hi.Pu.AF_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:37:36.253837+00:00
 -- url     : https://prove2.me/theorems/48115a7d-97ee-5556-b9bc-27fcce504a7a

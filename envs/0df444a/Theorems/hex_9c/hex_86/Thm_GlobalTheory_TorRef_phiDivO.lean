@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_86.Thm_GlobalTheory_TorRef_phiDivO
 -- name    : GlobalTheory.TorRef.phiDivO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:30:43.575592+00:00
 -- url     : https://prove2.me/theorems/9c861d5c-2771-57d3-8df9-2515d36c7203

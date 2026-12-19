@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_62.Thm_HumanAIProd_corollary_B_6
 -- name    : HumanAIProd.corollary_B_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T20:49:48.606058+00:00
 -- url     : https://prove2.me/theorems/066211a2-ee14-5bfb-b7b3-67d6e4105c3c

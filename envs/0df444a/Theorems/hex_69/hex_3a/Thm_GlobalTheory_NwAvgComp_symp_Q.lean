@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_3a.Thm_GlobalTheory_NwAvgComp_symp_Q
 -- name    : GlobalTheory.NwAvgComp.symp_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:32:21.88754+00:00
 -- url     : https://prove2.me/theorems/693a8455-d04b-568c-a8c5-a90476c53dcb

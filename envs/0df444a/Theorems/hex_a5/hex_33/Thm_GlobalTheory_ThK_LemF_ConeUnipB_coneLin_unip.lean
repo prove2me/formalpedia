@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_33.Thm_GlobalTheory_ThK_LemF_ConeUnipB_coneLin_unip
 -- name    : GlobalTheory.ThK.LemF.ConeUnipB.coneLin_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:28:05.581159+00:00
 -- url     : https://prove2.me/theorems/a53376a0-d2a3-5c09-82d8-6f6366642640

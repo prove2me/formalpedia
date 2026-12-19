@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_9b.Thm_GlobalTheory_T_good_row_cusp_param
 -- name    : GlobalTheory.T.good_row_cusp_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T10:32:23.524133+00:00
 -- url     : https://prove2.me/theorems/da9b22ff-265c-5c9c-bc0d-d73ed87cfb6f

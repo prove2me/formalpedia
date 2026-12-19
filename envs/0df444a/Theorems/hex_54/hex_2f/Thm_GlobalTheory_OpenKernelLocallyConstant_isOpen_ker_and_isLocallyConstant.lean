@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_2f.Thm_GlobalTheory_OpenKernelLocallyConstant_isOpen_ker_and_isLocallyConstant
 -- name    : GlobalTheory.OpenKernelLocallyConstant.isOpen_ker_and_isLocallyConstant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:27:50.956629+00:00
 -- url     : https://prove2.me/theorems/542febd7-c935-51e6-be08-e2411eaae5f2

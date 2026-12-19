@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c2.Thm_GlobalTheory_T_goodForms_lift_baseLevel_extension_span
 -- name    : GlobalTheory.T.goodForms_lift_baseLevel_extension_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:14:33.476738+00:00
 -- url     : https://prove2.me/theorems/cdc25f1d-2061-5059-939b-7f0a251b2eae

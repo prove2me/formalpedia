@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_dc.Thm_GlobalTheory_T_theta_map_pull_O1_power_hodge
 -- name    : GlobalTheory.T.theta_map_pull_O1_power_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-17T23:40:22.284648+00:00
 -- url     : https://prove2.me/theorems/e5dce05f-f842-5013-aab4-d73345e17f01

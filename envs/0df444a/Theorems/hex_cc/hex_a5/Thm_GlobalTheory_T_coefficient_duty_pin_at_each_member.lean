@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_a5.Thm_GlobalTheory_T_coefficient_duty_pin_at_each_member
 -- name    : GlobalTheory.T.coefficient_duty_pin_at_each_member
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T09:45:29.886907+00:00
 -- url     : https://prove2.me/theorems/cca57628-b5f6-558f-8bf4-da86444a00f8

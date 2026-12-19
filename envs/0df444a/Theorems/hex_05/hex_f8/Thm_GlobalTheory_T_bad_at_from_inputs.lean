@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_f8.Thm_GlobalTheory_T_bad_at_from_inputs
 -- name    : GlobalTheory.T.bad_at_from_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T01:08:29.235489+00:00
 -- url     : https://prove2.me/theorems/05f89048-daba-59d4-a2e4-a0641d9021d7

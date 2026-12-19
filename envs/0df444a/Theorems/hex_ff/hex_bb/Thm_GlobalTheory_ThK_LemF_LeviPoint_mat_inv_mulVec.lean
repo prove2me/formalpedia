@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_bb.Thm_GlobalTheory_ThK_LemF_LeviPoint_mat_inv_mulVec
 -- name    : GlobalTheory.ThK.LemF.LeviPoint.mat_inv_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:08:51.42142+00:00
 -- url     : https://prove2.me/theorems/ffbb2231-9c94-5a0d-844b-28abf6f88be5

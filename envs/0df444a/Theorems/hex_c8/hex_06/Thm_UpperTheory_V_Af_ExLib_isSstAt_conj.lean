@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_06.Thm_UpperTheory_V_Af_ExLib_isSstAt_conj
 -- name    : UpperTheory.V.Af.ExLib.isSstAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:56:58.222489+00:00
 -- url     : https://prove2.me/theorems/c806f4ca-0a86-5279-909c-5ae50c50b376

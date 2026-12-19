@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a4.Thm_UpperTheory_V_Af_exC
 -- name    : UpperTheory.V.Af.exC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:24:34.280371+00:00
 -- url     : https://prove2.me/theorems/33a4528b-7e29-552f-947a-d24821dc33b1

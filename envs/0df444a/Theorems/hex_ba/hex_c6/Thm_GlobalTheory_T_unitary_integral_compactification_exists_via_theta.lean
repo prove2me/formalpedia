@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c6.Thm_GlobalTheory_T_unitary_integral_compactification_exists_via_theta
 -- name    : GlobalTheory.T.unitary_integral_compactification_exists_via_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T02:58:03.028298+00:00
 -- url     : https://prove2.me/theorems/bac6aa33-12f5-5c64-93cb-0149a58ed980

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_7b.Thm_GlobalTheory_HeckeBd_norm_a_le
 -- name    : GlobalTheory.HeckeBd.norm_a_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:39:09.146966+00:00
 -- url     : https://prove2.me/theorems/7c7b1e15-bd48-5a01-9bef-f653a34db743

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b9.Thm_UpperTheory_GalN_V_AwR_eq_unr
 -- name    : UpperTheory.GalN.V.AwR.eq_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T11:05:14.688589+00:00
 -- url     : https://prove2.me/theorems/66b9e8c7-5639-54af-a29a-d993be3abdbc

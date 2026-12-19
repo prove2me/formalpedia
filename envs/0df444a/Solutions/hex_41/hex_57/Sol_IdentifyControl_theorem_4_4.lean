@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for IdentifyControl.theorem_4_4
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-18T09:13:41.673758+00:00
 -- url     : https://prove2.me/submissions/bb98a6c2-7324-4572-b27e-8a369b3e4d52
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_7c.hex_6b.Def_CookPvsNP_defs

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_62.Thm_QAlgorithms_Papers_Independent_Intakenext100_P45_helstrom
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P45.helstrom
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T05:58:11.406547+00:00
 -- url     : https://prove2.me/theorems/d962a571-86ed-44d3-9881-d6b1be190d9a

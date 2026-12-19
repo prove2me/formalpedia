@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_59.Thm_GlobalTheory_LimCoc_limit_cocycle
 -- name    : GlobalTheory.LimCoc.limit_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:43:13.079588+00:00
 -- url     : https://prove2.me/theorems/3f59a63e-fa84-5f9e-8019-54f98a3a8adc

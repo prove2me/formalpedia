@@ -71476,10 +71476,10 @@
 {"parent": "GlobalTheory.UPel.HT.LQ.finite", "child": "GlobalTheory.LevelGroup.Grp.finite", "via": ["statement"]}
 {"parent": "GlobalTheory.UPel.HT.LQ.finite", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CompPowPts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UPel.HT.LQ.finite", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_NonemptyIso", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_level_form_along_dvr", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLevelFormAlongDvrStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_level_form_along_dvr", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_level_form_along_dvr", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLevelFormAlongDvr", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_level_form_along_dvr", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_level_form_along_dvr", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLevelFormAlongDvrStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_level_form_along_dvr", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_level_form_along_dvr", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLevelFormAlongDvr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_level_form_along_dvr", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp06_k2634", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StabOff.prV_toEAf_eq_zero", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StabOff.prV_toEAf_eq_zero", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
@@ -73279,40 +73279,40 @@
 {"parent": "GlobalTheory.TorsGeomPow.pow_eq_one_of_geometric_points", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k0593", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp06_k2408", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PeterssonCoefficientBoundedSphericalUnramified", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsChartsAtTwistPlacesChainStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_TransferOn", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CartFrSgn", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Formalism.FourierDecayAlt.P.AnisotropicColumnSums.gram", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsLevMeas", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "GlobalTheory.ToricDistribution.Corr.val", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "GlobalTheory.SW.TensVac.Good.proj", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Formalism.FourierDecayAlt.P.CapelliTwoByTwo.gram", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "GlobalTheory.Published.HeckeTateFunctionalEquation.cm", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoubledLatticeHeightFunProperties", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_PadicIsNonarchimedeanLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceChartParahoricLevelStabiliserHeightStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_PairwiseDisjointCell", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Formalism.FourierDecayAlt.P.A5x7.datum", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatIntegrandLocalFactorSplitsTwistPlace", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaChainStageRealDataConjValueMemCuspForms", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnramifiedDoublingIntegralTwistedPlaceEigenvectoStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilCoefficientSplitsLocalFactorTwistPlaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LowerBlockParameterTwistLFactorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.FS.PLat.proj", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["statement"]}
-{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsOpenIsCompactTwoBlockParahoricSubgroup", "via": ["statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PeterssonCoefficientBoundedSphericalUnramified", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsChartsAtTwistPlacesChainStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_TransferOn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CartFrSgn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Formalism.FourierDecayAlt.P.AnisotropicColumnSums.gram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsLevMeas", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "GlobalTheory.ToricDistribution.Corr.val", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "GlobalTheory.SW.TensVac.Good.proj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Formalism.FourierDecayAlt.P.CapelliTwoByTwo.gram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "GlobalTheory.Published.HeckeTateFunctionalEquation.cm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoubledLatticeHeightFunProperties", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_PadicIsNonarchimedeanLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceChartParahoricLevelStabiliserHeightStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_PairwiseDisjointCell", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Formalism.FourierDecayAlt.P.A5x7.datum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatIntegrandLocalFactorSplitsTwistPlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaChainStageRealDataConjValueMemCuspForms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnramifiedDoublingIntegralTwistedPlaceEigenvectoStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilCoefficientSplitsLocalFactorTwistPlaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LowerBlockParameterTwistLFactorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.FS.PLat.proj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChainTw.OnePlace.local_factor", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsOpenIsCompactTwoBlockParahoricSubgroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LatMatch.FlagDown.line_gen", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LatMatch.FlagDown.line_gen", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualLatticeRationalLineTraceFractionalIdealStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LatMatch.FlagDown.line_gen", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicPointComponentsAtPlacesLatticesVacua", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a2.Thm_GlobalTheory_T_inversion_of_adjunction_proj_alt
 -- name    : GlobalTheory.T.inversion_of_adjunction_proj_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:22:12.615054+00:00
 -- url     : https://prove2.me/theorems/19a238b6-2ee3-5481-8025-d74705d88dfc

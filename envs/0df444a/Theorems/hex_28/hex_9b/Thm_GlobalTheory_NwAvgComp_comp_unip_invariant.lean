@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_9b.Thm_GlobalTheory_NwAvgComp_comp_unip_invariant
 -- name    : GlobalTheory.NwAvgComp.comp_unip_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:31:02.069237+00:00
 -- url     : https://prove2.me/theorems/289b8d4d-8cc5-50db-8501-bff75a6197fb

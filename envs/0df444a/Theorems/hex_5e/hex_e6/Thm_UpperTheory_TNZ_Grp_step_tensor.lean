@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e6.Thm_UpperTheory_TNZ_Grp_step_tensor
 -- name    : UpperTheory.TNZ.Grp.step_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:14:06.705056+00:00
 -- url     : https://prove2.me/theorems/5ee60e65-eb32-5b56-9414-297f89db7c12

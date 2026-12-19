@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_e7.Thm_GlobalTheory_T_kernelSite_away_of_positive_pair
 -- name    : GlobalTheory.T.kernelSite_away_of_positive_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T02:18:39.602577+00:00
 -- url     : https://prove2.me/theorems/54e7404a-dc57-51fa-b94f-f1eca9725743

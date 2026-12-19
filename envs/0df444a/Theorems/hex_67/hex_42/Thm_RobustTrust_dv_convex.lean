@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_42.Thm_RobustTrust_dv_convex
 -- name    : RobustTrust.dv_convex
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:41:10.913346+00:00
 -- url     : https://prove2.me/theorems/674284d7-e94c-56f4-968c-d2ecd28abddc

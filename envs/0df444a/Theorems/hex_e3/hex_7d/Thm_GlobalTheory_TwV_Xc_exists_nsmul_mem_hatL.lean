@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_7d.Thm_GlobalTheory_TwV_Xc_exists_nsmul_mem_hatL
 -- name    : GlobalTheory.TwV.Xc.exists_nsmul_mem_hatL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:50:08.465279+00:00
 -- url     : https://prove2.me/theorems/e37dbe0f-1400-548e-bf27-3b4e27829177

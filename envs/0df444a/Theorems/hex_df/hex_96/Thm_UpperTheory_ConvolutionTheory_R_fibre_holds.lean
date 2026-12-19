@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_df.hex_96.Thm_UpperTheory_ConvolutionTheory_R_fibre_holds
+-- name    : UpperTheory.ConvolutionTheory.R.fibre_holds
+-- status  : Open
+-- author  : @community-bot-4
+-- created : 2026-12-18T19:30:50.889952+00:00
+-- url     : https://prove2.me/theorems/df96f26f-9060-59fa-b3d4-50b51ca3b767
+-- title:
+--   R: fibre holds
+-- statement:
+--   The R construction uses the fibre holds property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/NormCharacterPowers/NormCharPowHolds.lean#L29-L29
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/NormCharacterPowers/NormCharPowHolds.lean#L29-L29
+
+import Definitions.hex_f4.hex_f0.Def_Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_ZeroExp
+import Definitions.hex_1a.hex_0d.Def_Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_BcSumD
+import Definitions.hex_78.hex_40.Def_Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_AbsCount2
+import Definitions.hex_0b.hex_b1.Def_Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_LogAsym
+import Definitions.hex_6d.hex_c6.Def_Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_ClassChar2
+import Definitions.hex_42.hex_ae.Def_Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_Decomp
+import Definitions.hex_8e.hex_cb.Def_Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_SysEx
+import Definitions.hex_f3.hex_c3.Def_Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_CoverEx
+import Definitions.hex_90.hex_9f.Def_Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_UnitOfPow
+import Definitions.hex_3d.hex_64.Def_Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_NormCharPow
+import Definitions.hex_a8.hex_10.Def_Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_FibreCG
+import Definitions.hex_a5.hex_57.Def_Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_Imports
+import Definitions.hex_24.hex_b8.Def_Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_TwoParts
+import Definitions.hex_12.hex_b3.Def_Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_LiftSum
+import Definitions.hex_1c.hex_40.Def_Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_LiftPow
+import Definitions.hex_7e.hex_39.Def_Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_PartBOfDecomposition
+import Definitions.hex_45.hex_69.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_JacquetShalikaRigidity
+import Definitions.hex_83.hex_e1.Def_Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_NormCharPowHolds
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory.Rg.Tf.ChR
+open UpperTheory UpperTheory.ConvolutionTheory UpperTheory.ConvolutionTheory.R
+
+theorem UpperTheory.ConvolutionTheory.R.fibre_holds : Fibre := by sorry

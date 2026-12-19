@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_f8.Thm_GlobalTheory_Mem_R3_Rw_seed_at_enl
 -- name    : GlobalTheory.Mem.R3.Rw.seed_at_enl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:21:52.803502+00:00
 -- url     : https://prove2.me/theorems/7bf83ee7-196e-586b-a4d6-9df3ffd16ab8

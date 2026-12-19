@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_7a.Thm_PlaceboDiscontinuity_proposition_2
 -- name    : PlaceboDiscontinuity.proposition_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:58:53.486555+00:00
 -- url     : https://prove2.me/theorems/a77a67c2-8c9a-55b6-93e7-30179a87b899

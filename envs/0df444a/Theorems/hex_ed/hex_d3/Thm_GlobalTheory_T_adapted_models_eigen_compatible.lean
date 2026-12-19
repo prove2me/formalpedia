@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_d3.Thm_GlobalTheory_T_adapted_models_eigen_compatible
 -- name    : GlobalTheory.T.adapted_models_eigen_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:27:55.090047+00:00
 -- url     : https://prove2.me/theorems/edd3ef41-7f36-50e1-aac9-475421b5a0d0

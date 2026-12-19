@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_25.Thm_GlobalTheory_ThK_AnisPhase_thetaSum_center_phase
 -- name    : GlobalTheory.ThK.AnisPhase.thetaSum_center_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:24:08.99562+00:00
 -- url     : https://prove2.me/theorems/ec2552ef-49c3-5d67-b44d-5ab068eb03db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_cb.Thm_GlobalTheory_T_mixedHeightRecursiveValue_well_defined
 -- name    : GlobalTheory.T.mixedHeightRecursiveValue_well_defined
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:05:42.386054+00:00
 -- url     : https://prove2.me/theorems/92cba906-7c83-574f-8412-87adb3733d87

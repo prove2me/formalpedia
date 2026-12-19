@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_16.Thm_GlobalTheory_OrderElt_exists_elt_order
 -- name    : GlobalTheory.OrderElt.exists_elt_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:39:15.867231+00:00
 -- url     : https://prove2.me/theorems/9b16f03a-cb76-523b-a4f9-159246ae5ece

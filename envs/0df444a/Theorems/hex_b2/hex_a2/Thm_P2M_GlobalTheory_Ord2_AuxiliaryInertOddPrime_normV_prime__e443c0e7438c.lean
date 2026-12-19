@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_a2.Thm_P2M_GlobalTheory_Ord2_AuxiliaryInertOddPrime_normV_prime__e443c0e7438c
 -- name    : P2M_GlobalTheory_Ord2_AuxiliaryInertOddPrime_normV_prime__e443c0e7438c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T10:18:15.123592+00:00
 -- url     : https://prove2.me/theorems/b2a249f1-7cdb-51f7-a525-5a28c0459ff8

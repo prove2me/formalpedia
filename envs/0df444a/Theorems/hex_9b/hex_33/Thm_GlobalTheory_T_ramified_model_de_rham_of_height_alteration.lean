@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_33.Thm_GlobalTheory_T_ramified_model_de_rham_of_height_alteration
 -- name    : GlobalTheory.T.ramified_model_de_rham_of_height_alteration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:29:20.386786+00:00
 -- url     : https://prove2.me/theorems/9b3366fb-cd10-5e3e-8510-f6493629b1aa

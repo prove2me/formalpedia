@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_34.Thm_GlobalTheory_T_embedding_compat_at_place
 -- name    : GlobalTheory.T.embedding_compat_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T10:08:41.141342+00:00
 -- url     : https://prove2.me/theorems/ac341044-1e19-5f43-8686-85aba7f32da7

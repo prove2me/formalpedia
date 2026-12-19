@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_30.Thm_GlobalTheory_T_exists_stage_triangle_polynomial
 -- name    : GlobalTheory.T.exists_stage_triangle_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T03:08:50.617471+00:00
 -- url     : https://prove2.me/theorems/c3300ba2-3e0d-5e90-a46e-23c0b4fea20f

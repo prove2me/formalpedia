@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_93.Thm_PluralismPairwise_Main_proposition_3_2
 -- name    : PluralismPairwise.Main.proposition_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:42:11.259346+00:00
 -- url     : https://prove2.me/theorems/0b935bb4-e9dd-5fed-a7e3-a3824c121403

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f9.Thm_GlobalTheory_LiftInfRef_lift_inf
 -- name    : GlobalTheory.LiftInfRef.lift_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T09:18:51.874742+00:00
 -- url     : https://prove2.me/theorems/47f9e27e-53e3-5952-82e2-6921480d0d84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_16.Thm_GlobalTheory_ChainPts_htHalfSt_of_htOneSt
 -- name    : GlobalTheory.ChainPts.htHalfSt_of_htOneSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:32:30.145486+00:00
 -- url     : https://prove2.me/theorems/1c16fa65-8e86-56da-ab2f-1c153b5cc7bb

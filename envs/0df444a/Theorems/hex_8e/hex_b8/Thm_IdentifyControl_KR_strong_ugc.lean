@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_b8.Thm_IdentifyControl_KR_strong_ugc
 -- name    : IdentifyControl.KR.strong_ugc
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T10:24:58.72633+00:00
 -- url     : https://prove2.me/theorems/8eb8c1e3-3adc-5b57-a2ea-8af83d3a63e3

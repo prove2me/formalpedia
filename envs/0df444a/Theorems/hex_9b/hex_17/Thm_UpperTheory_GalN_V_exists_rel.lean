@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_17.Thm_UpperTheory_GalN_V_exists_rel
 -- name    : UpperTheory.GalN.V.exists_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:18:17.626581+00:00
 -- url     : https://prove2.me/theorems/9b175900-bdb0-53c0-a3db-570e533b522d

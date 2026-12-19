@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_e1.Thm_GlobalTheory_ConeLeviInt_cone_as_integral
 -- name    : GlobalTheory.ConeLeviInt.cone_as_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:04:14.607839+00:00
 -- url     : https://prove2.me/theorems/50e12003-8646-59d7-ba89-601db69c4881

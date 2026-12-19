@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_1c.Thm_GlobalTheory_ThK_LemF_evLocLaw_isoA_leviV
 -- name    : GlobalTheory.ThK.LemF.evLocLaw_isoA_leviV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:38:47.801889+00:00
 -- url     : https://prove2.me/theorems/3a1c5524-2026-50fa-88d0-7e62c175340a

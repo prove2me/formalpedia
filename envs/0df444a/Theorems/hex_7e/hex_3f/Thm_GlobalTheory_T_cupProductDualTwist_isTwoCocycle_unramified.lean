@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_3f.Thm_GlobalTheory_T_cupProductDualTwist_isTwoCocycle_unramified
 -- name    : GlobalTheory.T.cupProductDualTwist_isTwoCocycle_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:03:08.30523+00:00
 -- url     : https://prove2.me/theorems/7e3f600f-d06a-5f9f-a69d-a0ddd29f5885

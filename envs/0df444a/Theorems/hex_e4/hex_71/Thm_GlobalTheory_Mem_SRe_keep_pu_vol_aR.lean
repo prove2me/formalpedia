@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_71.Thm_GlobalTheory_Mem_SRe_keep_pu_vol_aR
 -- name    : GlobalTheory.Mem.SRe.keep_pu_vol_aR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:07:58.455059+00:00
 -- url     : https://prove2.me/theorems/e4719ab4-00be-5ba0-a044-2e296a4c9a29

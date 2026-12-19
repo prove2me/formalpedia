@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_da.Thm_GlobalTheory_CompanionTheory_Ar_Giv_lineOfLargeDegree_of_use
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_use
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:28:35.299512+00:00
 -- url     : https://prove2.me/theorems/c1da9e33-31d3-5547-a483-57c69214d2d9

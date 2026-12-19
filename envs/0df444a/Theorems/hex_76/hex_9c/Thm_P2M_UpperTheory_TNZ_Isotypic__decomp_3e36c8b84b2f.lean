@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_9c.Thm_P2M_UpperTheory_TNZ_Isotypic__decomp_3e36c8b84b2f
 -- name    : P2M_UpperTheory_TNZ_Isotypic__decomp_3e36c8b84b2f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:35:09.727739+00:00
 -- url     : https://prove2.me/theorems/769ccef0-0e96-5687-a85e-d7bec8b38fb0

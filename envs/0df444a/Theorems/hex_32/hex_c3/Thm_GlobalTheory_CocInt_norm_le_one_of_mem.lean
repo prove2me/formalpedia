@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c3.Thm_GlobalTheory_CocInt_norm_le_one_of_mem
 -- name    : GlobalTheory.CocInt.norm_le_one_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:26:00.345148+00:00
 -- url     : https://prove2.me/theorems/32c3a022-a406-55e9-85bb-1d7290d46958

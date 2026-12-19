@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_5b.Thm_GlobalTheory_T_config_b_local_eigen_triple
 -- name    : GlobalTheory.T.config_b_local_eigen_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:10:35.333543+00:00
 -- url     : https://prove2.me/theorems/4c5bdd4d-9920-5f8a-a171-b4311f4dccda

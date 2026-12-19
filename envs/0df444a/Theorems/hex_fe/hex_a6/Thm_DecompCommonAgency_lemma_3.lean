@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_a6.Thm_DecompCommonAgency_lemma_3
 -- name    : DecompCommonAgency.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:43:43.232087+00:00
 -- url     : https://prove2.me/theorems/fea602e5-dd45-57b1-8a22-bd389fb04296

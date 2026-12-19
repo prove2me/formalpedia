@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6a.Thm_WilliamsonShmoys_planar_drawing_add_edge_across_separation__p2m_3eced331_e15d_452f_ac43_a684696313f5_a1
 -- name    : WilliamsonShmoys.planar_drawing_add_edge_across_separation__p2m_3eced331_e15d_452f_ac43_a684696313f5_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T21:07:54.785571+00:00
 -- url     : https://prove2.me/theorems/726a076b-6e45-45f6-9bfc-717031618dd6

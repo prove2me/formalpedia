@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_a3.Thm_CrowdfundVC_Effects_corollary1
 -- name    : CrowdfundVC.Effects.corollary1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T04:10:37.685912+00:00
 -- url     : https://prove2.me/theorems/84a3c187-f998-4bde-93da-8da9fb0c7e99

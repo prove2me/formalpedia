@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b1.Thm_WilliamsonShmoys_planar_extension_between_components__p2m_da8118fe_17fb_4c93_a2d6_08f851f61791_a1
 -- name    : WilliamsonShmoys.planar_extension_between_components__p2m_da8118fe_17fb_4c93_a2d6_08f851f61791_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T10:46:47.312987+00:00
 -- url     : https://prove2.me/theorems/93b196f9-a089-4227-b31a-98dfbb27d1c3

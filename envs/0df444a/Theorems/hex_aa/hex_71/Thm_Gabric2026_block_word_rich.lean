@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_71.Thm_Gabric2026_block_word_rich
 -- name    : Gabric2026.block_word_rich
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T20:26:20.415283+00:00
 -- url     : https://prove2.me/theorems/aa71f4d8-f446-5cd0-9f07-9b6ff321fe86

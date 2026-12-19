@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_8a.Thm_UpperTheory_V_Sd_resFacts
 -- name    : UpperTheory.V.Sd.resFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:24:39.983291+00:00
 -- url     : https://prove2.me/theorems/038a63fd-3150-5ba5-bb32-93e775cd5e1a

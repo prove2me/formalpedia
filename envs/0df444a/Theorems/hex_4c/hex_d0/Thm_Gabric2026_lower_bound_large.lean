@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_d0.Thm_Gabric2026_lower_bound_large
 -- name    : Gabric2026.lower_bound_large
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T19:50:14.089488+00:00
 -- url     : https://prove2.me/theorems/4cd0643f-eac4-5dd8-a26e-ff1cdf925418

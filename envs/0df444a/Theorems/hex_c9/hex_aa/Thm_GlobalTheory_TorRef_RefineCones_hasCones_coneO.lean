@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_aa.Thm_GlobalTheory_TorRef_RefineCones_hasCones_coneO
 -- name    : GlobalTheory.TorRef.RefineCones.hasCones_coneO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:33:19.735689+00:00
 -- url     : https://prove2.me/theorems/c9aa45ec-37f3-5dd0-914a-fbd44ab1d446

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_9e.Thm_GlobalTheory_Ord2_cob_conj
 -- name    : GlobalTheory.Ord2.cob_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T10:49:47.770551+00:00
 -- url     : https://prove2.me/theorems/889e060d-bd00-5a06-9b2b-715649e00cd6

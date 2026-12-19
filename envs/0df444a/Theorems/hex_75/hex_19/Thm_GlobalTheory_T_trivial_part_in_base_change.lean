@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_19.Thm_GlobalTheory_T_trivial_part_in_base_change
 -- name    : GlobalTheory.T.trivial_part_in_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T09:15:02.587479+00:00
 -- url     : https://prove2.me/theorems/75194e17-788b-57a7-b8e2-aff357d0f8bf

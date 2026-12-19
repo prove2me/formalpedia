@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_b3.Thm_GlobalTheory_inversion_of_adjunction_proj
 -- name    : GlobalTheory.inversion_of_adjunction_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:59:23.306528+00:00
 -- url     : https://prove2.me/theorems/8db360ec-8dfd-575a-be58-220662f2bbbc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d0.Thm_WilliamsonShmoys_join_separated_planar_parts__p2m_b9f24409_3d4f_491d_a7d1_53a879b4d6a5_a2
 -- name    : WilliamsonShmoys.join_separated_planar_parts__p2m_b9f24409_3d4f_491d_a7d1_53a879b4d6a5_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T06:04:57.818496+00:00
 -- url     : https://prove2.me/theorems/32d05c5b-cefc-47fd-9e95-8882d3153e81

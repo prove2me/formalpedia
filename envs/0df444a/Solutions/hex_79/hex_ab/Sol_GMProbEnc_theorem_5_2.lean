@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GMProbEnc.theorem_5_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Brian Carpenter
 -- created : 2026-12-18T09:05:10.140063+00:00
 -- url     : https://prove2.me/submissions/5c7005e2-c7c5-4260-b253-9bced3d5db37
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_c4.hex_b2.Thm_GMProbEnc_signed_output_tests
 import Mathlib

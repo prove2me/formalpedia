@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_3e.Thm_GlobalTheory_T_flag_bundle_pullback_metric_curvature
 -- name    : GlobalTheory.T.flag_bundle_pullback_metric_curvature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T01:24:40.863054+00:00
 -- url     : https://prove2.me/theorems/da3ea997-ab5a-5651-9fcd-6d2e32bf1324

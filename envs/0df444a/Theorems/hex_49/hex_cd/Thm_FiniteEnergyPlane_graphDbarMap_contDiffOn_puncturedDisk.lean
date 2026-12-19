@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_cd.Thm_FiniteEnergyPlane_graphDbarMap_contDiffOn_puncturedDisk
 -- name    : FiniteEnergyPlane.graphDbarMap_contDiffOn_puncturedDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-13T21:16:41.68088+00:00
 -- url     : https://prove2.me/theorems/49cd059b-0614-51b7-9599-57c28f0475f6

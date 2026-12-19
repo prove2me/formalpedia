@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_aa.Thm_GlobalTheory_Ord2_FirstDer_main
 -- name    : GlobalTheory.Ord2.FirstDer.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:52:15.249436+00:00
 -- url     : https://prove2.me/theorems/39aa4cf2-6454-52c0-8150-62f502047c60

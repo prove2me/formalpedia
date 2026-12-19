@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c5.Thm_UpperTheory_V_Th_Sp_kill
 -- name    : UpperTheory.V.Th.Sp.kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:30:34.062319+00:00
 -- url     : https://prove2.me/theorems/33c50a41-74c1-5880-8f4f-0eb93c73f942

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a1.Thm_GlobalTheory_HeckeFamilyMatrices_Semi_per_sub_smul
 -- name    : GlobalTheory.HeckeFamilyMatrices.Semi.per_sub_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:24:05.430125+00:00
 -- url     : https://prove2.me/theorems/19a1905f-1380-5768-8a7e-273ed6f00c07

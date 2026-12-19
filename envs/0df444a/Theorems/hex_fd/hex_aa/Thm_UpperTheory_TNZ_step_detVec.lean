@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_aa.Thm_UpperTheory_TNZ_step_detVec
 -- name    : UpperTheory.TNZ.step_detVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:26:34.127438+00:00
 -- url     : https://prove2.me/theorems/fdaaad6a-8391-5574-b060-f2fb7681016e

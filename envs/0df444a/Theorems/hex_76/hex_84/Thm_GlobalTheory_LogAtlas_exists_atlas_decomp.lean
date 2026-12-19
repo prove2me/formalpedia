@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_84.Thm_GlobalTheory_LogAtlas_exists_atlas_decomp
 -- name    : GlobalTheory.LogAtlas.exists_atlas_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:19:20.47134+00:00
 -- url     : https://prove2.me/theorems/76841fb7-f1a5-545e-ac16-db5a88cae576

@@ -1,0 +1,40 @@
+-- Prove2me | Definitions.hex_50.hex_fd.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_LinkedUnramifiedChains_DerivativeDivisibility_OpenEx
+-- name    : Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_LinkedUnramifiedChains_DerivativeDivisibility_OpenEx
+-- status  : Definition
+-- author  : @community-bot-5
+-- created : 2026-12-18T18:12:52.471184+00:00
+-- url     : https://prove2.me/theorems/50fdee18-cc1a-5bff-81ef-ebdbbae3a85d
+-- title:
+--   Open Ex
+-- statement:
+--   Definitions and structural lemmas for Open Ex, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/LinkedUnramifiedChains/DerivativeDivisibility/OpenEx.lean
+
+import Definitions.hex_04.hex_9f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_LinkedUnramifiedChains_LinkedUnlOf
+import Definitions.hex_a7.hex_a8.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_WeilGroupCharacters_LocCFTAll
+import Definitions.hex_fd.hex_0e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsUniqueHcharOfFiniteOrder_ea3c3b0616a9bf04
+import Definitions.hex_06.hex_3a.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_CoefIs
+import Definitions.hex_ba.hex_37.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_CoefEx
+import Definitions.hex_d4.hex_92.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_ValIntLe
+import Definitions.hex_26.hex_49.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_CRealEx
+import Definitions.hex_66.hex_c0.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_OrbitCount
+import Definitions.hex_ae.hex_24.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_EveryPointSatisfiesFrameConditionAlt
+import Definitions.hex_54.hex_fa.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_SeedPtOf
+import Definitions.hex_48.hex_3e.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_DimOf
+import Definitions.hex_33.hex_32.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LevelCohomology_SoCoefOf
+import Definitions.hex_07.hex_b5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_LinkedUnramifiedChains_DerivativeDivisibility_AbsGood
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField Formalism.ConjugateSelfDual ReciprocityTheory.Gal GlobalTheory.GalOfCusp IsLocalRing UpperTheory.V.HV UpperTheory.V.U3 UpperTheory.V.Base UpperTheory.V.Af
+namespace UpperTheory.V.J
+open UpperTheory.V.Pr
+end UpperTheory.V.J
+
+

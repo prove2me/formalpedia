@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e3.Thm_GlobalTheory_T_frameAt_of_tup_eq_mu_at_members
 -- name    : GlobalTheory.T.frameAt_of_tup_eq_mu_at_members
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:03:11.24155+00:00
 -- url     : https://prove2.me/theorems/1de34901-a7fd-52cd-9641-b3b43e908985

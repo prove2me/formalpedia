@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_2d.Thm_GlobalTheory_T_character_pow_pred_eq_one_of_killsPrimeRoots
 -- name    : GlobalTheory.T.character_pow_pred_eq_one_of_killsPrimeRoots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:46:16.743078+00:00
 -- url     : https://prove2.me/theorems/fb2dbfce-be82-572e-be6c-42bdbfbfe834

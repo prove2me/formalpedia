@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_83.Thm_GlobalTheory_FlagForm_pSum_two_eq_bcForm
 -- name    : GlobalTheory.FlagForm.pSum_two_eq_bcForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T02:36:59.252718+00:00
 -- url     : https://prove2.me/theorems/d2835e8a-8298-5048-9e18-4b55911eac88

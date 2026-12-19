@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_44.Thm_Gabric2026_lem_child_periods
 -- name    : Gabric2026.lem_child_periods
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T21:03:19.572479+00:00
 -- url     : https://prove2.me/theorems/f744e900-2810-5878-bddf-8b69373a124c

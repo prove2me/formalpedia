@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d4.Thm_GlobalTheory_CovTest_SwapLine_core_exists
 -- name    : GlobalTheory.CovTest.SwapLine.core_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T01:08:55.562435+00:00
 -- url     : https://prove2.me/theorems/51d458cc-c2de-5a66-86f2-913ccc73b42e

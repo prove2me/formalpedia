@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f7.Thm_FiniteEnergyPlane_graphDbarJet_rescaled_bounds_puncturedDisk
 -- name    : FiniteEnergyPlane.graphDbarJet_rescaled_bounds_puncturedDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-15T23:24:55.049778+00:00
 -- url     : https://prove2.me/theorems/66f7ffbf-7839-525a-af93-6271c460ae74

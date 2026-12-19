@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c5.Thm_GlobalTheory_T_exists_augmentation_combination_eq_id_traceless_irreducible
 -- name    : GlobalTheory.T.exists_augmentation_combination_eq_id_traceless_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:59:48.287637+00:00
 -- url     : https://prove2.me/theorems/a4c55c85-0288-52fa-baa8-4abe294ff5f1

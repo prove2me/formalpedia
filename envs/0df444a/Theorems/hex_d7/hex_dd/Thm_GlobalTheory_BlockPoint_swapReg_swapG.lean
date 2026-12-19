@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_dd.Thm_GlobalTheory_BlockPoint_swapReg_swapG
 -- name    : GlobalTheory.BlockPoint.swapReg_swapG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T01:31:53.301112+00:00
 -- url     : https://prove2.me/theorems/d7dd466e-1a29-5e82-81e9-3d8878acda94

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_4d.Thm_GlobalTheory_T_thetaChain_steps_positive_multiple_of_LValue
 -- name    : GlobalTheory.T.thetaChain_steps_positive_multiple_of_LValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:51:30.352485+00:00
 -- url     : https://prove2.me/theorems/204d4418-3236-5b4e-9ab2-34f7ac3f1c5f

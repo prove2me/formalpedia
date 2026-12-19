@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f0.Thm_GlobalTheory_KeyZh_key_zh
 -- name    : GlobalTheory.KeyZh.key_zh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:39:04.558665+00:00
 -- url     : https://prove2.me/theorems/c6f0516b-1b48-5dd7-9840-32cef8778bc6

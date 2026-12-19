@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_8f.Thm_GlobalTheory_ThK_EvMaps_evZero_evCone
 -- name    : GlobalTheory.ThK.EvMaps.evZero_evCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:22:23.749248+00:00
 -- url     : https://prove2.me/theorems/ae8fda06-13f5-5518-a4d0-a32fdbeb5d09

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d7.Thm_TimePriorityAuction_sec5_ordering
 -- name    : TimePriorityAuction.sec5_ordering
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:18:46.609552+00:00
 -- url     : https://prove2.me/theorems/5ed77b42-2da5-529d-891a-9af4ac0c9d66

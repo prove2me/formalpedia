@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_73.Thm_TimePriorityAuction_sec5_multiwinner_payoffs
 -- name    : TimePriorityAuction.sec5_multiwinner_payoffs
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:14:47.012861+00:00
 -- url     : https://prove2.me/theorems/c173fb04-370c-5864-9947-3efe75bd8b44

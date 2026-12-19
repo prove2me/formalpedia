@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_4a.Thm_GlobalTheory_T_infinity_type_of_lift
 -- name    : GlobalTheory.T.infinity_type_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T10:36:23.051054+00:00
 -- url     : https://prove2.me/theorems/d24a7aa4-eae7-579e-905b-e642ba7881ec

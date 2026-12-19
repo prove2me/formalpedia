@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_61.Thm_UpperTheory_V_Pa_Lev_symOf
 -- name    : UpperTheory.V.Pa.Lev.symOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:32:25.627036+00:00
 -- url     : https://prove2.me/theorems/c761b08a-0534-5ac8-9b50-eb8456332fa4

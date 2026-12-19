@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ec.Thm_AxiomaticProportionality_observation_7_ejr_plus_witness_function
 -- name    : AxiomaticProportionality.observation_7_ejr_plus_witness_function
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:37:52.702293+00:00
 -- url     : https://prove2.me/theorems/2eec46a0-361c-5981-bded-f2dd6fce4f05

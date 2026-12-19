@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_92.Thm_HumanAIProd_lemma_B_3
 -- name    : HumanAIProd.lemma_B_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T20:47:36.948425+00:00
 -- url     : https://prove2.me/theorems/8292ad24-bd3f-5612-a7c0-a12851917b3b

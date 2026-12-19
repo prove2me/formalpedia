@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_cb.Thm_GlobalTheory_LiftInfRef_core_data_of_point
 -- name    : GlobalTheory.LiftInfRef.core_data_of_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T09:29:11.104723+00:00
 -- url     : https://prove2.me/theorems/83cb4312-dd5e-5438-a863-f209f5a50f37

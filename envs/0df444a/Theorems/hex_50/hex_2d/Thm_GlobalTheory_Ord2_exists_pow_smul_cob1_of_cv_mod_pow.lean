@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_2d.Thm_GlobalTheory_Ord2_exists_pow_smul_cob1_of_cv_mod_pow
 -- name    : GlobalTheory.Ord2.exists_pow_smul_cob1_of_cv_mod_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:24:39.102245+00:00
 -- url     : https://prove2.me/theorems/502d1533-9c01-588a-ab08-5a96798d3bc4

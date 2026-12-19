@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_5e.Thm_GlobalTheory_T_central_character_local
 -- name    : GlobalTheory.T.central_character_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:22:04.729673+00:00
 -- url     : https://prove2.me/theorems/ba5e68a4-8b28-566c-a9b8-be7466c96631

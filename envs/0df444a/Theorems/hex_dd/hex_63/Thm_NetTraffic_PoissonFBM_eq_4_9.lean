@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_63.Thm_NetTraffic_PoissonFBM_eq_4_9
 -- name    : NetTraffic.PoissonFBM.eq_4_9
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-07T02:14:41.795118+00:00
 -- url     : https://prove2.me/theorems/dd63e332-ce0a-48c2-93f0-fb1b85ed3f2e

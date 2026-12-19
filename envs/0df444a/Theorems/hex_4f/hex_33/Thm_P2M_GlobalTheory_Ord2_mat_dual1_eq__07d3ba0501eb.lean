@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_33.Thm_P2M_GlobalTheory_Ord2_mat_dual1_eq__07d3ba0501eb
 -- name    : P2M_GlobalTheory_Ord2_mat_dual1_eq__07d3ba0501eb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:35:49.921971+00:00
 -- url     : https://prove2.me/theorems/4f335ec7-5ad0-5582-b875-28e257240f01

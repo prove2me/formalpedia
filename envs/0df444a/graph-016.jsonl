@@ -30938,10 +30938,10 @@
 {"parent": "GraphTensorCP.Supplement.theorem_6_6", "child": "GraphTensorCP_Supplement_uSDPDelta", "via": ["statement"]}
 {"parent": "GraphTensorCP.Supplement.theorem_6_6", "child": "GraphTensorCP_specWeight", "via": ["statement"]}
 {"parent": "GraphTensorCP.Supplement.theorem_6_6", "child": "GraphTensorCP_uCPDelta", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_B_5", "child": "GraphTensorCP_IsDimMatrix", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_B_5", "child": "GraphTensorCP_Supplement_minCut", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_B_5", "child": "GraphTensorCP_Supplement_tensorAsymptoticSubrank", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_B_5", "child": "GraphTensorCP_wt", "via": ["statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_B_5", "child": "GraphTensorCP_IsDimMatrix", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_B_5", "child": "GraphTensorCP_Supplement_minCut", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_B_5", "child": "GraphTensorCP_Supplement_tensorAsymptoticSubrank", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_B_5", "child": "GraphTensorCP_wt", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.corollary_3_5", "child": "GraphTensorCP_IsAlignedPartialSum", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.corollary_3_5", "child": "GraphTensorCP_specWeight", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.lemma_2_25", "child": "GraphTensorCP_IsDimMatrix", "via": ["solution", "statement"]}

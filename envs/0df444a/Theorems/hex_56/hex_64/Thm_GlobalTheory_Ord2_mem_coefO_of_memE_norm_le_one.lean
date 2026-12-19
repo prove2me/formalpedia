@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_64.Thm_GlobalTheory_Ord2_mem_coefO_of_memE_norm_le_one
 -- name    : GlobalTheory.Ord2.mem_coefO_of_memE_norm_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T10:11:07.52096+00:00
 -- url     : https://prove2.me/theorems/56646eef-4bd5-5727-9970-a3ea9bd90de7

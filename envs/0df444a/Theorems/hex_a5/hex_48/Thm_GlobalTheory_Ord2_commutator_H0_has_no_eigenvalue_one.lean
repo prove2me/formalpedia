@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_48.Thm_GlobalTheory_Ord2_commutator_H0_has_no_eigenvalue_one
 -- name    : GlobalTheory.Ord2.commutator_H0_has_no_eigenvalue_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T10:49:59.271159+00:00
 -- url     : https://prove2.me/theorems/a548e504-cd98-5508-a54a-84eb08c63ea3

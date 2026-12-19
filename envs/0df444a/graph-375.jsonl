@@ -2031,8 +2031,6 @@
 {"parent": "GlobalTheory.RowKFix.key", "child": "ReciprocityTheory.PGsh.L2.h1", "via": ["solution"]}
 {"parent": "GlobalTheory.RowKFix.key", "child": "Formalism.FourierDecayAlt.P.S3x3.block11_mul_levi_embedding", "via": ["solution"]}
 {"parent": "GlobalTheory.RowKFix.key", "child": "Formalism.MainNotions.Gaps.LevGap.vecAt_same", "via": ["solution"]}
-{"parent": "ReputationExit.proposition_5", "child": "ReputationExit.proposition_5_cutoff", "via": ["solution"]}
-{"parent": "ReputationExit.proposition_5", "child": "ReputationExit.cutoff_threshold", "via": ["solution"]}
 {"parent": "UpperTheory.Gal.Int.Geo.CovMain.grpLat_of", "child": "UpperTheory.congruenceSubgroup_isLattice_statement", "via": ["solution"]}
 {"parent": "GlobalTheory.T.transition_coefficients_pullback", "child": "GlobalTheory.ChainPts.PullHT.coef_pulled_frames", "via": ["solution"]}
 {"parent": "UpperTheory.Cb.complexModel_points_of_genericFiber_embedding", "child": "GlobalTheory.Pst.phiSt_X", "via": ["solution"]}

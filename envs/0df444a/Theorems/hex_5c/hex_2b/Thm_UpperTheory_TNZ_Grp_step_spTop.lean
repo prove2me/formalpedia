@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_2b.Thm_UpperTheory_TNZ_Grp_step_spTop
 -- name    : UpperTheory.TNZ.Grp.step_spTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:25:43.756882+00:00
 -- url     : https://prove2.me/theorems/5c2bd39d-03a3-5aa7-ba8c-18efa85b69a6

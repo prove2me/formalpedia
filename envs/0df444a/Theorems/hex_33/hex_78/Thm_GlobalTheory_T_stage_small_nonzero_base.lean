@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_78.Thm_GlobalTheory_T_stage_small_nonzero_base
 -- name    : GlobalTheory.T.stage_small_nonzero_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T02:24:18.375936+00:00
 -- url     : https://prove2.me/theorems/3378af29-abac-5aa9-953d-e2d660620251

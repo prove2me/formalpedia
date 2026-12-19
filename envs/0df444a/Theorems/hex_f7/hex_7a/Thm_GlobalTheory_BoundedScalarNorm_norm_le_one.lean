@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_7a.Thm_GlobalTheory_BoundedScalarNorm_norm_le_one
 -- name    : GlobalTheory.BoundedScalarNorm.norm_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:51:32.065377+00:00
 -- url     : https://prove2.me/theorems/f77a98b6-2cd7-5c18-8b3b-9a4290d9afca

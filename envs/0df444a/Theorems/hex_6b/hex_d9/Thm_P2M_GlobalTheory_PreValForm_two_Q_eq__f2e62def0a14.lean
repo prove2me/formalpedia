@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d9.Thm_P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14
 -- name    : P2M_GlobalTheory_PreValForm_two_Q_eq__f2e62def0a14
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:46:22.904041+00:00
 -- url     : https://prove2.me/theorems/6bd95991-7541-52a0-b889-8c80d8f1d997

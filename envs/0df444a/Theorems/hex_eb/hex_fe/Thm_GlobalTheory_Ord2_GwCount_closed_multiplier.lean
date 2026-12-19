@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_fe.Thm_GlobalTheory_Ord2_GwCount_closed_multiplier
 -- name    : GlobalTheory.Ord2.GwCount.closed_multiplier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:03:19.768573+00:00
 -- url     : https://prove2.me/theorems/ebfe390c-bc6c-5955-abce-509474ea4f54

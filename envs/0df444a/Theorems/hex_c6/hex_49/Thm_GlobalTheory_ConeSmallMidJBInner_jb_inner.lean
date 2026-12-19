@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_49.Thm_GlobalTheory_ConeSmallMidJBInner_jb_inner
 -- name    : GlobalTheory.ConeSmallMidJBInner.jb_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:15:20.278727+00:00
 -- url     : https://prove2.me/theorems/c6490b81-2b77-580a-9e1d-81f36b76573b

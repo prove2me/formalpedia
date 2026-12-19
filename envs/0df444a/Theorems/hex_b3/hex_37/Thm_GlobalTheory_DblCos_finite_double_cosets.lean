@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_37.Thm_GlobalTheory_DblCos_finite_double_cosets
 -- name    : GlobalTheory.DblCos.finite_double_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:26:02.610468+00:00
 -- url     : https://prove2.me/theorems/b337fc86-cb1c-5e63-8150-e663433f1c40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_95.Thm_SymBreakQGT_lemma_J_17
 -- name    : SymBreakQGT.lemma_J_17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T12:14:58.201125+00:00
 -- url     : https://prove2.me/theorems/7f95d2db-73ab-52c0-b1d3-1acbb22e0b58

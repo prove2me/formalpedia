@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_de.Thm_QAlgorithms_Papers_Independent_Advance50_P29_decouplingRecovery
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.decouplingRecovery
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:04:56.263773+00:00
 -- url     : https://prove2.me/theorems/bfde4cc4-f497-4bb4-807c-a47d40959170

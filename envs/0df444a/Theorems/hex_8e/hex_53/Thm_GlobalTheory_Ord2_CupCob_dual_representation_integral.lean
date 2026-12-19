@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_53.Thm_GlobalTheory_Ord2_CupCob_dual_representation_integral
 -- name    : GlobalTheory.Ord2.CupCob.dual_representation_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:10:41.678549+00:00
 -- url     : https://prove2.me/theorems/8e539b63-77a8-5f98-9304-b8d00d025ffb

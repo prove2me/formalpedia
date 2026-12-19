@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_87.Thm_IdentifyControl_KR_Cover_cover_polytime
 -- name    : IdentifyControl.KR.Cover.cover_polytime
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T12:26:01.283919+00:00
 -- url     : https://prove2.me/theorems/06870916-62ea-5aef-825b-7c3b6a6c0afb

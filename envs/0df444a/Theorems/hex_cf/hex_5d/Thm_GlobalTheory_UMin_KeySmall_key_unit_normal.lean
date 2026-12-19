@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_5d.Thm_GlobalTheory_UMin_KeySmall_key_unit_normal
 -- name    : GlobalTheory.UMin.KeySmall.key_unit_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T20:59:21.413346+00:00
 -- url     : https://prove2.me/theorems/cf5d7aff-b733-5d19-a194-10c98a5f04c2

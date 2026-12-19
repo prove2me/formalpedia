@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_62.Thm_DelegUnique_corollary_B_1
 -- name    : DelegUnique.corollary_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:57:47.034619+00:00
 -- url     : https://prove2.me/theorems/8162dc0c-7f20-5c37-90ba-b9ac841dfb63

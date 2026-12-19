@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_3f.Thm_GlobalTheory_T_stage_triangle_factor_step_first
 -- name    : GlobalTheory.T.stage_triangle_factor_step_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T04:19:52.039762+00:00
 -- url     : https://prove2.me/theorems/903f7c90-690f-5673-b80e-0d97aa34e784

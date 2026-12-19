@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_78.Thm_GlobalTheory_T_unramified_h1_card_invariants
 -- name    : GlobalTheory.T.unramified_h1_card_invariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T10:39:23.267484+00:00
 -- url     : https://prove2.me/theorems/2978c08b-13d4-5398-90c8-04d90eb36789

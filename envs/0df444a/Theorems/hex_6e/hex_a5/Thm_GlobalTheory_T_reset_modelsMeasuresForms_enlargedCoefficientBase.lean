@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a5.Thm_GlobalTheory_T_reset_modelsMeasuresForms_enlargedCoefficientBase
 -- name    : GlobalTheory.T.reset_modelsMeasuresForms_enlargedCoefficientBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:19:19.381709+00:00
 -- url     : https://prove2.me/theorems/6ea5256b-711b-58eb-8bed-c0dd2a03b282

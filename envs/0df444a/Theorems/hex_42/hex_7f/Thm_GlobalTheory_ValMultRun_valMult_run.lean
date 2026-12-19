@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_7f.Thm_GlobalTheory_ValMultRun_valMult_run
 -- name    : GlobalTheory.ValMultRun.valMult_run
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:18:23.143089+00:00
 -- url     : https://prove2.me/theorems/427f961c-976c-5d87-a0a7-59d648a14adb

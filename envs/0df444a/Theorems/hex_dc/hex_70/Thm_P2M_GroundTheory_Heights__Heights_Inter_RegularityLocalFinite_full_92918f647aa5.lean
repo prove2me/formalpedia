@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_70.Thm_P2M_GroundTheory_Heights__Heights_Inter_RegularityLocalFinite_full_92918f647aa5
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_RegularityLocalFinite_full_92918f647aa5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:35:58.081891+00:00
 -- url     : https://prove2.me/theorems/dc704461-d93d-562e-8c48-1e3d890fe30e

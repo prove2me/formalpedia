@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_9d.Thm_UpperTheory_V_Pr_automorphy_rank_three_of_endomorphisms
 -- name    : UpperTheory.V.Pr.automorphy_rank_three_of_endomorphisms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:11:03.816408+00:00
 -- url     : https://prove2.me/theorems/7b9d46af-c17a-5e52-bbb5-e54554d40350

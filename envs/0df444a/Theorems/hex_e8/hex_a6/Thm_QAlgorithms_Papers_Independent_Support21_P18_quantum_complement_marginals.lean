@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a6.Thm_QAlgorithms_Papers_Independent_Support21_P18_quantum_complement_marginals
 -- name    : QAlgorithms.Papers.Independent.Support21.P18.quantum_complement_marginals
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T04:50:20.33699+00:00
 -- url     : https://prove2.me/theorems/e8a60729-3bd7-4179-9ff9-cf30ed4b35b0

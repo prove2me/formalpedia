@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a0.Thm_GlobalTheory_BadIndef_bad_components_indefinite_alt
 -- name    : GlobalTheory.BadIndef.bad_components_indefinite_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T02:09:10.792457+00:00
 -- url     : https://prove2.me/theorems/22a0684e-9a2e-56bc-9efd-6cd0c0c7e007

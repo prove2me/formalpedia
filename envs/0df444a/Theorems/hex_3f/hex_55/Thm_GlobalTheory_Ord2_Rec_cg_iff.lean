@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_55.Thm_GlobalTheory_Ord2_Rec_cg_iff
 -- name    : GlobalTheory.Ord2.Rec.cg_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T09:58:26.412248+00:00
 -- url     : https://prove2.me/theorems/3f55086d-f2be-55a5-b43a-d97b32639c6d

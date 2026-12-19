@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ce.Thm_GlobalTheory_T_exists_local_regular_fn_ordinary
 -- name    : GlobalTheory.T.exists_local_regular_fn_ordinary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:13.816673+00:00
 -- url     : https://prove2.me/theorems/ecce743a-8367-5b89-ac94-5b4259ce8837

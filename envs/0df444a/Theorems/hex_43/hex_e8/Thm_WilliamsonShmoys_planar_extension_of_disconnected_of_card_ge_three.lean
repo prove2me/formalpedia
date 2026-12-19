@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e8.Thm_WilliamsonShmoys_planar_extension_of_disconnected_of_card_ge_three
 -- name    : WilliamsonShmoys.planar_extension_of_disconnected_of_card_ge_three
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T07:41:42.421069+00:00
 -- url     : https://prove2.me/theorems/43e8bba7-fd16-4b65-bf1b-9671e26ddb54

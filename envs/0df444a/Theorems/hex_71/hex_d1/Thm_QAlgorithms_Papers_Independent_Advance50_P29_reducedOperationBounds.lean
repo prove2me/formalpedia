@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d1.Thm_QAlgorithms_Papers_Independent_Advance50_P29_reducedOperationBounds
 -- name    : QAlgorithms.Papers.Independent.Advance50.P29.reducedOperationBounds
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T22:18:54.193044+00:00
 -- url     : https://prove2.me/theorems/71d165c3-fe40-4e30-ad72-81fa1952d103

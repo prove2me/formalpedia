@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_fe.Thm_QAlgorithms_Papers_Independent_Intakenext100_P12_polynomial_phase_injection
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P12.polynomial_phase_injection
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T00:14:23.803983+00:00
 -- url     : https://prove2.me/theorems/3afed43d-dbc0-469a-a49f-3e8abe0581fd

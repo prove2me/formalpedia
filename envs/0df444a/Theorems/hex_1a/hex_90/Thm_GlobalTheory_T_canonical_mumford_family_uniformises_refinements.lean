@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_90.Thm_GlobalTheory_T_canonical_mumford_family_uniformises_refinements
 -- name    : GlobalTheory.T.canonical_mumford_family_uniformises_refinements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T05:08:15.266763+00:00
 -- url     : https://prove2.me/theorems/1a90bfc4-89db-54e2-9314-213099878c47

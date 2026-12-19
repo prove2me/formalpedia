@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_94.Thm_HumanAIProd_lemma_F_2
 -- name    : HumanAIProd.lemma_F_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T20:56:44.582505+00:00
 -- url     : https://prove2.me/theorems/5b94fbd2-e6db-596c-88f7-8417be2dc57c

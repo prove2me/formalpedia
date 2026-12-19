@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d8.Thm_GlobalTheory_rat_unram_to_int_unram
 -- name    : GlobalTheory.rat_unram_to_int_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:05:53.39607+00:00
 -- url     : https://prove2.me/theorems/98d85cb1-07e6-52e0-a103-768aa08d325f

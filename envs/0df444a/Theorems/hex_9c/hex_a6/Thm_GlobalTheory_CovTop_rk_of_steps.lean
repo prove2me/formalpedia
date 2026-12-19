@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a6.Thm_GlobalTheory_CovTop_rk_of_steps
 -- name    : GlobalTheory.CovTop.rk_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:35:55.975484+00:00
 -- url     : https://prove2.me/theorems/9ca61380-4dfa-512e-b57e-b93826cbb1f1

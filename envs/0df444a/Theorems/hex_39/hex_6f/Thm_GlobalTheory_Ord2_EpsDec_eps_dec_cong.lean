@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_6f.Thm_GlobalTheory_Ord2_EpsDec_eps_dec_cong
 -- name    : GlobalTheory.Ord2.EpsDec.eps_dec_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:49:19.295845+00:00
 -- url     : https://prove2.me/theorems/396f0339-fd56-5b10-951d-4d51743830ba

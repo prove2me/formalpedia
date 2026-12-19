@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_58.Thm_GlobalTheory_SphTwistUnr_map_mem_twKer
 -- name    : GlobalTheory.SphTwistUnr.map_mem_twKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:31:52.130264+00:00
 -- url     : https://prove2.me/theorems/2258e5d6-a26e-5c1e-81ad-aa339bfda56b

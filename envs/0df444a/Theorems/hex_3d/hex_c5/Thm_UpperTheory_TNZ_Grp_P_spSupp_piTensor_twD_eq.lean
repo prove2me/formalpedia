@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c5.Thm_UpperTheory_TNZ_Grp_P_spSupp_piTensor_twD_eq
 -- name    : UpperTheory.TNZ.Grp.P_spSupp.piTensor_twD_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:12:45.623484+00:00
 -- url     : https://prove2.me/theorems/3dc56c22-a8cc-57d2-9205-98c4c943d181

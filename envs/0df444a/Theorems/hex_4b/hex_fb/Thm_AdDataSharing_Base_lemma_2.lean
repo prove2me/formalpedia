@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_fb.Thm_AdDataSharing_Base_lemma_2
 -- name    : AdDataSharing.Base.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:47:02.314672+00:00
 -- url     : https://prove2.me/theorems/4bfbd644-ec3b-4307-bc29-c1ea7bd640f2

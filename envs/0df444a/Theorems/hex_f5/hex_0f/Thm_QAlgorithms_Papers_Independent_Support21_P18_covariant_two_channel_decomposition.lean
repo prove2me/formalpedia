@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_0f.Thm_QAlgorithms_Papers_Independent_Support21_P18_covariant_two_channel_decomposition
 -- name    : QAlgorithms.Papers.Independent.Support21.P18.covariant_two_channel_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T04:52:51.607981+00:00
 -- url     : https://prove2.me/theorems/f50fcf9a-b8c5-4a05-88b3-7e6076889bd2

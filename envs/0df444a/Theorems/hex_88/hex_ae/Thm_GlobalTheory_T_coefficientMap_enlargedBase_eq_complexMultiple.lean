@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ae.Thm_GlobalTheory_T_coefficientMap_enlargedBase_eq_complexMultiple
 -- name    : GlobalTheory.T.coefficientMap_enlargedBase_eq_complexMultiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:32:23.430482+00:00
 -- url     : https://prove2.me/theorems/88aecfe5-a80b-5caf-845a-9e69ee162d07

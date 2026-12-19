@@ -50477,10 +50477,10 @@
 {"parent": "GlobalTheory.T.corankSums_bound_with_expLoss", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_LoopTerm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.corankSums_bound_with_expLoss", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.corankSums_bound_with_expLoss", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
-{"parent": "P2M_GroundTheory_Arith_SchemeCoh_towerComp_formal_Q_val_a7507fbcbafc", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_FormalVanish", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Arith_SchemeCoh_towerComp_formal_Q_val_a7507fbcbafc", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_HasExtInstances", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Arith_SchemeCoh_towerComp_formal_Q_val_a7507fbcbafc", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_FormalFunctions", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Arith_SchemeCoh_towerComp_formal_Q_val_a7507fbcbafc", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_FormalCompare", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Arith_SchemeCoh_towerComp_formal_Q_val_a7507fbcbafc", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_FormalVanish", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Arith_SchemeCoh_towerComp_formal_Q_val_a7507fbcbafc", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_HasExtInstances", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Arith_SchemeCoh_towerComp_formal_Q_val_a7507fbcbafc", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_FormalFunctions", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Arith_SchemeCoh_towerComp_formal_Q_val_a7507fbcbafc", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_FormalCompare", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NL.CokerKill.exists_kernel_padic", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachInclusionXQFrobenius", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NL.CokerKill.exists_kernel_padic", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ValOfPowAssociated", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NL.CokerKill.exists_kernel_padic", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PhiFree", "via": ["solution", "statement"]}

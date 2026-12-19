@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1c.Thm_GlobalTheory_NormBelow_ideleNorm_localIdele
 -- name    : GlobalTheory.NormBelow.ideleNorm_localIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:40:39.884977+00:00
 -- url     : https://prove2.me/theorems/e51c68a5-9d34-53c4-b742-90531018b952

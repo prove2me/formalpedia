@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.graphDbarJet_rescaled_bounds_near_puncture
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-18T09:40:40.094881+00:00
 -- url     : https://prove2.me/submissions/c060bf4d-7c3e-4bab-b9b9-29782be6cc23
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_be.hex_c3.Def_FiniteEnergyPlane_GraphChart
 import Theorems.hex_dc.hex_a5.Thm_FiniteEnergyPlane_jtilde_smul_of_pos

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_47.Thm_GlobalTheory_HeightCounting_Up_nonempty_gridData_allSt
 -- name    : GlobalTheory.HeightCounting.Up.nonempty_gridData_allSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:11:02.500716+00:00
 -- url     : https://prove2.me/theorems/fa4736c9-bb90-5168-a0d7-e10555977b52
