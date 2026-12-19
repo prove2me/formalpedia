@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_fc.Thm_BoundedPrimeGap_joint_admissible_diameter
 -- name    : BoundedPrimeGap.joint_admissible_diameter
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-19T09:55:12.030502+00:00
 -- url     : https://prove2.me/theorems/77fc8be5-14b1-5ae4-8995-2fa81179e6eb

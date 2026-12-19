@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_32.Thm_BoundedRandDistortion_fact_5_3_tau_le
 -- name    : BoundedRandDistortion.fact_5_3_tau_le
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:16:04.661166+00:00
 -- url     : https://prove2.me/theorems/df320353-f89d-5476-90ae-81fa1945b358

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_f9.Thm_AxiomaticProportionality_proposition_23_difference_ejr_plus
 -- name    : AxiomaticProportionality.proposition_23_difference_ejr_plus
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:39:47.204609+00:00
 -- url     : https://prove2.me/theorems/9ff92baa-3536-54cc-ba9d-d3bb049d53cb

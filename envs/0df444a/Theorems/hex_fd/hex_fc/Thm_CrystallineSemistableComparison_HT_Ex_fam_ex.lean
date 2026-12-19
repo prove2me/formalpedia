@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_fc.Thm_CrystallineSemistableComparison_HT_Ex_fam_ex
 -- name    : CrystallineSemistableComparison.HT.Ex.fam_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:39:30.988992+00:00
 -- url     : https://prove2.me/theorems/fdfcbdb4-bd9c-54db-871c-bd87ca63eab2

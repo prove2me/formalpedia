@@ -48786,7 +48786,7 @@
 {"parent": "GlobalTheory.TwV.Xc.chart_eq_of_comp", "child": "Formalism.HermitianLatticeCounting.P.GoodMap.comp", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp22_k1509", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "ChoresWMMS.claim_7", "child": "ChoresWMMS_Alg", "via": ["solution", "statement"]}
-{"parent": "BoundedRandDistortion.corollary_3_6_ks_expectation", "child": "BoundedRandDistortion_ksDeviation", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.corollary_3_6_ks_expectation", "child": "BoundedRandDistortion_ksDeviation", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Definitions_Foundations_HtCoIOfEq", "child": "Formalism.L2.GlobalTheoryTheory.FamRec.FieldEq.s", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Definitions_Foundations_HtCoIOfEq", "child": "UpperTheory.V.ThmBab.a", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Definitions_Foundations_HtCoIOfEq", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
@@ -85467,7 +85467,7 @@
 {"parent": "P2M_UpperTheory_TNZ_Isotypic__finrank_eigSub_6446f95a5439", "child": "GlobalTheory.GalOfCusp.IsConjDual.trace", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp15_k1549", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp20_v2_k0845", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BoundedRandDistortion.claim_A_1_least_lambda", "child": "BoundedRandDistortion_lam", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.claim_A_1_least_lambda", "child": "BoundedRandDistortion_lam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ord2.CupCob.dual_representation_integral", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_CupProductCoboundaryMod", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ord2.CupCob.dual_representation_integral", "child": "Formalism.L2.GlobalTheoryTheory.FamRec.FieldEq.s", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ord2.CupCob.dual_representation_integral", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_FinalTheorems", "via": ["solution", "statement"]}
@@ -90102,9 +90102,9 @@
 {"parent": "GlobalTheory.ReduceBasis.mul_eq_single", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTorsionFreePDThickeningFrameValuationIntegers", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ReduceBasis.mul_eq_single", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ReduceBasis.mul_eq_single", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_EqZeroOfForallPowDvd", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.proposition_30_jr_profile", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_30_jr_profile", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_30_jr_profile", "child": "AxiomaticProportionality_NaturalWitnesses", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.proposition_30_jr_profile", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_30_jr_profile", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_30_jr_profile", "child": "AxiomaticProportionality_NaturalWitnesses", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp19_k1728", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UCanon.BaseDescent.exists_const", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_GlobalFnsHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UCanon.BaseDescent.exists_const", "child": "GlobalTheory.DeRham.IsPolForm.pull", "via": ["solution", "statement"]}
@@ -92232,7 +92232,7 @@
 {"parent": "GlobalTheory.HeightParts.chg_neg", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsClosedBasePt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeightParts.chg_neg", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlatHeightStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp11_k0274", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BoundedRandDistortion.remark_7_8_uniform_list", "child": "BoundedRandDistortion_RandomizedRule", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.remark_7_8_uniform_list", "child": "BoundedRandDistortion_RandomizedRule", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CtAdj.v_det_negL", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MatchingWordOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CtAdj.v_det_negL", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CtAdj.v_det_negL", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}

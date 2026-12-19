@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RobustTechReg.theorem3_cont_case_infsubsidy_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-19T10:52:08.758697+00:00
 -- url     : https://prove2.me/submissions/b76cb40d-87f3-4086-b367-dff506ed6423
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_5f.hex_db.Def_RobustTechReg_Setting

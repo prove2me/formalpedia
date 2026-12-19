@@ -11986,8 +11986,8 @@
 {"parent": "GlobalTheory.FrobUnit.isUnit_of_isUnit_map", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrobUnit.isUnit_of_isUnit_map", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_EqZeroOfForallPowDvd", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp10_k0455", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.observation_24_univ_axioms", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.observation_24_univ_axioms", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.observation_24_univ_axioms", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.observation_24_univ_axioms", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.SplitQuot.resEta_div", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnipParLeUnipFlag", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.SplitQuot.resEta_div", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.SplitQuot.resEta_div", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CharacterAtUniformizerNotRootOfUnity", "via": ["solution", "statement"]}
@@ -12794,8 +12794,8 @@
 {"parent": "P2M_UpperTheory_CBC_SConjSpaceCAux_GD_symm___db366d1fce4d", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsAdelicGLHomeomorphInfiniteFinite", "via": ["solution", "statement"]}
 {"parent": "P2M_UpperTheory_CBC_SConjSpaceCAux_GD_symm___db366d1fce4d", "child": "Formalism.L2.Col.HiRel.symm", "via": ["solution", "statement"]}
 {"parent": "P2M_UpperTheory_CBC_SConjSpaceCAux_GD_symm___db366d1fce4d", "child": "GlobalTheory.FrameCmp.TraitCmp.symm", "via": ["solution", "statement"]}
-{"parent": "BoundedRandDistortion.lemma_5_2_lifted_bound", "child": "BoundedRandDistortion_tau", "via": ["statement"]}
-{"parent": "BoundedRandDistortion.lemma_5_2_lifted_bound", "child": "BoundedRandDistortion_IsRepApxMaximalLottery", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.lemma_5_2_lifted_bound", "child": "BoundedRandDistortion_tau", "via": ["solution", "statement"]}
+{"parent": "BoundedRandDistortion.lemma_5_2_lifted_bound", "child": "BoundedRandDistortion_IsRepApxMaximalLottery", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp03_k1672b", "child": "GoldbachSieve", "via": ["statement"]}
 {"parent": "UpperTheory.ConvolutionTheory.R2.mem_Lev", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_RealGroupAnalysis_UnitaryActions_ContinuousAdelicGL2OfContinuousEntries", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.ConvolutionTheory.R2.mem_Lev", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_RealGroupAnalysis_UnitaryActions_FiniteProjectionSingleSame", "via": ["solution", "statement"]}
@@ -21757,8 +21757,8 @@
 {"parent": "GlobalTheory.UChart.taut_exists_map", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FromBaseAlt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UChart.taut_exists_map", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux2__390a7bbeff16", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UChart.taut_exists_map", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux1__46bcffb5dcdc", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.lemma_9_witness_based_axioms", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.lemma_9_witness_based_axioms", "child": "AxiomaticProportionality_Witness", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.lemma_9_witness_based_axioms", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.lemma_9_witness_based_axioms", "child": "AxiomaticProportionality_Witness", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainPts.SysB.charZero_kbar", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainPts.SysB.charZero_kbar", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainPts.SysB.charZero_kbar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TangentSectionsFormFrame", "via": ["solution", "statement"]}
@@ -33052,8 +33052,8 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KeyFormulaEvenDegenerationGlobalOfLocalUnits", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_FiniteHomogeneousInf", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KeyFormulaEvenDegenerationGlobalOfLocalUnits", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_UnifAlong", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp13_k0425", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BoundedRandDistortion.lemma_5_4_tail_integral", "child": "BoundedRandDistortion_tau", "via": ["statement"]}
-{"parent": "BoundedRandDistortion.lemma_5_4_tail_integral", "child": "BoundedRandDistortion_IsRepApxMaximalLottery", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.lemma_5_4_tail_integral", "child": "BoundedRandDistortion_tau", "via": ["solution", "statement"]}
+{"parent": "BoundedRandDistortion.lemma_5_4_tail_integral", "child": "BoundedRandDistortion_IsRepApxMaximalLottery", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeightCounting.Up.OPinAt.labTie_at", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__DepthZeroSupport_dfb73a3cc2ec71f1", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeightCounting.Up.OPinAt.labTie_at", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CenLocOfCenReal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeightCounting.Up.OPinAt.labTie_at", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
@@ -81958,7 +81958,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OverNEOfNEb", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_GoodReductionCondition", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OverNEOfNEb", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_PositionMv", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OverNEOfNEb", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CenUsedOfCenReal", "via": ["statement"]}
-{"parent": "BoundedRandDistortion.claim_B_3_consistent_pruned_bound", "child": "BoundedRandDistortion_lam", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.claim_B_3_consistent_pruned_bound", "child": "BoundedRandDistortion_lam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.latticeTuple_joint_dictionary", "child": "Formalism.MainNotions.G.KAat.IsCG.mem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.latticeTuple_joint_dictionary", "child": "Formalism.L2.Col.BasePi.mem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.latticeTuple_joint_dictionary", "child": "Formalism.ELL.VeluCoordinateMaps.mem", "via": ["solution", "statement"]}

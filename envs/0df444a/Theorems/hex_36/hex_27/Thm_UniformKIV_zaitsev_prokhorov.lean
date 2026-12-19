@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_27.Thm_UniformKIV_zaitsev_prokhorov
 -- name    : UniformKIV.zaitsev_prokhorov
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T07:53:21.22066+00:00
 -- url     : https://prove2.me/theorems/3627bbc0-0136-5537-a90d-24a8fbb829a3

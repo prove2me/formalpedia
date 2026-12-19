@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_1a.Thm_UniformKIV_zaitsev_prokhorov_poly
 -- name    : UniformKIV.zaitsev_prokhorov_poly
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T08:20:20.537052+00:00
 -- url     : https://prove2.me/theorems/4e1aceb7-5c53-50b5-9d03-ff2b4225a6dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_c1.Thm_TakeokaWildeNoise_eq_52
 -- name    : TakeokaWildeNoise.eq_52
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:25:22.073091+00:00
 -- url     : https://prove2.me/theorems/ddc1f42a-cf45-5f8e-9705-4b6ad877fd41

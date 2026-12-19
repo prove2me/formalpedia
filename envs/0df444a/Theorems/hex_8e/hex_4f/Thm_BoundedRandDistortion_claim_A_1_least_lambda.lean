@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4f.Thm_BoundedRandDistortion_claim_A_1_least_lambda
 -- name    : BoundedRandDistortion.claim_A_1_least_lambda
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:11:50.292018+00:00
 -- url     : https://prove2.me/theorems/8e4f0f53-1fda-52f5-8b17-9f0d52b35e27

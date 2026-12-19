@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_46.Thm_PrimeGap186_trial_fragment_density_on_mesh
 -- name    : PrimeGap186.trial_fragment_density_on_mesh
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-19T11:39:29.255276+00:00
 -- url     : https://prove2.me/theorems/d446e948-8357-508d-b764-541bcc2ced60

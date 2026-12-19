@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_fb.Thm_LinearSAT_dpll_complete
 -- name    : LinearSAT.dpll_complete
--- status  : Open
+-- status  : Proved
 -- author  : @kaoru123XD
 -- created : 2026-12-19T01:16:48.725232+00:00
 -- url     : https://prove2.me/theorems/adfb10a5-a862-52b9-80f9-6e88f9eaa1a3

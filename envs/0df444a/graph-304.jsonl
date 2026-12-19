@@ -90287,7 +90287,7 @@
 {"parent": "GlobalTheory.FlatShort.apply_embedding_mk", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComplexUniformizationLawsOfGoodDeepCover", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatShort.apply_embedding_mk", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatShort.apply_embedding_mk", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_MemLevEigenIffTransl", "via": ["solution", "statement"]}
-{"parent": "Romero2026Rel.lemma_hand2", "child": "Romero2026Rel_Defs", "via": ["statement"]}
+{"parent": "Romero2026Rel.lemma_hand2", "child": "Romero2026Rel_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThKLin.thetaIntegral_linear", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThKLin.thetaIntegral_linear", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqOfComponentTensorAdelicFunctionEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThKLin.thetaIntegral_linear", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaKernelDecayStatement", "via": ["solution", "statement"]}

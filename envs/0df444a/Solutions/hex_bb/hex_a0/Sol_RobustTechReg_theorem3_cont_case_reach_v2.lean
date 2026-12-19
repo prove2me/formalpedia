@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RobustTechReg.theorem3_cont_case_reach_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-19T11:01:35.802401+00:00
 -- url     : https://prove2.me/submissions/2506fb36-b5b6-4140-af7c-b584e40b43d2
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_5f.hex_db.Def_RobustTechReg_Setting

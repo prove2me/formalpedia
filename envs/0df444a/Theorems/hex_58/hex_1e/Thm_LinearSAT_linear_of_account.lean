@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_1e.Thm_LinearSAT_linear_of_account
 -- name    : LinearSAT.linear_of_account
--- status  : Open
+-- status  : Proved
 -- author  : @kaoru123XD
 -- created : 2026-12-19T01:25:21.121284+00:00
 -- url     : https://prove2.me/theorems/581e9efd-e783-5572-a2b7-0f6170183dc1

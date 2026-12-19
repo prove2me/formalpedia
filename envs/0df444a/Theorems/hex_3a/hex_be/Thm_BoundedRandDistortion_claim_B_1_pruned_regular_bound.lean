@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_be.Thm_BoundedRandDistortion_claim_B_1_pruned_regular_bound
 -- name    : BoundedRandDistortion.claim_B_1_pruned_regular_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:11:52.420811+00:00
 -- url     : https://prove2.me/theorems/3abe416b-e57f-5354-829d-227db76d4847

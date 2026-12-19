@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c3.Thm_RobustTechReg_theorem3_sandbox_tc_finite_v2
 -- name    : RobustTechReg.theorem3_sandbox_tc_finite_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T06:18:30.047234+00:00
 -- url     : https://prove2.me/theorems/04c30195-4806-5c71-bae9-b44801efd414

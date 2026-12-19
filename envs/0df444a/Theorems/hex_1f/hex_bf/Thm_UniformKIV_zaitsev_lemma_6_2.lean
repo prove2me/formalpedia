@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_bf.Thm_UniformKIV_zaitsev_lemma_6_2
 -- name    : UniformKIV.zaitsev_lemma_6_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T09:03:56.810004+00:00
 -- url     : https://prove2.me/theorems/1fbff21d-778c-5401-8860-d72ac813a675

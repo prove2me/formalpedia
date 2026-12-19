@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_9c.Thm_BoundedRandDistortion_fact_2_7_star
 -- name    : BoundedRandDistortion.fact_2_7_star
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:12:28.085699+00:00
 -- url     : https://prove2.me/theorems/df9cf173-40ca-548f-be8a-fa9d8f843800

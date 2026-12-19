@@ -85497,7 +85497,7 @@
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_ExistsRowLiftMatching", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_GridMatchingOfBaseChoiceStatement", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_ExistsRowLiftMatching", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_BernsteinUnitaryProductIrreducible", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_ExistsRowLiftMatching", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_GridMatchingOfBaseChoice", "via": ["statement"]}
-{"parent": "LinearSAT.linear_of_account", "child": "LinearSAT_Credits", "via": ["statement"]}
+{"parent": "LinearSAT.linear_of_account", "child": "LinearSAT_Credits", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.MainGeometryFinal.LowCell13.coverage", "child": "HlawkaDiagonal_v1_MainGeometryFinal_LowCell13_Vertices", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.ConvolutionTheory.RankTwoDescent.Nz.mkE_add", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_CharacterNorms_IdeleNormEmbeddingNegOneReal", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.ConvolutionTheory.RankTwoDescent.Nz.mkE_add", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_Entire", "via": ["solution", "statement"]}
@@ -92658,7 +92658,7 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.CkPullBirat.pull_pull", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_PluckerCoord", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.CkPullBirat.pull_pull", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_SameGenericSymm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.CkPullBirat.pull_pull", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_SameGenericFlagDifferenceStatement", "via": ["solution", "statement"]}
-{"parent": "LinearSAT.dpll_sound", "child": "LinearSAT_DPLL", "via": ["statement"]}
+{"parent": "LinearSAT.dpll_sound", "child": "LinearSAT_DPLL", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_Convolution_IntegrableConvolution_DiagOnly", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_IntegrableConvolution_TrDefs", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Num.CkTransport.pull_transport", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_SameGenericLinearEquiv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Num.CkTransport.pull_transport", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_SameGenericBundleChainStatement", "via": ["solution", "statement"]}
@@ -98086,7 +98086,7 @@
 {"parent": "GlobalTheory.AdmittedPartOne.all_admitted", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__OneSubPhiOntoOfFilZero_780206c7eb754b4a", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdmittedPartOne.all_admitted", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_StrictAdm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdmittedPartOne.all_admitted", "child": "GlobalTheory.LiftAdmitted.all_admitted", "via": ["statement"]}
-{"parent": "LinearSAT.encoding_unique", "child": "LinearSAT_Core", "via": ["statement"]}
+{"parent": "LinearSAT.encoding_unique", "child": "LinearSAT_Core", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_IntegralDeterminants_SlopeAll", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_TemperedLocalComponents_IntK", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_IntegralDeterminants_SlopeAll", "child": "Formalism.FourierDecayAlt.P.NFx4.NO.B1", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_IntegralDeterminants_SlopeAll", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_IntegralDeterminants_SlopeGood", "via": ["statement"]}

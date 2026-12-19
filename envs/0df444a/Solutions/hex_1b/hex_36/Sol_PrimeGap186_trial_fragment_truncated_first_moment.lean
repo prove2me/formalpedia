@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for PrimeGap186.trial_fragment_truncated_first_moment
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-19T12:12:06.394074+00:00
 -- url     : https://prove2.me/submissions/96059567-030c-49bb-8a93-42fe733f4b49
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_96.hex_42.Def_PrimeGaps186Defs

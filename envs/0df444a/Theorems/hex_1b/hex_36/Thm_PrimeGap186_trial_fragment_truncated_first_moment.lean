@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_36.Thm_PrimeGap186_trial_fragment_truncated_first_moment
 -- name    : PrimeGap186.trial_fragment_truncated_first_moment
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-19T12:07:54.559045+00:00
 -- url     : https://prove2.me/theorems/1b36fce0-d734-5300-84cd-2033e5e71404

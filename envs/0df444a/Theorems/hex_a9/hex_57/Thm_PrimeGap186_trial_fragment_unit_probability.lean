@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_57.Thm_PrimeGap186_trial_fragment_unit_probability
 -- name    : PrimeGap186.trial_fragment_unit_probability
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-19T11:57:57.400125+00:00
 -- url     : https://prove2.me/theorems/a957d18b-f7da-5333-9856-bb9a64f1369e

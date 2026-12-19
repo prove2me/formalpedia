@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c1.Thm_AxiomaticProportionality_proposition_22_weak_ejr_plus
 -- name    : AxiomaticProportionality.proposition_22_weak_ejr_plus
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:39:10.463211+00:00
 -- url     : https://prove2.me/theorems/a3c1c2ea-5599-5608-8c4d-0f8d826a193d

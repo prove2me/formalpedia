@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_f4.Thm_BoundedRandDistortion_lemma_7_5_consistent_pruned
 -- name    : BoundedRandDistortion.lemma_7_5_consistent_pruned
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:21:51.954569+00:00
 -- url     : https://prove2.me/theorems/d6f4b269-6ff1-590a-9786-78deb8cc59c3

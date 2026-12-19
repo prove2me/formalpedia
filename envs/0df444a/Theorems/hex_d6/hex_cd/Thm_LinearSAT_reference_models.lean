@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_cd.Thm_LinearSAT_reference_models
 -- name    : LinearSAT.reference_models
--- status  : Open
+-- status  : Proved
 -- author  : @kaoru123XD
 -- created : 2026-12-19T01:26:26.732612+00:00
 -- url     : https://prove2.me/theorems/d6cda36e-3155-5a29-ac7b-5c777eb03622

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for UniformKIV.zaitsev_coupling_fixed
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-19T07:55:54.519368+00:00
 -- url     : https://prove2.me/submissions/336c4fbf-377f-4fd3-b630-819e3fcd3878
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_8e.hex_a1.Def_UniformKIV_Spectral

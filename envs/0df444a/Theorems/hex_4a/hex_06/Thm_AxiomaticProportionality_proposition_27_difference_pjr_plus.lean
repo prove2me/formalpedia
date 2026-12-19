@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_06.Thm_AxiomaticProportionality_proposition_27_difference_pjr_plus
 -- name    : AxiomaticProportionality.proposition_27_difference_pjr_plus
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:39:13.496174+00:00
 -- url     : https://prove2.me/theorems/4a06a684-72c3-54a4-a025-32424f1132d1

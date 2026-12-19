@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for PrimeGap186.trial_fragment_renewal_identity
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-19T12:09:35.328629+00:00
 -- url     : https://prove2.me/submissions/4e909ced-4fc5-4179-8606-0dfda0ce7d3c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_96.hex_42.Def_PrimeGaps186Defs

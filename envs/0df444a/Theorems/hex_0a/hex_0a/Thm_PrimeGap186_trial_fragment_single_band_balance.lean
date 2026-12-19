@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_0a.Thm_PrimeGap186_trial_fragment_single_band_balance
 -- name    : PrimeGap186.trial_fragment_single_band_balance
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-19T12:11:07.645184+00:00
 -- url     : https://prove2.me/theorems/0a0a6d2b-57e3-5ea4-a661-e4d99801f56c

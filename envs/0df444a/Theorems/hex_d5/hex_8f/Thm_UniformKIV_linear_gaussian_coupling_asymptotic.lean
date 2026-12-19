@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_8f.Thm_UniformKIV_linear_gaussian_coupling_asymptotic
 -- name    : UniformKIV.linear_gaussian_coupling_asymptotic
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T01:23:58.097246+00:00
 -- url     : https://prove2.me/theorems/d58f9cf5-4e2d-5d94-b1a9-f4aedb4efdce

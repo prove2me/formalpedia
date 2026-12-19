@@ -21844,9 +21844,9 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteExtensionUniformisationOfTraitUnifStatement", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteExtensionUniformisationOfTraitUnifStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteExtensionUniformisationOfTraitUnif", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp15_k1989", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BoundedRandDistortion.lemma_6_3_regular_distortion", "child": "BoundedRandDistortion_LotteryDistortionAtMost", "via": ["statement"]}
-{"parent": "BoundedRandDistortion.lemma_6_3_regular_distortion", "child": "BoundedRandDistortion_lam", "via": ["statement"]}
-{"parent": "BoundedRandDistortion.lemma_6_3_regular_distortion", "child": "BoundedRandDistortion_IsRepApxPrunedLottery", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.lemma_6_3_regular_distortion", "child": "BoundedRandDistortion_LotteryDistortionAtMost", "via": ["solution", "statement"]}
+{"parent": "BoundedRandDistortion.lemma_6_3_regular_distortion", "child": "BoundedRandDistortion_lam", "via": ["solution", "statement"]}
+{"parent": "BoundedRandDistortion.lemma_6_3_regular_distortion", "child": "BoundedRandDistortion_IsRepApxPrunedLottery", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_FibVan_integral_smul__95a312c2d03f", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagBundleChernIntegralPullThirdStatement", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_FibVan_integral_smul__95a312c2d03f", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LineSCShortExact", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_FibVan_integral_smul__95a312c2d03f", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothFormsCalculusHolomorphicAtlasStatement", "via": ["solution", "statement"]}
@@ -22592,7 +22592,7 @@
 {"parent": "GlobalTheory.T.finrank_rigidExtensions_eq_height_and_dim_add_dual", "child": "GlobalTheory.LieVB.IsEigenProj.dual", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.finrank_rigidExtensions_eq_height_and_dim_add_dual", "child": "GlobalTheory.Weight.IsConj.dual", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.finrank_rigidExtensions_eq_height_and_dim_add_dual", "child": "Formalism.L2.DIV.DivClauses.height", "via": ["solution", "statement"]}
-{"parent": "BoundedRandDistortion.claim_B_2_pruned_bound_15", "child": "BoundedRandDistortion_lam", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.claim_B_2_pruned_bound_15", "child": "BoundedRandDistortion_lam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.norm_cmEmbedding_normOne_localUnit_eq_one", "child": "Formalism.FrobeniusOrbits.Final.conj", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.norm_cmEmbedding_normOne_localUnit_eq_one", "child": "Formalism.L2.Col.IsOver.conj", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.norm_cmEmbedding_normOne_localUnit_eq_one", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_Reframe", "via": ["solution", "statement"]}
@@ -51588,7 +51588,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp15_k1616", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp19_k1935", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp13_k1625", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BoundedRandDistortion.corollary_2_9_subset_condition", "child": "BoundedRandDistortion_LotteryDistortionAtMost", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.corollary_2_9_subset_condition", "child": "BoundedRandDistortion_LotteryDistortionAtMost", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_TheoremB_LimitsExist_full_da46d43f22ac", "child": "GroundTheory_HeightsAndTheta_Heights_MultinomialWeights_PRestPBound", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_TheoremB_LimitsExist_full_da46d43f22ac", "child": "P2M_GroundTheory_Heights__Heights_RestTerms_XOverPrime_full_e59709189991", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_TheoremB_LimitsExist_full_da46d43f22ac", "child": "P2M_GroundTheory_Heights__Heights_RestTerms_SchHookResidues_full_cf607ced4155", "via": ["solution", "statement"]}
@@ -89545,9 +89545,9 @@
 {"parent": "Formalism.MainNotions.G.KAat.clsCharted1_atInTw", "child": "Formalism.ThetaLiftIndependence.ChainScalarLemmas.mem", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.KAat.clsCharted1_atInTw", "child": "Formalism_SharpRestriction_GrowthBounds_ChartedClasses_ClsCharted1AtInTw", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp10_k1893", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BoundedRandDistortion.lemma_7_5_consistent_pruned", "child": "BoundedRandDistortion_lam", "via": ["statement"]}
-{"parent": "BoundedRandDistortion.lemma_7_5_consistent_pruned", "child": "BoundedRandDistortion_IsStronglyConsistent", "via": ["statement"]}
-{"parent": "BoundedRandDistortion.lemma_7_5_consistent_pruned", "child": "BoundedRandDistortion_IsRepApxPrunedLottery", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.lemma_7_5_consistent_pruned", "child": "BoundedRandDistortion_lam", "via": ["solution", "statement"]}
+{"parent": "BoundedRandDistortion.lemma_7_5_consistent_pruned", "child": "BoundedRandDistortion_IsStronglyConsistent", "via": ["solution", "statement"]}
+{"parent": "BoundedRandDistortion.lemma_7_5_consistent_pruned", "child": "BoundedRandDistortion_IsRepApxPrunedLottery", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecHom", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSabMapOfGrpPullbackRespectingActionBundle", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecHom", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SabMapKeepsLevelEtaStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecHom", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsThetaLevelAbelianSchemeGlueAffineCover", "via": ["statement"]}

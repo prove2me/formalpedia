@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_47.Thm_ParticleGR_em_field_is_exterior_derivative
 -- name    : ParticleGR.em_field_is_exterior_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-16T17:26:51.393027+00:00
 -- url     : https://prove2.me/theorems/1e476deb-32fc-5829-a741-4bb83ce54250

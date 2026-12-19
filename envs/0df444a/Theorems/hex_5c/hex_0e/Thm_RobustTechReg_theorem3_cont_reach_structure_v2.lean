@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_0e.Thm_RobustTechReg_theorem3_cont_reach_structure_v2
 -- name    : RobustTechReg.theorem3_cont_reach_structure_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T12:05:10.30839+00:00
 -- url     : https://prove2.me/theorems/5c0e1740-2e47-58f8-bdd4-a6c754e25f6a

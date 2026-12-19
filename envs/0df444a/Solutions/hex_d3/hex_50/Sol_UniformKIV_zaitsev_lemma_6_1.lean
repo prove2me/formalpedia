@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for UniformKIV.zaitsev_lemma_6_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-19T11:01:56.054375+00:00
 -- url     : https://prove2.me/submissions/579bc9ad-076b-442c-be53-f870866d7fe0
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_83.hex_10.Def_UniformKIV_conjugateLaw

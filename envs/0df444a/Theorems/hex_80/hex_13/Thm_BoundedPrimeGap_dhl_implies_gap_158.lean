@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_13.Thm_BoundedPrimeGap_dhl_implies_gap_158
 -- name    : BoundedPrimeGap.dhl_implies_gap_158
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-19T09:55:23.996291+00:00
 -- url     : https://prove2.me/theorems/8013d44c-f573-5003-9157-28f22e921c50

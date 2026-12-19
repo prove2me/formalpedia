@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_63.Thm_AxiomaticProportionality_proposition_36_sub_core_equivalent
 -- name    : AxiomaticProportionality.proposition_36_sub_core_equivalent
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:39:06.084244+00:00
 -- url     : https://prove2.me/theorems/d963c33e-f589-5eaa-9d87-97cd566e3d57

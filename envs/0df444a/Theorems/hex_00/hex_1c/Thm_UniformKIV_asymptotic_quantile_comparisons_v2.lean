@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_1c.Thm_UniformKIV_asymptotic_quantile_comparisons_v2
 -- name    : UniformKIV.asymptotic_quantile_comparisons_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T23:23:00.892914+00:00
 -- url     : https://prove2.me/theorems/001cd488-72e2-55a1-85f0-9bce6441320c

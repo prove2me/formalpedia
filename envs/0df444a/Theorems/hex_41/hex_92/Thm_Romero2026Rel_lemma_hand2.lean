@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_92.Thm_Romero2026Rel_lemma_hand2
 -- name    : Romero2026Rel.lemma_hand2
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T18:14:10.28164+00:00
 -- url     : https://prove2.me/theorems/419204bc-7f0a-50a9-8637-224cbb074d4c

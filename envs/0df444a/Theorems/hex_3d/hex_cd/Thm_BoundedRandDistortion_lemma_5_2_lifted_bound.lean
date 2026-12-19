@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_cd.Thm_BoundedRandDistortion_lemma_5_2_lifted_bound
 -- name    : BoundedRandDistortion.lemma_5_2_lifted_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:15:20.486137+00:00
 -- url     : https://prove2.me/theorems/3dcd1e0d-8278-50ef-8741-fe86d552a8a7

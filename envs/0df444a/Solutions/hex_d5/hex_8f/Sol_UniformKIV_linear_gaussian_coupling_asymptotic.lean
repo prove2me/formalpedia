@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for UniformKIV.linear_gaussian_coupling_asymptotic
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-19T01:43:11.675072+00:00
 -- url     : https://prove2.me/submissions/92567bbc-bc9b-47dd-9856-8b8065e2300a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_8e.hex_a1.Def_UniformKIV_Spectral

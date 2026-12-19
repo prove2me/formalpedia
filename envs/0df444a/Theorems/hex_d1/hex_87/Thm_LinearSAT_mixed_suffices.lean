@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_87.Thm_LinearSAT_mixed_suffices
 -- name    : LinearSAT.mixed_suffices
--- status  : Open
+-- status  : Proved
 -- author  : @kaoru123XD
 -- created : 2026-12-19T01:19:34.867049+00:00
 -- url     : https://prove2.me/theorems/d1873e78-26f5-59e8-befc-bf80cc3211c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ba.Thm_AxiomaticProportionality_proposition_30_jr_profile
 -- name    : AxiomaticProportionality.proposition_30_jr_profile
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:37:59.314178+00:00
 -- url     : https://prove2.me/theorems/7eba5a4a-ee9b-5fec-9a7d-8985efa47e77

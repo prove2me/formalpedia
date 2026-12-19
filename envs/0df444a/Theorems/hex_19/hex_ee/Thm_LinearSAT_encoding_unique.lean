@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ee.Thm_LinearSAT_encoding_unique
 -- name    : LinearSAT.encoding_unique
--- status  : Open
+-- status  : Proved
 -- author  : @kaoru123XD
 -- created : 2026-12-19T01:09:38.837687+00:00
 -- url     : https://prove2.me/theorems/19eeaa3c-4ce0-5398-a592-ae80731c613b

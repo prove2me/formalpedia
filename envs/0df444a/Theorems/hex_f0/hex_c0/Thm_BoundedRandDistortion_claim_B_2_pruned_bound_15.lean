@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c0.Thm_BoundedRandDistortion_claim_B_2_pruned_bound_15
 -- name    : BoundedRandDistortion.claim_B_2_pruned_bound_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:13:35.725632+00:00
 -- url     : https://prove2.me/theorems/f0c00ab1-b115-5991-a1fe-694d24b8c250

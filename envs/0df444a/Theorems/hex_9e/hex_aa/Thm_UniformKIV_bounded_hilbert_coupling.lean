@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_aa.Thm_UniformKIV_bounded_hilbert_coupling
 -- name    : UniformKIV.bounded_hilbert_coupling
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T01:33:25.430484+00:00
 -- url     : https://prove2.me/theorems/9eaa53ef-7a79-5927-9061-97abaa27a306

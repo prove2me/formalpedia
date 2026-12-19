@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_44.Thm_LinearSAT_tseitin_projection
 -- name    : LinearSAT.tseitin_projection
--- status  : Open
+-- status  : Proved
 -- author  : @kaoru123XD
 -- created : 2026-12-19T01:12:36.574257+00:00
 -- url     : https://prove2.me/theorems/6c445faf-0bed-57ab-bbb9-3b97ec96c362

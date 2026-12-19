@@ -14640,7 +14640,7 @@
 {"parent": "GlobalTheory.Katz.evA_comp_coe", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_WittOnFalse", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp15_k0589", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "P06_SlotRepairUnsatAlgebraicCore", "child": "slotRepairSATCore", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.proposition_36_sub_core_equivalent", "child": "AxiomaticProportionality_FullNotions", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.proposition_36_sub_core_equivalent", "child": "AxiomaticProportionality_FullNotions", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainDesc.DownRes.sq_of_span", "child": "ReciprocityTheory.L2DbarEstimates.C.mv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainDesc.DownRes.sq_of_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemBaseOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainDesc.DownRes.sq_of_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CrdInjective", "via": ["solution", "statement"]}
@@ -18550,7 +18550,7 @@
 {"parent": "GlobalTheory.HTGlueLie.mul_sub_mem_lieZ", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsArtinianRingTsze", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HTGlueLie.mul_sub_mem_lieZ", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp22_k1518", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BoundedRandDistortion.claim_B_4_consistent_mixture", "child": "BoundedRandDistortion_lam", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.claim_B_4_consistent_mixture", "child": "BoundedRandDistortion_lam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LowFilt.IsOpp.shear", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CmHostUnitAddConjEqOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LowFilt.IsOpp.shear", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LowFilt.IsOpp.shear", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiltGraded", "via": ["solution", "statement"]}
@@ -36548,7 +36548,7 @@
 {"parent": "PositivityTheory.Rg.BcB.F.genEx_of", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameBoundSpaces_FrameBound", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.genEx_of", "child": "Formalism.NormUnitaryCountingLemmas.Final.h1", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.genEx_of", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameBoundSpaces_InstIPSFB", "via": ["solution", "statement"]}
-{"parent": "BoundedRandDistortion.lemma_7_2_consistency", "child": "BoundedRandDistortion_IsStronglyConsistent", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.lemma_7_2_consistency", "child": "BoundedRandDistortion_IsStronglyConsistent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FibreAV.push_comp_map", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FibreAV.push_comp_map", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FibreAV.push_comp_map", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_IsAbelianSchemeAndExtendOfGenericHoms", "via": ["solution", "statement"]}
@@ -75279,8 +75279,8 @@
 {"parent": "GlobalTheory.PosAgree.comm_b", "child": "GlobalTheory.FrameCmp.TraitCmp.symm", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NefSectionGrowthLeIntersectionStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeVolSlopeOfTendsto", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NefSectionGrowthLeIntersectionStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NefSectionGrowthLeIntersection", "via": ["statement"]}
-{"parent": "BoundedRandDistortion.fact_5_3_tau_le", "child": "BoundedRandDistortion_tau", "via": ["statement"]}
-{"parent": "BoundedRandDistortion.fact_5_3_tau_le", "child": "BoundedRandDistortion_IsRepApxMaximalLottery", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.fact_5_3_tau_le", "child": "BoundedRandDistortion_tau", "via": ["solution", "statement"]}
+{"parent": "BoundedRandDistortion.fact_5_3_tau_le", "child": "BoundedRandDistortion_IsRepApxMaximalLottery", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp15_k0749", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "DecompCommonAgency.corollary_4", "child": "DecompCommonAgency_Bundle", "via": ["statement"]}
 {"parent": "DecompCommonAgency.corollary_4", "child": "DecompCommonAgency_otherPrincipal", "via": ["statement"]}
@@ -79533,7 +79533,7 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MatchLMWordSOf", "child": "Formalism.FourierDecayAlt.P.FourTermExpansion.adj", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MatchLMWordSOf", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LeviMatchingWords_SplitPlaceGeneratorPowers", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MatchLMWordSOf", "child": "Formalism.FourierDecayAlt.P.LEx1.adj", "via": ["statement"]}
-{"parent": "BoundedRandDistortion.fact_2_7_star", "child": "BoundedRandDistortion_BiasedVector", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.fact_2_7_star", "child": "BoundedRandDistortion_BiasedVector", "via": ["solution", "statement"]}
 {"parent": "OAI.NumberTheory.Beal.Mordell.piece331_q852", "child": "OAIQ852BL002", "via": ["statement"]}
 {"parent": "ProperEqExtensive_L54G", "child": "ProperEqExtensive_PPADRed_Circ", "via": ["statement"]}
 {"parent": "GlobalTheory.BplusDescent.Splits.finite_projective", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}

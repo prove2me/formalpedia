@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_3a.Thm_TakeokaWildeNoise_thermal_fidelity
 -- name    : TakeokaWildeNoise.thermal_fidelity
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:25:34.364493+00:00
 -- url     : https://prove2.me/theorems/1b3a7e83-037f-53be-b676-665800a130e1

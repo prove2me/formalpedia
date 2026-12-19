@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_47.Thm_BoundedRandDistortion_lemma_7_4_pruning_survivor
 -- name    : BoundedRandDistortion.lemma_7_4_pruning_survivor
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:23:27.465416+00:00
 -- url     : https://prove2.me/theorems/5a473133-6acd-5125-8985-53d1a7b47064

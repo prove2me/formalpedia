@@ -32925,9 +32925,9 @@
 {"parent": "GrothendieckLB.Supplement.cq_initial_hermite_center_moment_0", "child": "GrothendieckLB_Supplement_cqReplayMoments", "via": ["statement"]}
 {"parent": "GrothendieckLB.Supplement.cq_initial_hermite_center_moment_2", "child": "GrothendieckLB_Supplement_cqReplayMoments", "via": ["statement"]}
 {"parent": "GrothendieckLB.Supplement.cq_initial_hermite_center_moment_4", "child": "GrothendieckLB_Supplement_cqReplayMoments", "via": ["statement"]}
-{"parent": "GrothendieckLB.Supplement.cq_initial_hermite_transform_moment_0", "child": "GrothendieckLB_Supplement_cqReplayMoments", "via": ["statement"]}
-{"parent": "GrothendieckLB.Supplement.cq_initial_hermite_transform_moment_2", "child": "GrothendieckLB_Supplement_cqReplayMoments", "via": ["statement"]}
-{"parent": "GrothendieckLB.Supplement.cq_initial_hermite_transform_moment_4", "child": "GrothendieckLB_Supplement_cqReplayMoments", "via": ["statement"]}
+{"parent": "GrothendieckLB.Supplement.cq_initial_hermite_transform_moment_0", "child": "GrothendieckLB_Supplement_cqReplayMoments", "via": ["solution", "statement"]}
+{"parent": "GrothendieckLB.Supplement.cq_initial_hermite_transform_moment_2", "child": "GrothendieckLB_Supplement_cqReplayMoments", "via": ["solution", "statement"]}
+{"parent": "GrothendieckLB.Supplement.cq_initial_hermite_transform_moment_4", "child": "GrothendieckLB_Supplement_cqReplayMoments", "via": ["solution", "statement"]}
 {"parent": "GrothendieckLB.Supplement.cq_mehler_expansion", "child": "GrothendieckLB_Supplement_cqA", "via": ["solution", "statement"]}
 {"parent": "GrothendieckLB.Supplement.cq_mehler_expansion", "child": "GrothendieckLB_Supplement_cqCorr", "via": ["solution", "statement"]}
 {"parent": "GrothendieckLB.Supplement.cq_mehler_expansion", "child": "OAI.FiniteEntropySeparation.hermite_orthogonality", "via": ["solution"]}

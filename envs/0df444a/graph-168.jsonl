@@ -65485,18 +65485,18 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRingMapsLiftVerticalDeformationsAffineStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrimeSpectrumDualNumberEq", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRingMapsLiftVerticalDeformationsAffineStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRingMapsLiftVerticalDeformationsAffine", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRingMapsLiftVerticalDeformationsAffineStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_ZariskiEtaleLifting_SubsingletonH", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "GlobalTheory.LogCris.IsFirstChernClassOfLineBundle.pull", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "GlobalTheory.DeRham.IsPolForm.pull", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_AtlasGroupActions_AtlasOf", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_EpsTA", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_CmpPutrNe", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_ExistsIsLiftOfEtP", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_WittExactSequences_InWmTeichmullerSubOne", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_ReductionCommutesTMor", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_EtDefs", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "GlobalTheory.CompanionTheory.PerfFil.red_cris", "via": ["statement"]}
+{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_ZariskiEtaleLifting_SubsingletonH", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "GlobalTheory.LogCris.IsFirstChernClassOfLineBundle.pull", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "GlobalTheory.DeRham.IsPolForm.pull", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_AtlasGroupActions_AtlasOf", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_EpsTA", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_CmpPutrNe", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_ExistsIsLiftOfEtP", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_WittExactSequences_InWmTeichmullerSubOne", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_ReductionCommutesTMor", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_EtDefs", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.HT.Ex.fam_ex", "child": "GlobalTheory.CompanionTheory.PerfFil.red_cris", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GridJoin.ColIt.hasInfExp_mu", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DiscreteSeriesUpqExistsIffDsExists_9f0bd1a8d54ec461", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GridJoin.ColIt.hasInfExp_mu", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HasInfExpMulZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GridJoin.ColIt.hasInfExp_mu", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksLemmas", "via": ["solution", "statement"]}

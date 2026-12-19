@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_2f.Thm_PrimeGap186_trial_fragment_cutoff_normalization
 -- name    : PrimeGap186.trial_fragment_cutoff_normalization
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-19T11:53:44.797701+00:00
 -- url     : https://prove2.me/theorems/872f6af9-3423-59a4-863a-a7a028055a4e

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for UniformKIV.zaitsev_lemma_6_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-19T09:27:01.162254+00:00
 -- url     : https://prove2.me/submissions/aeac2070-0249-4613-b211-5c06aa3af055
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_8e.hex_a1.Def_UniformKIV_Spectral

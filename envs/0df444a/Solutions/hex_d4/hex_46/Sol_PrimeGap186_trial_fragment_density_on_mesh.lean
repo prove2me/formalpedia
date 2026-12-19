@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for PrimeGap186.trial_fragment_density_on_mesh
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-19T11:56:06.838502+00:00
 -- url     : https://prove2.me/submissions/98337aa7-3130-4a6c-9c1b-4519767da763
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_96.hex_42.Def_PrimeGaps186Defs

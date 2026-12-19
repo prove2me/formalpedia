@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_44.Thm_RobustTechReg_theorem3_cont_case_reach_qnull_v2
 -- name    : RobustTechReg.theorem3_cont_case_reach_qnull_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T11:01:15.110026+00:00
 -- url     : https://prove2.me/theorems/a6441364-eede-58d7-b0dd-de331aef6fbd

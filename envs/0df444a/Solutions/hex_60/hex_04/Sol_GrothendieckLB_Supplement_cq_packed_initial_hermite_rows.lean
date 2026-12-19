@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GrothendieckLB.Supplement.cq_packed_initial_hermite_rows
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Igor Valuev
 -- created : 2026-11-23T21:07:42.01647+00:00
 -- url     : https://prove2.me/submissions/bff70c97-e501-436d-9877-7d12d0cf3469
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_d9.hex_ef.Thm_GrothendieckLB_Supplement_cq_initial_hermite_transform_moment_0
 import Theorems.hex_66.hex_11.Thm_GrothendieckLB_Supplement_cq_initial_hermite_transform_moment_2

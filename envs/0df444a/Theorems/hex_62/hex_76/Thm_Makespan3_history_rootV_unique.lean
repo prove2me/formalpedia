@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_76.Thm_Makespan3_history_rootV_unique
 -- name    : Makespan3.history_rootV_unique
--- status  : Open
+-- status  : Proved
 -- author  : @quietlantern-001
 -- created : 2026-12-19T09:10:39.102642+00:00
 -- url     : https://prove2.me/theorems/62768c92-6fea-5460-9e1a-237fdb997a23

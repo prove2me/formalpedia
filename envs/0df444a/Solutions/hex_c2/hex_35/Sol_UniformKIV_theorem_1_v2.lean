@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for UniformKIV.theorem_1_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-18T23:23:23.361677+00:00
 -- url     : https://prove2.me/submissions/5601859a-51ef-4ab0-8887-833a03c82ceb
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_00.hex_1c.Thm_UniformKIV_asymptotic_quantile_comparisons_v2
 import Theorems.hex_48.hex_7f.Thm_UniformKIV_quantile_comparison_inference

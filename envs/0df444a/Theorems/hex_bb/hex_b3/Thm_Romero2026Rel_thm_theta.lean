@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b3.Thm_Romero2026Rel_thm_theta
 -- name    : Romero2026Rel.thm_theta
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T18:07:01.334888+00:00
 -- url     : https://prove2.me/theorems/bbb3b26d-eab3-5f1a-9df7-5b9d3b9331c4

@@ -7374,7 +7374,7 @@
 {"parent": "GlobalTheory.Mem.R3.ResTest.tup_empty", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ComplexSidePlacesIffMemNonzeroIndexPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.R3.ResTest.tup_empty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GeoHalfUpd", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp05_k1736b", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "LinearSAT.tseitin_projection", "child": "LinearSAT_Tseitin", "via": ["statement"]}
+{"parent": "LinearSAT.tseitin_projection", "child": "LinearSAT_Tseitin", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1_Data_AboveExponent_Reduction_SharpReciprocal", "child": "HlawkaSchatten_GapComparison", "via": ["statement"]}
 {"parent": "HlawkaDiagonal_v1_Data_AboveExponent_Reduction_SharpReciprocal", "child": "HlawkaSchatten_DiagonalConstruction_Basic", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_KatoUsedOf", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_KatoQuadraticCharacters_UsedOf", "via": ["statement"]}
@@ -20548,7 +20548,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp14_k0577", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp06_k0586", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp05_k1631b", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "LinearSAT.dpll_complete", "child": "LinearSAT_DPLL", "via": ["statement"]}
+{"parent": "LinearSAT.dpll_complete", "child": "LinearSAT_DPLL", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp06_k0770", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "CVQKD_Discrete_Protocol_Transfer", "child": "CVQKD_Discrete_Protocol_Transport", "via": ["statement"]}
 {"parent": "CVQKD_Discrete_Protocol_Transfer", "child": "CVQKD_Compat_QuantumInfo", "via": ["statement"]}
@@ -39007,7 +39007,7 @@
 {"parent": "GlobalTheory.Mem.R3.ResEx.nz_updS", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ComplexSidePlacesIffMemNonzeroIndexPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.R3.ResEx.nz_updS", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GeoHalfUpd", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp04_k0252", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "LinearSAT.mixed_suffices", "child": "LinearSAT_Search", "via": ["statement"]}
+{"parent": "LinearSAT.mixed_suffices", "child": "LinearSAT_Search", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.crystallineComparison.PinP.isMu_mmG", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_TeichmullerRootsUnity_RootsUnityPullback_MmPull", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.crystallineComparison.PinP.isMu_mmG", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_TeichmullerRootsUnity_RootsUnityPullback_IsMuMmG", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp03_k1995", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -59234,7 +59234,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LinkedBundlesOfCasselmanWallach", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_GeometricWeakTiesOfStrong", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LinkedBundlesOfCasselmanWallach", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LinkedBundlesOfCasselmanWallach", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeServiceGlobalReciprocityStatement", "via": ["statement"]}
-{"parent": "LinearSAT.reference_models", "child": "LinearSAT_Models", "via": ["statement"]}
+{"parent": "LinearSAT.reference_models", "child": "LinearSAT_Models", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.DirectCoefficientTemplate.prefix_300", "child": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.DirectCoefficientTemplate.prefix_280", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.DirectCoefficientTemplate.prefix_300", "child": "HlawkaDiagonal_v1_Data_AboveExponent_Checks_ProjectedCoefficientTemplate", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.DirectCoefficientTemplate.prefix_300", "child": "HlawkaDiagonal_v1_Data_AboveExponent_Checks_ArithmeticGraph", "via": ["solution", "statement"]}
@@ -74284,7 +74284,7 @@
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_InductionEstimates_BorelHeckeBounds_HeckeShiftSums_TruncCpt", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_InductionEstimates_BorelHeckeBounds_HeckeShiftSums_TruncKer", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_InductionEstimates_BorelHeckeBounds_HeckeShiftSums_TruncCpt", "child": "GroundTheory_AutomorphicForms_HilbertSchmidtCompact", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp04_k0954", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "LinearSAT.linear_time_transfer", "child": "LinearSAT_Models", "via": ["statement"]}
+{"parent": "LinearSAT.linear_time_transfer", "child": "LinearSAT_Models", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp03_k0707", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_MatchSmul", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_MatchSmulAlt", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp04_s48", "child": "GoldbachSieve", "via": ["solution", "statement"]}

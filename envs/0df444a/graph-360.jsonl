@@ -75514,8 +75514,8 @@
 {"parent": "GlobalTheory.PairTerm.lnLB_rootLn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasChainW", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PairTerm.lnLB_rootLn", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PairTerm.lnLB_rootLn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PairStatementOfHeightAlterationStatement", "via": ["solution", "statement"]}
-{"parent": "BoundedRandDistortion.theorem_2_8_characterisation", "child": "BoundedRandDistortion_LotteryDistortionAtMost", "via": ["statement"]}
-{"parent": "BoundedRandDistortion.theorem_2_8_characterisation", "child": "BoundedRandDistortion_BiasedVector", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.theorem_2_8_characterisation", "child": "BoundedRandDistortion_LotteryDistortionAtMost", "via": ["solution", "statement"]}
+{"parent": "BoundedRandDistortion.theorem_2_8_characterisation", "child": "BoundedRandDistortion_BiasedVector", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFlagPairGenericIso", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFlagPairGenericIso", "child": "GlobalTheory.AugCot.map_comp", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFlagPairGenericIso", "child": "GlobalTheory.SerreTorsion.step", "via": ["statement"]}
@@ -89538,8 +89538,8 @@
 {"parent": "GlobalTheory.T.mem_hodgeFiltration_iff_reduction_gluedFil_htObject", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsArtinianRingTsze", "via": ["solution", "statement"]}
 {"parent": "OAI.NumberTheory.Beal.Klein.Phys.mainModel_q852", "child": "OAIQ852BL002", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp10_k1719", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BoundedRandDistortion.lemma_7_3_inconsistent_ml", "child": "BoundedRandDistortion_IsRepApxMaximalLottery", "via": ["statement"]}
-{"parent": "BoundedRandDistortion.lemma_7_3_inconsistent_ml", "child": "BoundedRandDistortion_IsStronglyConsistent", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.lemma_7_3_inconsistent_ml", "child": "BoundedRandDistortion_IsRepApxMaximalLottery", "via": ["solution", "statement"]}
+{"parent": "BoundedRandDistortion.lemma_7_3_inconsistent_ml", "child": "BoundedRandDistortion_IsStronglyConsistent", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp22_k1918", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "DecompCommonAgency.proposition_9", "child": "DecompCommonAgency_Bundle", "via": ["solution", "statement"]}
 {"parent": "DecompCommonAgency.proposition_9", "child": "DecompCommonAgency_otherPrincipal", "via": ["statement"]}

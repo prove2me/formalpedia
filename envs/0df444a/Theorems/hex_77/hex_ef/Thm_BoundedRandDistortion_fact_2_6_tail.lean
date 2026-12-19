@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ef.Thm_BoundedRandDistortion_fact_2_6_tail
 -- name    : BoundedRandDistortion.fact_2_6_tail
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:12:42.160876+00:00
 -- url     : https://prove2.me/theorems/77effc60-2766-5ab0-9bce-ecf0ccacdd28

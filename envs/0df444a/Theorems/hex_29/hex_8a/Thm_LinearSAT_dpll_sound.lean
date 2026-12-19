@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_8a.Thm_LinearSAT_dpll_sound
 -- name    : LinearSAT.dpll_sound
--- status  : Open
+-- status  : Proved
 -- author  : @kaoru123XD
 -- created : 2026-12-19T01:14:57.047588+00:00
 -- url     : https://prove2.me/theorems/298a10dc-d900-54b7-b681-18893c68d698

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ef.Thm_GrothendieckLB_Supplement_cq_initial_hermite_transform_moment_0
 -- name    : GrothendieckLB.Supplement.cq_initial_hermite_transform_moment_0
--- status  : Open
+-- status  : Proved
 -- author  : @Igor Valuev
 -- created : 2026-11-23T21:05:03.913427+00:00
 -- url     : https://prove2.me/theorems/d9ef08bf-11ad-4676-b8b2-6308ef003aba

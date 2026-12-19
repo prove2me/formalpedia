@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_be.Thm_Romero2026Rel_thm_cycle
 -- name    : Romero2026Rel.thm_cycle
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T18:06:15.199238+00:00
 -- url     : https://prove2.me/theorems/acbe6512-385e-5004-b88c-f66f5e6cb718

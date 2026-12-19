@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_2d.Thm_RobustTechReg_theorem3_stop_case_infsubsidy_v2
 -- name    : RobustTechReg.theorem3_stop_case_infsubsidy_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T10:14:08.835565+00:00
 -- url     : https://prove2.me/theorems/652dc952-60ee-558e-9e24-8a1fc84d6e53

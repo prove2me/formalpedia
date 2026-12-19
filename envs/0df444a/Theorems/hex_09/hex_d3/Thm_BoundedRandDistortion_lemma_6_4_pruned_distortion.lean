@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_d3.Thm_BoundedRandDistortion_lemma_6_4_pruned_distortion
 -- name    : BoundedRandDistortion.lemma_6_4_pruned_distortion
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:23:37.977979+00:00
 -- url     : https://prove2.me/theorems/09d35f7a-94e2-521c-b871-43256b6919d9

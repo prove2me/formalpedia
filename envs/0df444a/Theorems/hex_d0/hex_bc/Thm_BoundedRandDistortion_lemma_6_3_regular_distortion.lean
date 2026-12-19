@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_bc.Thm_BoundedRandDistortion_lemma_6_3_regular_distortion
 -- name    : BoundedRandDistortion.lemma_6_3_regular_distortion
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:21:51.96081+00:00
 -- url     : https://prove2.me/theorems/d0bcfa07-f01b-5dc1-a1d8-a49b83a6512f

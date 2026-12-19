@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_86.Thm_GrothendieckLB_Supplement_cq_initial_hermite_center_moment_2
 -- name    : GrothendieckLB.Supplement.cq_initial_hermite_center_moment_2
--- status  : Open
+-- status  : Proved
 -- author  : @Igor Valuev
 -- created : 2026-11-23T21:17:46.712954+00:00
 -- url     : https://prove2.me/theorems/f586f191-8345-4324-86ff-1753451012ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_35.Thm_UniformKIV_theorem_1_v2
 -- name    : UniformKIV.theorem_1_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T19:31:59.069097+00:00
 -- url     : https://prove2.me/theorems/c235be26-4cf6-5564-a661-689189a13c82

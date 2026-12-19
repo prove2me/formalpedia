@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_e1.Thm_BoundedRandDistortion_theorem_2_8_characterisation
 -- name    : BoundedRandDistortion.theorem_2_8_characterisation
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:12:28.105507+00:00
 -- url     : https://prove2.me/theorems/54e1257a-7a1f-5893-a23b-981de3cfdfdb

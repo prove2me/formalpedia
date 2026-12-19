@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_bf.Thm_BoundedRandDistortion_claim_B_5_inconsistent_mixture
 -- name    : BoundedRandDistortion.claim_B_5_inconsistent_mixture
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:12:59.855702+00:00
 -- url     : https://prove2.me/theorems/18bf2f96-54f6-5d77-b45b-a4d090476620

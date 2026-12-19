@@ -12674,7 +12674,7 @@
 {"parent": "GlobalTheory.PrimIn.rowTest_setting_dat", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsBare", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PrimIn.rowTest_setting_dat", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoreClausesOfWeakCharacterisation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PrimIn.rowTest_setting_dat", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FcLargeOfSup", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp08", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp08", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp01_k0614", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Z.Sym.AboveWeight.algPow_const", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_PadicHodgeTheory_EpsArt", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Z.Sym.AboveWeight.algPow_const", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsGenericOfIsLocComp", "via": ["solution", "statement"]}

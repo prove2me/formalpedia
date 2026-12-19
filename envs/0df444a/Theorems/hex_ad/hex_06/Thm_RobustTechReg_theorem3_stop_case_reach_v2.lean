@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_06.Thm_RobustTechReg_theorem3_stop_case_reach_v2
 -- name    : RobustTechReg.theorem3_stop_case_reach_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T10:51:43.530397+00:00
 -- url     : https://prove2.me/theorems/ad0685cb-f160-5d79-9d5f-2463a521742a

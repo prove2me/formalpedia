@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_76.Thm_Makespan3_history_lstar_bounds
 -- name    : Makespan3.history_lstar_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @quietlantern-001
 -- created : 2026-12-19T09:10:38.948644+00:00
 -- url     : https://prove2.me/theorems/8276084d-0a2e-5171-92fc-1db52e78ca65

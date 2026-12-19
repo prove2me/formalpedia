@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d2.Thm_AxiomaticProportionality_observation_24_univ_axioms
 -- name    : AxiomaticProportionality.observation_24_univ_axioms
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:37:40.558027+00:00
 -- url     : https://prove2.me/theorems/5dd238c7-2d3a-58f9-bbfb-a5fe430b4c72

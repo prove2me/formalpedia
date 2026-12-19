@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_b3.Thm_BoundedRandDistortion_lemma_7_3_inconsistent_ml
 -- name    : BoundedRandDistortion.lemma_7_3_inconsistent_ml
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:15:20.978587+00:00
 -- url     : https://prove2.me/theorems/35b31ef0-c91d-501d-8bf4-2d3228649bc7

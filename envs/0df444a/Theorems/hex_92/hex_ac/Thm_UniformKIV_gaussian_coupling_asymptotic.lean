@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ac.Thm_UniformKIV_gaussian_coupling_asymptotic
 -- name    : UniformKIV.gaussian_coupling_asymptotic
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T23:52:27.600465+00:00
 -- url     : https://prove2.me/theorems/92acdede-fc1b-5522-8670-947d723562b9

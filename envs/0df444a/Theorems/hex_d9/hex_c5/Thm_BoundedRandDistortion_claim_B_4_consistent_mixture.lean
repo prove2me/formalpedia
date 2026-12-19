@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_c5.Thm_BoundedRandDistortion_claim_B_4_consistent_mixture
 -- name    : BoundedRandDistortion.claim_B_4_consistent_mixture
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:13:08.503343+00:00
 -- url     : https://prove2.me/theorems/d9c573d3-ecf3-5bf8-83fb-5097e4088c6c

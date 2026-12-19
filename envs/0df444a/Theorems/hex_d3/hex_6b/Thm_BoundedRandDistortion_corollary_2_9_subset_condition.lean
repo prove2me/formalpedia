@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6b.Thm_BoundedRandDistortion_corollary_2_9_subset_condition
 -- name    : BoundedRandDistortion.corollary_2_9_subset_condition
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:12:04.594901+00:00
 -- url     : https://prove2.me/theorems/d36b6f17-5bb4-5f85-8c76-d1edfda37fa1

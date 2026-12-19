@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_2b.Thm_Romero2026Rel_lemma_structure
 -- name    : Romero2026Rel.lemma_structure
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T18:15:14.477631+00:00
 -- url     : https://prove2.me/theorems/722b9574-fd00-5331-8e37-19a8d2213d65

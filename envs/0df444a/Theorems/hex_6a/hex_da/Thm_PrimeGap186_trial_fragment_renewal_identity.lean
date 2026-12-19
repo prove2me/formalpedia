@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_da.Thm_PrimeGap186_trial_fragment_renewal_identity
 -- name    : PrimeGap186.trial_fragment_renewal_identity
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-19T11:53:44.819254+00:00
 -- url     : https://prove2.me/theorems/6adac6c6-a4cb-5237-8d20-a2dc357c8366

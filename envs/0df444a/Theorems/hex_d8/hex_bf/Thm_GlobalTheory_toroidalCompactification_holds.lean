@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_bf.Thm_GlobalTheory_toroidalCompactification_holds
 -- name    : GlobalTheory.toroidalCompactification_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-19T12:07:11.856779+00:00
 -- url     : https://prove2.me/theorems/d8bf63d1-f2f6-5b35-9e25-05e5c64e1efe

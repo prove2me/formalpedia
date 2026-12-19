@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_2f.Thm_AxiomaticProportionality_lemma_9_witness_based_axioms
 -- name    : AxiomaticProportionality.lemma_9_witness_based_axioms
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:37:10.552487+00:00
 -- url     : https://prove2.me/theorems/0e2f9c18-ec21-5d27-b2d8-d4ff73353feb

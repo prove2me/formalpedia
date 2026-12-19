@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_9a.Thm_BoundedRandDistortion_remark_7_8_uniform_list
 -- name    : BoundedRandDistortion.remark_7_8_uniform_list
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:14:22.34381+00:00
 -- url     : https://prove2.me/theorems/be9a537b-95ab-5e6b-86d4-de0dc5a13f59

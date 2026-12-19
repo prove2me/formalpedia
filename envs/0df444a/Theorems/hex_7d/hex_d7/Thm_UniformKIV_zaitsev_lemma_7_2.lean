@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_d7.Thm_UniformKIV_zaitsev_lemma_7_2
 -- name    : UniformKIV.zaitsev_lemma_7_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T08:37:29.370586+00:00
 -- url     : https://prove2.me/theorems/7dd7a13c-39e2-5715-a9e0-ce79b9bcc992

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for UniformKIV.asymptotic_quantile_comparisons_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-18T23:54:31.868586+00:00
 -- url     : https://prove2.me/submissions/483c8d3e-1228-4d8f-b1a4-b5976ca62d11
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_92.hex_ac.Thm_UniformKIV_gaussian_coupling_asymptotic
 import Theorems.hex_cf.hex_c3.Thm_UniformKIV_bootstrap_coupling_asymptotic

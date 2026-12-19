@@ -76364,7 +76364,7 @@
 {"parent": "GlobalTheory.PolarBc.normV_under_eq", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PolarBc.normV_under_eq", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_RealGaloisRepresentations_IwahoriSphericalTransfer_BcDualOfPolarized", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PolarBc.normV_under_eq", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_SatakeInvMulCharEqOfSimilitudePairing", "via": ["solution", "statement"]}
-{"parent": "BoundedRandDistortion.fact_2_6_tail", "child": "BoundedRandDistortion_BiasedVector", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.fact_2_6_tail", "child": "BoundedRandDistortion_BiasedVector", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.upperParahoric_lowerDet_unit_and_superdiag_integral", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UpperParahoricLowerDetUnitAndSuperdiagIntegralStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.upperParahoric_lowerDet_unit_and_superdiag_integral", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UpperParahoricLowerDetUnitAndSuperdiagIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.upperParahoric_lowerDet_unit_and_superdiag_integral", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}

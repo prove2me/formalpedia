@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_9b.Thm_LinearSAT_linear_time_transfer
 -- name    : LinearSAT.linear_time_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @kaoru123XD
 -- created : 2026-12-19T01:26:40.227805+00:00
 -- url     : https://prove2.me/theorems/f99b4ef7-b7f5-5a91-b767-053b2c8e5258

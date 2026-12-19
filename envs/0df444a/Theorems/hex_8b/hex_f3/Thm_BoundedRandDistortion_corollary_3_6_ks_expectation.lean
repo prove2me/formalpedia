@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f3.Thm_BoundedRandDistortion_corollary_3_6_ks_expectation
 -- name    : BoundedRandDistortion.corollary_3_6_ks_expectation
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:11:17.308645+00:00
 -- url     : https://prove2.me/theorems/8bf31c7d-5bbc-5fb9-bbc3-11f978a03465

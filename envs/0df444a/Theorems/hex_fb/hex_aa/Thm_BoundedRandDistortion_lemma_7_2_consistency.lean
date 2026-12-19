@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_aa.Thm_BoundedRandDistortion_lemma_7_2_consistency
 -- name    : BoundedRandDistortion.lemma_7_2_consistency
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:14:35.341513+00:00
 -- url     : https://prove2.me/theorems/fbaa514c-8637-5531-a731-e2fc283147c6

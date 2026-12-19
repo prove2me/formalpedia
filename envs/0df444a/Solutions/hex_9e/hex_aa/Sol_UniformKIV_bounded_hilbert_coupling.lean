@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for UniformKIV.bounded_hilbert_coupling
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-19T07:46:07.148399+00:00
 -- url     : https://prove2.me/submissions/03d62011-9f50-4884-8478-79c99e462b04
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_8e.hex_a1.Def_UniformKIV_Spectral

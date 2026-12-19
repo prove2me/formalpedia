@@ -37456,7 +37456,7 @@
 {"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HermitianChartComplexRationalIntegralFormsStatement", "via": ["statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ChartsTupleTrivQ", "via": ["statement"]}
-{"parent": "BoundedRandDistortion.claim_B_5_inconsistent_mixture", "child": "BoundedRandDistortion_lam", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.claim_B_5_inconsistent_mixture", "child": "BoundedRandDistortion_lam", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KeyFinitenessGlobal", "child": "GlobalTheory.FiniteCoh.pi", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KeyFinitenessGlobal", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KeyFinitenessGlobal", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_GKeyFin", "via": ["statement"]}
@@ -52091,9 +52091,9 @@
 {"parent": "GlobalTheory.HeightCounting.Up.eExp_int_allSt", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_CoreEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeightCounting.Up.eExp_int_allSt", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CenUsedOfCenReal", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp15_k0511", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BoundedRandDistortion.lemma_6_4_pruned_distortion", "child": "BoundedRandDistortion_LotteryDistortionAtMost", "via": ["statement"]}
-{"parent": "BoundedRandDistortion.lemma_6_4_pruned_distortion", "child": "BoundedRandDistortion_lam", "via": ["statement"]}
-{"parent": "BoundedRandDistortion.lemma_6_4_pruned_distortion", "child": "BoundedRandDistortion_IsRepApxPrunedLottery", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.lemma_6_4_pruned_distortion", "child": "BoundedRandDistortion_LotteryDistortionAtMost", "via": ["solution", "statement"]}
+{"parent": "BoundedRandDistortion.lemma_6_4_pruned_distortion", "child": "BoundedRandDistortion_lam", "via": ["solution", "statement"]}
+{"parent": "BoundedRandDistortion.lemma_6_4_pruned_distortion", "child": "BoundedRandDistortion_IsRepApxPrunedLottery", "via": ["solution", "statement"]}
 {"parent": "QuantileDisclosure.lemma_A_6", "child": "QuantileDisclosure_Cmrs", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ComparisonDataStatementsAtSiteStatement", "child": "Formalism_LocalToGlobal_PairingIndexBounds_OrthogonalChartLevels_GramLevelZeroEqReindex", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ComparisonDataStatementsAtSiteStatement", "child": "Formalism_LocalToGlobal_GroupLattices_Joint0", "via": ["statement"]}
@@ -56350,8 +56350,8 @@
 {"parent": "P2M_GlobalTheory_TriFrame_matNorm_zero_eq_sup__bf34dd91d6df", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MatrixNormFirstColumn", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_TriFrame_matNorm_zero_eq_sup__bf34dd91d6df", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTriSelf", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp20_v2_k1189", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BoundedRandDistortion.lemma_7_4_pruning_survivor", "child": "BoundedRandDistortion_IsStronglyConsistent", "via": ["statement"]}
-{"parent": "BoundedRandDistortion.lemma_7_4_pruning_survivor", "child": "BoundedRandDistortion_IsRepApxPrunedLottery", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.lemma_7_4_pruning_survivor", "child": "BoundedRandDistortion_IsStronglyConsistent", "via": ["solution", "statement"]}
+{"parent": "BoundedRandDistortion.lemma_7_4_pruning_survivor", "child": "BoundedRandDistortion_IsRepApxPrunedLottery", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.eq_of_multiset_symmetric_reflections", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.eq_of_multiset_symmetric_reflections", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.eq_of_multiset_symmetric_reflections", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.IsPol.map", "via": ["solution", "statement"]}
@@ -64564,7 +64564,7 @@
 {"parent": "GlobalTheory.Ord2.LocW.eps_ine", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_LocalHeightFrobeniusPlace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ord2.LocW.eps_ine", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_KummerTheory_DecGen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ord2.LocW.eps_ine", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TameCochainCocycleExtensionStatement", "via": ["solution", "statement"]}
-{"parent": "BoundedRandDistortion.claim_B_1_pruned_regular_bound", "child": "BoundedRandDistortion_lam", "via": ["statement"]}
+{"parent": "BoundedRandDistortion.claim_B_1_pruned_regular_bound", "child": "BoundedRandDistortion_lam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DRBaseEx.dim_range", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HypothesesX", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DRBaseEx.dim_range", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ExistsTangentEquiv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DRBaseEx.dim_range", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToroidalChartSectionBound", "via": ["solution", "statement"]}

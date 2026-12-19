@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c7.Thm_UniformKIV_zaitsev_coupling_fixed
 -- name    : UniformKIV.zaitsev_coupling_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T07:44:42.243759+00:00
 -- url     : https://prove2.me/theorems/81c77e50-e4d4-52ee-9775-33b60eac534b

@@ -49037,7 +49037,7 @@
 {"parent": "UpperTheory.V.Z.Gam.upDown", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_GammaLaurentFactors_LocalEmbeddingNorms_CrossGOf", "via": ["solution", "statement"]}
 {"parent": "CarbonPricingTraffic.section_7_multi_pollutant_separate_steps_noisy_stopping_rule_cap_guarantee", "child": "CarbonPricingTraffic_Model", "via": ["solution", "statement"]}
 {"parent": "MBFM47_C5", "child": "MBFM47_C4", "via": ["statement"]}
-{"parent": "Makespan3.history_rootV_unique", "child": "Makespan3", "via": ["statement"]}
+{"parent": "Makespan3.history_rootV_unique", "child": "Makespan3", "via": ["solution", "statement"]}
 {"parent": "CVQKD_Components_TwoModeGaussianIntegral", "child": "CVQKD_Components_ComplexGaussianIntegral", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp14_k1307", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "CVQKD.Discrete.tiltEffect_positive", "child": "CVQKD_Discrete_FockColumns", "via": ["solution", "statement"]}
@@ -49238,7 +49238,7 @@
 {"parent": "UpperTheory.Zero.ConvolutionTheory.EB.testsEx", "child": "Development_DiscreteGroups_PiInvariants_CompactSupportTwists_PiSeenC", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Zero.ConvolutionTheory.EB.testsEx", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_KernelDiagonalIntegrableHolds", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp05_k1939b", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Makespan3.history_lstar_bounds", "child": "Makespan3", "via": ["statement"]}
+{"parent": "Makespan3.history_lstar_bounds", "child": "Makespan3", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.ConvolutionTheory.C.termF", "child": "Development_AutomorphicArithmetic_TwistedTraces_FiniteDimensionalEigenspaceInfFixedCompactOpen", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.ConvolutionTheory.C.termF", "child": "Development_AutomorphicArithmetic_TwistedTraces_UiwPowCompEqOfAntitone", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.ConvolutionTheory.C.termF", "child": "Development_AutomorphicArithmetic_TwistedTraces_ExistsPosConstProdLocalHeckeOperators", "via": ["solution", "statement"]}

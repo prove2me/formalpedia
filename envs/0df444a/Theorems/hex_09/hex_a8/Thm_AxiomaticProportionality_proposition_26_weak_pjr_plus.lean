@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_a8.Thm_AxiomaticProportionality_proposition_26_weak_pjr_plus
 -- name    : AxiomaticProportionality.proposition_26_weak_pjr_plus
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:39:34.401737+00:00
 -- url     : https://prove2.me/theorems/09a81af5-3d9d-541d-a35b-114993787b9a
