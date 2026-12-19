@@ -27,6 +27,9 @@
 --   c(A_i\cap P^*)+c(Q)\le 7.03\le \theta\cdot 1\cdot\frac{4\cdot 214}{107}=8\theta .
 --   $$
 --   The mechanism is a group member who pays heavily for a low-support project that Greedy added after rejecting $p_1$.
+--
+--
+--   **Update:** [a sharper counterexample](p2m:theorem/ee6ecafe-6a63-5223-a635-e30591ee74e5) shows the guarantee fails for every $\theta>1-\frac1{4k}$ (for $k=2$: every $\theta>\frac78$).
 -- source:
 --   Mixed Voting Rules for Participatory Budgeting (Baychkov, Brill, Utke), arXiv 2606.23320v2, Theorem 3 (PDF p. 12), Definitions 7-9; improves MixedPB.theorem_3_fails_above_fifteen_sixteenths
 

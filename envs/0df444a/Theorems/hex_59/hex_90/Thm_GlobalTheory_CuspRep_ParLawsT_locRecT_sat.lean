@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_90.Thm_GlobalTheory_CuspRep_ParLawsT_locRecT_sat
 -- name    : GlobalTheory.CuspRep.ParLawsT.locRecT_sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:36:42.203886+00:00
 -- url     : https://prove2.me/theorems/599007c9-d233-597f-a629-402245b8d191

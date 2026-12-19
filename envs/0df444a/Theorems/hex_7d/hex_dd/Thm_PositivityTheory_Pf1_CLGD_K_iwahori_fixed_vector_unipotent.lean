@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_dd.Thm_PositivityTheory_Pf1_CLGD_K_iwahori_fixed_vector_unipotent
 -- name    : PositivityTheory.Pf1.CLGD.K.iwahori_fixed_vector_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:35:09.982399+00:00
 -- url     : https://prove2.me/theorems/7ddd68a1-e20f-5882-bea2-178b23bfab50

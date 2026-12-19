@@ -73772,7 +73772,7 @@
 {"parent": "TSPSDPGap_sdp2Opt", "child": "TSPSDPGap_IsSDP1Feasible", "via": ["statement"]}
 {"parent": "TSPSDPGap_sdp2Opt", "child": "TSPSDPGap_sdp2Objective", "via": ["statement"]}
 {"parent": "TSTutorial.InfoRatio.expRegret_eq_sum_periodRegret", "child": "TSTutorial_InfoRatio_Setting", "via": ["solution", "statement"]}
-{"parent": "TSTutorial.InfoRatio.sum_condMutualInfo_le_entropy", "child": "TSTutorial_InfoRatio_Setting", "via": ["statement"]}
+{"parent": "TSTutorial.InfoRatio.sum_condMutualInfo_le_entropy", "child": "TSTutorial_InfoRatio_Setting", "via": ["solution", "statement"]}
 {"parent": "TSTutorial.KnownStandard.case_first_action_one", "child": "TSTutorial_KnownStandard_Setting", "via": ["solution", "statement"]}
 {"parent": "TSTutorial.KnownStandard.case_first_action_two", "child": "TSTutorial_KnownStandard_Setting", "via": ["solution", "statement"]}
 {"parent": "TSTutorial.KnownStandard.stationary_deterministic_linear_regret", "child": "TSTutorial.KnownStandard.case_first_action_one", "via": ["solution"]}

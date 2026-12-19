@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_87.Thm_MatroidProphetKW_Single_property_2
 -- name    : MatroidProphetKW.Single.property_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T12:23:47.621218+00:00
 -- url     : https://prove2.me/theorems/9d877163-fb7f-43e0-9b4e-6a9788f8f060

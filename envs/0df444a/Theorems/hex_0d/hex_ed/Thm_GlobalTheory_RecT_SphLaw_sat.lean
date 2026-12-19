@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_ed.Thm_GlobalTheory_RecT_SphLaw_sat
 -- name    : GlobalTheory.RecT.SphLaw.sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:35:14.49298+00:00
 -- url     : https://prove2.me/theorems/0dedcdeb-c67c-5110-95fc-9a319d35661d

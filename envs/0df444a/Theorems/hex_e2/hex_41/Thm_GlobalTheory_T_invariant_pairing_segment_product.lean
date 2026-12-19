@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_41.Thm_GlobalTheory_T_invariant_pairing_segment_product
 -- name    : GlobalTheory.T.invariant_pairing_segment_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:16:00.837823+00:00
 -- url     : https://prove2.me/theorems/e241675c-0e17-5365-835c-a4e0dc391838

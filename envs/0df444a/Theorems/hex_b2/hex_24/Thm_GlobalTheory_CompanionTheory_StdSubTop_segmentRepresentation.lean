@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_24.Thm_GlobalTheory_CompanionTheory_StdSubTop_segmentRepresentation
 -- name    : GlobalTheory.CompanionTheory.StdSubTop.segmentRepresentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:29:29.373183+00:00
 -- url     : https://prove2.me/theorems/b224836a-d056-53ac-98d3-5e6dfc59e367

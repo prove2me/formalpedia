@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.BcB.F.CandPlug.candTOut
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-19T10:07:14.31384+00:00
+-- url     : https://prove2.me/submissions/348ec1f1-1dc2-4a53-8896-c7e74d7fd257
+
+import Definitions.hex_10.hex_af.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_PCandLh
+import Definitions.hex_0b.hex_59.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_PairDoubleCosetFiniteSupport
+import Definitions.hex_2b.hex_ff.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_RExpReadOf
+import Definitions.hex_62.hex_20.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_IsOpenChiMu
+import Definitions.hex_c3.hex_ed.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_RReadLev
+import Definitions.hex_d4.hex_3a.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_SphericalEmbeddings_Imports
+import Definitions.hex_61.hex_94.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_CandPlug
+import Theorems.hex_38.hex_46.Thm_PositivityTheory_Rg_BcB_F_CandPlug_readT
+import Theorems.hex_fa.hex_15.Thm_PositivityTheory_Rg_BcB_F_CandPlug_expRead
+import Theorems.hex_7e.hex_b1.Thm_PositivityTheory_Rg_BcB_F_CandPlug_readLev
+import Theorems.hex_7e.hex_f2.Thm_PositivityTheory_Rg_BcB_F_CandPlug_readS
+import Theorems.hex_54.hex_0a.Thm_PositivityTheory_Rg_BcB_F_CandPlug_candT
+import Theorems.hex_49.hex_fa.Thm_PositivityTheory_Rg_BcB_F_PCandLh_candLev_of
+import Theorems.hex_02.hex_d9.Thm_PositivityTheory_Rg_BcB_F_RS_joinSat_holds
+import Theorems.hex_e1.hex_2d.Thm_PositivityTheory_Rg_BcB_F_candS_of
+import Theorems.hex_d5.hex_30.Thm_PositivityTheory_Rg_BcB_F_candTOut_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.F PositivityTheory.Rg.BcB.F.CandPlug
+open PositivityTheory.Rg.BcB.F
+namespace PositivityTheory.Rg.BcB.F.CandPlug
+theorem _root_.solution : CandTOut :=
+  candTOut_of (candS_of readS) candT (PCandLh.candLev_of readLev readT expRead RS.joinSat_holds)
+end PositivityTheory.Rg.BcB.F.CandPlug

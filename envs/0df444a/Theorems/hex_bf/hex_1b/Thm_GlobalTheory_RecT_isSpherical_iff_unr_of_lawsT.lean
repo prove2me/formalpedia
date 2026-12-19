@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_1b.Thm_GlobalTheory_RecT_isSpherical_iff_unr_of_lawsT
 -- name    : GlobalTheory.RecT.isSpherical_iff_unr_of_lawsT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:35:29.781928+00:00
 -- url     : https://prove2.me/theorems/bf1b17b3-f79b-55d5-9c4f-7ec7cecc3552

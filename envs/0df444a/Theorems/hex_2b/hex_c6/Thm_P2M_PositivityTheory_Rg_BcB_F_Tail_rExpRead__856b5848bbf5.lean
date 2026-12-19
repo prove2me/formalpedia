@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_c6.Thm_P2M_PositivityTheory_Rg_BcB_F_Tail_rExpRead__856b5848bbf5
 -- name    : P2M_PositivityTheory_Rg_BcB_F_Tail_rExpRead__856b5848bbf5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-19T01:16:33.549037+00:00
 -- url     : https://prove2.me/theorems/2bc68caa-be5f-5a88-875d-50416851d7cd

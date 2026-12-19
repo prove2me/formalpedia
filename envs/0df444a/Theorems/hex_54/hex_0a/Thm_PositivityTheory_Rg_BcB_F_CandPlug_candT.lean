@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_0a.Thm_PositivityTheory_Rg_BcB_F_CandPlug_candT
 -- name    : PositivityTheory.Rg.BcB.F.CandPlug.candT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-19T01:36:06.742883+00:00
 -- url     : https://prove2.me/theorems/540a8e3f-d8d3-5431-8a42-3ad62c12055f

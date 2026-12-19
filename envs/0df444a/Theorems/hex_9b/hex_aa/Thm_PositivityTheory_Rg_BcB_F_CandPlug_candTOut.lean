@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_aa.Thm_PositivityTheory_Rg_BcB_F_CandPlug_candTOut
 -- name    : PositivityTheory.Rg.BcB.F.CandPlug.candTOut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-19T01:36:55.791764+00:00
 -- url     : https://prove2.me/theorems/9baa6338-23a9-5516-bdff-1fbe2c33283c

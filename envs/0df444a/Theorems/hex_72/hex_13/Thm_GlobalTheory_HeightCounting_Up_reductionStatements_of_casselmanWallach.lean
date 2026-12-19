@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_13.Thm_GlobalTheory_HeightCounting_Up_reductionStatements_of_casselmanWallach
 -- name    : GlobalTheory.HeightCounting.Up.reductionStatements_of_casselmanWallach
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-19T09:09:55.81236+00:00
 -- url     : https://prove2.me/theorems/72134395-bbb2-5623-957b-88023f2d90da

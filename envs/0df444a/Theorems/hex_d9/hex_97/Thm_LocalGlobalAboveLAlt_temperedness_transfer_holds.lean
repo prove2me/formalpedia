@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_97.Thm_LocalGlobalAboveLAlt_temperedness_transfer_holds
 -- name    : LocalGlobalAboveLAlt.temperedness_transfer_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:28:24.337228+00:00
 -- url     : https://prove2.me/theorems/d99764ae-8512-57ff-b378-11296dd08e8b

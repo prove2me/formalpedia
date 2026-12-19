@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_06.Thm_GlobalTheory_HeightCounting_Up_SeriesStep_sb1l
 -- name    : GlobalTheory.HeightCounting.Up.SeriesStep.sb1l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-19T08:52:56.000546+00:00
 -- url     : https://prove2.me/theorems/7706725c-5335-5df8-9cd7-c77b5de59dbe

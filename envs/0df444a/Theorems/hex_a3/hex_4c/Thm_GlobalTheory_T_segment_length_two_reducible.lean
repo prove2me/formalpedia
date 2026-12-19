@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_4c.Thm_GlobalTheory_T_segment_length_two_reducible
 -- name    : GlobalTheory.T.segment_length_two_reducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:25:28.141489+00:00
 -- url     : https://prove2.me/theorems/a34c41b9-3751-500f-bfbb-557555e84f6e

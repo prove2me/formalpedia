@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f1.Thm_GlobalTheory_geometricLemma_and_zelevinskyPolynomialRing
 -- name    : GlobalTheory.geometricLemma_and_zelevinskyPolynomialRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:35:04.911253+00:00
 -- url     : https://prove2.me/theorems/c6f1bb23-1bac-54ca-a48c-3013de2f6dae

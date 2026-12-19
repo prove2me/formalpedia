@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_71.Thm_PositivityTheory_Gud_Fin_genericUnitaryDualGL_holds
 -- name    : PositivityTheory.Gud.Fin.genericUnitaryDualGL_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-19T01:02:43.648853+00:00
 -- url     : https://prove2.me/theorems/1e71dc7a-3a14-572e-8c18-bdfa89a74ec6

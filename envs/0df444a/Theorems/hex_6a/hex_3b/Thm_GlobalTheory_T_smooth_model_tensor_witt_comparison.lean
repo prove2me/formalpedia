@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_3b.Thm_GlobalTheory_T_smooth_model_tensor_witt_comparison
 -- name    : GlobalTheory.T.smooth_model_tensor_witt_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:39:05.536318+00:00
 -- url     : https://prove2.me/theorems/6a3bc963-3348-509a-947d-af0ab5ccbac1

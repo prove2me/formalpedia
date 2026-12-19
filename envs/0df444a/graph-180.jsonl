@@ -90057,28 +90057,28 @@
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_BlockDeterminants_ReadLift", "child": "Development_WeilBound_ThetaLifts_LatticeBasics_LocUnrInert", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_BlockDeterminants_ReadLift", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k0562", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_SocleOfMultiplicityOne", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_AutomorphicTheory_ProductFormulaTheory_CuspidalExhaustion_ExhaustionOfThree", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_AutomorphicTheory_ProductFormulaTheory_SquareIntegrableSegments_SegmentReordering_CsOrderfree", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LanglandsSocleOfOrderFreeStatement", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosocleOfContragredientSocleStatement", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_GelfandKazhdanContragredientImports", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__LanglandsMultisegments_3817ea712472a9cc", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnlinkedCommuteOfIrreducibleStatement", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_AutomorphicTheory_ProductFormulaTheory_CuspidalExhaustion_IsLAddSegmentOfInjectiveOfNotPrecedes", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_AutomorphicTheory_ProductFormulaTheory_CuspidalExhaustion_NotAboveTransGenSelf", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ReverseOrderedProductHasSocleStatement", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_AutomorphicTheory_ProductFormulaTheory_CuspidalExhaustion_ExhaustionOfSteps", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_AutomorphicTheory_ProductFormulaTheory_CuspidalExhaustion_IrreducibleAdmissibleGL", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_AutomorphicTheory_ProductFormulaTheory_CuspidalExhaustion_JuxtPOfFineUniq", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SegmentJacquetAllStatement", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_DualClassInvolutiveImports", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LanglandsFactorsDualReverseOrderedStatement", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_LocalLanglandsOfIrreducibleAdmissibleImports", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LanglandsSegmentDualStatement", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ProductTransposeInverseDualReverseImports", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LanglandsExhaustionGlStatement", "via": ["statement"]}
-{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ContragredientProductIrreducibleImports", "via": ["statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_SocleOfMultiplicityOne", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_AutomorphicTheory_ProductFormulaTheory_CuspidalExhaustion_ExhaustionOfThree", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_AutomorphicTheory_ProductFormulaTheory_SquareIntegrableSegments_SegmentReordering_CsOrderfree", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LanglandsSocleOfOrderFreeStatement", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosocleOfContragredientSocleStatement", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_GelfandKazhdanContragredientImports", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__LanglandsMultisegments_3817ea712472a9cc", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnlinkedCommuteOfIrreducibleStatement", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_AutomorphicTheory_ProductFormulaTheory_CuspidalExhaustion_IsLAddSegmentOfInjectiveOfNotPrecedes", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_AutomorphicTheory_ProductFormulaTheory_CuspidalExhaustion_NotAboveTransGenSelf", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ReverseOrderedProductHasSocleStatement", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_AutomorphicTheory_ProductFormulaTheory_CuspidalExhaustion_ExhaustionOfSteps", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_AutomorphicTheory_ProductFormulaTheory_CuspidalExhaustion_IrreducibleAdmissibleGL", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_AutomorphicTheory_ProductFormulaTheory_CuspidalExhaustion_JuxtPOfFineUniq", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SegmentJacquetAllStatement", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_DualClassInvolutiveImports", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LanglandsFactorsDualReverseOrderedStatement", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_LocalLanglandsOfIrreducibleAdmissibleImports", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LanglandsSegmentDualStatement", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ProductTransposeInverseDualReverseImports", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LanglandsExhaustionGlStatement", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.Exh.lSocleGL_of", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ContragredientProductIrreducibleImports", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_GaugeTopology_GTorus", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_GaugeTopology_SSmoothW", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k3860", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DblKInfFin.Jm_dbl", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteDimensionalArchimedeanSchwartzFockOperator", "via": ["solution", "statement"]}
@@ -91955,9 +91955,9 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LatticeStabilizersFixVacuaFixesPureTensorStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LatticeStabilizersFixVacuaFixesPureTensorStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaEqB", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LatticeStabilizersFixVacuaFixesPureTensorStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMemKAt", "via": ["statement"]}
-{"parent": "PositivityTheory.Exh.langlandsExhaustionGL_holds", "child": "Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_SegmentJacquetSubquotients_SegmentRepresentation", "via": ["statement"]}
-{"parent": "PositivityTheory.Exh.langlandsExhaustionGL_holds", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_EssSquareIntegrableSegmentsOfSeg", "via": ["statement"]}
-{"parent": "PositivityTheory.Exh.langlandsExhaustionGL_holds", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_Outright", "via": ["statement"]}
+{"parent": "PositivityTheory.Exh.langlandsExhaustionGL_holds", "child": "Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_SegmentJacquetSubquotients_SegmentRepresentation", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Exh.langlandsExhaustionGL_holds", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_EssSquareIntegrableSegmentsOfSeg", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Exh.langlandsExhaustionGL_holds", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_Outright", "via": ["solution", "statement"]}
 {"parent": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilActions_ContSingle", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilActions_Imports", "via": ["statement"]}
 {"parent": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilActions_ContSingle", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilActions_ExistsSigmaNe", "via": ["statement"]}
 {"parent": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilActions_ContSingle", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_UnfoldingCompactness_MatrixOfUnipotentFrame", "via": ["statement"]}
@@ -93907,10 +93907,10 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k3029", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_DivisorFrames_FourierInjectiveSchwartzBruhat", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TraceCharacterAnnihilatorCompact", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_DivisorFrames_FourierInjectiveSchwartzBruhat", "child": "Development_AutomorphicArithmetic_LocalEmbeddings_ConeBumpB", "via": ["statement"]}
-{"parent": "PositivityTheory.Groth.grothendieckRingPolynomial_of_seg", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_GrothendieckRingPolynomial_GrothendieckRingPolynomialOfSeg", "via": ["statement"]}
-{"parent": "PositivityTheory.Groth.grothendieckRingPolynomial_of_seg", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_GrothendieckRingPolynomial_GrothOfThree", "via": ["statement"]}
-{"parent": "PositivityTheory.Groth.grothendieckRingPolynomial_of_seg", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_EmbeddingMiddleFactorTriple", "via": ["statement"]}
-{"parent": "PositivityTheory.Groth.grothendieckRingPolynomial_of_seg", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_LUnlinkedIrrOfSeg", "via": ["statement"]}
+{"parent": "PositivityTheory.Groth.grothendieckRingPolynomial_of_seg", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_GrothendieckRingPolynomial_GrothendieckRingPolynomialOfSeg", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Groth.grothendieckRingPolynomial_of_seg", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_GrothendieckRingPolynomial_GrothOfThree", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Groth.grothendieckRingPolynomial_of_seg", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_EmbeddingMiddleFactorTriple", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Groth.grothendieckRingPolynomial_of_seg", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_LUnlinkedIrrOfSeg", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKEnd.Cusp.Key.at_mul_l", "child": "Development_WeilBound_ThetaLifts_EigenvalueEndgame_CuspidalAverages_ActsOfReads", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKEnd.Cusp.Key.at_mul_l", "child": "Development_WeilBound_ThetaLifts_EigenvalueEndgame_CuspidalAverages_ExistsCond", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKEnd.Cusp.Key.at_mul_l", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}

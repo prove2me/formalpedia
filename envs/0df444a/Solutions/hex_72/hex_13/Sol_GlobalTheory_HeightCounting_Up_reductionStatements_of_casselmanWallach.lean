@@ -1,0 +1,99 @@
+-- Prove2me | solution 1 for GlobalTheory.HeightCounting.Up.reductionStatements_of_casselmanWallach
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-19T10:00:03.633483+00:00
+-- url     : https://prove2.me/submissions/985a5127-e254-406b-8cf7-713ea3aca747
+
+import Mathlib
+import Definitions.hex_62.hex_a6.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam
+import Definitions.hex_b0.hex_44.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b
+import Definitions.hex_8d.hex_47.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn
+import Definitions.hex_40.hex_b9.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DiscreteSeriesUpqUniqueOfClassification_2cc76c1c64bb9e36
+import Definitions.hex_23.hex_a1.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_MultW
+import Definitions.hex_bb.hex_19.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__WeilRepresentationUnitaryPair_ea616377c41c0a47
+import Definitions.hex_59.hex_46.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DsExistsOfDiscreteSeriesExists_0140fb83f6ff0c4c
+import Definitions.hex_25.hex_ab.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CenUsedOfCenReal
+import Definitions.hex_7b.hex_c2.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_SettingsFormsExistList
+import Definitions.hex_bd.hex_c4.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SecondBoundOfPrimitiveStatement
+import Definitions.hex_90.hex_81.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SeriesCoverOfPrimitiveStatement
+import Definitions.hex_b4.hex_59.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MultiplicityOfPrimitiveStatement
+import Definitions.hex_d3.hex_e9.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SRatOfIsotInternal
+import Definitions.hex_41.hex_1c.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ReductionToLocalLanglandsAStatement
+import Definitions.hex_a0.hex_21.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ReductionSeriesB0Statement
+import Definitions.hex_1b.hex_44.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ReductionSeriesB2Statement
+import Definitions.hex_2c.hex_b7.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsEigTrue
+import Definitions.hex_2e.hex_73.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SEta
+import Definitions.hex_e4.hex_d5.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FinitenessOfPublishedInputsStatement
+import Definitions.hex_fa.hex_95.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StepsPin
+import Definitions.hex_ee.hex_a5.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ParameterStatementAllStatement
+import Definitions.hex_2a.hex_51.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsotOverRows
+import Definitions.hex_83.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SXdAll
+import Definitions.hex_5b.hex_36.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AllReductionStatementsHold
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_bd.hex_93.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_FBIdAd_hA
+import Theorems.hex_d8.hex_ff.Thm_GlobalTheory_AbLaw_SecKernel_Computes_refine
+import Theorems.hex_f5.hex_a7.Thm_GlobalTheory_CoverConj_cover
+import Theorems.hex_eb.hex_87.Thm_GlobalTheory_Fc_Built_intro
+import Theorems.hex_24.hex_06.Thm_GlobalTheory_FrameBiextId_hA
+import Theorems.hex_40.hex_b4.Thm_GlobalTheory_HeightCounting_RatSide_sRat_of_duties
+import Theorems.hex_a2.hex_a1.Thm_GlobalTheory_HeightCounting_SerCopy_PreTie_hU
+import Theorems.hex_88.hex_d0.Thm_GlobalTheory_HeightCounting_UpPin_steps_pin
+import Theorems.hex_c1.hex_6d.Thm_GlobalTheory_HeightCounting_Up_IsotAtStates_isot_allSt
+import Theorems.hex_d7.hex_4b.Thm_GlobalTheory_HeightCounting_Up_sXd_all
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_9d.hex_eb.Thm_GlobalTheory_IrredSB_cover
+import Theorems.hex_87.hex_fc.Thm_GlobalTheory_LocDerExt_cover
+import Theorems.hex_09.hex_1b.Thm_GlobalTheory_SCuspRows_sCusp_of_parSt
+import Theorems.hex_68.hex_62.Thm_GlobalTheory_SeriesTie_IsRatScalar_intro
+import Theorems.hex_32.hex_9d.Thm_GlobalTheory_StEta_sEta
+import Theorems.hex_10.hex_d7.Thm_GlobalTheory_Svd_StdTie_intro
+import Theorems.hex_a9.hex_0f.Thm_GlobalTheory_T_finiteness_of_localLanglands
+import Theorems.hex_5b.hex_da.Thm_GlobalTheory_T_moduliPointsExistList_of_localLanglands
+import Theorems.hex_2e.hex_be.Thm_GlobalTheory_T_multiplicity_of_primitive
+import Theorems.hex_a0.hex_82.Thm_GlobalTheory_T_parameter_statement_all
+import Theorems.hex_92.hex_45.Thm_GlobalTheory_T_reduction_to_local_langlands_A
+import Theorems.hex_ca.hex_7a.Thm_GlobalTheory_T_second_bound_of_primitive
+import Theorems.hex_18.hex_d7.Thm_GlobalTheory_T_series_cover_of_primitive
+import Theorems.hex_bd.hex_6d.Thm_GlobalTheory_T_settingsFormsExistList_of_localLanglands
+import Theorems.hex_2b.hex_07.Thm_GlobalTheory_TwoLattices_Reps_cover
+import Theorems.hex_b0.hex_d8.Thm_GlobalTheory_TypePlacesCover_cover
+import Theorems.hex_91.hex_18.Thm_GlobalTheory_WeightOrderLemmas_cover
+import Theorems.hex_29.hex_3e.Thm_GlobalTheory_ZH_TwSec_Cob_refine
+import Theorems.hex_97.hex_da.Thm_GlobalTheory_ZV_CoordEmbed_cover
+import Theorems.hex_b5.hex_ec.Thm_GlobalTheory_ZV_SegreSquare_cover
+import Theorems.hex_2f.hex_94.Thm_PI_VolStabS_DiscreteGroups_cover
+import Theorems.hex_02.hex_9d.Thm_PI_VolStabW_DiscreteGroups_cover
+import Theorems.hex_15.hex_08.Thm_ReciprocityTheory_AnForm_R_WData_cover
+import Theorems.hex_21.hex_2e.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_KU_cover
+import Theorems.hex_ac.hex_10.Thm_ReciprocityTheory_ChartRestriction_G_FD_BabaiCovering_cover
+import Theorems.hex_63.hex_6c.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_hA
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.N Formalism.L2 Formalism.L2.Host Formalism.L2.NT Formalism.IndefR.NX NumberField IsDedekindDomain GlobalTheory.Mem GlobalTheory.Mem.Col2 GlobalTheory.Mem.Top GlobalTheory.Mem.Top.GroupRetwisting GlobalTheory.Mem.Top.Bl GlobalTheory.Mem.R3 GlobalTheory.Mem.R3.Rw GlobalTheory.HeightCounting GlobalTheory.HeightCounting.Up
+open GlobalTheory GlobalTheory.HeightCounting GlobalTheory.HeightCounting.Up
+namespace GlobalTheory.HeightCounting.Up
+theorem _root_.solution : GlobalTheory.Published.CasselmanWallach → GlobalTheory.Published.HarishChandraModules → GlobalTheory.Published.WeilRepresentationUnitaryPair → GlobalTheory.Published.DiscreteSeriesExists →
+    GlobalTheory.Published.DiscreteSeriesUpqUnique → HypH → PrN → SerN →
+    ∀ hL : GlobalTheory.Published.LocalLanglandsGL, ArchCmp hL → PtSt hL →
+    SA hL ∧ SMt ∧ SRat hL ∧ SCusp hL ∧ SettingsFormsExist hL ∧ SeriesExist hL ∧ SB2 hL ∧ SC hL ∧ SFin hL ∧
+      ∀ cDep : ℝ, SettingsFormsExistList hL cDep ∧ SeriesExistList hL cDep ∧ ModuliPointsExistList hL cDep ∧ SFinl hL cDep := by
+  intro hCW hHM hW hD hU hH hP hS hL hA hPt
+  have hMt : SMt := GlobalTheory.T.multiplicity_of_primitive hP
+  have hRat : SRat hL := GlobalTheory.HeightCounting.RatSide.sRat_of_duties hU hP hS (GlobalTheory.HeightCounting.Up.IsotAtStates.isot_allSt hW hD hH hP) hL
+  have hPar : ParSt hL := GlobalTheory.T.parameter_statement_all hP hMt hL
+  have hEta : SEta hL := GlobalTheory.StEta.sEta hP hL hPt
+  have hFin := GlobalTheory.T.finiteness_of_localLanglands hW hD hP hL hA hEta (GlobalTheory.HeightCounting.Up.sXd_all hL)
+  have hG := GlobalTheory.HeightCounting.UpPin.steps_pin hL 0
+  refine ⟨GlobalTheory.T.reduction_to_local_langlands_A hP hA.pht hL, hMt, hRat, GlobalTheory.SCuspRows.sCusp_of_parSt hP hL hPar hRat, hG.1 (GlobalTheory.T.settingsFormsExistList_of_localLanglands hP hS hL 0),
+    hG.2.1 (GlobalTheory.T.second_bound_of_primitive hP hS hL 0), hG.2.2.1 (GlobalTheory.T.moduliPointsExistList_of_localLanglands hP hS hL 0), GlobalTheory.T.series_cover_of_primitive hH.cover hCW hHM hP hS hL, hFin.1, fun c => ?_⟩
+  exact ⟨GlobalTheory.T.settingsFormsExistList_of_localLanglands hP hS hL c, GlobalTheory.T.second_bound_of_primitive hP hS hL c, GlobalTheory.T.moduliPointsExistList_of_localLanglands hP hS hL c, hFin.2 c⟩
+end GlobalTheory.HeightCounting.Up

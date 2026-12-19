@@ -43776,7 +43776,7 @@
 {"parent": "PolynomialPackingMM_IntegerRecursion_Packing", "child": "PolynomialPackingMM_IntegerRecursion_SelectedProduct", "via": ["statement"]}
 {"parent": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "child": "PolynomialPackingMM_IntegerRecursion_Packing", "via": ["statement"]}
 {"parent": "PolynomialPackingMM_IntegerRecursion_RecursiveCompiler", "child": "PolynomialPackingMM_IntegerRecursion_IntegerProgram", "via": ["statement"]}
-{"parent": "PolynomialSampling137.OneThird.Supplement.lemma_10", "child": "PolynomialSampling137_OneThird_Supplement_BinaryFields", "via": ["statement"]}
+{"parent": "PolynomialSampling137.OneThird.Supplement.lemma_10", "child": "PolynomialSampling137_OneThird_Supplement_BinaryFields", "via": ["solution", "statement"]}
 {"parent": "PolynomialSampling137.OneThird.Supplement.lemma_14", "child": "PolynomialSampling137_OneThird_Supplement_FlatSources", "via": ["solution", "statement"]}
 {"parent": "PolynomialSampling137.OneThird.Supplement.lemma_15", "child": "PolynomialSampling137_OneThird_Supplement_FlatSources", "via": ["solution", "statement"]}
 {"parent": "PolynomialSampling137.OneThird.Supplement.lemma_18", "child": "PolynomialSampling137_OneThird_Supplement_FlatSources", "via": ["solution", "statement"]}
@@ -43788,11 +43788,11 @@
 {"parent": "PolynomialSampling137.OneThird.Supplement.proposition_26", "child": "PolynomialSampling137_OneThird_Supplement_BinaryFields", "via": ["statement"]}
 {"parent": "PolynomialSampling137.OneThird.Supplement.proposition_26", "child": "PolynomialSampling137_OneThird_Supplement_Circuits", "via": ["statement"]}
 {"parent": "PolynomialSampling137.OneThird.Supplement.theorem_12", "child": "PolynomialSampling137_OneThird_Supplement_Multiscale", "via": ["statement"]}
-{"parent": "PolynomialSampling137.OneThird.Supplement.theorem_16", "child": "PolynomialSampling137_OneThird_Supplement_FlatSources", "via": ["statement"]}
-{"parent": "PolynomialSampling137.OneThird.Supplement.theorem_19", "child": "PolynomialSampling137_OneThird_Supplement_FlatSources", "via": ["statement"]}
+{"parent": "PolynomialSampling137.OneThird.Supplement.theorem_16", "child": "PolynomialSampling137_OneThird_Supplement_FlatSources", "via": ["solution", "statement"]}
+{"parent": "PolynomialSampling137.OneThird.Supplement.theorem_19", "child": "PolynomialSampling137_OneThird_Supplement_FlatSources", "via": ["solution", "statement"]}
 {"parent": "PolynomialSampling137.OneThird.Supplement.theorem_22", "child": "PolynomialSampling137_OneThird_Supplement_InverseConstructor", "via": ["statement"]}
 {"parent": "PolynomialSampling137.OneThird.Supplement.theorem_23", "child": "PolynomialSampling137_OneThird_Supplement_Circuits", "via": ["solution", "statement"]}
-{"parent": "PolynomialSampling137.OneThird.Supplement.theorem_32", "child": "PolynomialSampling137_OneThird_Supplement_BinaryFields", "via": ["statement"]}
+{"parent": "PolynomialSampling137.OneThird.Supplement.theorem_32", "child": "PolynomialSampling137_OneThird_Supplement_BinaryFields", "via": ["solution", "statement"]}
 {"parent": "PolynomialSampling137.OneThird.eq_10", "child": "PolynomialSampling137_OneThird_FiniteProbability", "via": ["solution", "statement"]}
 {"parent": "PolynomialSampling137.OneThird.eq_9", "child": "PolynomialSampling137_OneThird_FiniteProbability", "via": ["solution", "statement"]}
 {"parent": "PolynomialSampling137.OneThird.lemma_2", "child": "PolynomialSampling137_OneThird_AffineCubes", "via": ["solution", "statement"]}

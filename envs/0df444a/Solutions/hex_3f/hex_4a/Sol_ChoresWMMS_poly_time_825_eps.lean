@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ChoresWMMS.poly_time_825_eps
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-19T01:22:59.865515+00:00
 -- url     : https://prove2.me/submissions/e547ef2f-7660-4b4e-89b2-29749d6ba991
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_48.hex_bf.Thm_ChoresWMMS_theorem_2
 import Theorems.hex_13.hex_f1.Thm_ChoresWMMS_exists_4125_wmms

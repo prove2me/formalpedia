@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_cc.Thm_GlobalTheory_CuspRep_ParLawsT_exists_hasSatake_of_unrT
 -- name    : GlobalTheory.CuspRep.ParLawsT.exists_hasSatake_of_unrT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:36:43.602757+00:00
 -- url     : https://prove2.me/theorems/56cc271a-e5d6-515d-85f6-ff397af2eaff

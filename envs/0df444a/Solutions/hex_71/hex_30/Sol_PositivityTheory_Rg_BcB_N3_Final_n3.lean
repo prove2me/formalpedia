@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.BcB.N3.Final.n3
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-19T09:44:51.147267+00:00
+-- url     : https://prove2.me/submissions/164389ec-2959-40b9-ba45-dcacff16dcb5
+
+import Definitions.hex_7c.hex_b8.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_SphericalEmbeddings_ExpEmb
+import Definitions.hex_af.hex_63.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_SphericalEmbeddings_ValuationDetKO
+import Definitions.hex_0f.hex_01.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_SphericalEmbeddings_GaloisFixedAdelicMatricesDescend
+import Definitions.hex_b5.hex_a3.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_SphericalEmbeddings_InjectiveOfIrred
+import Definitions.hex_5f.hex_17.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_SphericalEmbeddings_GL2SphericalSwap
+import Definitions.hex_27.hex_3c.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_SphericalEmbeddings_UniqSub
+import Definitions.hex_d4.hex_3a.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_SphericalEmbeddings_Imports
+import Theorems.hex_9d.hex_8b.Thm_PositivityTheory_Rg_BcB_N3_Pee_expEmb
+import Theorems.hex_fb.hex_7f.Thm_PositivityTheory_Rg_BcB_N3_Pee_extremeSph_of
+import Theorems.hex_08.hex_7d.Thm_PositivityTheory_Rg_BcB_N3_Pee_galois_fixed_adelic_matrices_descend
+import Theorems.hex_c8.hex_5d.Thm_PositivityTheory_Rg_BcB_N3_Pee_sphConst
+import Theorems.hex_89.hex_b4.Thm_PositivityTheory_Rg_BcB_N3_Pse_sphEmb
+import Theorems.hex_82.hex_a1.Thm_PositivityTheory_Rg_BcB_N3_Psl_satLink
+import Theorems.hex_b6.hex_98.Thm_PositivityTheory_Rg_BcB_N3_Pus_uniqSub
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.N3 PositivityTheory.Rg.BcB.N3.Final
+open PositivityTheory.Rg.BcB.N3
+namespace PositivityTheory.Rg.BcB.N3.Final
+theorem _root_.solution : N3 :=
+  Pee.galois_fixed_adelic_matrices_descend (fun k _ _ _ _ => Pee.expEmb k)
+    (fun k _ _ _ _ => Pee.extremeSph_of k (Pee.sphConst k) (Pse.sphEmb k) (Pus.uniqSub k)) Psl.satLink
+end PositivityTheory.Rg.BcB.N3.Final

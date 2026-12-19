@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_bf.Thm_GlobalTheory_T_all_reduction_statements_hold
 -- name    : GlobalTheory.T.all_reduction_statements_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-19T09:15:05.928152+00:00
 -- url     : https://prove2.me/theorems/b7bfe085-b672-5e60-92cd-cae98c2d2b00

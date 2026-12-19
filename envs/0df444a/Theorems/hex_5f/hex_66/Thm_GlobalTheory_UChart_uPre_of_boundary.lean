@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_66.Thm_GlobalTheory_UChart_uPre_of_boundary
 -- name    : GlobalTheory.UChart.uPre_of_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T05:42:23.566392+00:00
 -- url     : https://prove2.me/theorems/5f66706f-df61-57bd-904d-b2a9c3edd874

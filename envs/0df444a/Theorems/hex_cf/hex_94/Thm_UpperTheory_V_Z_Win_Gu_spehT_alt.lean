@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_94.Thm_UpperTheory_V_Z_Win_Gu_spehT_alt
 -- name    : UpperTheory.V.Z.Win.Gu.spehT_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-19T03:30:50.65724+00:00
 -- url     : https://prove2.me/theorems/cf941164-5032-5ad0-83b8-3959196db00b

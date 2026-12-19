@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_1d.Thm_PositivityTheory_Gud_generic_unitary_dual_GL
 -- name    : PositivityTheory.Gud.generic_unitary_dual_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-19T01:03:28.723118+00:00
 -- url     : https://prove2.me/theorems/811d0767-b3bb-5429-9bae-d33a7f45f989

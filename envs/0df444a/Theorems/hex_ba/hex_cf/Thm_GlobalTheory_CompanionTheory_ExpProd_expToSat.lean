@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_cf.Thm_GlobalTheory_CompanionTheory_ExpProd_expToSat
 -- name    : GlobalTheory.CompanionTheory.ExpProd.expToSat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-19T01:08:10.479834+00:00
 -- url     : https://prove2.me/theorems/bacfac55-41d8-5753-91ce-34fdc19dd8ee

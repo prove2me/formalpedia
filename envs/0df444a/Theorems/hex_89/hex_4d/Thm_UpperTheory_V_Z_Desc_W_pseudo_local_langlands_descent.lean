@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_4d.Thm_UpperTheory_V_Z_Desc_W_pseudo_local_langlands_descent
 -- name    : UpperTheory.V.Z.Desc.W.pseudo_local_langlands_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-19T03:50:18.466536+00:00
 -- url     : https://prove2.me/theorems/894d36cc-a5f1-5c82-8153-94d0ab24040d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_70.Thm_TSTutorial_InfoRatio_sum_condMutualInfo_le_entropy
 -- name    : TSTutorial.InfoRatio.sum_condMutualInfo_le_entropy
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T23:14:32.590659+00:00
 -- url     : https://prove2.me/theorems/33707eea-1265-42ea-8fd8-059ea2057c71

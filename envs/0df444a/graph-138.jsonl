@@ -30221,8 +30221,8 @@
 {"parent": "GlobalTheory.T.nilpotent_identity_morphism_compat", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NilpotentIdentityMorphismCompat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nilpotent_identity_morphism_compat", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NilpotentIdentityMorphismCompatStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nilpotent_identity_morphism_compat", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_PeriodBaseChange_OB", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.nilpotent_identity_morphism_compat", "child": "GlobalTheory.DeRham.IsPolForm.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.nilpotent_identity_morphism_compat", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["statement"]}
+{"parent": "GlobalTheory.T.nilpotent_identity_morphism_compat", "child": "GlobalTheory.DeRham.IsPolForm.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.nilpotent_identity_morphism_compat", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IndefiniteRowSideFullHecke.ParabolicLeviDecomposition.exists_isLeviPart", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ParabolicLeviDecomposition", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IndefiniteRowSideFullHecke.ParabolicLeviDecomposition.exists_isLeviPart", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ExistsAuxiliaryPlaceNotMemFinset", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKEst.fv_exists_skew", "child": "Development_WeilBound_ThetaLifts_FrameEstimates_SquareIntegrableWeilRange", "via": ["solution", "statement"]}

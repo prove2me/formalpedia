@@ -89300,28 +89300,28 @@
 {"parent": "GlobalTheory.VB.exists_common_trivialization", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux12__47cd1097fb73", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VB.exists_common_trivialization", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp17_k1160", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LocalGlobalCompatibility_TemperedLocalGlobal_LocalGlobalCompatibilityHolds", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ContinuousMapGL", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_DualInfinitesimalCharacterRegular", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_CuspidalSupport_MemOfInduces", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsTheRepOfIsAssoc", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HasCohomologyTransport", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__CaraianiAboveLHyp_dc34e24a8da0dec5", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIrreducibleFixed", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_WeilDeligneParamMonodromyEqZeroIff", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_DualIsConjAndLocComp", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_WignerHighestWeights_Wigner", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_BernsteinZelevinskyGL_TopAdm", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LocalGlobalCompatibility_TemperedLocalGlobal_WeilGroupRestriction_NotRealComplex", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ReciprocityUniqueOf", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__CaraianiLocalGlobalDual_a8c68f830737d6c3", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_BernsteinZelevinskyGL_TopStd", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__PolarizedGaloisRepPublished_da19d98d5139afde", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_CuspidalSupport_AboveL", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ConjOpInvolutive", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsLocCompAndIsLocLoc", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RelationSymmetry", "via": ["statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LocalGlobalCompatibility_TemperedLocalGlobal_LocalGlobalCompatibilityHolds", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ContinuousMapGL", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_DualInfinitesimalCharacterRegular", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_CuspidalSupport_MemOfInduces", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsTheRepOfIsAssoc", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HasCohomologyTransport", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__CaraianiAboveLHyp_dc34e24a8da0dec5", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIrreducibleFixed", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_WeilDeligneParamMonodromyEqZeroIff", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_DualIsConjAndLocComp", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_WignerHighestWeights_Wigner", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_BernsteinZelevinskyGL_TopAdm", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LocalGlobalCompatibility_TemperedLocalGlobal_WeilGroupRestriction_NotRealComplex", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ReciprocityUniqueOf", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__CaraianiLocalGlobalDual_a8c68f830737d6c3", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_BernsteinZelevinskyGL_TopStd", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__PolarizedGaloisRepPublished_da19d98d5139afde", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_CuspidalSupport_AboveL", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ConjOpInvolutive", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsLocCompAndIsLocLoc", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Car.dualR_of", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RelationSymmetry", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_QuasiPshPotentialFundamentalWeight", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_QuasiPshPotentialFundamentalWeight", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_QuasiPshPotentialFundamentalWeight", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_KernelSt", "via": ["statement"]}

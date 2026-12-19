@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e6.Thm_GlobalTheory_T_exponent_to_saturation
 -- name    : GlobalTheory.T.exponent_to_saturation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-19T01:13:34.697865+00:00
 -- url     : https://prove2.me/theorems/59e6f057-01f3-5393-9444-85886d57bc67

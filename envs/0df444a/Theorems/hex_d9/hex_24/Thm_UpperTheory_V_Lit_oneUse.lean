@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_24.Thm_UpperTheory_V_Lit_oneUse
 -- name    : UpperTheory.V.Lit.oneUse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T18:27:21.977499+00:00
 -- url     : https://prove2.me/theorems/d924b786-409e-552b-a212-0d3f44ad990f

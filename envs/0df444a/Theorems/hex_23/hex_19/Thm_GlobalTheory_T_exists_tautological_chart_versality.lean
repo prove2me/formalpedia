@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_19.Thm_GlobalTheory_T_exists_tautological_chart_versality
 -- name    : GlobalTheory.T.exists_tautological_chart_versality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T05:28:22.099696+00:00
 -- url     : https://prove2.me/theorems/2319f11d-4660-59aa-adc2-96acf09de519

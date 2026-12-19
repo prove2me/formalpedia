@@ -65853,11 +65853,11 @@
 {"parent": "GlobalTheory.Vanishing.valOn_smul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteFinrankLineBundleSectionsFiniteEtale", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BcCov.bc_cover", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_StableCoverCechVanishingStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BcCov.bc_cover", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_ChartGrConst", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BcCov.bc_cover", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BcCov.bc_cover", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BcCov.bc_cover", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_PeriodBaseChange_OB", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BcCov.bc_cover", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_StdSomeZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BcCov.bc_cover", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NilpotentIdentityMorphismCompat", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BcCov.bc_cover", "child": "GlobalTheory.DeRham.IsPolForm.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BcCov.bc_cover", "child": "GlobalTheory.DeRham.IsPolForm.pull", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.StabIntLat.twistC", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_TwistC", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.StabIntLat.twistC", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NatMulMem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdjLawPf.adj_infPart", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsFinitePlaceIdempotentBaseChangeAdeles", "via": ["solution", "statement"]}

@@ -1,0 +1,66 @@
+-- Prove2me | solution 1 for CompanionTheory.Exh.exhaustion_of_three
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-19T09:43:56.604863+00:00
+-- url     : https://prove2.me/submissions/bde3f58f-88a3-420b-ba0e-b1b36f3f772d
+
+import Definitions.hex_53.hex_0e.Def_CompanionTheory_AutomorphicTheory_ProductFormulaTheory_CuspidalExhaustion_ExhaustionOfSteps
+import Definitions.hex_b7.hex_28.Def_CompanionTheory_AutomorphicTheory_ProductFormulaTheory_CuspidalExhaustion_IrreducibleAdmissibleGL
+import Definitions.hex_12.hex_54.Def_CompanionTheory_AutomorphicTheory_ProductFormulaTheory_CuspidalExhaustion_NotAboveTransGenSelf
+import Definitions.hex_f7.hex_46.Def_CompanionTheory_AutomorphicTheory_ProductFormulaTheory_CuspidalExhaustion_IsLAddSegmentOfInjectiveOfNotPrecedes
+import Definitions.hex_48.hex_d4.Def_CompanionTheory_AutomorphicTheory_ProductFormulaTheory_CuspidalExhaustion_JuxtPOfFineUniq
+import Definitions.hex_84.hex_bd.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__LanglandsMultisegments_3817ea712472a9cc
+import Mathlib
+import Definitions.hex_68.hex_4a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosocleOfContragredientSocleStatement
+import Definitions.hex_b5.hex_65.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ContragredientProductIrreducibleImports
+import Definitions.hex_2a.hex_e9.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_SocleOfMultiplicityOne
+import Definitions.hex_32.hex_00.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ReverseOrderedProductHasSocleStatement
+import Definitions.hex_63.hex_55.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_DualClassInvolutiveImports
+import Definitions.hex_a8.hex_d1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LanglandsFactorsDualReverseOrderedStatement
+import Definitions.hex_6f.hex_08.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnlinkedCommuteOfIrreducibleStatement
+import Definitions.hex_a8.hex_c2.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LanglandsExhaustionGlStatement
+import Definitions.hex_98.hex_80.Def_CompanionTheory_AutomorphicTheory_ProductFormulaTheory_SquareIntegrableSegments_SegmentReordering_CsOrderfree
+import Definitions.hex_b0.hex_e5.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_GelfandKazhdanContragredientImports
+import Definitions.hex_44.hex_10.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ProductTransposeInverseDualReverseImports
+import Definitions.hex_dc.hex_8f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LanglandsSocleOfOrderFreeStatement
+import Definitions.hex_9a.hex_ad.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_LocalLanglandsOfIrreducibleAdmissibleImports
+import Definitions.hex_88.hex_da.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SegmentJacquetAllStatement
+import Definitions.hex_3b.hex_af.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LanglandsSegmentDualStatement
+import Definitions.hex_ae.hex_ed.Def_CompanionTheory_AutomorphicTheory_ProductFormulaTheory_CuspidalExhaustion_ExhaustionOfThree
+import Theorems.hex_3f.hex_8f.Thm_CompanionTheory_Exh_standardCosocle_of
+import Theorems.hex_10.hex_8b.Thm_CompanionTheory_Exh_lSocleGL_of
+import Theorems.hex_7e.hex_8b.Thm_CompanionTheory_Exh_cuspEmbP_of_refine
+import Theorems.hex_7a.hex_2c.Thm_CompanionTheory_Exh_exhaustion_of_steps
+import Theorems.hex_04.hex_a2.Thm_CompanionTheory_Exh_irreducibleAdmissibleGL
+import Theorems.hex_8f.hex_c8.Thm_CompanionTheory_Exh_juxtP_of_fineUniq
+import Theorems.hex_38.hex_b5.Thm_CompanionTheory_Exh_linkP
+import Theorems.hex_c4.hex_ac.Thm_CompanionTheory_Exh_minP
+import Theorems.hex_16.hex_dc.Thm_CompanionTheory_Exh_peelGoodP
+import Theorems.hex_06.hex_f6.Thm_CompanionTheory_Exh_suppP
+import Theorems.hex_d7.hex_3d.Thm_GlobalTheory_T_irreducible_sub_segment_product
+import Theorems.hex_50.hex_b1.Thm_GlobalTheory_T_segment_jacquet_all
+import Theorems.hex_9f.hex_4e.Thm_GlobalTheory_T_segment_product_word_in_shuffle
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory.PRep GlobalTheory.SplitWeil GlobalTheory.SmGL GlobalTheory.LocGL GlobalTheory.JHMult Zc
+open CompanionTheory CompanionTheory.Exh
+variable (hZ : GlobalTheory.Published.SegmentRepresentation) (hI : ∀ (k : Type) [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k], GlobalTheory.BZSeg.LUnlinkedIrr k)
+include hZ hI
+namespace CompanionTheory.Exh
+theorem _root_.solution (H : ∀ (k : Type) [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k], MidP k ∧ RefineP k ∧ SwapP k) : GlobalTheory.Published.LanglandsExhaustionGL := by
+  have hA := irreducibleAdmissibleGL
+  refine exhaustion_of_steps fun k _ _ _ _ _ => ?_
+  obtain ⟨hM, hR, hS⟩ := H k
+  have hC := cuspEmbP_of_refine k hR
+  exact ⟨hM, hR, hS, hC, suppP k, juxtP_of_fineUniq hA hM hR hS hC (GlobalTheory.T.segment_product_word_in_shuffle hA (GlobalTheory.T.segment_jacquet_all hA hZ)) (GlobalTheory.T.irreducible_sub_segment_product hA hZ),
+    linkP, minP, peelGoodP (standardCosocle_of hZ hI) (lSocleGL_of hI k) hR⟩
+end CompanionTheory.Exh

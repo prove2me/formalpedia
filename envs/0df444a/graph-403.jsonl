@@ -953,9 +953,9 @@
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_KatoQuadraticCharacters_FrobeniusHodgeTateLaws_AvgMF", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_KatoQuadraticCharacters_FrobeniusHodgeTateLaws_SerVal", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_KatoQuadraticCharacters_FrobeniusHodgeTateLaws_AvgMF", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsMuModelMeasureOfEigenfunctional", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp09_k0609", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.V.Lit.oneUse", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ExistsHilbertModularFormCongrOne", "via": ["statement"]}
-{"parent": "UpperTheory.V.Lit.oneUse", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_HasQOfSmallSubOne", "via": ["statement"]}
-{"parent": "UpperTheory.V.Lit.oneUse", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_OneUseOf", "via": ["statement"]}
+{"parent": "UpperTheory.V.Lit.oneUse", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ExistsHilbertModularFormCongrOne", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Lit.oneUse", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_HasQOfSmallSubOne", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Lit.oneUse", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_OneUseOf", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp12_k1407", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp09_k0209", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.crystallineComparison.Mod.frobIsog_holds", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_MObjTri", "via": ["solution", "statement"]}
@@ -11731,9 +11731,9 @@
 {"parent": "GlobalTheory.HilbertThetaSeries.IsoP.map_pow_eq", "child": "GlobalTheory.TateTop.IsCoc.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HilbertThetaSeries.IsoP.map_pow_eq", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_EvenPos", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HilbertThetaSeries.IsoP.map_pow_eq", "child": "GlobalTheory.DiffVanish.map", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.V.Published.exists_hilbertModularForm_congr_one", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ExistsHilbertModularFormCongrOne", "via": ["statement"]}
-{"parent": "UpperTheory.V.Published.exists_hilbertModularForm_congr_one", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_HasQOfSmallSubOne", "via": ["statement"]}
-{"parent": "UpperTheory.V.Published.exists_hilbertModularForm_congr_one", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_OneUseOf", "via": ["statement"]}
+{"parent": "UpperTheory.V.Published.exists_hilbertModularForm_congr_one", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ExistsHilbertModularFormCongrOne", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Published.exists_hilbertModularForm_congr_one", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_HasQOfSmallSubOne", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Published.exists_hilbertModularForm_congr_one", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_OneUseOf", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp14_k1540b", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp01_k1837", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp12_k0390", "child": "GoldbachSieve", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f9.Thm_PositivityTheory_Rg_BcB_F_Tail_rExpRead
 -- name    : PositivityTheory.Rg.BcB.F.Tail.rExpRead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-19T01:23:07.589414+00:00
 -- url     : https://prove2.me/theorems/1ef94d41-ae1c-54c8-b1bc-0a98b0efc202

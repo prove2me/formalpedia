@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ChoresWMMS.wmms_threshold_ptas_polytime
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-19T00:23:05.637138+00:00
 -- url     : https://prove2.me/submissions/e3f9f464-1a0c-4280-a42e-c8058b8c9e47
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_2e.hex_87.Thm_ChoresWMMS_wmms_ptas_polytime
 import Theorems.hex_82.hex_46.Thm_ChoresWMMS_threshold_scale_polytime

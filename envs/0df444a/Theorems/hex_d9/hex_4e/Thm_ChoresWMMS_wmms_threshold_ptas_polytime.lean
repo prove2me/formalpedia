@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_4e.Thm_ChoresWMMS_wmms_threshold_ptas_polytime
 -- name    : ChoresWMMS.wmms_threshold_ptas_polytime
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T00:10:29.878217+00:00
 -- url     : https://prove2.me/theorems/d94e91de-2bf8-5819-abef-b8fccdbea6ab

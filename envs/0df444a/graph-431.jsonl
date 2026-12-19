@@ -199,15 +199,15 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp14_k1584", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp03_k0039", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp06_k0466", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.V.Z.Win.Gu.spehT_alt", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "UpperTheory.V.Z.Win.Gu.spehT_alt", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["statement"]}
-{"parent": "UpperTheory.V.Z.Win.Gu.spehT_alt", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_DiscreteSeriesCoefficientsCuspidal", "via": ["statement"]}
-{"parent": "UpperTheory.V.Z.Win.Gu.spehT_alt", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_AutomorphyLifting_UnitaryGaloisFamilies_RecSpehQuotT", "via": ["statement"]}
-{"parent": "UpperTheory.V.Z.Win.Gu.spehT_alt", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_AfDesc", "via": ["statement"]}
-{"parent": "UpperTheory.V.Z.Win.Gu.spehT_alt", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_AutomorphicFormHyp", "via": ["statement"]}
-{"parent": "UpperTheory.V.Z.Win.Gu.spehT_alt", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_LitAut", "via": ["statement"]}
-{"parent": "UpperTheory.V.Z.Win.Gu.spehT_alt", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_GuSpehT", "via": ["statement"]}
-{"parent": "UpperTheory.V.Z.Win.Gu.spehT_alt", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_UnitaryDualGL_GenericUnitaryDual_GenericUnitaryDualGL", "via": ["statement"]}
+{"parent": "UpperTheory.V.Z.Win.Gu.spehT_alt", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Z.Win.Gu.spehT_alt", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Z.Win.Gu.spehT_alt", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_DiscreteSeriesCoefficientsCuspidal", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Z.Win.Gu.spehT_alt", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_AutomorphyLifting_UnitaryGaloisFamilies_RecSpehQuotT", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Z.Win.Gu.spehT_alt", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_AfDesc", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Z.Win.Gu.spehT_alt", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_AutomorphicFormHyp", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Z.Win.Gu.spehT_alt", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_LitAut", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Z.Win.Gu.spehT_alt", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_GuSpehT", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Z.Win.Gu.spehT_alt", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_UnitaryDualGL_GenericUnitaryDual_GenericUnitaryDualGL", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp04_k1003", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_BciNarrowSwap", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_BciNarrowSwap", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["statement"]}

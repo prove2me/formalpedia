@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_4c.Thm_PolynomialSampling137_OneThird_Supplement_theorem_16
 -- name    : PolynomialSampling137.OneThird.Supplement.theorem_16
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T07:51:37.250205+00:00
 -- url     : https://prove2.me/theorems/044ce9ec-d1b6-49f0-9f95-317cce684845

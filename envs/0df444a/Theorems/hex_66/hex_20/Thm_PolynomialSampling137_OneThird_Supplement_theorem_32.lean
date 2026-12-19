@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_20.Thm_PolynomialSampling137_OneThird_Supplement_theorem_32
 -- name    : PolynomialSampling137.OneThird.Supplement.theorem_32
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T07:57:18.917113+00:00
 -- url     : https://prove2.me/theorems/6620dce1-d43d-4434-8c6d-d2355d038f40

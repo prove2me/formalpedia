@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ac.Thm_GlobalTheory_CompanionTheory_BcCov_aB_bot
 -- name    : GlobalTheory.CompanionTheory.BcCov.aB_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T22:06:33.893168+00:00
 -- url     : https://prove2.me/theorems/1aac63ed-88fb-5c6b-b1bb-adb6594dad3b

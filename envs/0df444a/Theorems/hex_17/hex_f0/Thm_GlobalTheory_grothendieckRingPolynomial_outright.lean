@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f0.Thm_GlobalTheory_grothendieckRingPolynomial_outright
 -- name    : GlobalTheory.grothendieckRingPolynomial_outright
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:33:08.263731+00:00
 -- url     : https://prove2.me/theorems/17f0037d-2910-5cee-98bf-3c7203306d5b

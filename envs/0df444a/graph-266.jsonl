@@ -53110,7 +53110,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k0834", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k0385", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k0699", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "PrimeGap186.physical_integral_bounds", "child": "PrimeGaps186Defs", "via": ["statement"]}
+{"parent": "PrimeGap186.physical_integral_bounds", "child": "PrimeGaps186Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k1214", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp06_k1120", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "TGRZ_PROBE_I2EImport", "child": "TGRZ_I2E_TypeI2Sum", "via": ["statement"]}
@@ -73849,9 +73849,9 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FockSplittingMaximalCompact", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FockSplittingMaximalCompact", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_CoefDataExists", "via": ["statement"]}
 {"parent": "GlobalRatioMonotonicity.phi_sym_minus_hD_mirror_pos", "child": "GlobalRatioMonotonicity_84B8TM", "via": ["solution", "statement"]}
-{"parent": "LocalGlobalAboveLAlt.local_global_compatibility_holds", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LocalGlobalCompatibility_TemperedLocalGlobal_WeilGroupRestriction_IwahoriBaseChangeOfWbcOfLocalLanglandsGL", "via": ["statement"]}
-{"parent": "LocalGlobalAboveLAlt.local_global_compatibility_holds", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LocalGlobalCompatibility_TemperedLocalGlobal_TemperednessTransferOfLift", "via": ["statement"]}
-{"parent": "LocalGlobalAboveLAlt.local_global_compatibility_holds", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LocalGlobalCompatibility_TemperedLocalGlobal_LocalGlobalCompatibilityHolds", "via": ["statement"]}
+{"parent": "LocalGlobalAboveLAlt.local_global_compatibility_holds", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LocalGlobalCompatibility_TemperedLocalGlobal_WeilGroupRestriction_IwahoriBaseChangeOfWbcOfLocalLanglandsGL", "via": ["solution", "statement"]}
+{"parent": "LocalGlobalAboveLAlt.local_global_compatibility_holds", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LocalGlobalCompatibility_TemperedLocalGlobal_TemperednessTransferOfLift", "via": ["solution", "statement"]}
+{"parent": "LocalGlobalAboveLAlt.local_global_compatibility_holds", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_LocalGlobalCompatibility_TemperedLocalGlobal_LocalGlobalCompatibilityHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainTw.OnePlace.hgt_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PeterssonCoefficientBoundedSphericalUnramified", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainTw.OnePlace.hgt_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsChartsAtTwistPlacesChainStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainTw.OnePlace.hgt_one", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_TransferOn", "via": ["solution", "statement"]}

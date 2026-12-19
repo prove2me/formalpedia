@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_15.Thm_PositivityTheory_Rg_BcB_F_CandPlug_expRead
 -- name    : PositivityTheory.Rg.BcB.F.CandPlug.expRead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-19T01:44:51.892646+00:00
 -- url     : https://prove2.me/theorems/fa1594ad-933c-5c4f-bf2a-267ae52a5f7a

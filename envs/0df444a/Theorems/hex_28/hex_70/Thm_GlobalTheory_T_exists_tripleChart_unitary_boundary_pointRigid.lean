@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_70.Thm_GlobalTheory_T_exists_tripleChart_unitary_boundary_pointRigid
 -- name    : GlobalTheory.T.exists_tripleChart_unitary_boundary_pointRigid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T05:42:25.997276+00:00
 -- url     : https://prove2.me/theorems/2870e42e-79ad-56d2-9043-eb93344c3ef5

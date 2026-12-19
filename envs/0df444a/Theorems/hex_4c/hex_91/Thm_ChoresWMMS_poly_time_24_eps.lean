@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_91.Thm_ChoresWMMS_poly_time_24_eps
 -- name    : ChoresWMMS.poly_time_24_eps
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:52:19.047825+00:00
 -- url     : https://prove2.me/theorems/4c91cfec-bc09-5915-9312-2595fc588653

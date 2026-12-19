@@ -29245,41 +29245,41 @@
 {"parent": "GlobalTheory.UPoinc.exists_uIsLabW", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRechartingThetaSystemAffineOpenStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UPoinc.exists_uIsLabW", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLabelsUnitaryClassicalTrait", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UPoinc.exists_uIsLabW", "child": "Development_AbelianVarietyTheory_Statements_SemistableTorsion_ImmersedBy", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux11__5b656cfe231c", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTripleChartUnitaryBoundaryPointRigid", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_Qe3b_measurePreserving_swapPi__572dad87e320", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux12__47cd1097fb73", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TautologicalChartIsEtaleCompletionLocalRingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TautologicalChartBoundaryEquationsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPointRigidTautologicalChartUnitaryBoundaryStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "GlobalTheory.UnramSub.range", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_FiniteTypeDescent_main__3dbb7f300c14", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_laurent_T_neg_one_mul_T_one__cb89f582ff5e", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HasRigidCoords", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux3__73b85d5b6fef", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux2__390a7bbeff16", "via": ["statement"]}
-{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux1__46bcffb5dcdc", "via": ["statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux11__5b656cfe231c", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTripleChartUnitaryBoundaryPointRigid", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_Qe3b_measurePreserving_swapPi__572dad87e320", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux12__47cd1097fb73", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TautologicalChartIsEtaleCompletionLocalRingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TautologicalChartBoundaryEquationsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPointRigidTautologicalChartUnitaryBoundaryStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "GlobalTheory.UnramSub.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_FiniteTypeDescent_main__3dbb7f300c14", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_laurent_T_neg_one_mul_T_one__cb89f582ff5e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HasRigidCoords", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux3__73b85d5b6fef", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux2__390a7bbeff16", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCanon.uPre_of_boundary_pointRigid", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux1__46bcffb5dcdc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EigSpanDesc.spanC_of_state", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ReadWMemGoodW", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EigSpanDesc.spanC_of_state", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EigenSpanInclusionInjectiveStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EigSpanDesc.spanC_of_state", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsHeckeDataSplitPlaceStatement", "via": ["solution", "statement"]}
@@ -42436,39 +42436,39 @@
 {"parent": "GlobalTheory.FullFlagDim.spMap_comp_assoc", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FullFlagDim.spMap_comp_assoc", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AtlasLocalRingPoints", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp10_k1684", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux11__5b656cfe231c", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_Qe3b_measurePreserving_swapPi__572dad87e320", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux12__47cd1097fb73", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux1__46bcffb5dcdc", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "GlobalTheory.UnramSub.range", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_FiniteTypeDescent_main__3dbb7f300c14", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_laurent_T_neg_one_mul_T_one__cb89f582ff5e", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTripleChartUnitaryBoundaryPointStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux3__73b85d5b6fef", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FromBaseAlt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux2__390a7bbeff16", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTripleChartUnitaryBoundaryPoint", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux11__5b656cfe231c", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_Qe3b_measurePreserving_swapPi__572dad87e320", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux12__47cd1097fb73", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux1__46bcffb5dcdc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "GlobalTheory.UnramSub.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_FiniteTypeDescent_main__3dbb7f300c14", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_laurent_T_neg_one_mul_T_one__cb89f582ff5e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTripleChartUnitaryBoundaryPointStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux3__73b85d5b6fef", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FromBaseAlt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux2__390a7bbeff16", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_tripleChart_unitary_boundary_point", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTripleChartUnitaryBoundaryPoint", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Dieu.theory_V_verschiebung", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KerEqRangeOfRangeEqKer", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Dieu.theory_V_verschiebung", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Dieu.theory_V_verschiebung", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrobKerIdealLeAugIdeal", "via": ["solution", "statement"]}
@@ -59159,40 +59159,40 @@
 {"parent": "GlobalTheory.Mem.Col2.TC.further_group_charts", "child": "Formalism.L2.Th1.B.Jets.chain", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TC.further_group_charts", "child": "GlobalTheory.TwU.KapLawLt.stab", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TC.further_group_charts", "child": "Formalism.ELL.FormalGroupQuadraticJets.hv", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux11__5b656cfe231c", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_Qe3b_measurePreserving_swapPi__572dad87e320", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux12__47cd1097fb73", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPointRigidTautologicalChartUnitaryBoundary", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPointRigidTautologicalChartUnitaryBoundaryStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "GlobalTheory.UnramSub.range", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_FiniteTypeDescent_main__3dbb7f300c14", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_laurent_T_neg_one_mul_T_one__cb89f582ff5e", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HasRigidCoords", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "GlobalTheory.HermLB.IsArithHeight.closedPoint", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux3__73b85d5b6fef", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux2__390a7bbeff16", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux1__46bcffb5dcdc", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux11__5b656cfe231c", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_Qe3b_measurePreserving_swapPi__572dad87e320", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux12__47cd1097fb73", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPointRigidTautologicalChartUnitaryBoundary", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPointRigidTautologicalChartUnitaryBoundaryStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "GlobalTheory.UnramSub.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_FiniteTypeDescent_main__3dbb7f300c14", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_laurent_T_neg_one_mul_T_one__cb89f582ff5e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HasRigidCoords", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "GlobalTheory.HermLB.IsArithHeight.closedPoint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux3__73b85d5b6fef", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux2__390a7bbeff16", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux1__46bcffb5dcdc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.R3.Tr.rowPsi_eq_of_psi", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FinTypRepCast", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.R3.Tr.rowPsi_eq_of_psi", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ReadPk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.R3.Tr.rowPsi_eq_of_psi", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksStage", "via": ["solution", "statement"]}

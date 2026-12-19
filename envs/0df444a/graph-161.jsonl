@@ -47364,8 +47364,8 @@
 {"parent": "Tile_Construction_Intake_DeliveryPayload", "child": "Tile_Construction_Seed_Seed_grp", "via": ["statement"]}
 {"parent": "Tile_Construction_Intake_DeliveryPayload", "child": "Tile_Construction_Intake_MigratedCore_grp", "via": ["statement"]}
 {"parent": "Tile_Construction_Intake_DeliveryPayload", "child": "Tile_Construction_Passes_Lift_PaintLiftGeom_grp", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BcAcris.bc_tens", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CrisZeroSurjective", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BcAcris.bc_tens", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmoothModelTensorWittComparison", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BcAcris.bc_tens", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CrisZeroSurjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BcAcris.bc_tens", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmoothModelTensorWittComparison", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EllU.inv_finPart_mul_mem", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsInvariantZmodLift", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EllU.inv_finPart_mul_mem", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsSatVecUOfIsSphericalU", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EllU.inv_finPart_mul_mem", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsSubquotientDetRepParInd", "via": ["solution", "statement"]}

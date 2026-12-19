@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_ae.Thm_GlobalTheory_T_exists_tripleChart_unitary_boundary_point
 -- name    : GlobalTheory.T.exists_tripleChart_unitary_boundary_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T05:46:14.521779+00:00
 -- url     : https://prove2.me/theorems/8baebb4f-a9cd-5209-ac3e-c96afb8d4411

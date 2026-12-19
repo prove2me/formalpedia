@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_10.Thm_UpperTheory_BaseChangeIdentities_GelfandReading_frameRead
 -- name    : UpperTheory.BaseChangeIdentities.GelfandReading.frameRead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-19T01:47:28.857833+00:00
 -- url     : https://prove2.me/theorems/7510d64d-7fa9-5399-b784-38fb68c72471

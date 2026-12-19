@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_b2.Thm_GlobalTheory_UCanon_exists_tautB_chart_at
 -- name    : GlobalTheory.UCanon.exists_tautB_chart_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T05:32:36.795504+00:00
 -- url     : https://prove2.me/theorems/d5b22d8f-d64d-54b2-8d58-eba2fcbc571c

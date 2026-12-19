@@ -65603,23 +65603,23 @@
 {"parent": "PG246_Level14PartL", "child": "PG246_PolynomialData", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp01_k0317", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp09_k0047", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_Gl2AdelicDoubleCosetDecompositionTotallyReal", "via": ["statement"]}
-{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_SystemCuspInfinityComponentCongrOne", "via": ["statement"]}
-{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ExistsIsHolAdelicLiftOfEvenWeightSystem", "via": ["statement"]}
-{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ExistsDifferentGeneratorTotallyPositiveTranslate", "via": ["statement"]}
-{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_FormSystemOfFinitelyManyStabilizerForms", "via": ["statement"]}
-{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_HasQOfSmallSubOne", "via": ["statement"]}
-{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_HilbertModerateGrowthUnnormalizedSlash", "via": ["statement"]}
-{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_SlashAddSmulPow", "via": ["statement"]}
-{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_HilbertHolomorphicUnnormalizedSlashOfPos", "via": ["statement"]}
-{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ExistsOrbitAverageOfSeedPowersWeight", "via": ["statement"]}
-{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ExistsAdelicFourierExpansionOfLift", "via": ["statement"]}
-{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Formalism.FourierDecayAlt.P.NFx4.NO.B1", "via": ["statement"]}
-{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ExistsSeedThetaLatticeFixedPointFree", "via": ["statement"]}
-{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_QExpansionLinearCombination", "via": ["statement"]}
-{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_EvenPos", "via": ["statement"]}
+{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_Gl2AdelicDoubleCosetDecompositionTotallyReal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_SystemCuspInfinityComponentCongrOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ExistsIsHolAdelicLiftOfEvenWeightSystem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ExistsDifferentGeneratorTotallyPositiveTranslate", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_FormSystemOfFinitelyManyStabilizerForms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_HasQOfSmallSubOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_HilbertModerateGrowthUnnormalizedSlash", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_SlashAddSmulPow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_HilbertHolomorphicUnnormalizedSlashOfPos", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ExistsOrbitAverageOfSeedPowersWeight", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ExistsAdelicFourierExpansionOfLift", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Formalism.FourierDecayAlt.P.NFx4.NO.B1", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ExistsSeedThetaLatticeFixedPointFree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_QExpansionLinearCombination", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HilbertThetaSeries.hilbertOne", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_EvenPos", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp09_k0903", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Esk.pf_HolWC", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Esk.pf_HolWC", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}

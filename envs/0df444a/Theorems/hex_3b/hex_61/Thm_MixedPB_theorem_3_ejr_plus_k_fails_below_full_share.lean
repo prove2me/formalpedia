@@ -30,6 +30,9 @@
 --   $$
 --
 --   This strengthens [the equality counterexample](p2m:theorem/b94cf6da-6373-53d9-b10f-1489701676c6). For $k=1$ it shows that $\tfrac89\alpha_E$-budget EJR+ fails. Compare [the positive result](p2m:theorem/b658d22f-a0eb-5b7d-a6a2-3aa968e6fefb): $\alpha_E\frac{k-2}{k-1}$-budget EJR+ up to $k$ projects holds for $k\ge3$.
+--
+--
+--   **Update:** [a sharper counterexample](p2m:theorem/5da0a04c-50c8-577c-9e66-84ed42e6db28) shows that the guarantee fails for every $\theta>1-\frac1{4k+2}$, of order $1-\Theta(1/k)$.
 -- source:
 --   Mixed Voting Rules for Participatory Budgeting (Baychkov, Brill, Utke), arXiv 2606.23320v2, Theorem 3 (PDF p. 12) and its proof (Appendix A); Definitions 7-9
 

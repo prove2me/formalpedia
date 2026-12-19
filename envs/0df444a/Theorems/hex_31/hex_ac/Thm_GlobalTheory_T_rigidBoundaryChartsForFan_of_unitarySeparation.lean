@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ac.Thm_GlobalTheory_T_rigidBoundaryChartsForFan_of_unitarySeparation
 -- name    : GlobalTheory.T.rigidBoundaryChartsForFan_of_unitarySeparation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T05:55:06.857776+00:00
 -- url     : https://prove2.me/theorems/31ac191c-3c59-51a4-a8b3-261112e30783

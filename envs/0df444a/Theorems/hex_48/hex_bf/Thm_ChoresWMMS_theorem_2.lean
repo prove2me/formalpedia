@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_bf.Thm_ChoresWMMS_theorem_2
 -- name    : ChoresWMMS.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:52:31.53452+00:00
 -- url     : https://prove2.me/theorems/48bf8ac5-b072-530b-b61e-06f527625b91

@@ -62364,8 +62364,8 @@
 {"parent": "FasterPrimeEnum.lemma_3_1", "child": "APSPSource_ThreeSumApsp_Util_Log", "via": ["statement"]}
 {"parent": "FasterPrimeEnum.lemma_3_1", "child": "FasterPrimeEnum_RunsWithin", "via": ["statement"]}
 {"parent": "FasterPrimeEnum.lemma_3_1", "child": "SubexponentialSAT", "via": ["statement"]}
-{"parent": "FasterPrimeEnum.lemma_9_11", "child": "FasterPrimeEnum_IsRough", "via": ["statement"]}
-{"parent": "FasterPrimeEnum.lemma_9_11", "child": "FasterPrimeEnum_IsSquarePrime", "via": ["statement"]}
+{"parent": "FasterPrimeEnum.lemma_9_11", "child": "FasterPrimeEnum_IsRough", "via": ["solution", "statement"]}
+{"parent": "FasterPrimeEnum.lemma_9_11", "child": "FasterPrimeEnum_IsSquarePrime", "via": ["solution", "statement"]}
 {"parent": "FasterPrimeEnum.proposition_10_7", "child": "FasterPrimeEnum_IsRough", "via": ["statement"]}
 {"parent": "FasterPrimeEnum.proposition_10_7", "child": "FasterPrimeEnum_RunsWithin", "via": ["statement"]}
 {"parent": "FasterPrimeEnum.proposition_10_7", "child": "SubexponentialSAT", "via": ["statement"]}

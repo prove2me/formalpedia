@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_af.Thm_PositivityTheory_Rg_BcB_F_candTOut_holds2
 -- name    : PositivityTheory.Rg.BcB.F.candTOut_holds2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-19T01:40:44.959842+00:00
 -- url     : https://prove2.me/theorems/60afe7b5-6c42-51ba-8a01-6493fc5be3a8

@@ -74958,7 +74958,7 @@
 {"parent": "PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_EisensteinGrowth", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_AbsPInfModuleSection", "via": ["statement"]}
 {"parent": "PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_EisensteinGrowth", "child": "Formalism.FourierDecayAlt.P.NFx4.NO.B1", "via": ["statement"]}
 {"parent": "PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_EisensteinGrowth", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_PFinInvModuleSectionMul", "via": ["statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp06", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp06", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GalLoc.RowParamAt.locW_of_nTrue_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GalLoc.RowParamAt.locW_of_nTrue_alt", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RowParameterOfLocalLanglands", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GalLoc.RowParamAt.locW_of_nTrue_alt", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}

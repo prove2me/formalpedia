@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_7a.Thm_GlobalTheory_T_second_bound_of_primitive
 -- name    : GlobalTheory.T.second_bound_of_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-19T08:53:10.086189+00:00
 -- url     : https://prove2.me/theorems/ca7ab9d6-ee3a-5b4a-8aae-fd9142525a8c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_a8.Thm_GlobalTheory_CompanionTheory_BcAcris_bc_tens
 -- name    : GlobalTheory.CompanionTheory.BcAcris.bc_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:48:29.123387+00:00
 -- url     : https://prove2.me/theorems/44a8f957-7793-58c6-ab61-11e039812754

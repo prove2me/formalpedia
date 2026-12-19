@@ -4328,7 +4328,7 @@
 {"parent": "GlobalTheory.T.matched_triple_base_additive_character", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MatchedTripleBaseAdditiveCharacter", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.matched_triple_base_additive_character", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MatchedTripleBaseAdditiveCharacterStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.matched_triple_base_additive_character", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsMaxThOne", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp16_s68", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp16_s68", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovGmin.petW_le_of_homN_le", "child": "GlobalTheory.Weight.IsConj.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovGmin.petW_le_of_homN_le", "child": "GlobalTheory.TransUnit.LiftLaws.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovGmin.petW_le_of_homN_le", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}

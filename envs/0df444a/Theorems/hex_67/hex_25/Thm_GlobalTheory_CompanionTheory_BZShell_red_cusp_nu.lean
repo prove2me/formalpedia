@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_25.Thm_GlobalTheory_CompanionTheory_BZShell_red_cusp_nu
 -- name    : GlobalTheory.CompanionTheory.BZShell.red_cusp_nu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:41:06.624706+00:00
 -- url     : https://prove2.me/theorems/67251ce6-7a8f-5100-b0cd-d5aa2f5b5686

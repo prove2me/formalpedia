@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c3.Thm_ReputationExit_theorem_2
 -- name    : ReputationExit.theorem_2
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:55:27.5734+00:00
 -- url     : https://prove2.me/theorems/afc3b441-46b5-5154-968c-ddb6fdf466cf

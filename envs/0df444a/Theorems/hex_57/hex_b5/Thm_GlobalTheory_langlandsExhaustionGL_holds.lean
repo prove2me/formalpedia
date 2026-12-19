@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b5.Thm_GlobalTheory_langlandsExhaustionGL_holds
 -- name    : GlobalTheory.langlandsExhaustionGL_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:32:51.946232+00:00
 -- url     : https://prove2.me/theorems/57b5e0df-c485-57eb-809a-1e93f6f89858

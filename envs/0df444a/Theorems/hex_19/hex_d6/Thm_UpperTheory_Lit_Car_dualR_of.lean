@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d6.Thm_UpperTheory_Lit_Car_dualR_of
 -- name    : UpperTheory.Lit.Car.dualR_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:09.965764+00:00
 -- url     : https://prove2.me/theorems/19d6cc4f-62f5-55fd-9487-8f038f1d0041

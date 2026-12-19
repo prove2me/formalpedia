@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_8d.Thm_GlobalTheory_RecT_SphLaw_zelevinskyPolynomialRing
 -- name    : GlobalTheory.RecT.SphLaw.zelevinskyPolynomialRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:35:28.980427+00:00
 -- url     : https://prove2.me/theorems/438d54d3-fcdb-532d-aff9-e9d613454685

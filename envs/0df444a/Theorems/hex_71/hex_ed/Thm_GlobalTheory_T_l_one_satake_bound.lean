@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ed.Thm_GlobalTheory_T_l_one_satake_bound
 -- name    : GlobalTheory.T.l_one_satake_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-19T00:51:19.73597+00:00
 -- url     : https://prove2.me/theorems/71edaeee-a863-5b3b-959b-dd7e7dc9318f

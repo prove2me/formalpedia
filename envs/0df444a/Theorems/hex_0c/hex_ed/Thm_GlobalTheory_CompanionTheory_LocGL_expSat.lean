@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ed.Thm_GlobalTheory_CompanionTheory_LocGL_expSat
 -- name    : GlobalTheory.CompanionTheory.LocGL.expSat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-19T01:04:05.633366+00:00
 -- url     : https://prove2.me/theorems/0cedd0d3-6904-5585-8ca2-f3bfa37e923f

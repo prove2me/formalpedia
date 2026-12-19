@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_71.Thm_UpperTheory_V_Published_exists_hilbertModularForm_congr_one
 -- name    : UpperTheory.V.Published.exists_hilbertModularForm_congr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T18:22:44.888911+00:00
 -- url     : https://prove2.me/theorems/fb71d596-4d4e-5237-9df0-7a9c21238ed6

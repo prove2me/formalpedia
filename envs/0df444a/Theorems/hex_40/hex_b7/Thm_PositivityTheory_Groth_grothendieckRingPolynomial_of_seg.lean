@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b7.Thm_PositivityTheory_Groth_grothendieckRingPolynomial_of_seg
 -- name    : PositivityTheory.Groth.grothendieckRingPolynomial_of_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T18:31:19.326491+00:00
 -- url     : https://prove2.me/theorems/40b7f862-639d-51ce-b1d7-367aae79a493

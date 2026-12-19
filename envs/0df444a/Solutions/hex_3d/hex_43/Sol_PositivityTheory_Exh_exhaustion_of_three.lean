@@ -1,0 +1,64 @@
+-- Prove2me | solution 1 for PositivityTheory.Exh.exhaustion_of_three
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-19T09:41:24.001167+00:00
+-- url     : https://prove2.me/submissions/b2a6646a-7cc7-4485-857e-26e2e29777fe
+
+import Definitions.hex_7b.hex_09.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_ExhaustionOfSteps
+import Definitions.hex_6d.hex_f3.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_IrreducibleAdmissibleGL
+import Definitions.hex_32.hex_9a.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_NotAboveTransGenSelf
+import Definitions.hex_3c.hex_39.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_IsLAddSegmentOfInjectiveOfNotPrecedes
+import Definitions.hex_8b.hex_61.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_JuxtPOfFineUniq
+import Definitions.hex_84.hex_bd.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__LanglandsMultisegments_3817ea712472a9cc
+import Definitions.hex_68.hex_4a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosocleOfContragredientSocleStatement
+import Definitions.hex_ba.hex_23.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContragredientProductIrreducibleStatement
+import Definitions.hex_33.hex_f5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ProductIrreducibleFiniteLengthStatement
+import Definitions.hex_32.hex_00.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ReverseOrderedProductHasSocleStatement
+import Definitions.hex_a8.hex_d1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LanglandsFactorsDualReverseOrderedStatement
+import Definitions.hex_6f.hex_08.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnlinkedCommuteOfIrreducibleStatement
+import Definitions.hex_a8.hex_c2.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LanglandsExhaustionGlStatement
+import Definitions.hex_39.hex_8e.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SquareIntegrableSegments_SegmentProductEquivalence_CsOrderfree
+import Definitions.hex_dc.hex_8f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LanglandsSocleOfOrderFreeStatement
+import Definitions.hex_8e.hex_31.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalLanglandsOfIrreducibleAdmissibleStatement
+import Definitions.hex_88.hex_da.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SegmentJacquetAllStatement
+import Definitions.hex_3b.hex_af.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LanglandsSegmentDualStatement
+import Definitions.hex_bc.hex_8d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IrreducibleSubSegmentProductStatement
+import Definitions.hex_44.hex_04.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SegmentProductWordInShuffleStatement
+import Definitions.hex_3f.hex_e1.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_ExhaustionOfThree
+import Theorems.hex_39.hex_7a.Thm_PositivityTheory_Exh_standardCosocle_of
+import Theorems.hex_37.hex_72.Thm_PositivityTheory_Exh_lSocleGL_of
+import Theorems.hex_d7.hex_3d.Thm_GlobalTheory_T_irreducible_sub_segment_product
+import Theorems.hex_50.hex_b1.Thm_GlobalTheory_T_segment_jacquet_all
+import Theorems.hex_9f.hex_4e.Thm_GlobalTheory_T_segment_product_word_in_shuffle
+import Theorems.hex_c1.hex_af.Thm_PositivityTheory_Exh_cuspEmbP_of_refine
+import Theorems.hex_aa.hex_be.Thm_PositivityTheory_Exh_exhaustion_of_steps
+import Theorems.hex_ad.hex_52.Thm_PositivityTheory_Exh_irreducibleAdmissibleGL
+import Theorems.hex_f4.hex_b6.Thm_PositivityTheory_Exh_juxtP_of_fineUniq
+import Theorems.hex_5e.hex_a3.Thm_PositivityTheory_Exh_linkP
+import Theorems.hex_64.hex_99.Thm_PositivityTheory_Exh_minP
+import Theorems.hex_37.hex_c1.Thm_PositivityTheory_Exh_peelGoodP
+import Theorems.hex_61.hex_61.Thm_PositivityTheory_Exh_suppP
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory.PRep GlobalTheory.SplitWeil GlobalTheory.SmGL GlobalTheory.LocGL GlobalTheory.JHMult Zc
+open PositivityTheory PositivityTheory.Exh
+variable (hZ : GlobalTheory.Published.SegmentRepresentation) (hI : ∀ (k : Type) [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k], GlobalTheory.BZSeg.LUnlinkedIrr k)
+include hZ hI
+namespace PositivityTheory.Exh
+theorem _root_.solution (H : ∀ (k : Type) [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k], MidP k ∧ RefineP k ∧ SwapP k) : GlobalTheory.Published.LanglandsExhaustionGL := by
+  have hA := irreducibleAdmissibleGL
+  refine exhaustion_of_steps fun k _ _ _ _ _ => ?_
+  obtain ⟨hM, hR, hS⟩ := H k
+  have hC := cuspEmbP_of_refine k hR
+  exact ⟨hM, hR, hS, hC, suppP k, juxtP_of_fineUniq hA hM hR hS hC (GlobalTheory.T.segment_product_word_in_shuffle hA (GlobalTheory.T.segment_jacquet_all hA hZ)) (GlobalTheory.T.irreducible_sub_segment_product hA hZ),
+    linkP, minP, peelGoodP (standardCosocle_of hZ hI) (lSocleGL_of hI k) hR⟩
+end PositivityTheory.Exh

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_22.Thm_GlobalTheory_CompanionTheory_BZShell_SwapPair_exists_invariant_pairing
 -- name    : GlobalTheory.CompanionTheory.BZShell.SwapPair.exists_invariant_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:39:24.105674+00:00
 -- url     : https://prove2.me/theorems/082205f8-8328-575a-b648-eb6c1c817584

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_37.Thm_GlobalTheory_CompanionTheory_BZReducible_cusp_times_nu_reducible
 -- name    : GlobalTheory.CompanionTheory.BZReducible.cusp_times_nu_reducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:07:24.170223+00:00
 -- url     : https://prove2.me/theorems/0d37796c-2d88-5995-b2c9-71a8ea3f59b3

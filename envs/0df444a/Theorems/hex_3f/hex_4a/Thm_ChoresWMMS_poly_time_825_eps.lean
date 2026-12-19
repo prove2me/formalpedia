@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_4a.Thm_ChoresWMMS_poly_time_825_eps
 -- name    : ChoresWMMS.poly_time_825_eps
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T01:21:48.796554+00:00
 -- url     : https://prove2.me/theorems/3f4a9cd7-f64d-5539-b88c-a0228ded2107

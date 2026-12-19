@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_7e.Thm_GlobalTheory_langlandsMultisegments_outright
 -- name    : GlobalTheory.langlandsMultisegments_outright
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T18:33:12.886566+00:00
 -- url     : https://prove2.me/theorems/6b7efe72-b82b-58bc-aff5-870e7c0208b6

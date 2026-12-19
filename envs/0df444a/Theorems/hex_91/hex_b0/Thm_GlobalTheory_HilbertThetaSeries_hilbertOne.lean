@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b0.Thm_GlobalTheory_HilbertThetaSeries_hilbertOne
 -- name    : GlobalTheory.HilbertThetaSeries.hilbertOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T18:18:13.645259+00:00
 -- url     : https://prove2.me/theorems/91b0f2da-c790-52f3-9af9-586ea2c8f09f

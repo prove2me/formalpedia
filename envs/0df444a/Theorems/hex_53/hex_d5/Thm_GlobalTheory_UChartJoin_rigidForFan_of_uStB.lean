@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d5.Thm_GlobalTheory_UChartJoin_rigidForFan_of_uStB
 -- name    : GlobalTheory.UChartJoin.rigidForFan_of_uStB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T05:49:51.066482+00:00
 -- url     : https://prove2.me/theorems/53d54700-ebeb-5d3f-a6a6-1c37786dc6e3

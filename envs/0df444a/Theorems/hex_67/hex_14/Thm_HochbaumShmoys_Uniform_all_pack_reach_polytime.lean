@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_14.Thm_HochbaumShmoys_Uniform_all_pack_reach_polytime
 -- name    : HochbaumShmoys.Uniform.all_pack_reach_polytime
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T08:28:09.255839+00:00
 -- url     : https://prove2.me/theorems/67142473-fb54-5f77-9bea-d5510449966d

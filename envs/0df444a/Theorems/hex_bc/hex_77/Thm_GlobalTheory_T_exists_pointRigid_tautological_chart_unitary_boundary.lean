@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_77.Thm_GlobalTheory_T_exists_pointRigid_tautological_chart_unitary_boundary
 -- name    : GlobalTheory.T.exists_pointRigid_tautological_chart_unitary_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T05:34:33.950177+00:00
 -- url     : https://prove2.me/theorems/bc77c369-a20b-5bfc-8109-bd2379e1797c

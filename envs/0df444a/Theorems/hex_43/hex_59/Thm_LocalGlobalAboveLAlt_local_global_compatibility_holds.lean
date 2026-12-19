@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_59.Thm_LocalGlobalAboveLAlt_local_global_compatibility_holds
 -- name    : LocalGlobalAboveLAlt.local_global_compatibility_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:18:23.014635+00:00
 -- url     : https://prove2.me/theorems/43592614-bc24-54a0-9084-0b9cb4b01371

@@ -55773,15 +55773,15 @@
 {"parent": "P2M_UpperTheory_HilbertEisensteinWeightOne_FourierExpansionEisenstein_VanishingLemma_finId_val__330eab3867c5", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_P5meas", "via": ["solution", "statement"]}
 {"parent": "P2M_UpperTheory_HilbertEisensteinWeightOne_FourierExpansionEisenstein_VanishingLemma_finId_val__330eab3867c5", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_HilbertEisenstein_UnitaryTransvectionZeroSecondMemClosure", "via": ["solution", "statement"]}
 {"parent": "P2M_UpperTheory_HilbertEisensteinWeightOne_FourierExpansionEisenstein_VanishingLemma_finId_val__330eab3867c5", "child": "Formalism.FourierDecayAlt.P.NFx4.NO.B1", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_seed_theta_lattice_fixedPointFree", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_seed_theta_lattice_fixedPointFree", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ThetaSeriesHolomorphicQExpansionOfBoundedCoeff", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_seed_theta_lattice_fixedPointFree", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_seed_theta_lattice_fixedPointFree", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ThetaSlashEighthRootOfSquareDet", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_seed_theta_lattice_fixedPointFree", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ThetaTranslateIntegralCongruentOneModPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_seed_theta_lattice_fixedPointFree", "child": "Formalism.FourierDecayAlt.P.NFx4.NO.B1", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_seed_theta_lattice_fixedPointFree", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ExistsSeedThetaLatticeFixedPointFree", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_seed_theta_lattice_fixedPointFree", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ExistsEvenPositiveDefiniteIntMatrixDetSq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_seed_theta_lattice_fixedPointFree", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_EvenPos", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_seed_theta_lattice_fixedPointFree", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_seed_theta_lattice_fixedPointFree", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ThetaSeriesHolomorphicQExpansionOfBoundedCoeff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_seed_theta_lattice_fixedPointFree", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_seed_theta_lattice_fixedPointFree", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ThetaSlashEighthRootOfSquareDet", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_seed_theta_lattice_fixedPointFree", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ThetaTranslateIntegralCongruentOneModPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_seed_theta_lattice_fixedPointFree", "child": "Formalism.FourierDecayAlt.P.NFx4.NO.B1", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_seed_theta_lattice_fixedPointFree", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ExistsSeedThetaLatticeFixedPointFree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_seed_theta_lattice_fixedPointFree", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_ExistsEvenPositiveDefiniteIntMatrixDetSq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_seed_theta_lattice_fixedPointFree", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaussSumFiltrations_EvenPos", "via": ["solution", "statement"]}
 {"parent": "PosNegVotes_PAV", "child": "PosNegVotes_SymmetricUtility", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_HkOfBuilt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_HkOfBuilt", "child": "Formalism.L2.Col.GSD.PosH.good", "via": ["statement"]}
@@ -62714,7 +62714,7 @@
 {"parent": "CVQC_CCZ_9d90f37bbf", "child": "CVQC_CCZ_a272d04878", "via": ["statement"]}
 {"parent": "CVQC_CCZ_9d90f37bbf", "child": "CVQC_Protocol_a13f9c49e3", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp09_k1327", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp05", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp05", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp16_k1830", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsZetaDerivationInertiaCyclotomicAlgebra", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_CyclotomicDvdOfAevalPrimitiveRootInertiaFixedStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsZetaDerivationInertiaCyclotomicAlgebra", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsTowerUnionZetaDerivationModIntegralClosure", "via": ["statement"]}

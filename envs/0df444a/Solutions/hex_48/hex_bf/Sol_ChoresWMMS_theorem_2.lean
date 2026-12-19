@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ChoresWMMS.theorem_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-19T00:11:03.939309+00:00
 -- url     : https://prove2.me/submissions/c7742fcf-8c58-4e64-8702-d1e42e8261c2
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_d9.hex_4e.Thm_ChoresWMMS_wmms_threshold_ptas_polytime
 import Theorems.hex_db.hex_f3.Thm_ChoresWMMS_gap_lp_rounding_polytime

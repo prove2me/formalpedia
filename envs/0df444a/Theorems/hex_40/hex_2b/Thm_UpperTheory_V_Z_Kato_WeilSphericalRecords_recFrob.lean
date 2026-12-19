@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_2b.Thm_UpperTheory_V_Z_Kato_WeilSphericalRecords_recFrob
 -- name    : UpperTheory.V.Z.Kato.WeilSphericalRecords.recFrob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-19T02:47:39.615611+00:00
 -- url     : https://prove2.me/theorems/402bf7fa-47bf-5a1f-9d44-e07b945b3198

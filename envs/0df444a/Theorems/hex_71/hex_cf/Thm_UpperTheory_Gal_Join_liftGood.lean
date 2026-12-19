@@ -1,0 +1,46 @@
+-- Prove2me | Theorems.hex_71.hex_cf.Thm_UpperTheory_Gal_Join_liftGood
+-- name    : UpperTheory.Gal.Join.liftGood
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-12-19T09:58:45.939497+00:00
+-- url     : https://prove2.me/theorems/71cf8d68-8f5f-5466-9eb7-6544dcc98fc6
+-- title:
+--   Join: lift Good
+-- statement:
+--   The Join construction uses the lift Good property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/JacobianTraceQuotients/TorusCharComp.lean#L109-L118
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/JacobianTraceQuotients/TorusCharComp.lean#L109-L118
+
+import Definitions.hex_91.hex_47.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_JacobianTraceQuotients_TraceQuot
+import Definitions.hex_6d.hex_f3.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_IrreducibleAdmissibleGL
+import Definitions.hex_01.hex_b1.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_JacobianTraceQuotients_ImStab
+import Definitions.hex_b9.hex_e6.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_JacobianTraceQuotients_CharDom
+import Definitions.hex_bc.hex_a1.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_JacobianTraceQuotients_TraceExp
+import Definitions.hex_97.hex_2f.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_JacobianTraceQuotients_ExistsCommonEigenvector
+import Definitions.hex_f2.hex_d1.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_JacobianTraceQuotients_ExpSub
+import Definitions.hex_c9.hex_e0.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_JacobianTraceQuotients_ExpLev
+import Definitions.hex_12.hex_bc.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_JacobianTraceQuotients_SubPerm
+import Definitions.hex_cb.hex_40.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_JacobianTraceQuotients_SubQuot
+import Definitions.hex_7d.hex_a4.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_JacobianTraceQuotients_NormDom
+import Definitions.hex_6c.hex_cc.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_LocalDoubleCosets_OfSupportHolds
+import Definitions.hex_3b.hex_63.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_JacobianTraceQuotients_TorusCharComp
+import Theorems.hex_cf.hex_ee.Thm_Formalism_MainNotions_Proposition5Numerics_IsMH_C
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory NumberField IsDedekindDomain Filter ValuativeRel
+open GroundTheory.Global GroundTheory.Global.SemiLocal
+open UpperTheory.ConvolutionTheory UpperTheory.ConvolutionTheory.C UpperTheory.ConvolutionTheory.Loc GlobalTheory.PRep GlobalTheory.CuspRep GlobalTheory.SmGL GlobalTheory.IndefiniteRowSideFullHecke.IwahoriDoubleCosets
+open UpperTheory.Gal.LocD UpperTheory.Gal.InertialTypesAlt.G UpperTheory.Gal.Join
+open scoped Classical
+open UpperTheory UpperTheory.Gal UpperTheory.Gal.Join
+
+theorem UpperTheory.Gal.Join.liftGood (h : CoreId) : LiftGood := by sorry

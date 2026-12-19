@@ -27422,8 +27422,8 @@
 {"parent": "MatroidProphetKW.Single.main_theorem", "child": "MatroidProphetKW_Single_Algorithm", "via": ["solution", "statement"]}
 {"parent": "MatroidProphetKW.Single.main_theorem", "child": "MatroidProphetKW_Single_Online", "via": ["solution", "statement"]}
 {"parent": "MatroidProphetKW.Single.main_theorem", "child": "MatroidProphetKW_Single_Setting", "via": ["solution", "statement"]}
-{"parent": "MatroidProphetKW.Single.property_2", "child": "MatroidProphetKW_Single_Algorithm", "via": ["statement"]}
-{"parent": "MatroidProphetKW.Single.property_2", "child": "MatroidProphetKW_Single_Online", "via": ["statement"]}
+{"parent": "MatroidProphetKW.Single.property_2", "child": "MatroidProphetKW_Single_Algorithm", "via": ["solution", "statement"]}
+{"parent": "MatroidProphetKW.Single.property_2", "child": "MatroidProphetKW_Single_Online", "via": ["solution", "statement"]}
 {"parent": "MatroidProphetKW.Single.property_2", "child": "MatroidProphetKW_Single_Setting", "via": ["statement"]}
 {"parent": "MatroidProphetKW.Single.property_3", "child": "MatroidProphetKW_Single_Algorithm", "via": ["statement"]}
 {"parent": "MatroidProphetKW.Single.property_3", "child": "MatroidProphetKW_Single_Online", "via": ["statement"]}

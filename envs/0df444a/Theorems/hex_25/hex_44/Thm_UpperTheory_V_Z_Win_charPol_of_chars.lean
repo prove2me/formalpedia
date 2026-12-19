@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_44.Thm_UpperTheory_V_Z_Win_charPol_of_chars
 -- name    : UpperTheory.V.Z.Win.charPol_of_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-19T02:19:48.191793+00:00
 -- url     : https://prove2.me/theorems/2544f454-d4a7-5c41-aa57-afa40a7699cf

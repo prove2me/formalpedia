@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_1c.Thm_GlobalTheory_CuspRep_ParLawsT_lawsT
 -- name    : GlobalTheory.CuspRep.ParLawsT.lawsT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:40:26.701169+00:00
 -- url     : https://prove2.me/theorems/b31c3d8b-d155-589e-b8c7-5fa67b699d2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_17.Thm_PositivityTheory_Pf1_CLGD_K_main_holds
 -- name    : PositivityTheory.Pf1.CLGD.K.main_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:04:48.863775+00:00
 -- url     : https://prove2.me/theorems/80178255-db89-52e9-b944-67868593e925

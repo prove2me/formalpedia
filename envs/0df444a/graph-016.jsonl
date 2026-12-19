@@ -20310,11 +20310,11 @@
 {"parent": "GnpColoring.corollary_3_6", "child": "GnpColoring_expect", "via": ["solution", "statement"]}
 {"parent": "GnpColoring.corollary_3_6", "child": "GnpColoring_recolorGrad", "via": ["solution", "statement"]}
 {"parent": "GnpColoring.corollary_3_6", "child": "mm_spectral", "via": ["solution", "statement"]}
-{"parent": "GnpColoring.lemma_3_18", "child": "GnpColoring_IsFeasible", "via": ["statement"]}
-{"parent": "GnpColoring.lemma_3_18", "child": "GnpColoring_IsTreeBlock", "via": ["statement"]}
-{"parent": "GnpColoring.lemma_3_18", "child": "GnpColoring_IsValidPartition", "via": ["statement"]}
-{"parent": "GnpColoring.lemma_3_18", "child": "GnpColoring_PortCovBound", "via": ["statement"]}
-{"parent": "GnpColoring.lemma_3_18", "child": "GnpColoring_blocks", "via": ["statement"]}
+{"parent": "GnpColoring.lemma_3_18", "child": "GnpColoring_IsFeasible", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.lemma_3_18", "child": "GnpColoring_IsTreeBlock", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.lemma_3_18", "child": "GnpColoring_IsValidPartition", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.lemma_3_18", "child": "GnpColoring_PortCovBound", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.lemma_3_18", "child": "GnpColoring_blocks", "via": ["solution", "statement"]}
 {"parent": "GnpColoring.lemma_3_23", "child": "GnpColoring_IsFeasible", "via": ["statement"]}
 {"parent": "GnpColoring.lemma_3_23", "child": "GnpColoring_IsUnicyclicBlock", "via": ["statement"]}
 {"parent": "GnpColoring.lemma_3_23", "child": "GnpColoring_IsValidPartition", "via": ["statement"]}

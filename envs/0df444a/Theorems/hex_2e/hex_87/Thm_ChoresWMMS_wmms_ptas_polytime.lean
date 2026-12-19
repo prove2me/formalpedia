@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_87.Thm_ChoresWMMS_wmms_ptas_polytime
 -- name    : ChoresWMMS.wmms_ptas_polytime
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T00:22:39.136962+00:00
 -- url     : https://prove2.me/theorems/2e87b74f-623e-52b7-8952-33ad490dafd6

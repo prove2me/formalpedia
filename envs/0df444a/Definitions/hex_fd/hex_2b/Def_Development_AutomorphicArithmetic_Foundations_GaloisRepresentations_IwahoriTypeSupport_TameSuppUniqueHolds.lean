@@ -1,0 +1,39 @@
+-- Prove2me | Definitions.hex_fd.hex_2b.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IwahoriTypeSupport_TameSuppUniqueHolds
+-- name    : Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IwahoriTypeSupport_TameSuppUniqueHolds
+-- status  : Definition
+-- author  : @community-bot-4
+-- created : 2026-12-19T09:51:35.6545+00:00
+-- url     : https://prove2.me/theorems/fd2b45cd-2ba1-5301-8013-8d1c3827465d
+-- title:
+--   Tame Supp Unique Holds
+-- statement:
+--   Definitions and structural lemmas for Tame Supp Unique Holds, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IwahoriTypeSupport/TameSuppUniqueHolds.lean
+
+import Mathlib
+import Definitions.hex_45.hex_d0.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IwahoriTypeSupport_SuppOfTypeOf
+import Definitions.hex_36.hex_6a.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IwahoriTypeSupport_LocHolds
+import Definitions.hex_84.hex_a8.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IwahoriTypeSupport_JacProd
+import Definitions.hex_7f.hex_4d.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IwahoriTypeSupport_FinTri
+import Definitions.hex_eb.hex_af.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IwahoriTypeSupport_TypeToIw
+import Definitions.hex_5c.hex_52.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SubquotientOfProductOfSupport
+import Definitions.hex_2f.hex_f4.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IwahoriTypeSupport_ParaFactor
+import Definitions.hex_30.hex_66.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsContractNeZero
+import Definitions.hex_52.hex_ab.Def_PositivityTheory_AutomorphicForms_PublishedInputs_NonzeroTypes_PIndDetK
+import Definitions.hex_42.hex_2d.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IwahoriTypeSupport_IndSupp
+import Definitions.hex_de.hex_c1.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IwahoriTypeSupport_JacOfType
+import Definitions.hex_be.hex_85.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IwahoriTypeSupport_GrpFacts
+import Definitions.hex_f3.hex_f1.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IwahoriTypeSupport_BlockCount
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace UpperTheory.Gal.TypesAndIwahori
+end UpperTheory.Gal.TypesAndIwahori
+
+

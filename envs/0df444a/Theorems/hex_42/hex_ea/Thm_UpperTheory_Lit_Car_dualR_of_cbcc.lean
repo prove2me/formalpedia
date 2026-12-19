@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ea.Thm_UpperTheory_Lit_Car_dualR_of_cbcc
 -- name    : UpperTheory.Lit.Car.dualR_of_cbcc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-19T02:24:13.473809+00:00
 -- url     : https://prove2.me/theorems/42ea51f3-c487-5440-91cc-ec0376839f2a

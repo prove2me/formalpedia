@@ -1,0 +1,296 @@
+-- Prove2me | solution 1 for MixedPB.theorem_3_one_project_discrete_group_criterion
+-- status  : ACCEPTED   (prove)
+-- author  : @Shuze Chen
+-- created : 2026-12-19T10:58:29.70317+00:00
+-- url     : https://prove2.me/submissions/6bbff8f5-c008-41c1-9136-b9de3eaaee01
+
+import Theorems.hex_fc.hex_ee.Thm_MixedPB_equal_split_low_support_payments_lt_rejected_cost
+import Theorems.hex_27.hex_6b.Thm_MixedPB_mes_ejr_plus_core_individual
+import Definitions.hex_b5.hex_6b.Def_MixedPB_EqualSplit
+import Definitions.hex_8d.hex_c8.Def_MixedPB_MinShare
+
+set_option autoImplicit false
+
+namespace MixedPB.T3Disc
+
+open MixedPB
+
+variable {n : ℕ} {P : Type*} [Fintype P] [DecidableEq P]
+
+theorem vs_eq (I : Instance n P) (i : Fin n) (S : Finset P) :
+    voterSatisfaction I I.cost i S = costSatisfaction I i S := by
+  unfold voterSatisfaction costSatisfaction costSet
+  rw [← Finset.sum_filter, Finset.filter_mem_eq_inter]
+
+/-- Peeling lemma with a size-dependent threshold `f`. -/
+theorem peel_bound {ι : Type*} [DecidableEq ι] (ℓ : ι → ℝ) (hℓ : ∀ i, 0 ≤ ℓ i)
+    (f : ℕ → ℝ) : ∀ (m : ℕ) (N : Finset ι), N.card = m →
+      (∀ S ⊆ N, S.Nonempty → ∃ i ∈ S, f S.card ≤ ℓ i) →
+      ∑ j ∈ Finset.range m, max 0 (f (j + 1)) ≤ ∑ i ∈ N, ℓ i := by
+  intro m
+  induction m with
+  | zero =>
+      intro N _ _
+      simp only [Finset.range_zero, Finset.sum_empty]
+      exact Finset.sum_nonneg fun i _ => hℓ i
+  | succ m ih =>
+      intro N hN hP
+      have hne : N.Nonempty := by rw [← Finset.card_pos, hN]; omega
+      obtain ⟨i0, hi0, hle⟩ := hP N subset_rfl hne
+      rw [hN] at hle
+      have hcard : (N.erase i0).card = m := by rw [Finset.card_erase_of_mem hi0, hN]; rfl
+      have hP' : ∀ S ⊆ N.erase i0, S.Nonempty → ∃ i ∈ S, f S.card ≤ ℓ i :=
+        fun S hS hSne => hP S (hS.trans (Finset.erase_subset _ _)) hSne
+      have h1 := ih (N.erase i0) hcard hP'
+      rw [Finset.sum_range_succ, ← Finset.add_sum_erase N ℓ hi0]
+      have h2 : max 0 (f (m + 1)) ≤ ℓ i0 := max_le (hℓ i0) hle
+      linarith
+
+/-- Low-support Equal-Split payment of voter `i`, relative to project `p`. -/
+noncomputable def low (I : Instance n P) (pre : Finset P) (p : P) (i : Fin n) : ℝ :=
+  ∑ q ∈ (pre.filter fun q => (supporters I q).card < (supporters I p).card) ∩ I.approvals i,
+    I.cost q / ((supporters I q).card : ℝ)
+
+theorem low_nonneg (I : Instance n P) (pre : Finset P) (p : P) (i : Fin n) :
+    0 ≤ low I pre p i :=
+  Finset.sum_nonneg fun q _ => div_nonneg (I.cost_pos q).le (Nat.cast_nonneg _)
+
+/-- For a group size `g ≤ |N_p|`: `g π_i ≤ c(A_i ∩ P₀) + g · low_i`. -/
+theorem pay_bound (I : Instance n P) (pre : Finset P) (p : P) (i : Fin n) (g : ℕ)
+    (hg : g ≤ (supporters I p).card) :
+    (g : ℝ) * equalSplitPayment I pre i ≤
+      costSet I (pre ∩ I.approvals i) + (g : ℝ) * low I pre p i := by
+  have hlow : low I pre p i = ∑ q ∈ pre ∩ I.approvals i,
+      (if (supporters I q).card < (supporters I p).card then
+        I.cost q / ((supporters I q).card : ℝ) else 0) := by
+    unfold low
+    rw [← Finset.sum_filter]
+    congr 1
+    ext q; simp only [Finset.mem_filter, Finset.mem_inter]; tauto
+  rw [hlow]
+  unfold equalSplitPayment costSet
+  rw [Finset.mul_sum, Finset.mul_sum, ← Finset.sum_add_distrib]
+  apply Finset.sum_le_sum
+  intro q _
+  have hc := (I.cost_pos q).le
+  set m := (supporters I q).card with hm
+  by_cases hlt : m < (supporters I p).card
+  · rw [if_pos hlt]; linarith
+  · rw [if_neg hlt, mul_zero, add_zero]
+    have hgm : g ≤ m := by omega
+    rcases Nat.eq_zero_or_pos m with h0 | hpos
+    · have : g = 0 := by omega
+      subst this; simp [hc]
+    · have hmpos : (0 : ℝ) < m := by exact_mod_cast hpos
+      have hgm' : (g : ℝ) ≤ m := by exact_mod_cast hgm
+      rw [mul_div_assoc', div_le_iff₀ hmpos]
+      nlinarith
+
+/-- For `1 ≤ g ≤ |N_p|`: `g π_i ≤ c(A_i ∩ P₀) + (g - 1) low_i`. -/
+theorem pay_bound2 (I : Instance n P) (pre : Finset P) (p : P) (i : Fin n) (g : ℕ)
+    (hg1 : 1 ≤ g) (hg : g ≤ (supporters I p).card) :
+    (g : ℝ) * equalSplitPayment I pre i ≤
+      costSet I (pre ∩ I.approvals i) + ((g : ℝ) - 1) * low I pre p i := by
+  have hlow : low I pre p i = ∑ q ∈ pre ∩ I.approvals i,
+      (if (supporters I q).card < (supporters I p).card then
+        I.cost q / ((supporters I q).card : ℝ) else 0) := by
+    unfold low
+    rw [← Finset.sum_filter]
+    congr 1
+    ext q; simp only [Finset.mem_filter, Finset.mem_inter]; tauto
+  rw [hlow]
+  unfold equalSplitPayment costSet
+  rw [Finset.mul_sum, Finset.mul_sum, ← Finset.sum_add_distrib]
+  apply Finset.sum_le_sum
+  intro q _
+  have hc := (I.cost_pos q).le
+  have hg1R : (1 : ℝ) ≤ g := by exact_mod_cast hg1
+  set m := (supporters I q).card with hm
+  rcases Nat.eq_zero_or_pos m with h0 | hpos
+  · have : (m : ℝ) = 0 := by exact_mod_cast h0
+    rw [this, div_zero, mul_zero]
+    split_ifs <;> nlinarith
+  have hmpos : (0 : ℝ) < m := by exact_mod_cast hpos
+  have hm1 : (1 : ℝ) ≤ m := by exact_mod_cast hpos
+  have hcm : I.cost q / m ≤ I.cost q := div_le_self hc hm1
+  have hcm0 : 0 ≤ I.cost q / m := div_nonneg hc hmpos.le
+  by_cases hgm : g ≤ m
+  · have hgm' : (g : ℝ) ≤ m := by exact_mod_cast hgm
+    have : (g : ℝ) * (I.cost q / m) ≤ I.cost q := by
+      rw [mul_div_assoc', div_le_iff₀ hmpos]; nlinarith
+    split_ifs <;> nlinarith
+  · have hlt : m < (supporters I p).card := by omega
+    rw [if_pos hlt]
+    nlinarith
+
+
+theorem low_le_cost (I : Instance n P) (pre : Finset P) (p : P) (i : Fin n) :
+    low I pre p i ≤ costSet I (pre ∩ I.approvals i) := by
+  unfold low costSet
+  calc ∑ q ∈ (pre.filter fun q => (supporters I q).card < (supporters I p).card) ∩ I.approvals i,
+        I.cost q / ((supporters I q).card : ℝ)
+      ≤ ∑ q ∈ (pre.filter fun q => (supporters I q).card < (supporters I p).card) ∩ I.approvals i,
+        I.cost q := by
+        apply Finset.sum_le_sum
+        intro q _
+        have hc := (I.cost_pos q).le
+        rcases Nat.eq_zero_or_pos (supporters I q).card with h0 | hpos
+        · rw [h0]; simp [hc]
+        · exact div_le_self hc (by exact_mod_cast hpos)
+    _ ≤ ∑ q ∈ pre ∩ I.approvals i, I.cost q := by
+        apply Finset.sum_le_sum_of_subset_of_nonneg
+        · intro q hq
+          rw [Finset.mem_inter, Finset.mem_filter] at hq
+          exact Finset.mem_inter.2 ⟨hq.1.1, hq.2⟩
+        · intro q _ _; exact (I.cost_pos q).le
+
+end MixedPB.T3Disc
+
+open MixedPB MixedPB.T3Disc in
+theorem solution {n : ℕ} {P : Type*} [Fintype P] [DecidableEq P]
+    (I : Instance n P) (v : GreedyVariant) (B_G : ℝ) (hBG : 0 ≤ B_G)
+    (pre Pstar : Finset P) (α αE : ℝ) (π b : Fin n → ℝ)
+    (hgreedy : IsGreedyOutcome I v B_G ∅ pre)
+    (hequal : IsEqualSplitPayment I pre π)
+    (hprofile : IsPreallocationProfile I pre α π b)
+    (hmin : IsMinimumVoterBudgetShare I π b αE)
+    (hmes : IsCostMESOutcome I pre b Pstar)
+    (N' : Finset (Fin n)) (hg2 : 2 ≤ N'.card)
+    (q : P) (hq : q ∈ commonApproved I N' \ Pstar) (γ : ℝ)
+    (hcrit : γ * (N'.card : ℝ) - ((N'.card : ℝ) - γ * (N'.card : ℝ)) / ((N'.card : ℝ) - 1) ≤
+      ∑ j ∈ Finset.range (N'.card - 1),
+        max 0 (((j : ℝ) + 2 - γ * (N'.card : ℝ)) / ((j : ℝ) + 1))) :
+    ∃ i ∈ N', αE * γ * (N'.card : ℝ) * I.budget / (n : ℝ) <
+      costSatisfaction I i Pstar + I.cost q := by
+  obtain ⟨L, ⟨hL1, ⟨j0, hj0⟩⟩, hαE⟩ := hmin
+  have hb0 : ∀ i, 0 ≤ b i := hprofile.2.2.1.1
+  have hπ0 : ∀ i, 0 ≤ π i := hprofile.2.1.1
+  have hL0 : 0 ≤ L := by rw [← hj0]; linarith [hb0 j0, hπ0 j0]
+  have hnpos : (0 : ℝ) < n := by exact_mod_cast I.n_pos
+  have hB := I.budget_pos
+  set g := N'.card with hg
+  have hne : N'.Nonempty := by rw [← Finset.card_pos]; omega
+  have hg2R : (2 : ℝ) ≤ g := by exact_mod_cast hg2
+  set A : ℝ := γ * (g : ℝ) * L with hAdef
+  have hthr : αE * γ * (g : ℝ) * I.budget / (n : ℝ) = A := by
+    rw [hαE, hAdef]; field_simp
+  rw [hthr]
+  have hx := hq
+  rw [Finset.mem_sdiff, commonApproved, Finset.mem_filter] at hx
+  have hN'p : N' ⊆ supporters I q := fun i hi => by
+    simp [supporters]; exact hx.1.2 i hi
+  obtain ⟨u, hrun, hterm, hch⟩ := hmes
+  have hmono : ∀ s t : MESState n P, MESRun I I.cost s t → s.chosen ⊆ t.chosen := by
+    intro s t hst
+    induction hst with
+    | refl s => exact le_rfl
+    | step s t u q ρ _ ht _ ih =>
+      subst ht; exact (Finset.subset_insert _ _).trans ih
+  have hpreP : pre ⊆ Pstar := by rw [← hch]; exact hmono _ _ hrun
+  have hxpre : q ∉ pre := fun hpre => hx.2 (hpreP hpre)
+  have hlow : ∑ i, low I pre q i < I.cost q := by
+    have := equal_split_low_support_payments_lt_rejected_cost I v B_G ∅ pre hgreedy
+      (by simp [costSet]; exact hBG) q hxpre
+    simpa [low] using this
+  have hcq := I.cost_pos q
+  by_contra hcon
+  push_neg at hcon
+  have hsat0 : ∀ m, 0 ≤ costSatisfaction I m Pstar :=
+    fun m => Finset.sum_nonneg fun q _ => (I.cost_pos q).le
+  have hpre_le : ∀ i, costSatisfaction I i pre ≤ costSatisfaction I i Pstar := by
+    intro i
+    unfold costSatisfaction costSet
+    exact Finset.sum_le_sum_of_subset_of_nonneg (Finset.inter_subset_inter_right hpreP)
+      (fun p _ _ => (I.cost_pos p).le)
+  have hlsat : ∀ i, low I pre q i ≤ costSatisfaction I i Pstar := by
+    intro i
+    have := low_le_cost I pre q i
+    have hsat : costSet I (pre ∩ I.approvals i) = costSatisfaction I i pre := rfl
+    rw [hsat] at this; linarith [hpre_le i]
+  -- subgroup property
+  have hprop : ∀ S ⊆ N', S.Nonempty →
+      ∃ i ∈ S, (S.card : ℝ) * L - A < ((S.card : ℝ) - 1) * low I pre q i := by
+    intro S hSN' hSne
+    by_contra hS
+    push_neg at hS
+    apply mes_ejr_plus_core_individual I pre b hb0 u hrun hterm q (by rw [hch]; exact hx.2)
+      S hSne (hSN'.trans hN'p)
+    intro i hi
+    have hiN' := hSN' hi
+    rw [vs_eq, vs_eq, hch]
+    have hs1 : 1 ≤ S.card := Finset.card_pos.2 hSne
+    have hsp : S.card ≤ (supporters I q).card :=
+      Finset.card_le_card (hSN'.trans hN'p)
+    have hpb := pay_bound2 I pre q i S.card hs1 hsp
+    have hπi : π i = equalSplitPayment I pre i := by rw [hequal]
+    rw [← hπi] at hpb
+    have hsat : costSet I (pre ∩ I.approvals i) = costSatisfaction I i pre := rfl
+    rw [hsat] at hpb
+    have hc := hcon i hiN'
+    have hLi := hL1 i
+    have hSpos : (0 : ℝ) ≤ S.card := Nat.cast_nonneg _
+    have hSb : (S.card : ℝ) * L ≤ (S.card : ℝ) * π i + (S.card : ℝ) * b i := by
+      have := mul_le_mul_of_nonneg_left hLi hSpos
+      linarith
+    have := hS i hi
+    linarith
+  -- L > 0
+  have hLpos : 0 < L := by
+    rcases hL0.lt_or_eq with h | h
+    · exact h
+    · exfalso
+      obtain ⟨m0, hm0⟩ := hne
+      have := hcon m0 hm0
+      rw [hAdef, ← h, mul_zero] at this
+      linarith [hsat0 m0]
+  -- threshold function
+  set f : ℕ → ℝ := fun s => ((s : ℝ) * L - A) / ((s : ℝ) - 1) with hfdef
+  have hfprop : ∀ S ⊆ N', S.Nonempty → ∃ i ∈ S, f S.card ≤ low I pre q i := by
+    intro S hSN' hSne
+    obtain ⟨i, hi, hlt⟩ := hprop S hSN' hSne
+    refine ⟨i, hi, ?_⟩
+    have hs1 : 1 ≤ S.card := Finset.card_pos.2 hSne
+    rcases Nat.eq_or_lt_of_le hs1 with h1 | h2
+    · rw [hfdef]; simp only; rw [← h1]; simp [low_nonneg]
+    · have hs2 : (1 : ℝ) < S.card := by exact_mod_cast h2
+      rw [hfdef]; simp only
+      rw [div_le_iff₀ (by linarith)]
+      linarith
+  have hpeel := peel_bound (low I pre q) (low_nonneg I pre q) f g N' rfl hfprop
+  have hsub : ∑ i ∈ N', low I pre q i ≤ ∑ i, low I pre q i :=
+    Finset.sum_le_sum_of_subset_of_nonneg (Finset.subset_univ _)
+      (fun i _ _ => low_nonneg I pre q i)
+  -- top voter
+  obtain ⟨i0, hi0, hlt0⟩ := hprop N' subset_rfl hne
+  have hc0 := hcon i0 hi0
+  have hl0 := hlsat i0
+  have hg1 : (0 : ℝ) < (g : ℝ) - 1 := by linarith
+  have htop : I.cost q < A - f g := by
+    rw [hfdef]; simp only
+    have : ((g : ℝ) * L - A) / ((g : ℝ) - 1) < low I pre q i0 := by
+      rw [div_lt_iff₀ hg1]; linarith
+    linarith
+  -- reindex the peeled sum
+  obtain ⟨m, hm⟩ : ∃ m, g = m + 1 := ⟨g - 1, by omega⟩
+  have hreidx : ∑ j ∈ Finset.range g, max 0 (f (j + 1)) =
+      L * ∑ j ∈ Finset.range (g - 1),
+        max 0 (((j : ℝ) + 2 - γ * (g : ℝ)) / ((j : ℝ) + 1)) := by
+    rw [hm, Finset.sum_range_succ', Nat.add_sub_cancel, Finset.mul_sum]
+    have h0 : f (0 + 1) = 0 := by rw [hfdef]; simp
+    rw [h0, max_self, add_zero]
+    refine Finset.sum_congr rfl fun j _ => ?_
+    rw [mul_max_of_nonneg _ _ hLpos.le, mul_zero]
+    congr 1
+    rw [hfdef]; simp only
+    have hj : (0 : ℝ) < (j : ℝ) + 1 := by positivity
+    push_cast
+    rw [hAdef, hm]; push_cast
+    field_simp
+    ring
+  have htopeq : A - f g = L * (γ * (g : ℝ) - ((g : ℝ) - γ * (g : ℝ)) / ((g : ℝ) - 1)) := by
+    rw [hfdef]; simp only
+    rw [hAdef]
+    field_simp
+  have hcritL := mul_le_mul_of_nonneg_left hcrit hLpos.le
+  rw [← htopeq, ← hreidx] at hcritL
+  linarith

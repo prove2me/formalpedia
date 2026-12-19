@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b8.Thm_GlobalTheory_T_open_first_parameters_of_hypothesesUE
 -- name    : GlobalTheory.T.open_first_parameters_of_hypothesesUE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-19T08:54:05.814284+00:00
 -- url     : https://prove2.me/theorems/b1b8a498-f907-599f-8ab1-db9d44a47dd8

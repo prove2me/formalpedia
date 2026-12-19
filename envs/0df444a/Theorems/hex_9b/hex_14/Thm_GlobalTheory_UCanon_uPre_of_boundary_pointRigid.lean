@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_14.Thm_GlobalTheory_UCanon_uPre_of_boundary_pointRigid
 -- name    : GlobalTheory.UCanon.uPre_of_boundary_pointRigid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T05:37:38.789629+00:00
 -- url     : https://prove2.me/theorems/9b1454ba-27d3-5ee5-bc28-c48af361d92e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_40.Thm_UpperTheory_Lit_Car_dualR_of_wbc
 -- name    : UpperTheory.Lit.Car.dualR_of_wbc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-19T02:27:57.063722+00:00
 -- url     : https://prove2.me/theorems/8040a0cf-e98d-5ca6-a21b-99d6a96c1da1

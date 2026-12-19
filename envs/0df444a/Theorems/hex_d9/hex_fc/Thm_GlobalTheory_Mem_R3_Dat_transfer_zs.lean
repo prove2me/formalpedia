@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_fc.Thm_GlobalTheory_Mem_R3_Dat_transfer_zs
 -- name    : GlobalTheory.Mem.R3.Dat.transfer_zs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-19T01:15:35.906984+00:00
 -- url     : https://prove2.me/theorems/d9fc5c6a-3a59-5782-a256-8a67d8db6a8c
