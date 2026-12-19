@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_19.Thm_LinearSAT_linear_recognizer
 -- name    : LinearSAT.linear_recognizer
--- status  : Open
+-- status  : Proved
 -- author  : @kaoru123XD
 -- created : 2026-12-19T01:10:58.059817+00:00
 -- url     : https://prove2.me/theorems/f9196c6e-9213-5a8e-a487-aa6f9b42fa8d

@@ -66734,14 +66734,14 @@
 {"parent": "GlobalTheory.LFun.singleAt_add", "child": "Formalism_LocalToGlobal_IndefiniteReal_ScalarOnPartsFull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LFun.singleAt_add", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_EqPlaceIdemOfIsPrimeIdem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LFun.singleAt_add", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsSatVecUOfDiag", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ProdIota.prodIotaRev", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EquivContra", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ProdIota.prodIotaRev", "child": "Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_UnlinkedIrreducibility_ProdIotaRev", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ProdIota.prodIotaRev", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ProductReverseContragredientHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ProdIota.prodIotaRev", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IrreducibleAdmissibleGL_69e19a0de021488a", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ProdIota.prodIotaRev", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DualClassTwistNeg", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ProdIota.prodIotaRev", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MultiProdCompInvTranspose", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ProdIota.prodIotaRev", "child": "BuildAid_D3", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ProdIota.prodIotaRev", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ProductRepresentationReorderEquiv", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ProdIota.prodIotaRev", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EquivContra", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ProdIota.prodIotaRev", "child": "Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_UnlinkedIrreducibility_ProdIotaRev", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ProdIota.prodIotaRev", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ProductReverseContragredientHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ProdIota.prodIotaRev", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IrreducibleAdmissibleGL_69e19a0de021488a", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ProdIota.prodIotaRev", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DualClassTwistNeg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ProdIota.prodIotaRev", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MultiProdCompInvTranspose", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ProdIota.prodIotaRev", "child": "BuildAid_D3", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ProdIota.prodIotaRev", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ProductRepresentationReorderEquiv", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_k1645", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsSubquotientProdReorderedCuspSupportStatement", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_ExistsCellOfIsSubquotient", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsSubquotientProdReorderedCuspSupportStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_InSupportOfIsSubquotient", "via": ["statement"]}

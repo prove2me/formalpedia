@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_c6.Thm_CrystallineSemistableComparison_cstSmooth
 -- name    : CrystallineSemistableComparison.cstSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-19T05:52:52.43737+00:00
 -- url     : https://prove2.me/theorems/07c639d9-4f41-56d7-b87c-375123b9f597

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f4.Thm_McFadden1974_MLE_concaveOn_L_and_critical_point_max
 -- name    : McFadden1974.MLE.concaveOn_L_and_critical_point_max
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T04:04:19.01688+00:00
 -- url     : https://prove2.me/theorems/f4f4a9c7-580e-4717-9235-9a3b1dc2b872

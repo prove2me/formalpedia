@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_39.Thm_AxiomaticProportionality_proposition_19_npr_profile
 -- name    : AxiomaticProportionality.proposition_19_npr_profile
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:39:01.963364+00:00
 -- url     : https://prove2.me/theorems/c5396ac4-a710-5f9b-ba91-0c5036c6a69c

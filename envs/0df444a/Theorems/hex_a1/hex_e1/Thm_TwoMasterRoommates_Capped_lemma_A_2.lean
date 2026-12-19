@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e1.Thm_TwoMasterRoommates_Capped_lemma_A_2
 -- name    : TwoMasterRoommates.Capped.lemma_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T09:51:19.802543+00:00
 -- url     : https://prove2.me/theorems/a1e1130b-2cf8-445b-b39e-fdd039c81689

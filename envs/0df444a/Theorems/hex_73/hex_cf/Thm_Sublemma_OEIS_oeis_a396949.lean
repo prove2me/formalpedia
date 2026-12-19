@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_cf.Thm_Sublemma_OEIS_oeis_a396949
 -- name    : Sublemma.OEIS.oeis_a396949
--- status  : Open
+-- status  : Disproved
 -- author  : @1-13rm0d
 -- created : 2026-12-17T13:06:44.231219+00:00
 -- url     : https://prove2.me/theorems/73cf8be3-8c15-5533-baef-5920d0e4b076

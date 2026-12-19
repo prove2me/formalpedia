@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SharedBregman20261210.interior_one_scale
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Somehow
 -- created : 2026-12-10T20:34:25.655841+00:00
 -- url     : https://prove2.me/submissions/a0b087c6-e800-4473-8874-409874281217
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a7.Thm_AxiomaticProportionality_proposition_18_ejr_plus_ex_pareto
 -- name    : AxiomaticProportionality.proposition_18_ejr_plus_ex_pareto
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:39:00.738678+00:00
 -- url     : https://prove2.me/theorems/11a7221c-ce2a-5c5f-8fa8-bcd5aa8ed1e4

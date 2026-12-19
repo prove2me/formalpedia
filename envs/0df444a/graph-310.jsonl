@@ -58147,7 +58147,7 @@
 {"parent": "GlobalTheory.LocM.StepMono.holds_of_isMap", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StepHoldsOfMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocM.StepMono.holds_of_isMap", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_EpsZeroCompOfIsTanAtG", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocM.StepMono.holds_of_isMap", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsCommonModOfIsDiag", "via": ["solution", "statement"]}
-{"parent": "Nishibuchi2026.lemma1", "child": "Nishibuchi2026_Defs", "via": ["statement"]}
+{"parent": "Nishibuchi2026.lemma1", "child": "Nishibuchi2026_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.HTLift.spMap_comp_spMap", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.HTLift.spMap_comp_spMap", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.HTLift.spMap_comp_spMap", "child": "GlobalTheory.RigidGeneric.Pulls.comp", "via": ["solution", "statement"]}

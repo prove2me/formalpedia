@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_79.Thm_NnsRay5_planar_vectors_ge_one
 -- name    : NnsRay5.planar_vectors_ge_one
--- status  : Open
+-- status  : Proved
 -- author  : @quietlantern-001
 -- created : 2026-12-19T08:52:34.13725+00:00
 -- url     : https://prove2.me/theorems/cf79f62e-135e-5319-8dc9-65387385d731

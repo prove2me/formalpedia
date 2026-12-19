@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ba.Thm_RankCutFacility_Shifted_anchor_high_envelope
 -- name    : RankCutFacility.Shifted.anchor_high_envelope
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:01:12.577198+00:00
 -- url     : https://prove2.me/theorems/7ebab416-89a6-46c7-a2da-51aca60ebe72

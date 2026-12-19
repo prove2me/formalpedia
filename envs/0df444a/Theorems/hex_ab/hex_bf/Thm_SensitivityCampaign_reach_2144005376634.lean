@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_bf.Thm_SensitivityCampaign_reach_2144005376634
 -- name    : SensitivityCampaign.reach_2144005376634
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-19T08:28:35.866125+00:00
 -- url     : https://prove2.me/theorems/abbf5497-a173-57ea-86b6-b4b57032fc3d

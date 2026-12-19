@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_be.Thm_KRS2010_theorem11
 -- name    : KRS2010.theorem11
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T22:31:20.062147+00:00
 -- url     : https://prove2.me/theorems/b7be9336-fe97-5662-91f6-0b50439cfcbb

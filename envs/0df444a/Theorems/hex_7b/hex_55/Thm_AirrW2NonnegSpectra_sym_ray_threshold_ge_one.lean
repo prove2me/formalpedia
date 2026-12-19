@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_55.Thm_AirrW2NonnegSpectra_sym_ray_threshold_ge_one
 -- name    : AirrW2NonnegSpectra.sym_ray_threshold_ge_one
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-18T18:32:47.048765+00:00
 -- url     : https://prove2.me/theorems/7b558335-5125-5c7a-b803-95efdd52a2b2

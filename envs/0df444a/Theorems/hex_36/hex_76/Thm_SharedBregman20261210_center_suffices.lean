@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_76.Thm_SharedBregman20261210_center_suffices
 -- name    : SharedBregman20261210.center_suffices
--- status  : Open
+-- status  : Proved
 -- author  : @Somehow
 -- created : 2026-12-10T10:33:59.846906+00:00
 -- url     : https://prove2.me/theorems/3676025c-402b-56e0-baaa-4605a96a052a

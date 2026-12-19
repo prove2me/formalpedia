@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9e.Thm_SpeedScaling_AVR_realize_allocation
 -- name    : SpeedScaling.AVR.realize_allocation
--- status  : Open
+-- status  : Proved
 -- author  : @quietlantern-001
 -- created : 2026-12-19T09:10:32.778027+00:00
 -- url     : https://prove2.me/theorems/979e5df1-1551-505b-9e82-9e9a8030aa4d

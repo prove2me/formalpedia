@@ -38226,10 +38226,10 @@
 {"parent": "CVQKD.Fock.normalizedCoherent_copy_split", "child": "CVQKD_Fock_Coherent", "via": ["solution", "statement"]}
 {"parent": "CVQKD.Fock.normalizedCoherent_copy_split", "child": "CVQKD_Fock_Occupation", "via": ["solution", "statement"]}
 {"parent": "CVQKD.Fock.normalizedCoherent_copy_split", "child": "CVQKD_Fock_CopyTensor", "via": ["solution", "statement"]}
-{"parent": "CrystallineSemistableComparison.cstSmooth_of_side", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SumCoord", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.cstSmooth_of_side", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_AdicCyclicCup_LAdicPassageNarrowDuality", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.cstSmooth_of_side", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_CstSmooth2", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.cstSmooth_of_side", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_CstSmoothOfP", "via": ["statement"]}
+{"parent": "CrystallineSemistableComparison.cstSmooth_of_side", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SumCoord", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.cstSmooth_of_side", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_AdicCyclicCup_LAdicPassageNarrowDuality", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.cstSmooth_of_side", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_CstSmooth2", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.cstSmooth_of_side", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_CstSmoothOfP", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp04_k0472", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp04_k1025", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp04_k1776", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -43488,8 +43488,8 @@
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.MainGeometryFinal.LowCell10.coverage_part12", "child": "HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Checks_MainGeometryFinal_LowCell10Final", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.MainGeometryFinal.LowCell10.coverage_part12", "child": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.MainGeometryFinal.LowCell10.tetra5", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.MainGeometryFinal.LowCell10.coverage_part12", "child": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.MainGeometryFinal.LowCell10.tetra4", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.exists_uniform_expDecay_fderiv_sub_trivialCylinder", "child": "FiniteEnergyPlane_Asymptotics", "via": ["statement"]}
-{"parent": "FiniteEnergyPlane.exists_uniform_expDecay_fderiv_sub_trivialCylinder", "child": "FiniteEnergyPlane_Winding", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.exists_uniform_expDecay_fderiv_sub_trivialCylinder", "child": "FiniteEnergyPlane_Asymptotics", "via": ["solution", "statement"]}
+{"parent": "FiniteEnergyPlane.exists_uniform_expDecay_fderiv_sub_trivialCylinder", "child": "FiniteEnergyPlane_Winding", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp05_k1363b", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp05_k1546b", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.G1.PadicUnitNorm_holds", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_PAdicHensel_PLocFour", "via": ["solution", "statement"]}
@@ -55402,10 +55402,10 @@
 {"parent": "Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_SatPair", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_RDualC", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_SatPair", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp14_k0882", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.graphDbarOp_capture_of_isExpC1Close_loopClose_puncturedDisk", "child": "FiniteEnergyPlane_ExpC1Close", "via": ["statement"]}
-{"parent": "FiniteEnergyPlane.graphDbarOp_capture_of_isExpC1Close_loopClose_puncturedDisk", "child": "FiniteEnergyPlane_GraphChart", "via": ["statement"]}
-{"parent": "FiniteEnergyPlane.graphDbarOp_capture_of_isExpC1Close_loopClose_puncturedDisk", "child": "FredholmBanach_Setting", "via": ["statement"]}
-{"parent": "FiniteEnergyPlane.graphDbarOp_capture_of_isExpC1Close_loopClose_puncturedDisk", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.graphDbarOp_capture_of_isExpC1Close_loopClose_puncturedDisk", "child": "FiniteEnergyPlane_ExpC1Close", "via": ["solution", "statement"]}
+{"parent": "FiniteEnergyPlane.graphDbarOp_capture_of_isExpC1Close_loopClose_puncturedDisk", "child": "FiniteEnergyPlane_GraphChart", "via": ["solution", "statement"]}
+{"parent": "FiniteEnergyPlane.graphDbarOp_capture_of_isExpC1Close_loopClose_puncturedDisk", "child": "FredholmBanach_Setting", "via": ["solution", "statement"]}
+{"parent": "FiniteEnergyPlane.graphDbarOp_capture_of_isExpC1Close_loopClose_puncturedDisk", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_CompatibleSystemLocalPropertyExplicit", "child": "Formalism.GradedWeylDivisibility.CoeffHom.gen", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_CompatibleSystemLocalPropertyExplicit", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_CompatibleSystemLocalPropertyExplicit", "child": "Formalism.FourierDecayAlt.P.G9.gen", "via": ["statement"]}
@@ -77006,13 +77006,13 @@
 {"parent": "UpperTheory.V.Z.InvariantSubmoduleMonicPolynomial.IwahoriBlocks.occUnit", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Z.InvariantSubmoduleMonicPolynomial.IwahoriBlocks.occUnit", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_InductionEstimates_IwahoriBlocks_SimpleIn", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Z.InvariantSubmoduleMonicPolynomial.IwahoriBlocks.occUnit", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
-{"parent": "CrystallineSemistableComparison.crystallineComparison.PinP.pin_fixed", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_TeichmullerRootsUnity_RootsUnityPullback_IsMuMmG", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.crystallineComparison.PinP.pin_fixed", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_TeichmullerRootsUnity_RootsUnityPullback_TeichDvd", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.crystallineComparison.PinP.pin_fixed", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_FrobeniusFactorisation_PhiAIter", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.crystallineComparison.PinP.pin_fixed", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_FrobeniusWittActions_FrobeniusNormBounds_MapFrobW", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.crystallineComparison.PinP.pin_fixed", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_TeichmullerRootsUnity_PinFixed", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.crystallineComparison.PinP.pin_fixed", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_FrobeniusWittActions_FrobeniusNormBounds_NormLLtOne", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.crystallineComparison.PinP.pin_fixed", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_FrobeniusWittActions_MuNu", "via": ["statement"]}
+{"parent": "CrystallineSemistableComparison.crystallineComparison.PinP.pin_fixed", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_TeichmullerRootsUnity_RootsUnityPullback_IsMuMmG", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.crystallineComparison.PinP.pin_fixed", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_TeichmullerRootsUnity_RootsUnityPullback_TeichDvd", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.crystallineComparison.PinP.pin_fixed", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_FrobeniusFactorisation_PhiAIter", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.crystallineComparison.PinP.pin_fixed", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_FrobeniusWittActions_FrobeniusNormBounds_MapFrobW", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.crystallineComparison.PinP.pin_fixed", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_TeichmullerRootsUnity_PinFixed", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.crystallineComparison.PinP.pin_fixed", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_FrobeniusWittActions_FrobeniusNormBounds_NormLLtOne", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.crystallineComparison.PinP.pin_fixed", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_FrobeniusWittActions_MuNu", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp03_k0080", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.integral_unipotentCoordinates_eq_zero_of_cuspidal", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_RealGroupAnalysis_GaussianProducts_ExistsRowSec", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.integral_unipotentCoordinates_eq_zero_of_cuspidal", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_RealGroupAnalysis_UnitaryActions_EqAmOfBarEq", "via": ["solution", "statement"]}
@@ -84735,8 +84735,8 @@
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_StrongMultiplicityOne_CenSame", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_StrongMultiplicityOne_StrongMultOneC", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp06_k0953", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp04_k1141", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "SensitivityCampaign.reach_2144008714", "child": "SensitivityCampaign", "via": ["statement"]}
-{"parent": "SensitivityCampaign.reach_2144008714", "child": "SensitivityCampaign.finite_certificate", "via": ["statement"]}
+{"parent": "SensitivityCampaign.reach_2144008714", "child": "SensitivityCampaign", "via": ["solution", "statement"]}
+{"parent": "SensitivityCampaign.reach_2144008714", "child": "SensitivityCampaign.finite_certificate", "via": ["solution", "statement"]}
 {"parent": "SensitivityCampaign.reach_2144008714", "child": "SensitivityCampaign.finite_certificate_log", "via": ["statement"]}
 {"parent": "GlobalTheory.WeilArchSmooth.exists_weilRep_archimedean_smooth_orbit", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_ArchimedeanLineSpannedByWeilVector", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WeilArchSmooth.exists_weilRep_archimedean_smooth_orbit", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_MetaplecticScalarDerivativeNonempty", "via": ["solution", "statement"]}
@@ -85001,11 +85001,11 @@
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_L2Cusps_Assemble", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_L2Cusps_AbsCompactAlt", "via": ["statement"]}
 {"parent": "DerivativeChainPrefixLaws.three_parent_covariance_det", "child": "DerivativeChainAnalytic_ConditionalCovariance", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp05_k1396b", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "CrystallineSemistableComparison.cstSmooth", "child": "CrystallineSemistableComparison.Auxfc.E4", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.cstSmooth", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_AdicCyclicCup_LAdicPassageNarrowDuality", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.cstSmooth", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SumCoord", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.cstSmooth", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_CstSmooth2", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.cstSmooth", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_CstSmoothOfP", "via": ["statement"]}
+{"parent": "CrystallineSemistableComparison.cstSmooth", "child": "CrystallineSemistableComparison.Auxfc.E4", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.cstSmooth", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_AdicCyclicCup_LAdicPassageNarrowDuality", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.cstSmooth", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SumCoord", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.cstSmooth", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_CstSmooth2", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.cstSmooth", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_CstSmoothOfP", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SquareAgree.CompactStableD.algebraic_vectors_kInfty_stable", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_MemPolarizationStabilizerOfDualPair", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SquareAgree.CompactStableD.algebraic_vectors_kInfty_stable", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SquareAgree.CompactStableD.algebraic_vectors_kInfty_stable", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}

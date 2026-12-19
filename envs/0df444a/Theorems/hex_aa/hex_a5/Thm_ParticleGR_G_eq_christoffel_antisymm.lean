@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a5.Thm_ParticleGR_G_eq_christoffel_antisymm
 -- name    : ParticleGR.G_eq_christoffel_antisymm
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-16T17:25:22.670907+00:00
 -- url     : https://prove2.me/theorems/aaa508fe-ae64-5fb3-9f96-e89f70b3fa8b

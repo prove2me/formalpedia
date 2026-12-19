@@ -84566,7 +84566,7 @@
 {"parent": "GlobalTheory.LogResStep.supp_neg_le", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_NadelVanishingPairs_NadelVanishingLemmas_ExistsEmbeddedResolution", "via": ["solution", "statement"]}
 {"parent": "Sublemma.OEIS.oeis_a243516", "child": "Sublemma_Rem_oeis_a243516", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp18_k1801", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Sublemma.OEIS.oeis_a396949", "child": "Sublemma_Rem_oeis_a396949", "via": ["statement"]}
+{"parent": "Sublemma.OEIS.oeis_a396949", "child": "Sublemma_Rem_oeis_a396949", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchLim.tendsto_curv_eigMetAt", "child": "GlobalTheory.IndefiniteRowSideFullHecke.FockOrthogonalDecomposition.KfinTied.some", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchLim.tendsto_curv_eigMetAt", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchLim.tendsto_curv_eigMetAt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenGramSmoothStatement", "via": ["solution", "statement"]}

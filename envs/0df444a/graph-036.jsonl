@@ -1794,7 +1794,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P43.proposition1_pullbacks_isomorphic", "child": "QAlgorithms_Papers_Independent_Intakenext100_P43", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P43.proposition2_bundle_category", "child": "QAlgorithms_Papers_Independent_Intakenext100_P43", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P43.proposition3_regular_right_action", "child": "QAlgorithms_Papers_Independent_Intakenext100_P43", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P43.proposition4_unit_from_multiplicativity", "child": "QAlgorithms_Papers_Independent_Intakenext100_P43", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P43.proposition4_unit_from_multiplicativity", "child": "QAlgorithms_Papers_Independent_Intakenext100_P43", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P43.right_g_spaces_form_category", "child": "QAlgorithms_Papers_Independent_Intakenext100_P43", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P44.cocycle_reconstruction", "child": "QAlgorithms_Papers_Independent_Intakenext100_P44", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P44.compact_cover_finitely_many_intersections", "child": "QAlgorithms_Papers_Independent_Intakenext100_P44", "via": ["solution", "statement"]}

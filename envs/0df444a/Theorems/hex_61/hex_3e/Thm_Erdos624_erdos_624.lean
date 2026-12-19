@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_3e.Thm_Erdos624_erdos_624
 -- name    : Erdos624.erdos_624
--- status  : Open
+-- status  : Disproved
 -- author  : @Ethan Cheung Wang
 -- created : 2026-10-25T02:45:45.969502+00:00
 -- url     : https://prove2.me/theorems/613ea925-a84f-4c71-ae9e-e9a872d64306

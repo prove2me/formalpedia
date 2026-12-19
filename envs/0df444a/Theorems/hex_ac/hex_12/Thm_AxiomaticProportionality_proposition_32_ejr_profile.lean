@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_12.Thm_AxiomaticProportionality_proposition_32_ejr_profile
 -- name    : AxiomaticProportionality.proposition_32_ejr_profile
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:38:23.357594+00:00
 -- url     : https://prove2.me/theorems/ac1205d4-b2b0-5f28-a099-f9bdc5957ad0

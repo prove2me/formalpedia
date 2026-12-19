@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_fe.Thm_SharedBregman20261210_interior_one_scale
 -- name    : SharedBregman20261210.interior_one_scale
--- status  : Open
+-- status  : Proved
 -- author  : @Somehow
 -- created : 2026-12-10T10:34:00.779075+00:00
 -- url     : https://prove2.me/theorems/ecfe59f3-f8d6-5aa9-88dd-cbe699571e9b

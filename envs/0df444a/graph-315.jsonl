@@ -4472,7 +4472,7 @@
 {"parent": "GlobalTheory.Discrepancy.MultIso.ord_functionFieldMap_of_isIso", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Discrepancy.MultIso.ord_functionFieldMap_of_isIso", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoheightAndMultiplicityPullbackIsIsoOpen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Discrepancy.MultIso.ord_functionFieldMap_of_isIso", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux2__390a7bbeff16", "via": ["solution", "statement"]}
-{"parent": "Sublemma.MO.mo_253180", "child": "Sublemma_Rem_mo_253180", "via": ["statement"]}
+{"parent": "Sublemma.MO.mo_253180", "child": "Sublemma_Rem_mo_253180", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp24_k0198", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp02_k1105", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp02_k0936", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -37637,7 +37637,7 @@
 {"parent": "GlobalTheory.LieRead.finsum_lnGrP_eq_add_padicValNat_relIndex", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticePadicGradingDetStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LieRead.finsum_lnGrP_eq_add_padicValNat_relIndex", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinPart", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp02_k1050", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Nishibuchi2026.lemma3", "child": "Nishibuchi2026_Defs", "via": ["statement"]}
+{"parent": "Nishibuchi2026.lemma3", "child": "Nishibuchi2026_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Fam.BundleLev.levTrue_packB", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Fam.BundleLev.levTrue_packB", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_CornerCoordinateAutomatic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Fam.BundleLev.levTrue_packB", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LevTruePackOfPart", "via": ["solution", "statement"]}

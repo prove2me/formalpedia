@@ -1577,10 +1577,6 @@
 {"parent": "GlobalTheory.T.exists_degenerationData_values_ultrametric", "child": "GlobalTheory.T.all_uniformization_laws_hold", "via": ["solution"]}
 {"parent": "GlobalTheory.Svd.Part.kerTie", "child": "GlobalTheory.Mem.Col2.TC.kerEntTied_true", "via": ["solution"]}
 {"parent": "GlobalTheory.Svd.Part.kerTie", "child": "GlobalTheory.Mem.Col2.StdModel.stdKer_iff", "via": ["solution"]}
-{"parent": "FiniteEnergyPlane.exists_fredholm_chart_puncturedDisk", "child": "FredholmBanach.isOpen_isFredholm_index_locallyConstant", "via": ["solution"]}
-{"parent": "FiniteEnergyPlane.exists_fredholm_chart_puncturedDisk", "child": "FiniteEnergyPlane.isExpC1Close_of_close_puncturedDisk", "via": ["solution"]}
-{"parent": "FiniteEnergyPlane.exists_fredholm_chart_puncturedDisk", "child": "FredholmBanach.surjective_of_approx_preimage", "via": ["solution"]}
-{"parent": "FiniteEnergyPlane.exists_fredholm_chart_puncturedDisk", "child": "FiniteEnergyPlane.exists_fredholm_chart_of_isExpC1Close_puncturedDisk", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_countable_close_cover_puncturedDisk", "child": "FiniteEnergyPlane.exists_pos_le_abs_sub_period", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_countable_close_cover_puncturedDisk", "child": "FiniteEnergyPlane.exists_continuousOn_endExtension_of_isNondegenerateEnd", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_countable_close_cover_puncturedDisk", "child": "FiniteEnergyPlane.contDiffAt_aCoord_proj", "via": ["solution"]}
@@ -1948,11 +1944,6 @@
 {"parent": "MacWilliamsChi2Coding.krawtchouk_0", "child": "MacWilliamsChi2Coding.choose_zero_right", "via": ["solution"]}
 {"parent": "Iris.PVersusNP.thm_main", "child": "Turing.TM2ComputableInPolyTime.comp_of_polytime", "via": ["solution"]}
 {"parent": "Iris.PVersusNP.thm_main", "child": "PNPMission.sat_np_complete", "via": ["solution"]}
-{"parent": "FiniteEnergyPlane.exists_fredholm_chart_of_isExpC1Close_puncturedDisk", "child": "FiniteEnergyPlane.exists_isGraphChart_puncturedDisk", "via": ["solution"]}
-{"parent": "FiniteEnergyPlane.exists_fredholm_chart_of_isExpC1Close_puncturedDisk", "child": "FiniteEnergyPlane.graphDbarOp_fderiv_range_eq_top_puncturedDisk", "via": ["solution"]}
-{"parent": "FiniteEnergyPlane.exists_fredholm_chart_of_isExpC1Close_puncturedDisk", "child": "FiniteEnergyPlane.graphDbarOp_capture_of_isExpC1Close_puncturedDisk", "via": ["solution"]}
-{"parent": "FiniteEnergyPlane.exists_fredholm_chart_of_isExpC1Close_puncturedDisk", "child": "FiniteEnergyPlane.graphDbarOp_isFredholm_puncturedDisk", "via": ["solution"]}
-{"parent": "FiniteEnergyPlane.exists_fredholm_chart_of_isExpC1Close_puncturedDisk", "child": "FiniteEnergyPlane.graphDbarOp_contDiffOn_puncturedDisk", "via": ["solution"]}
 {"parent": "IsingPottsLadderV4.listSum_natStates", "child": "IsingPottsLadderV4.listSum_append", "via": ["solution"]}
 {"parent": "ExtremalPolynomialGeometry.chebParFrob_even_closed", "child": "ExtremalPolynomialGeometry.chebParW4_closed", "via": ["solution"]}
 {"parent": "Airr_9S1RQJ.SchurGramHouseholderPEnergy.thm1_commutator_diagonal_rigidity", "child": "Airr_9S1RQJ.SchurGramHouseholderPEnergy.dotFin_scale_left", "via": ["solution"]}

@@ -72783,7 +72783,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistSheafIsLocallyFlat", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistSheafIsLocallyFlat", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistSheafIsLocallyFlat", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistModuleFreeAndGeneratorSummandStatement", "via": ["statement"]}
-{"parent": "KRS2010.main_results", "child": "KRS2010_Model", "via": ["statement"]}
+{"parent": "KRS2010.main_results", "child": "KRS2010_Model", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.jTimes_comp_iTimes", "child": "Scott1980_Neighborhood_Theorem75", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.jTimes_comp_iTimes", "child": "Scott1980_Neighborhood_Exercise326Sum", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.jTimes_comp_iTimes", "child": "Scott1980_Neighborhood_Definition89", "via": ["solution", "statement"]}
@@ -78073,7 +78073,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeEtaleSheafSectionLocallyFiniteCombination", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeEtaleSheafSectionLocallyFiniteCombination", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeEtaleSheafSectionLocallyFiniteCombination", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleToSheafifyLocallyBijectiveAndLiftStatement", "via": ["statement"]}
-{"parent": "KRS2010.lemma23", "child": "KRS2010_Model", "via": ["statement"]}
+{"parent": "KRS2010.lemma23", "child": "KRS2010_Model", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.pull_cupPow_eq_cupPow_pull", "child": "Development_AutomorphicArithmetic_BlowupCategories_SpanScale", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.pull_cupPow_eq_cupPow_pull", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CupHypercohomologyPullbackStatement", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.pull_cupPow_eq_cupPow_pull", "child": "Development_AutomorphicArithmetic_CommutativeAlgebra_PullCupPowEqCupPowPull", "via": ["solution", "statement"]}
@@ -79431,7 +79431,7 @@
 {"parent": "LateralTheory.Fin.LeafCl.etale_cokernel_isomorphism_of_thom_isomorphism", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafWGmPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.Fin.LeafCl.etale_cokernel_isomorphism_of_thom_isomorphism", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafPLocPf", "via": ["solution", "statement"]}
 {"parent": "Development_EtaleCohomology_EtaleSheaves_LeafZModInjFlatPf", "child": "Development_EtaleCohomology_EtaleSheaves_LeafTensQIsoPf", "via": ["statement"]}
-{"parent": "KRS2010.theorem13", "child": "KRS2010_Model", "via": ["statement"]}
+{"parent": "KRS2010.theorem13", "child": "KRS2010_Model", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.Pv.LocalLengthBound.finiteDelta_mul_mem_group", "child": "Formalism_SharpRestriction_LevelLetterCocycles_QuotientImageDivisibility_ExistsXPowMul", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.Pv.LocalLengthBound.finiteDelta_mul_mem_group", "child": "Formalism_SharpRestriction_LevelLetterCocycles_QuotientImageDivisibility_RkMultVNonneg", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.Pv.LocalLengthBound.finiteDelta_mul_mem_group", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LatticeBoundsOfThreeParts", "via": ["solution", "statement"]}
@@ -84368,7 +84368,7 @@
 {"parent": "LateralTheory.E.SecondDegreeKilling.Nbhd.rY_comp", "child": "Development_EtaleCohomology_EtaleSheaves_SecondDegreeKilling", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.E.SecondDegreeKilling.Nbhd.rY_comp", "child": "Development_EtaleCohomology_EtaleSheaves_SecondDegreeKilling_LeafKill2Of", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.E.SecondDegreeKilling.Nbhd.rY_comp", "child": "Development_EtaleCohomology_EtaleSheaves_SecondDegreeKilling_HkpullComp", "via": ["solution", "statement"]}
-{"parent": "KRS2010.theorem11", "child": "KRS2010_Model", "via": ["statement"]}
+{"parent": "KRS2010.theorem11", "child": "KRS2010_Model", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.generators_independent", "child": "Scott1980_Neighborhood_Exercise812g4", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.generators_independent", "child": "Scott1980_Neighborhood_Exercise813a", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.generators_independent", "child": "Scott1980_Neighborhood_Exercise812", "via": ["solution", "statement"]}

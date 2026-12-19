@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_f1.Thm_FiniteEnergyPlane_exists_abs_integral_liouville_sub_period_le
 -- name    : FiniteEnergyPlane.exists_abs_integral_liouville_sub_period_le
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-19T08:00:20.026791+00:00
 -- url     : https://prove2.me/theorems/70f11621-35da-5147-abae-66fb1e8f3f31

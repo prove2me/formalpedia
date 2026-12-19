@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for CarbonPricingTraffic.theorem_5_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-17T19:04:46.529875+00:00
 -- url     : https://prove2.me/submissions/fab98f8a-9d5a-4dd7-a675-f4c7d671793a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_75.hex_07.Def_CarbonPricingTraffic_PiecewiseAffine

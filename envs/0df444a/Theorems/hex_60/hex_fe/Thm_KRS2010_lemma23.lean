@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_fe.Thm_KRS2010_lemma23
 -- name    : KRS2010.lemma23
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T22:32:50.261936+00:00
 -- url     : https://prove2.me/theorems/60fe9c1e-c361-55ba-920a-0b984cabcba1

@@ -56969,9 +56969,9 @@
 {"parent": "GlobalTheory.FlagOverField.refines_adFr", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagOverField.refines_adFr", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ChernDegreePoint_f11e9be2d82b1ae3", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagOverField.refines_adFr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagBundleExistsAfterBaseChange", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.observation_16_npr_axioms", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.observation_16_npr_axioms", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.observation_16_npr_axioms", "child": "AxiomaticProportionality_VariantNotions", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.observation_16_npr_axioms", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.observation_16_npr_axioms", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.observation_16_npr_axioms", "child": "AxiomaticProportionality_VariantNotions", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LineOffT.lat_zero_line_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_TrueW", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LineOffT.lat_zero_line_alt", "child": "Formalism.L2.Col.BasePi.mem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LineOffT.lat_zero_line_alt", "child": "Formalism.L2.G.Model.BC.mem", "via": ["solution", "statement"]}
@@ -74960,9 +74960,9 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryThetaFourierClassSumsDeeperIntegral", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsClassicalPointCentredClosedPointArithmetic", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryThetaFourierClassSumsDeeperIntegral", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGaloisAutConjugateFieldPointsCoverStatement", "via": ["statement"]}
 {"parent": "TuzaBelowEightThirds.TuzaEndToEnd.edgesVertexDisjoint_mk_iff", "child": "TuzaBelowEightThirds_TuzaAppendixC", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.proposition_38_sub_core_profile", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_38_sub_core_profile", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_38_sub_core_profile", "child": "AxiomaticProportionality_FullNotions", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.proposition_38_sub_core_profile", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_38_sub_core_profile", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_38_sub_core_profile", "child": "AxiomaticProportionality_FullNotions", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.kernel_semisimple_charpoly_product", "child": "Formalism.L2.GlobalTheoryTheory.FamRec.FieldEq.s", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.kernel_semisimple_charpoly_product", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_GalUnitary", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.kernel_semisimple_charpoly_product", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_KernelSemisimpleCharpolyProduct", "via": ["solution", "statement"]}
@@ -80067,9 +80067,9 @@
 {"parent": "GlobalTheory.ThetaSqLow.exists_latt", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CuspFormRapidKernelSmoothSpanSmoothCuspidalBound", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSqLow.exists_latt", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CellLintegral", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp11_k1956", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.proposition_34_fjr_profile", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_34_fjr_profile", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_34_fjr_profile", "child": "AxiomaticProportionality_FullNotions", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.proposition_34_fjr_profile", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_34_fjr_profile", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_34_fjr_profile", "child": "AxiomaticProportionality_FullNotions", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.Int.Geo.CovMain.qIso_of", "child": "Development_AutomorphicArithmetic_CommutativeAlgebra_QuotientMapComp", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.Int.Geo.CovMain.qIso_of", "child": "Development_AutomorphicArithmetic_CommutativeAlgebra_SiteExistsOfSplittingAndPowerProjector", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.Int.Geo.CovMain.qIso_of", "child": "Development_AutomorphicArithmetic_CommutativeAlgebra_TraceEtaIdentity", "via": ["solution", "statement"]}
@@ -90827,9 +90827,9 @@
 {"parent": "GlobalTheory.Mum.PolFibre.eq_generic", "child": "GlobalTheory.HermLB.IsArithHeight.closedPoint", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mum.PolFibre.eq_generic", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_BCTools", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mum.PolFibre.eq_generic", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RelAmplePrincipalPolarisationEveryFibreOfGenerat", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.proposition_20_droop_ejr_plus", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_20_droop_ejr_plus", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_20_droop_ejr_plus", "child": "AxiomaticProportionality_VariantNotions", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.proposition_20_droop_ejr_plus", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_20_droop_ejr_plus", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_20_droop_ejr_plus", "child": "AxiomaticProportionality_VariantNotions", "via": ["solution", "statement"]}
 {"parent": "HumanAIProd_Unreliable", "child": "MDPFinance_FinancialMarkets_Utility", "via": ["statement"]}
 {"parent": "HumanAIProd_Unreliable", "child": "HumanAIProd_Model", "via": ["statement"]}
 {"parent": "GlobalTheory.UPel.HT.HeckeAd.exists_isTranslA", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ac.Thm_McFadden1974_MLE_hasFDerivAt_grad
 -- name    : McFadden1974.MLE.hasFDerivAt_grad
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T04:04:02.92243+00:00
 -- url     : https://prove2.me/theorems/b3ac5f1d-be05-4ae9-8c3f-0d338b284769

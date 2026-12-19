@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_6c.Thm_EFXMenus_menuCriterion
 -- name    : EFXMenus.menuCriterion
--- status  : Open
+-- status  : Proved
 -- author  : @Mahmoud Fakhry
 -- created : 2026-12-19T09:37:50.486693+00:00
 -- url     : https://prove2.me/theorems/e66cf490-06fa-5d54-83b9-be6f68466c3f

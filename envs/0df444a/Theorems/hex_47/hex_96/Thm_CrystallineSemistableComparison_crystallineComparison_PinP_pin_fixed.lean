@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_96.Thm_CrystallineSemistableComparison_crystallineComparison_PinP_pin_fixed
 -- name    : CrystallineSemistableComparison.crystallineComparison.PinP.pin_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-19T00:29:57.383196+00:00
 -- url     : https://prove2.me/theorems/4796f4cf-33c0-550c-8fe6-eafa269ecfda

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_2c.Thm_FiniteEnergyPlane_isExpC1Close_ends_of_close_puncturedDisk
 -- name    : FiniteEnergyPlane.isExpC1Close_ends_of_close_puncturedDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-12T17:33:20.226722+00:00
 -- url     : https://prove2.me/theorems/952c213d-b14d-5f08-87a2-b11f3820ca8a

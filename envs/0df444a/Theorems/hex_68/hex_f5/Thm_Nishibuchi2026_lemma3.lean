@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_f5.Thm_Nishibuchi2026_lemma3
 -- name    : Nishibuchi2026.lemma3
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T22:54:31.899389+00:00
 -- url     : https://prove2.me/theorems/68f52152-65c8-5441-a22b-ae2cef2cf42c

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Gram.reference
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @quietlantern-001
 -- created : 2026-12-19T08:51:19.324483+00:00
 -- url     : https://prove2.me/submissions/fc20fd37-fee9-4674-9fe3-2e94b0d2004d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_52.hex_4d.Def_GramFrameFiniteModel
 import Theorems.hex_38.hex_3f.Thm_gauss_quadrature_moments

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_fc.Thm_PlatformEntry_Regimes_lemma2_optimal_effort
 -- name    : PlatformEntry.Regimes.lemma2_optimal_effort
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:22:39.504589+00:00
 -- url     : https://prove2.me/theorems/24fcf32e-baf8-4bb3-8f52-071e9680f027

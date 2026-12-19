@@ -70033,8 +70033,8 @@
 {"parent": "LatticeLindbladSim.lemma_3_10", "child": "LatticeLindbladSim_Dilation", "via": ["statement"]}
 {"parent": "LatticeLindbladSim.lemma_3_10", "child": "LatticeLindbladSim_Collision", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k4154", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "TakeokaWildeNoise.eq_60", "child": "TakeokaWildeNoise_Bosonic", "via": ["statement"]}
-{"parent": "TakeokaWildeNoise.eq_60", "child": "TakeokaWildeNoise_Divergences", "via": ["statement"]}
+{"parent": "TakeokaWildeNoise.eq_60", "child": "TakeokaWildeNoise_Bosonic", "via": ["solution", "statement"]}
+{"parent": "TakeokaWildeNoise.eq_60", "child": "TakeokaWildeNoise_Divergences", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k4941", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GRHLean.rankTwist_eq_mul_of_splitting", "child": "GRHLeanT350", "via": ["solution", "statement"]}
 {"parent": "GRHLean.rankTwist_eq_mul_of_splitting", "child": "GRHLeanT366", "via": ["solution", "statement"]}

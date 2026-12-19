@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.isExpC1Close_of_loopClose_puncturedDisk
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-13T22:30:47.841982+00:00
 -- url     : https://prove2.me/submissions/ed3490b3-b6cd-4e8c-ac8c-3fb054f808d2
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Definitions.hex_6f.hex_ea.Def_FiniteEnergyPlane_ExpC1Close

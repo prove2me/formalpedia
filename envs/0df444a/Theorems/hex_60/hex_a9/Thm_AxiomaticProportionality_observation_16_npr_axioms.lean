@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_a9.Thm_AxiomaticProportionality_observation_16_npr_axioms
 -- name    : AxiomaticProportionality.observation_16_npr_axioms
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:39:06.908423+00:00
 -- url     : https://prove2.me/theorems/60a97ae0-8030-5f72-a81a-1433d80f3bf9

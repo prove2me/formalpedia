@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_19.Thm_McFadden1974_MLE_hasGradientAt_L
 -- name    : McFadden1974.MLE.hasGradientAt_L
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T04:03:54.30765+00:00
 -- url     : https://prove2.me/theorems/6a19b9af-f7d9-4d5d-8d93-e6c47b6ecb83

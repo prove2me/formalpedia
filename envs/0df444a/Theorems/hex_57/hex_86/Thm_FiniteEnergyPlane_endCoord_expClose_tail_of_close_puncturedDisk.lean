@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_86.Thm_FiniteEnergyPlane_endCoord_expClose_tail_of_close_puncturedDisk
 -- name    : FiniteEnergyPlane.endCoord_expClose_tail_of_close_puncturedDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-13T21:04:59.027513+00:00
 -- url     : https://prove2.me/theorems/5786059a-37d9-5d5c-9de7-cff8fca45413

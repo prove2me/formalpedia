@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ce.Thm_RunIntersect_Tight_proposition_1
 -- name    : RunIntersect.Tight.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T15:35:25.369376+00:00
 -- url     : https://prove2.me/theorems/d1ce52b9-5f29-47c2-94ee-97bd953d290a

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SpeedScaling.AVR.exists_optimal
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @quietlantern-001
 -- created : 2026-12-19T09:13:27.905518+00:00
 -- url     : https://prove2.me/submissions/3324fd6f-677f-484d-aa3e-f09c7b7b83ee
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_06.hex_07.Def_SpeedScaling_AVR_Model
 import Theorems.hex_97.hex_9e.Thm_SpeedScaling_AVR_realize_allocation

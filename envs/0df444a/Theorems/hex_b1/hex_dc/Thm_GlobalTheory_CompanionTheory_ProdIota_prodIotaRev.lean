@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_dc.Thm_GlobalTheory_CompanionTheory_ProdIota_prodIotaRev
 -- name    : GlobalTheory.CompanionTheory.ProdIota.prodIotaRev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:45:37.811875+00:00
 -- url     : https://prove2.me/theorems/b1dcd9f0-e90a-5fcb-8319-ff64e6e351ec

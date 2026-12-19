@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_5c.Thm_UnstructuredDemand_case1_lm_parameter_distance_v2
 -- name    : UnstructuredDemand.case1_lm_parameter_distance_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T16:56:53.586305+00:00
 -- url     : https://prove2.me/theorems/625ccf91-1dd7-5abf-a75e-e8e46be9cb98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_30.Thm_FiniteEnergyPlane_isExpC1Close_of_loopClose_puncturedDisk
 -- name    : FiniteEnergyPlane.isExpC1Close_of_loopClose_puncturedDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-13T22:28:08.976734+00:00
 -- url     : https://prove2.me/theorems/4230572a-4161-5918-bd85-6db582284a46

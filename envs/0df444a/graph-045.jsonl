@@ -22168,19 +22168,19 @@
 {"parent": "RankCutFacility.Shifted.Supplement.zero_start_competitive", "child": "RankCutFacility_Shifted_Supplement_Runs", "via": ["statement"]}
 {"parent": "RankCutFacility.Shifted.Supplement.zero_start_first_charge", "child": "RankCutFacility_Shifted_Supplement_Runs", "via": ["statement"]}
 {"parent": "RankCutFacility.Shifted.Supplement.zero_start_later_request", "child": "RankCutFacility_Shifted_Supplement_Runs", "via": ["statement"]}
-{"parent": "RankCutFacility.Shifted.anchor_base_envelope", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}
-{"parent": "RankCutFacility.Shifted.anchor_high_envelope", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}
+{"parent": "RankCutFacility.Shifted.anchor_base_envelope", "child": "RankCutFacility_Shifted_Analysis", "via": ["solution", "statement"]}
+{"parent": "RankCutFacility.Shifted.anchor_high_envelope", "child": "RankCutFacility_Shifted_Analysis", "via": ["solution", "statement"]}
 {"parent": "RankCutFacility.Shifted.conditional_later_request", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}
 {"parent": "RankCutFacility.Shifted.decreasing_envelope", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}
 {"parent": "RankCutFacility.Shifted.deterministic_bound", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}
 {"parent": "RankCutFacility.Shifted.expected_anchor_base", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}
 {"parent": "RankCutFacility.Shifted.expected_high_excess", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}
-{"parent": "RankCutFacility.Shifted.increasing_envelope", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}
+{"parent": "RankCutFacility.Shifted.increasing_envelope", "child": "RankCutFacility_Shifted_Analysis", "via": ["solution", "statement"]}
 {"parent": "RankCutFacility.Shifted.later_rank_grid", "child": "RankCutFacility_Shifted_Analysis", "via": ["solution", "statement"]}
 {"parent": "RankCutFacility.Shifted.opening_premium", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}
 {"parent": "RankCutFacility.Shifted.permutation_ranks", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}
 {"parent": "RankCutFacility.Shifted.rankcut_competitive", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}
-{"parent": "RankCutFacility.Shifted.switching_supremum", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}
+{"parent": "RankCutFacility.Shifted.switching_supremum", "child": "RankCutFacility_Shifted_Analysis", "via": ["solution", "statement"]}
 {"parent": "RankCutFacility_Shifted_Analysis", "child": "RankCutFacility_Shifted_Model", "via": ["statement"]}
 {"parent": "RankCutFacility_Shifted_Supplement_Online", "child": "RankCutFacility_Shifted_Model", "via": ["statement"]}
 {"parent": "RankCutFacility_Shifted_Supplement_Runs", "child": "RankCutFacility_Shifted_Analysis", "via": ["statement"]}

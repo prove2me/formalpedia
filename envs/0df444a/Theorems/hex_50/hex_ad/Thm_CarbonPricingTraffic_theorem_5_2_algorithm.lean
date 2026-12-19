@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ad.Thm_CarbonPricingTraffic_theorem_5_2_algorithm
 -- name    : CarbonPricingTraffic.theorem_5_2_algorithm
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-17T19:02:50.237359+00:00
 -- url     : https://prove2.me/theorems/50ad70ca-526a-53c0-94ff-bef0676a36c5

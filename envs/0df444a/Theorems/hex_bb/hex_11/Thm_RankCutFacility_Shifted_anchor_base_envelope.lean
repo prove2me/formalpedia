@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_11.Thm_RankCutFacility_Shifted_anchor_base_envelope
 -- name    : RankCutFacility.Shifted.anchor_base_envelope
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:01:21.207706+00:00
 -- url     : https://prove2.me/theorems/bb1172ff-4785-4103-9833-da7ef8c08818

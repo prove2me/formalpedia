@@ -39906,7 +39906,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp19_k1055", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp22_k1348", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp19_k1178", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ParticleGR.G_eq_christoffel_antisymm", "child": "ParticleGR_Framework", "via": ["statement"]}
+{"parent": "ParticleGR.G_eq_christoffel_antisymm", "child": "ParticleGR_Framework", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp21_k1139", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp19_k0688", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "OAI.NumberTheory.EffectiveVojta.HerbrandSearch.eff_truthTest_s844", "child": "OAIQ844VE247", "via": ["statement"]}
@@ -66244,7 +66244,7 @@
 {"parent": "GlobalTheory.GradedNorm.grSq_diagonal", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_DegFrame", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GradedNorm.grSq_diagonal", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsBaseChange", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GradedNorm.grSq_diagonal", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
-{"parent": "DomainRelationships.open_surjections_traceable", "child": "DomainRelationships_Defs", "via": ["statement"]}
+{"parent": "DomainRelationships.open_surjections_traceable", "child": "DomainRelationships_Defs", "via": ["solution", "statement"]}
 {"parent": "Romero2026Rel.um2r_small_iff", "child": "Romero2026Rel_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp25_k1957", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp01_k1646", "child": "GoldbachSieve", "via": ["solution", "statement"]}

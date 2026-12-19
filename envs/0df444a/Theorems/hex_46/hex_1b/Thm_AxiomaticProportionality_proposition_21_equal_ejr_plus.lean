@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_1b.Thm_AxiomaticProportionality_proposition_21_equal_ejr_plus
 -- name    : AxiomaticProportionality.proposition_21_equal_ejr_plus
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:38:59.714043+00:00
 -- url     : https://prove2.me/theorems/461b6aee-49a5-52f2-ae76-0ae8de860a0f

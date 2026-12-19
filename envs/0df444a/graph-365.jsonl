@@ -12672,9 +12672,9 @@
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_GoodBFOfNormalFrames", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LocalComponentMeasureBound", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_GoodBFOfNormalFrames", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp10_k1176", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.proposition_23_difference_ejr_plus", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_23_difference_ejr_plus", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_23_difference_ejr_plus", "child": "AxiomaticProportionality_VariantNotions", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.proposition_23_difference_ejr_plus", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_23_difference_ejr_plus", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_23_difference_ejr_plus", "child": "AxiomaticProportionality_VariantNotions", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovHt.Link.nef_of_semiPos_nefFib", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMemChart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovHt.Link.nef_of_semiPos_nefFib", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NefFibPullback", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovHt.Link.nef_of_semiPos_nefFib", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EulerCharLineBundleFibreModpEqRatProjectiveStatement", "via": ["solution", "statement"]}
@@ -20755,9 +20755,9 @@
 {"parent": "GlobalTheory.LiftPolar.normV_under", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharacterUnramifiedAeAndExistsLevel", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp19_k1826", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp15_k1894", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.proposition_35_fpjr_profile", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_35_fpjr_profile", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_35_fpjr_profile", "child": "AxiomaticProportionality_FullNotions", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.proposition_35_fpjr_profile", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_35_fpjr_profile", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_35_fpjr_profile", "child": "AxiomaticProportionality_FullNotions", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_TheoremsMuLinked_CyclicReductionCohomology_DualZ", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_TheoremsMuLinked_CyclicReductionCohomology_DualPair", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_TheoremsMuLinked_CyclicReductionCohomology_DualZ", "child": "Development_AutomorphicArithmetic_CyclotomicBounds_ClassNumberBounds_SelmerDuality_PerfCard", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniversalTorsionRigidOverModuliFieldPointStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniversalTorsionRigidOverModuliFieldPoint", "via": ["statement"]}
@@ -35799,9 +35799,9 @@
 {"parent": "GlobalTheory.TwV.finStab_site", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_JointCmpEmbeddingY", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwV.finStab_site", "child": "Formalism.ThetaLiftIndependence.ChainScalarLemmas.mem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwV.finStab_site", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_LocSpBot", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.proposition_31_pjr_profile", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_31_pjr_profile", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_31_pjr_profile", "child": "AxiomaticProportionality_NaturalWitnesses", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.proposition_31_pjr_profile", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_31_pjr_profile", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_31_pjr_profile", "child": "AxiomaticProportionality_NaturalWitnesses", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp15_k0783", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.miStarRowClosing", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IntegrandSZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.miStarRowClosing", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_LevTrue", "via": ["solution", "statement"]}
@@ -68897,9 +68897,9 @@
 {"parent": "PositivityTheory.Rg.BcB.F.PCandLh.mu_one", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_SphMono", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.PCandLh.mu_one", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.PCandLh.mu_one", "child": "Formalism.MainNotions.OrbitPlaces.KG.loc", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.proposition_19_npr_profile", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_19_npr_profile", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_19_npr_profile", "child": "AxiomaticProportionality_VariantNotions", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.proposition_19_npr_profile", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_19_npr_profile", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_19_npr_profile", "child": "AxiomaticProportionality_VariantNotions", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp11_k1653", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FibVan.isForm_add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagBundleChernIntegralPullThirdStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FibVan.isForm_add", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LineSCShortExact", "via": ["solution", "statement"]}
@@ -99117,9 +99117,9 @@
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_ExistsShortSectionCoverHeight", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ShortOfInputs", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_ExistsShortSectionCoverHeight", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_ShortGeneratorNormComparison", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_ExistsShortSectionCoverHeight", "child": "GlobalTheory.Ex.OneGen.UnivBasis.ex", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.corollary_11_characterizes_ejr_plus", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.corollary_11_characterizes_ejr_plus", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.corollary_11_characterizes_ejr_plus", "child": "AxiomaticProportionality_NaturalWitnesses", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.corollary_11_characterizes_ejr_plus", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.corollary_11_characterizes_ejr_plus", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.corollary_11_characterizes_ejr_plus", "child": "AxiomaticProportionality_NaturalWitnesses", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGlobalRoots", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ActMatApply", "via": ["statement"]}
 {"parent": "P2M_GlobalTheory_TwV_DelB_toMatrix__stdCo_reindex_1e29a063d09c", "child": "Formalism.L2.Th1.H.IsQuadFn.symm", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_TwV_DelB_toMatrix__stdCo_reindex_1e29a063d09c", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_Reframe", "via": ["solution", "statement"]}

@@ -73672,7 +73672,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp01_k0141", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "OAI.NumberTheory.Transcendence.Tensor.Diagonal.CrossingImpliesPatch.assemblyStep_s843", "child": "OAIQ843VT003", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp01_k0115", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "CuiWangWei2026.amm_counterexample", "child": "CuiWangWei2026_Defs", "via": ["statement"]}
+{"parent": "CuiWangWei2026.amm_counterexample", "child": "CuiWangWei2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Lu2026OA.lem_plus", "child": "Lu2026OA_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp25_k0348", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PadicRootNorm.exists_root_minpoly_eq_of_card_eq", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsDimEqOne", "via": ["solution", "statement"]}
@@ -74369,7 +74369,7 @@
 {"parent": "AdaptiveRefresh.Main.Reduction.scheduler_child_input_specifications", "child": "AdaptiveRefresh_Main_Reduction_SchedulerChildInputs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp01_s72", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp01_k0075", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp08", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp08", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp25_k0230", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.exists_clopRep_of_disjoint_open_cover", "child": "Development_AutomorphicArithmetic_CommutativeAlgebra_ExistsClopRepOfDisjointOpenCover", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.exists_clopRep_of_disjoint_open_cover", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}

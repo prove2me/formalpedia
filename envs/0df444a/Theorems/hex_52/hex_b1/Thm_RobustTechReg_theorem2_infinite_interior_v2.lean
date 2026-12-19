@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b1.Thm_RobustTechReg_theorem2_infinite_interior_v2
 -- name    : RobustTechReg.theorem2_infinite_interior_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T13:44:38.130479+00:00
 -- url     : https://prove2.me/theorems/52b18198-e878-5ba7-9dfb-97cbd6b40bde

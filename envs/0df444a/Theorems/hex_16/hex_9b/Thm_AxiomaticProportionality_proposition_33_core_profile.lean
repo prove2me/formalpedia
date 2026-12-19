@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_9b.Thm_AxiomaticProportionality_proposition_33_core_profile
 -- name    : AxiomaticProportionality.proposition_33_core_profile
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:39:18.37888+00:00
 -- url     : https://prove2.me/theorems/169b5f48-aa89-552b-b7ba-92b0ddfdc927

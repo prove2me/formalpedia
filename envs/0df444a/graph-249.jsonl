@@ -8092,7 +8092,7 @@
 {"parent": "GlobalTheory.CharKer.isPullGen_addGen", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharKer.isPullGen_addGen", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux1__46bcffb5dcdc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharKer.isPullGen_addGen", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
-{"parent": "SharedBregman20261210.forced_interior_contact", "child": "SharedBregman20261210_Curvature", "via": ["statement"]}
+{"parent": "SharedBregman20261210.forced_interior_contact", "child": "SharedBregman20261210_Curvature", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.OffInh.mem_GinfC_of_all", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.OffInh.mem_GinfC_of_all", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HomLatticeCompletionSelfAnnihilatorAtPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.OffInh.mem_GinfC_of_all", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_NonemptyOffDatOfTrueD", "via": ["solution", "statement"]}

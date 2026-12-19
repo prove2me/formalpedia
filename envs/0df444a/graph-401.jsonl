@@ -66618,7 +66618,7 @@
 {"parent": "UpperTheory.V.Z.Kato.Joint.M3.eisensteinUnitFunctional_interpolation", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_KatoQuadraticCharacters_FrobeniusHodgeTateLaws_RhoFrob", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Z.Kato.Joint.M3.eisensteinUnitFunctional_interpolation", "child": "GlobalTheory.AddLaw.Proportional.symm", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp09_k1336", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "UnstructuredDemand.case1_lm_parameter_distance_v2", "child": "UnstructuredDemand_Case1_v2", "via": ["statement"]}
+{"parent": "UnstructuredDemand.case1_lm_parameter_distance_v2", "child": "UnstructuredDemand_Case1_v2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KZ.SSPotBr.lift_pot", "child": "CompanionTheory_EightfoldTheory_VariationTheory_AutomorphicForms_Newform", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KZ.SSPotBr.lift_pot", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_HeckeSumPotentialsCocycleEqStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KZ.SSPotBr.lift_pot", "child": "Formalism.L2.Th1.A.CubeR.lift", "via": ["solution", "statement"]}

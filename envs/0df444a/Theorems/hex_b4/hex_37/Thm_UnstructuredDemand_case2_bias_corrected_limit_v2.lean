@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_37.Thm_UnstructuredDemand_case2_bias_corrected_limit_v2
 -- name    : UnstructuredDemand.case2_bias_corrected_limit_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T16:49:46.365432+00:00
 -- url     : https://prove2.me/theorems/b437337d-1f7f-5ae7-b8eb-1c1cefa4cece

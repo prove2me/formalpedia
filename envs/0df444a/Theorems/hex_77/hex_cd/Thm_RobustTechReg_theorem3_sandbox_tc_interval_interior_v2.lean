@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_cd.Thm_RobustTechReg_theorem3_sandbox_tc_interval_interior_v2
 -- name    : RobustTechReg.theorem3_sandbox_tc_interval_interior_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T13:44:37.576809+00:00
 -- url     : https://prove2.me/theorems/77cd5b54-c585-5486-a4fd-9336c4cde166

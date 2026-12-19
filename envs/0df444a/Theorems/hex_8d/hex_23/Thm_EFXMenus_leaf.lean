@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_23.Thm_EFXMenus_leaf
 -- name    : EFXMenus.leaf
--- status  : Open
+-- status  : Proved
 -- author  : @Mahmoud Fakhry
 -- created : 2026-12-19T09:38:02.776861+00:00
 -- url     : https://prove2.me/theorems/8d23aa40-15a8-5398-b076-1008c6f97bae

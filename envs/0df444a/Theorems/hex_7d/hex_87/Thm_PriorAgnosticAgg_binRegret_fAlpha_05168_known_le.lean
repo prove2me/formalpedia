@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_87.Thm_PriorAgnosticAgg_binRegret_fAlpha_05168_known_le
 -- name    : PriorAgnosticAgg.binRegret_fAlpha_05168_known_le
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T07:10:15.955257+00:00
 -- url     : https://prove2.me/theorems/7d878cec-0451-5159-be11-5f5d57452bb5

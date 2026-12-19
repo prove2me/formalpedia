@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RobustTechReg.theorem_3_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-19T06:09:31.215937+00:00
 -- url     : https://prove2.me/submissions/17a21a30-9f3b-4fc4-b0e0-41f7449e1788
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_3c.hex_67.Thm_RobustTechReg_theorem3_sandbox_tc_v2
 import Theorems.hex_ba.hex_d1.Thm_RobustTechReg_theorem3_uniqueness_finite_v2

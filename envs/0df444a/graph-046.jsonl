@@ -43738,7 +43738,7 @@
 {"parent": "RudnevIncidence.PointPlane.vanishing_polynomial", "child": "RudnevIncidence_PointPlane_Setting", "via": ["solution", "statement"]}
 {"parent": "RunIntersect.Facet.lemma_1", "child": "RunIntersect_Facet_Setting", "via": ["solution", "statement"]}
 {"parent": "RunIntersect.Facet.lemma_2", "child": "RunIntersect_Facet_Setting", "via": ["statement"]}
-{"parent": "RunIntersect.Facet.mp_full_dimensional", "child": "RunIntersect_Facet_Setting", "via": ["statement"]}
+{"parent": "RunIntersect.Facet.mp_full_dimensional", "child": "RunIntersect_Facet_Setting", "via": ["solution", "statement"]}
 {"parent": "RunIntersect.Facet.proposition_1", "child": "RunIntersect_Facet_Setting", "via": ["statement"]}
 {"parent": "RunIntersect.Facet.proposition_4", "child": "RunIntersect_Facet_Setting", "via": ["statement"]}
 {"parent": "RunIntersect.Strict.MP_subset_MPLP", "child": "RunIntersect_Strict_Setting", "via": ["solution", "statement"]}

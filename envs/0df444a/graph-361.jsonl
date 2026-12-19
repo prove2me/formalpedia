@@ -1865,9 +1865,9 @@
 {"parent": "GlobalTheory.T.isotropicImage_not_onto_mod_conj_ideal", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isotropicImage_not_onto_mod_conj_ideal", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsotropicImageNotOntoModConjIdeal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isotropicImage_not_onto_mod_conj_ideal", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.proposition_33_core_profile", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_33_core_profile", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_33_core_profile", "child": "AxiomaticProportionality_NaturalWitnesses", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.proposition_33_core_profile", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_33_core_profile", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_33_core_profile", "child": "AxiomaticProportionality_NaturalWitnesses", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp13_k0319", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp11_k1036", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ord2.XiCoc.sm_mul", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_CocyclePairingLocallyConstant", "via": ["solution", "statement"]}
@@ -37433,29 +37433,29 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrincipalPolarisationIsoExtendsDescendedGroup", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FromBaseAlt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrincipalPolarisationIsoExtendsDescendedGroup", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_SabBaseChangeStIffFree", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrincipalPolarisationIsoExtendsDescendedGroup", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GeometricallyIntegralIffGeometricallyConnectedOf", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ChartWiden", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NonemptyClassMapAboveLastStepStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DiamondOperatorsOnChartsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StepZeroFormsIdentificationReferenceTupleEqSelfStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Formalism_LocalToGlobal_HermitianForms_TiedTwSym", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StepZeroClassEquivReferenceTupleEqSelfStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ChartLastStepTwistBasePointStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Formalism_LocalToGlobal_HermitianForms_TiedTwJSym", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NotTwistPlaceReferenceTupleStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLevelJCharacterEqMemberOffPlacesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StdLvPr", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsPenultimateLevelCouplingCosetsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DecoStabTrivial", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "PI.QnHermHaar.starE", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TwistPlacesPrimeToLevelAndTypePrimesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TrueColumnChoiceTwistedChainsFormsClasses", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_InclMulInvMul", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UnitaryOfIsON", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StepQOfReindex", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HermitianChartComplexRationalIntegralFormsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ChartsTupleTrivQ", "via": ["statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ChartWiden", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NonemptyClassMapAboveLastStepStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DiamondOperatorsOnChartsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StepZeroFormsIdentificationReferenceTupleEqSelfStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Formalism_LocalToGlobal_HermitianForms_TiedTwSym", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StepZeroClassEquivReferenceTupleEqSelfStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ChartLastStepTwistBasePointStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Formalism_LocalToGlobal_HermitianForms_TiedTwJSym", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NotTwistPlaceReferenceTupleStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLevelJCharacterEqMemberOffPlacesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StdLvPr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsPenultimateLevelCouplingCosetsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DecoStabTrivial", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "PI.QnHermHaar.starE", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TwistPlacesPrimeToLevelAndTypePrimesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TrueColumnChoiceTwistedChainsFormsClasses", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_InclMulInvMul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UnitaryOfIsON", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StepQOfReindex", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HermitianChartComplexRationalIntegralFormsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ChartsTupleTrivQ", "via": ["solution", "statement"]}
 {"parent": "BoundedRandDistortion.claim_B_5_inconsistent_mixture", "child": "BoundedRandDistortion_lam", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KeyFinitenessGlobal", "child": "GlobalTheory.FiniteCoh.pi", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KeyFinitenessGlobal", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["statement"]}
@@ -49850,9 +49850,9 @@
 {"parent": "AutobidInapprox.lemma_4_8", "child": "AutobidInapprox_UpdateRules", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp15_k0560", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp13_k1169", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.proposition_26_weak_pjr_plus", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_26_weak_pjr_plus", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_26_weak_pjr_plus", "child": "AxiomaticProportionality_VariantNotions", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.proposition_26_weak_pjr_plus", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_26_weak_pjr_plus", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_26_weak_pjr_plus", "child": "AxiomaticProportionality_VariantNotions", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagFrob.ck_frob_of_flagPair", "child": "ReciprocityTheory.L2DbarEstimates.Smooth.ck", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagFrob.ck_frob_of_flagPair", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GlobalHeightBoundIffAtGoodPrimes", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagFrob.ck_frob_of_flagPair", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf", "via": ["solution", "statement"]}
@@ -54286,9 +54286,9 @@
 {"parent": "GlobalTheory.Mem.R3.RowStdPres.lev_eq_map", "child": "GlobalTheory.Mem.Chr.HChar.TrivOn.inv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.R3.RowStdPres.lev_eq_map", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.R3.RowStdPres.lev_eq_map", "child": "GlobalTheory.IndefiniteRowSideFullHecke.SplitPlaceUnitaryEvaluation.SplitRepresentatives.cm", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.proposition_27_difference_pjr_plus", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_27_difference_pjr_plus", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_27_difference_pjr_plus", "child": "AxiomaticProportionality_VariantNotions", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.proposition_27_difference_pjr_plus", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_27_difference_pjr_plus", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_27_difference_pjr_plus", "child": "AxiomaticProportionality_VariantNotions", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GrFilt.stalkBasis_repr_germ_of_fintype", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GrFilt.stalkBasis_repr_germ_of_fintype", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GrFilt.stalkBasis_repr_germ_of_fintype", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f6.Thm_DomainRelationships_open_surjections_traceable
 -- name    : DomainRelationships.open_surjections_traceable
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-16T18:39:56.156475+00:00
 -- url     : https://prove2.me/theorems/ddf69583-d709-5bbc-9344-094226f0c26b

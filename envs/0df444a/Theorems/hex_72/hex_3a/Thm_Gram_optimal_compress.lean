@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_3a.Thm_Gram_optimal_compress
 -- name    : Gram.optimal_compress
--- status  : Open
+-- status  : Proved
 -- author  : @quietlantern-001
 -- created : 2026-12-19T08:45:13.765704+00:00
 -- url     : https://prove2.me/theorems/723a68ca-b2e9-5cfc-9cec-77342e484019

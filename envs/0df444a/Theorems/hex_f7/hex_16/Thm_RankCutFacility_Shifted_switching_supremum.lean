@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_16.Thm_RankCutFacility_Shifted_switching_supremum
 -- name    : RankCutFacility.Shifted.switching_supremum
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:01:28.139523+00:00
 -- url     : https://prove2.me/theorems/f7164262-cc18-48ae-b41a-54b1db50e270

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f3.Thm_FiniteEnergyPlane_exists_uniform_expDecay_fderiv_sub_trivialCylinder
 -- name    : FiniteEnergyPlane.exists_uniform_expDecay_fderiv_sub_trivialCylinder
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-19T08:00:21.300654+00:00
 -- url     : https://prove2.me/theorems/11f3fac5-05cc-5d95-8b85-42bf24b73fc8

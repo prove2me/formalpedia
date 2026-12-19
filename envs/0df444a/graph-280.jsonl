@@ -3322,7 +3322,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp18_s33", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp18_k1620", "via": ["solution"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp18_s33", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp18_k1648", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_fredholm_chart_loopClose_puncturedDisk", "child": "FiniteEnergyPlane.isExpC1Close_of_loopClose_puncturedDisk", "via": ["solution"]}
-{"parent": "FiniteEnergyPlane.exists_fredholm_chart_loopClose_puncturedDisk", "child": "FiniteEnergyPlane.exists_fredholm_chart_of_isExpC1Close_puncturedDisk", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_fredholm_chart_loopClose_puncturedDisk", "child": "FredholmBanach.isOpen_isFredholm_index_locallyConstant", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_fredholm_chart_loopClose_puncturedDisk", "child": "FredholmBanach.surjective_of_approx_preimage", "via": ["solution"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp18_s10", "child": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp18_k0496", "via": ["solution"]}

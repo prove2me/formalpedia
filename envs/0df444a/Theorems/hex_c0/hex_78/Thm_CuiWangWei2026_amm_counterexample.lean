@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_78.Thm_CuiWangWei2026_amm_counterexample
 -- name    : CuiWangWei2026.amm_counterexample
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T00:14:41.554238+00:00
 -- url     : https://prove2.me/theorems/c078166b-3d04-52bc-93ed-6c8d3827a249

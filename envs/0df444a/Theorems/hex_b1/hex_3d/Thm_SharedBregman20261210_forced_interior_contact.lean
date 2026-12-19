@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3d.Thm_SharedBregman20261210_forced_interior_contact
 -- name    : SharedBregman20261210.forced_interior_contact
--- status  : Open
+-- status  : Proved
 -- author  : @Somehow
 -- created : 2026-12-10T10:33:55.97649+00:00
 -- url     : https://prove2.me/theorems/b13d0a41-7846-5f35-b80b-af32113a5a39

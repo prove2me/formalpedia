@@ -51366,9 +51366,9 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalHeightPrimeVanishingStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatMatTransposeMulGram", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalHeightPrimeVanishingStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalHeightPrimeVanishing", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalHeightPrimeVanishingStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SemiposAtOfPositive", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_32_ejr_profile", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_32_ejr_profile", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_32_ejr_profile", "child": "AxiomaticProportionality_NaturalWitnesses", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.proposition_32_ejr_profile", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_32_ejr_profile", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_32_ejr_profile", "child": "AxiomaticProportionality_NaturalWitnesses", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovTop.LowPos.rk_pos", "child": "GlobalTheory.DeRham.IsPolForm.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovTop.LowPos.rk_pos", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_WellChosen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovTop.LowPos.rk_pos", "child": "GlobalTheory.AmpleSpan.EmbedsBy.pull", "via": ["solution", "statement"]}
@@ -72074,8 +72074,8 @@
 {"parent": "GlobalTheory.T.thetaRing_regular_at_extension_point", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LamRange", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaRing_regular_at_extension_point", "child": "Formalism.IndefR.FWT.IsChosenExtremalVector.io", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaRing_regular_at_extension_point", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaRingRegularAtExtensionPointStatement", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.proposition_29_witness_based_iff", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_29_witness_based_iff", "child": "AxiomaticProportionality_Witness", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.proposition_29_witness_based_iff", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_29_witness_based_iff", "child": "AxiomaticProportionality_Witness", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviEvalZero.resEtaPow_div", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdaptedPlaneSecondVariableStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviEvalZero.resEtaPow_div", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviEvalZero.resEtaPow_div", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
@@ -72561,8 +72561,8 @@
 {"parent": "GlobalTheory.AscFin.SplitsFB.sd_grid", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsAuxiliaryVectorWittDec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AscFin.SplitsFB.sd_grid", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HomLatticeCompletionSelfAnnihilatorAtPlacesStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp10_k0068", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "PriorAgnosticAgg.binRegret_fAlpha_05168_known_le", "child": "PriorAgnosticAgg_fAlpha", "via": ["statement"]}
-{"parent": "PriorAgnosticAgg.binRegret_fAlpha_05168_known_le", "child": "PriorAgnosticAgg_binRegret", "via": ["statement"]}
+{"parent": "PriorAgnosticAgg.binRegret_fAlpha_05168_known_le", "child": "PriorAgnosticAgg_fAlpha", "via": ["solution", "statement"]}
+{"parent": "PriorAgnosticAgg.binRegret_fAlpha_05168_known_le", "child": "PriorAgnosticAgg_binRegret", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainPts.Cover.exists_cover_chain", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalModelFramesBaseChangeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainPts.Cover.exists_cover_chain", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingChainExistsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainPts.Cover.exists_cover_chain", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingChainMapStatement", "via": ["solution", "statement"]}
@@ -83864,9 +83864,9 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagBundleChernHeight", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux2__390a7bbeff16", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagBundleChernHeight", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux1__46bcffb5dcdc", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp10_s47", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.corollary_14_characterizes_pjr_plus", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.corollary_14_characterizes_pjr_plus", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.corollary_14_characterizes_pjr_plus", "child": "AxiomaticProportionality_NaturalWitnesses", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.corollary_14_characterizes_pjr_plus", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.corollary_14_characterizes_pjr_plus", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.corollary_14_characterizes_pjr_plus", "child": "AxiomaticProportionality_NaturalWitnesses", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Katz.CobCoord.algAssoc_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrobKerIdealLeAugIdeal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Katz.CobCoord.algAssoc_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PowerSeriesEvalAtNilpotentXEqCoordinateStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Katz.CobCoord.algAssoc_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NilpotentEvalCommutesSubstAndAlgebraMapStatement", "via": ["solution", "statement"]}

@@ -71831,7 +71831,7 @@
 {"parent": "TwoMasterRoommates.Capped.correction_4_5", "child": "TwoMasterRoommates_Capped_Residual", "via": ["solution", "statement"]}
 {"parent": "TwoMasterRoommates.Capped.hall_3", "child": "TwoMasterRoommates_Capped_Residual", "via": ["statement"]}
 {"parent": "TwoMasterRoommates.Capped.lemma_4_1", "child": "TwoMasterRoommates_Capped_NormalForm", "via": ["solution", "statement"]}
-{"parent": "TwoMasterRoommates.Capped.lemma_A_2", "child": "TwoMasterRoommates_Capped_Residual", "via": ["statement"]}
+{"parent": "TwoMasterRoommates.Capped.lemma_A_2", "child": "TwoMasterRoommates_Capped_Residual", "via": ["solution", "statement"]}
 {"parent": "TwoMasterRoommates.Capped.lemma_B_2", "child": "TwoMasterRoommates_Capped_NormalForm", "via": ["solution", "statement"]}
 {"parent": "TwoMasterRoommates.Capped.optional_exchange", "child": "TwoMasterRoommates_Capped_Kernel", "via": ["statement"]}
 {"parent": "TwoMasterRoommates.Capped.reachability", "child": "TwoMasterRoommates_Capped_Batch", "via": ["solution", "statement"]}

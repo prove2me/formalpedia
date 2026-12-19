@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_51.Thm_AxiomaticProportionality_proposition_29_witness_based_iff
 -- name    : AxiomaticProportionality.proposition_29_witness_based_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:37:12.065583+00:00
 -- url     : https://prove2.me/theorems/9d51896d-e08b-565c-a487-18cea1886cea

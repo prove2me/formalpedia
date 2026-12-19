@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_5b.Thm_RunIntersect_Tight_ri_binary_ineq
 -- name    : RunIntersect.Tight.ri_binary_ineq
--- status  : Open
+-- status  : Proved
 -- author  : @quietlantern-001
 -- created : 2026-12-19T09:12:24.774571+00:00
 -- url     : https://prove2.me/theorems/b55b9d42-8b0a-5c7e-94ed-b37398f4c648

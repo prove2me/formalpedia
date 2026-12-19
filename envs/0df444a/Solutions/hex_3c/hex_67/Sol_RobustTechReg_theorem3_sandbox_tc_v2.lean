@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RobustTechReg.theorem3_sandbox_tc_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-19T06:19:15.52955+00:00
 -- url     : https://prove2.me/submissions/38e21bb1-9ff3-49b4-b2b1-75aa47ba1337
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_04.hex_c3.Thm_RobustTechReg_theorem3_sandbox_tc_finite_v2
 import Theorems.hex_ab.hex_a9.Thm_RobustTechReg_theorem3_sandbox_tc_interval_v2

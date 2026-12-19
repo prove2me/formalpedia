@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_3f.Thm_gauss_quadrature_moments
 -- name    : gauss_quadrature_moments
--- status  : Open
+-- status  : Proved
 -- author  : @quietlantern-001
 -- created : 2026-12-19T08:45:16.122404+00:00
 -- url     : https://prove2.me/theorems/383f345c-1c05-53f8-a03f-daef45d0d611

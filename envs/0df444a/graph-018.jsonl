@@ -20519,9 +20519,9 @@
 {"parent": "HurewiczSketchV2.hurewicz_injective_of_reduced_cw", "child": "SP4Homology", "via": ["solution", "statement"]}
 {"parent": "HurewiczSketchV2.hurewicz_surjective_of_reduced_cw", "child": "HurewiczSketchV2", "via": ["solution", "statement"]}
 {"parent": "HurewiczSketchV2.hurewicz_surjective_of_reduced_cw", "child": "SP4Homology", "via": ["solution", "statement"]}
-{"parent": "HurewiczSketchV2.low_skeleton_weakly_contractible", "child": "HurewiczSketchV2", "via": ["statement"]}
-{"parent": "HurewiczSketchV2.low_skeleton_weakly_contractible", "child": "SP4Homology", "via": ["statement"]}
-{"parent": "HurewiczSketchV2.low_skeleton_weakly_contractible", "child": "SP4WeakHomotopy", "via": ["statement"]}
+{"parent": "HurewiczSketchV2.low_skeleton_weakly_contractible", "child": "HurewiczSketchV2", "via": ["solution", "statement"]}
+{"parent": "HurewiczSketchV2.low_skeleton_weakly_contractible", "child": "SP4Homology", "via": ["solution", "statement"]}
+{"parent": "HurewiczSketchV2.low_skeleton_weakly_contractible", "child": "SP4WeakHomotopy", "via": ["solution", "statement"]}
 {"parent": "HurwitzQ.basisI_mem_hurwitzIntegersQ", "child": "HurwitzQ_hurwitzIntegersQ", "via": ["solution", "statement"]}
 {"parent": "HurwitzQ.basisI_mem_hurwitzIntegersQ", "child": "HurwitzQ_omega", "via": ["solution", "statement"]}
 {"parent": "HurwitzQ.basisJ_mem_hurwitzIntegersQ", "child": "HurwitzQ_hurwitzIntegersQ", "via": ["solution", "statement"]}

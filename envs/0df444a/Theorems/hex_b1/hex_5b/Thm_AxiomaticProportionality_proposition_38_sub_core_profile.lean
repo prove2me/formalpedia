@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_5b.Thm_AxiomaticProportionality_proposition_38_sub_core_profile
 -- name    : AxiomaticProportionality.proposition_38_sub_core_profile
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:40:10.793083+00:00
 -- url     : https://prove2.me/theorems/b15be8fa-6757-528a-a078-2064119356ce

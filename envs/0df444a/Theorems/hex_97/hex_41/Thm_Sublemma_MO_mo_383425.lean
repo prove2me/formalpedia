@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_41.Thm_Sublemma_MO_mo_383425
 -- name    : Sublemma.MO.mo_383425
--- status  : Open
+-- status  : Disproved
 -- author  : @1-13rm0d
 -- created : 2026-12-17T01:53:54.220843+00:00
 -- url     : https://prove2.me/theorems/9741ec29-d71b-5cdf-a7df-5492b6369bd9

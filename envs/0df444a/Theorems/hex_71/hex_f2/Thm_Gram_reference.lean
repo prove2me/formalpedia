@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f2.Thm_Gram_reference
 -- name    : Gram.reference
--- status  : Open
+-- status  : Proved
 -- author  : @Mahmoud Fakhry
 -- created : 2026-12-19T04:49:21.837904+00:00
 -- url     : https://prove2.me/theorems/71f2caf0-1dfa-5ff6-9855-324b61fd6ed5

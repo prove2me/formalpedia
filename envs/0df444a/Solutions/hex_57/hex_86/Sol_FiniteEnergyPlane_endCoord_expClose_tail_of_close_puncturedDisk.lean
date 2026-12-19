@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.endCoord_expClose_tail_of_close_puncturedDisk
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-19T08:05:41.188024+00:00
 -- url     : https://prove2.me/submissions/976863fe-6a83-4d1c-a7b9-6ad33ec633f0
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Definitions.hex_6f.hex_ea.Def_FiniteEnergyPlane_ExpC1Close

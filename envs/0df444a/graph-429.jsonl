@@ -4661,9 +4661,9 @@
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_CuspidalTwists_ZeroComplOfFb", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_CuspidalTwists_Reduce", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_CuspidalTwists_ZeroComplOfFb", "child": "UpperTheory.V.ThmBab.a", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_CuspidalTwists_ZeroComplOfFb", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SiegelHeights_SiegelHeight", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.crystallineComparison.endEx", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SumCoord", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.crystallineComparison.endEx", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_TeichmullerRootsUnity_EndExOf", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.crystallineComparison.endEx", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_TeichmullerRootsUnity_EndEx", "via": ["statement"]}
+{"parent": "CrystallineSemistableComparison.crystallineComparison.endEx", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SumCoord", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.crystallineComparison.endEx", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_TeichmullerRootsUnity_EndExOf", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.crystallineComparison.endEx", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_TeichmullerRootsUnity_EndEx", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp05_k0589b", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp05_k0772b", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp06_k1710", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -28007,7 +28007,7 @@
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_GeometricSideEstimates_QuadraticFormGradientFormula", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GeometricSideEstimates_AdmissibleFunctionClassClosureProperties", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_GeometricSideEstimates_QuadraticFormGradientFormula", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_ThStmt", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_GeometricSideEstimates_QuadraticFormGradientFormula", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GeometricSideEstimates_GeometricSideQuadraticFormIdentity", "via": ["statement"]}
-{"parent": "SpeedScaling.AVR.allocation_lower_bound", "child": "SpeedScaling_AVR_Model", "via": ["statement"]}
+{"parent": "SpeedScaling.AVR.allocation_lower_bound", "child": "SpeedScaling_AVR_Model", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.LocalTrialFinal.Cell614.graph_checked", "child": "HlawkaDiagonal_v1_Data_AboveExponent_Checks_ArithmeticGraph", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.LocalTrialFinal.Cell614.graph_checked", "child": "HlawkaDiagonal_v1_Bounds", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.LocalTrialFinal.Cell614.graph_checked", "child": "HlawkaDiagonal_v1_Data_AboveExponent_Checks_LocalTrialFinal_LocalTrialCell614FinalV2", "via": ["solution", "statement"]}
@@ -35023,8 +35023,8 @@
 {"parent": "UpperTheory.Gal.Wt.famOf_of", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.Wt.famOf_of", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.DiagonalConstruction.lpNorm_neg", "child": "HlawkaSchatten_DiagonalConstruction_Basic", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.exists_abs_integral_liouville_sub_period_le", "child": "FiniteEnergyPlane_Asymptotics", "via": ["statement"]}
-{"parent": "FiniteEnergyPlane.exists_abs_integral_liouville_sub_period_le", "child": "FiniteEnergyPlane_Winding", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.exists_abs_integral_liouville_sub_period_le", "child": "FiniteEnergyPlane_Asymptotics", "via": ["solution", "statement"]}
+{"parent": "FiniteEnergyPlane.exists_abs_integral_liouville_sub_period_le", "child": "FiniteEnergyPlane_Winding", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeightCounting.Up.enl_refl", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DsExistsOfDiscreteSeriesExists_0140fb83f6ff0c4c", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeightCounting.Up.enl_refl", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsExtTwistedPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeightCounting.Up.enl_refl", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FiniteLevelAndSecond", "via": ["solution", "statement"]}
@@ -46069,7 +46069,7 @@
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.EndpointFinal.Cell606V2.graph_checked", "child": "HlawkaDiagonal_v1_Data_AboveExponent_Checks_EndpointFinal_EndpointCell606V2FinalV3", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.EndpointFinal.Cell606V2.graph_checked", "child": "HlawkaDiagonal_v1_Data_AboveExponent_Checks_ExtraGraphGuardsV2", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp05_k0157b", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Gram.optimal_compress", "child": "GramFrameFiniteModel", "via": ["statement"]}
+{"parent": "Gram.optimal_compress", "child": "GramFrameFiniteModel", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp05_s66b", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchCont.continuous_schrodinger_model_action", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_ArchimedeanWeilRepresentationContinuous", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchCont.continuous_schrodinger_model_action", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilLineCmModelSum", "via": ["solution", "statement"]}
@@ -46994,15 +46994,15 @@
 {"parent": "GlobalTheory.T.ker_polarizationProjection_stabilizer_finite", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.ker_polarizationProjection_stabilizer_finite", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_BernsteinUnitaryProductIrreducible", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.ker_polarizationProjection_stabilizer_finite", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
-{"parent": "CrystallineSemistableComparison.Pb.pSeam", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_ConeSectionRestriction_RSubOneMem", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.Pb.pSeam", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_LevelChainValuations_CrystallineDeRhamFirstChernExists", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.Pb.pSeam", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SumCoord", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.Pb.pSeam", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_ZariskiEtaleLifting_FirstChernCompatibleL", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.Pb.pSeam", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_ConeSectionRestriction_IsFirstChernDeRhamUnique", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.Pb.pSeam", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_LogarithmicDerivatives_CrystallineFirstChernExistsUnique", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.Pb.pSeam", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_Pull", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.Pb.pSeam", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_IsProperOfProj", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.Pb.pSeam", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_BocksteinBaseChangeP", "via": ["statement"]}
+{"parent": "CrystallineSemistableComparison.Pb.pSeam", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_ConeSectionRestriction_RSubOneMem", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.Pb.pSeam", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_LevelChainValuations_CrystallineDeRhamFirstChernExists", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.Pb.pSeam", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SumCoord", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.Pb.pSeam", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_ZariskiEtaleLifting_FirstChernCompatibleL", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.Pb.pSeam", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_ConeSectionRestriction_IsFirstChernDeRhamUnique", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.Pb.pSeam", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_LogarithmicDerivatives_CrystallineFirstChernExistsUnique", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.Pb.pSeam", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_Pull", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.Pb.pSeam", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_IsProperOfProj", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.Pb.pSeam", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_BocksteinBaseChangeP", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.EndpointFinal.Cell571V2.CertificateParts.graph_checked_0", "child": "HlawkaDiagonal_v1_Data_AboveExponent_Checks_IndexedGraph", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.EndpointFinal.Cell571V2.CertificateParts.graph_checked_0", "child": "HlawkaDiagonal_v1_Data_AboveExponent_Checks_ArithmeticGraph", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.EndpointFinal.Cell571V2.CertificateParts.graph_checked_0", "child": "HlawkaDiagonal_v1_Data_AboveExponent_Checks_EndpointFinal_EndpointCell571V2FinalV2", "via": ["solution", "statement"]}
@@ -58272,7 +58272,7 @@
 {"parent": "CVQKD.Discrete.bargmann_tilt", "child": "CVQKD_Operator_PositiveMixture", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp06_k1623", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp04_k0486", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "SpeedScaling.AVR.exists_min_allocation", "child": "SpeedScaling_AVR_Model", "via": ["statement"]}
+{"parent": "SpeedScaling.AVR.exists_min_allocation", "child": "SpeedScaling_AVR_Model", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.AutomorphicForm.CuspidalAutomorphicRepresentation.carrier_ofL2Summand", "child": "GroundTheory_AutomorphicForms_L2LocalComponents", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.AutomorphicForm.CuspidalAutomorphicRepresentation.carrier_ofL2Summand", "child": "GroundTheory_AutomorphicForms_L2LocalComponents_NonEmpty", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.AutomorphicForm.CuspidalAutomorphicRepresentation.carrier_ofL2Summand", "child": "GroundTheory_AutomorphicForms_L2LocalComponents_LocalComponents", "via": ["solution", "statement"]}
@@ -72355,7 +72355,7 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_UniformizerModelPermModuleLattice", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_IsLatticeFamily", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_UniformizerModelPermModuleLattice", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_ChernClassOnFlagPairStatement", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_UniformizerModelPermModuleLattice", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_BundleChernComparison", "via": ["statement"]}
-{"parent": "RunIntersect.Tight.ri_binary_ineq", "child": "RunIntersect_Tight_Setting", "via": ["statement"]}
+{"parent": "RunIntersect.Tight.ri_binary_ineq", "child": "RunIntersect_Tight_Setting", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.MainLow.LowParameters.scalar_actual_value", "child": "HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Calculus_LowActualExponent", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.MainLow.LowParameters.scalar_actual_value", "child": "HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Checks_MainLowContract", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.MainLow.LowParameters.scalar_actual_value", "child": "HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Checks_MainLowScalarFunctional", "via": ["solution", "statement"]}
@@ -79453,7 +79453,7 @@
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_PMixType", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp05_k1925b", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp04_k1760", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "SpeedScaling.AVR.realize_allocation", "child": "SpeedScaling_AVR_Model", "via": ["statement"]}
+{"parent": "SpeedScaling.AVR.realize_allocation", "child": "SpeedScaling_AVR_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp03_k1293", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Af.StrongMultiplicityOne.finKir", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_StrongMultiplicityOne_FinKir", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Af.StrongMultiplicityOne.finKir", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_StrongMultiplicityOne_StrongMultOneC", "via": ["solution", "statement"]}
@@ -85473,7 +85473,7 @@
 {"parent": "Development_AutomorphicArithmetic_Foundations_Convolution_IntegrableConvolution_AmpSlot", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_KernelTransforms_CommInt", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_Convolution_IntegrableConvolution_AmpSlot", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_IntegrableConvolution_ArchBasic", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4_grp03_k1331", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "RunIntersect.Tight.ri_components_ge", "child": "RunIntersect_Tight_Setting", "via": ["statement"]}
+{"parent": "RunIntersect.Tight.ri_components_ge", "child": "RunIntersect_Tight_Setting", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.EndpointFinal.Cell572V2.CertificateParts.graph_checked_1", "child": "HlawkaDiagonal_v1_Data_AboveExponent_Checks_IndexedGraph", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.EndpointFinal.Cell572V2.CertificateParts.graph_checked_1", "child": "HlawkaDiagonal_v1_Data_AboveExponent_Checks_ArithmeticGraph", "via": ["solution", "statement"]}
 {"parent": "HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.EndpointFinal.Cell572V2.CertificateParts.graph_checked_1", "child": "HlawkaDiagonal_v1_Data_AboveExponent_Checks_EndpointFinal_EndpointCell572V2FinalV2", "via": ["solution", "statement"]}

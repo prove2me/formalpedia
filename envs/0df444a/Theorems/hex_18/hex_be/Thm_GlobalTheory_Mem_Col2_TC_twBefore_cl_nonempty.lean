@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_be.Thm_GlobalTheory_Mem_Col2_TC_twBefore_cl_nonempty
 -- name    : GlobalTheory.Mem.Col2.TC.twBefore_cl_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T02:35:39.445437+00:00
 -- url     : https://prove2.me/theorems/18be93a3-4275-5ca8-84b1-ec12986934ce

@@ -70323,7 +70323,7 @@
 {"parent": "GlobalTheory.T.isCombAtG_base_change", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isCombAtG_base_change", "child": "GlobalTheory.LevQuot.SemiTwist.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isCombAtG_base_change", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["solution", "statement"]}
-{"parent": "Sublemma.MO.mo_383425", "child": "Sublemma_Rem_mo_383425", "via": ["statement"]}
+{"parent": "Sublemma.MO.mo_383425", "child": "Sublemma_Rem_mo_383425", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp23_k0997", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZRank.free_int_and_finrank_le", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZRank.free_int_and_finrank_le", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FreeAndRankBoundIntegers", "via": ["solution", "statement"]}

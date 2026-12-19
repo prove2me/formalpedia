@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_74.Thm_RobustTechReg_theorem_2_v2
 -- name    : RobustTechReg.theorem_2_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T17:50:47.056532+00:00
 -- url     : https://prove2.me/theorems/647480eb-48dd-5615-a54b-8cf1f8149d01

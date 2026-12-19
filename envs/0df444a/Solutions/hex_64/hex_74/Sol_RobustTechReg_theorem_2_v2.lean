@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RobustTechReg.theorem_2_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-19T10:31:50.176416+00:00
 -- url     : https://prove2.me/submissions/f9f7c807-d9b7-43f9-bf1f-305d8113b6cb
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_5f.hex_64.Thm_RobustTechReg_theorem2_undominated_degenerate_v2
 import Theorems.hex_ea.hex_01.Thm_RobustTechReg_theorem2_undominated_finite_all_v2

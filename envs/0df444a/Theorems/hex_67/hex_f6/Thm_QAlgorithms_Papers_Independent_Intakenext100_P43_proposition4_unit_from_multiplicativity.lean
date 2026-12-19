@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f6.Thm_QAlgorithms_Papers_Independent_Intakenext100_P43_proposition4_unit_from_multiplicativity
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P43.proposition4_unit_from_multiplicativity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T05:49:34.68782+00:00
 -- url     : https://prove2.me/theorems/67f6cc24-ccfd-442e-b09c-d6ffd359d2d7

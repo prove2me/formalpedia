@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_8e.Thm_LinearSAT_linear_verifier
 -- name    : LinearSAT.linear_verifier
--- status  : Open
+-- status  : Proved
 -- author  : @kaoru123XD
 -- created : 2026-12-19T01:11:36.397801+00:00
 -- url     : https://prove2.me/theorems/c68e80e0-da5a-5f12-afb0-439f7d8c4d72

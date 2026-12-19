@@ -25840,9 +25840,9 @@
 {"parent": "GlobalTheory.Fc.KapLinked.isot_ne_bot_of_rows", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_GoodTypesOfTypesTrue", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp13_k0663", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp10_k1345", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.proposition_18_ejr_plus_ex_pareto", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_18_ejr_plus_ex_pareto", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_18_ejr_plus_ex_pareto", "child": "AxiomaticProportionality_VariantNotions", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.proposition_18_ejr_plus_ex_pareto", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_18_ejr_plus_ex_pareto", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_18_ejr_plus_ex_pareto", "child": "AxiomaticProportionality_VariantNotions", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_HeckeCharParallelWeight", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_HeckeCharParallelWeight", "child": "Formalism.FourierDecayAlt.P.NFx4.NO.B1", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_HeckeCharParallelWeight", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
@@ -44723,9 +44723,9 @@
 {"parent": "GlobalTheory.LowDat.Quot.act_rt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinrankIntEqFinrankRingOfIntegersMul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LowDat.Quot.act_rt", "child": "Development_AbelianVarietyTheory_Counterexamples_LevelGroupExamples_PEqQOfNeg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LowDat.Quot.act_rt", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_ToMatrixTrFormBaseChange", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.proposition_39_priceability_profile", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_39_priceability_profile", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_39_priceability_profile", "child": "AxiomaticProportionality_FullNotions", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.proposition_39_priceability_profile", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_39_priceability_profile", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_39_priceability_profile", "child": "AxiomaticProportionality_FullNotions", "via": ["solution", "statement"]}
 {"parent": "SimpleDynMech.optimal_cut_mechanism", "child": "SimpleDynMech_CutMixture", "via": ["statement"]}
 {"parent": "GlobalTheory.HeightCounting.Up.ListModel.chain", "child": "ReciprocityTheory.L2DbarEstimates.chain", "via": ["statement"]}
 {"parent": "GlobalTheory.HeightCounting.Up.ListModel.chain", "child": "Formalism.L2.DIV.ChainTie.chain", "via": ["statement"]}
@@ -52012,9 +52012,9 @@
 {"parent": "CarbonPricingTraffic.section_3_2_affine_market_equilibrium", "child": "CarbonPricingTraffic_Model", "via": ["solution", "statement"]}
 {"parent": "CarbonPricingTraffic.section_3_2_affine_market_equilibrium", "child": "CarbonPricingTraffic_Smoothness", "via": ["solution", "statement"]}
 {"parent": "OAI.NumberTheory.Beal.Mordell.piece571_q852", "child": "OAIQ852BL002", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.LiteralAutomorphy.rowRatW_of_rowTest", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RowRatW", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.LiteralAutomorphy.rowRatW_of_rowTest", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HoldsUIff", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.LiteralAutomorphy.rowRatW_of_rowTest", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_RowRatWOfRowTest", "via": ["statement"]}
+{"parent": "GlobalTheory.Mem.LiteralAutomorphy.rowRatW_of_rowTest", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RowRatW", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.LiteralAutomorphy.rowRatW_of_rowTest", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HoldsUIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.LiteralAutomorphy.rowRatW_of_rowTest", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_RowRatWOfRowTest", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp13_s67", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoublingIntegralUnfolding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecondConfigurationTripleCompatible", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoublingIntegralUnfolding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RestrictedProductUnitaryGroupStatement", "via": ["statement"]}
@@ -94951,9 +94951,9 @@
 {"parent": "UpperTheory.TNZ.Grp.P_TzInj.conj_unip", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_NonzeroTypes_NonzeroLeviEigenvectorExists", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp11_k0753", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp20_k1926", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.proposition_21_equal_ejr_plus", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_21_equal_ejr_plus", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_21_equal_ejr_plus", "child": "AxiomaticProportionality_VariantNotions", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.proposition_21_equal_ejr_plus", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_21_equal_ejr_plus", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_21_equal_ejr_plus", "child": "AxiomaticProportionality_VariantNotions", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_FrameMatching_HeckeEigenvalueFiniteness_ClsFin", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_FrameMatching_HeckeEigenvalueFiniteness_ClsFin", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_FrameMatching_HeckeEigenvalueFiniteness_ClsFin", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}

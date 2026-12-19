@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f7.Thm_RunIntersect_Facet_mp_full_dimensional
 -- name    : RunIntersect.Facet.mp_full_dimensional
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T15:36:16.647195+00:00
 -- url     : https://prove2.me/theorems/b4f715ce-fd46-42a1-b400-78b875d4beb9

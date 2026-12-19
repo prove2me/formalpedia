@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.isExpC1Close_ends_of_close_puncturedDisk
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-13T21:06:22.766438+00:00
 -- url     : https://prove2.me/submissions/946f03bd-562c-4d16-bda4-da8d887f2b19
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Definitions.hex_6f.hex_ea.Def_FiniteEnergyPlane_ExpC1Close

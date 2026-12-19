@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_57.Thm_SpeedScaling_AVR_exists_optimal
 -- name    : SpeedScaling.AVR.exists_optimal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:55:55.644676+00:00
 -- url     : https://prove2.me/theorems/a5572b19-4c96-4e99-a181-2b2ae9fe3ccf

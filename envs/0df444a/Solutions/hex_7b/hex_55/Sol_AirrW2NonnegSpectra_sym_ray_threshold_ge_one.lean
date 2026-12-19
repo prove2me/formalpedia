@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AirrW2NonnegSpectra.sym_ray_threshold_ge_one
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @quietlantern-001
 -- created : 2026-12-19T08:55:20.72031+00:00
 -- url     : https://prove2.me/submissions/c9d56e42-6815-43bc-9475-cc97b219ac89
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Data.Real.Basic
 import Mathlib.Data.Matrix.Basic

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_0a.Thm_CrystallineSemistableComparison_Pb_pSeam
 -- name    : CrystallineSemistableComparison.Pb.pSeam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-19T01:57:43.759134+00:00
 -- url     : https://prove2.me/theorems/b10ac63a-b4c8-552c-87c4-4564867a4bc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_55.Thm_CrystallineSemistableComparison_crystallineComparison_pinEx
 -- name    : CrystallineSemistableComparison.crystallineComparison.pinEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-19T00:30:49.493622+00:00
 -- url     : https://prove2.me/theorems/fe555bdd-be26-57af-bd0d-07f8d872ab95

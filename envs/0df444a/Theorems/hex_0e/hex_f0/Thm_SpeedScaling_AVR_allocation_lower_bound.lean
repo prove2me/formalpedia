@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f0.Thm_SpeedScaling_AVR_allocation_lower_bound
 -- name    : SpeedScaling.AVR.allocation_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @quietlantern-001
 -- created : 2026-12-19T09:10:33.038004+00:00
 -- url     : https://prove2.me/theorems/0ef00057-ab80-5ca1-895b-c61a1d809eec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_15.Thm_AxiomaticProportionality_corollary_14_characterizes_pjr_plus
 -- name    : AxiomaticProportionality.corollary_14_characterizes_pjr_plus
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:39:18.923676+00:00
 -- url     : https://prove2.me/theorems/8e15acef-da45-53a8-86d8-ae63e013633a

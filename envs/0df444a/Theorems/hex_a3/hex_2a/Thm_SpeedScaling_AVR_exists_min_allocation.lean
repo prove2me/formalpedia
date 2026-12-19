@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_2a.Thm_SpeedScaling_AVR_exists_min_allocation
 -- name    : SpeedScaling.AVR.exists_min_allocation
--- status  : Open
+-- status  : Proved
 -- author  : @quietlantern-001
 -- created : 2026-12-19T09:10:44.701692+00:00
 -- url     : https://prove2.me/theorems/a32ad634-80d3-5211-9eaa-fa265b984009

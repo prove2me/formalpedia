@@ -68391,18 +68391,18 @@
 {"parent": "SupermodDRO.infinite_case", "child": "SupermodDRO_Assumptions", "via": ["statement"]}
 {"parent": "SupermodDRO.infinite_case", "child": "SupermodDRO_lpFeasible", "via": ["statement"]}
 {"parent": "SupermodDRO.infinite_case", "child": "SupermodDRO_worstCaseCost", "via": ["statement"]}
-{"parent": "SupermodDRO.proposition_1", "child": "DupacovaWets_Consistency_expect", "via": ["statement"]}
-{"parent": "SupermodDRO.proposition_1", "child": "SupermodDRO_ScenarioAssumptions", "via": ["statement"]}
-{"parent": "SupermodDRO.proposition_1", "child": "SupermodDRO_levelMass", "via": ["statement"]}
-{"parent": "SupermodDRO.proposition_1", "child": "SupermodDRO_scenarioSet", "via": ["statement"]}
-{"parent": "SupermodDRO.proposition_1", "child": "SupermodDRO_scenarioWorstCase", "via": ["statement"]}
-{"parent": "SupermodDRO.proposition_1", "child": "SupermodDRO_secondStageCost", "via": ["statement"]}
-{"parent": "SupermodDRO.proposition_2", "child": "MDPFinance_StructuredModels_Supermodular", "via": ["statement"]}
-{"parent": "SupermodDRO.proposition_3", "child": "MDPFinance_StructuredModels_Supermodular", "via": ["statement"]}
-{"parent": "SupermodDRO.proposition_3", "child": "SupermodDRO_ScenarioAssumptions", "via": ["statement"]}
-{"parent": "SupermodDRO.proposition_3", "child": "SupermodDRO_algorithm1", "via": ["statement"]}
-{"parent": "SupermodDRO.proposition_3", "child": "SupermodDRO_scenarioWorstCase", "via": ["statement"]}
-{"parent": "SupermodDRO.proposition_3", "child": "SupermodDRO_secondStageCost", "via": ["statement"]}
+{"parent": "SupermodDRO.proposition_1", "child": "DupacovaWets_Consistency_expect", "via": ["solution", "statement"]}
+{"parent": "SupermodDRO.proposition_1", "child": "SupermodDRO_ScenarioAssumptions", "via": ["solution", "statement"]}
+{"parent": "SupermodDRO.proposition_1", "child": "SupermodDRO_levelMass", "via": ["solution", "statement"]}
+{"parent": "SupermodDRO.proposition_1", "child": "SupermodDRO_scenarioSet", "via": ["solution", "statement"]}
+{"parent": "SupermodDRO.proposition_1", "child": "SupermodDRO_scenarioWorstCase", "via": ["solution", "statement"]}
+{"parent": "SupermodDRO.proposition_1", "child": "SupermodDRO_secondStageCost", "via": ["solution", "statement"]}
+{"parent": "SupermodDRO.proposition_2", "child": "MDPFinance_StructuredModels_Supermodular", "via": ["solution", "statement"]}
+{"parent": "SupermodDRO.proposition_3", "child": "MDPFinance_StructuredModels_Supermodular", "via": ["solution", "statement"]}
+{"parent": "SupermodDRO.proposition_3", "child": "SupermodDRO_ScenarioAssumptions", "via": ["solution", "statement"]}
+{"parent": "SupermodDRO.proposition_3", "child": "SupermodDRO_algorithm1", "via": ["solution", "statement"]}
+{"parent": "SupermodDRO.proposition_3", "child": "SupermodDRO_scenarioWorstCase", "via": ["solution", "statement"]}
+{"parent": "SupermodDRO.proposition_3", "child": "SupermodDRO_secondStageCost", "via": ["solution", "statement"]}
 {"parent": "SupermodDRO.scenario_decomposition", "child": "DupacovaWets_Consistency_expect", "via": ["statement"]}
 {"parent": "SupermodDRO.scenario_decomposition", "child": "SupermodDRO_QSet", "via": ["statement"]}
 {"parent": "SupermodDRO.scenario_decomposition", "child": "SupermodDRO_scenarioSet", "via": ["statement"]}

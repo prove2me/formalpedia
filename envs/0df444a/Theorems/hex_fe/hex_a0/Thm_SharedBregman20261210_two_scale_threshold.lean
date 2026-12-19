@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_a0.Thm_SharedBregman20261210_two_scale_threshold
 -- name    : SharedBregman20261210.two_scale_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @Somehow
 -- created : 2026-12-10T10:34:01.459213+00:00
 -- url     : https://prove2.me/theorems/fea06d2d-e12a-5ede-9c71-f559cadb8896

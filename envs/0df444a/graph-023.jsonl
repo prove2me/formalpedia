@@ -44353,13 +44353,13 @@
 {"parent": "McFadden1974.MLE.L_sub_C_le_neg_mul_norm", "child": "McFadden1974_MLE_Model", "via": ["solution", "statement"]}
 {"parent": "McFadden1974.MLE.axiom6_of_exists_maximizer", "child": "McFadden1974_MLE_Axioms", "via": ["statement"]}
 {"parent": "McFadden1974.MLE.axiom6_of_exists_maximizer", "child": "McFadden1974_MLE_Model", "via": ["statement"]}
-{"parent": "McFadden1974.MLE.concaveOn_L_and_critical_point_max", "child": "McFadden1974_MLE_Model", "via": ["statement"]}
+{"parent": "McFadden1974.MLE.concaveOn_L_and_critical_point_max", "child": "McFadden1974_MLE_Model", "via": ["solution", "statement"]}
 {"parent": "McFadden1974.MLE.exists_maximizer_of_axiom6", "child": "McFadden1974_MLE_Axioms", "via": ["statement"]}
 {"parent": "McFadden1974.MLE.exists_maximizer_of_axiom6", "child": "McFadden1974_MLE_Model", "via": ["statement"]}
 {"parent": "McFadden1974.MLE.exists_pos_lowerBound_b", "child": "McFadden1974_MLE_Axioms", "via": ["solution", "statement"]}
 {"parent": "McFadden1974.MLE.exists_pos_lowerBound_b", "child": "McFadden1974_MLE_Model", "via": ["solution", "statement"]}
-{"parent": "McFadden1974.MLE.hasFDerivAt_grad", "child": "McFadden1974_MLE_Model", "via": ["statement"]}
-{"parent": "McFadden1974.MLE.hasGradientAt_L", "child": "McFadden1974_MLE_Model", "via": ["statement"]}
+{"parent": "McFadden1974.MLE.hasFDerivAt_grad", "child": "McFadden1974_MLE_Model", "via": ["solution", "statement"]}
+{"parent": "McFadden1974.MLE.hasGradientAt_L", "child": "McFadden1974_MLE_Model", "via": ["solution", "statement"]}
 {"parent": "McFadden1974.MLE.rank_eq_iff_hess_negDef", "child": "McFadden1974_MLE_Axioms", "via": ["solution", "statement"]}
 {"parent": "McFadden1974.MLE.rank_eq_iff_hess_negDef", "child": "McFadden1974_MLE_Model", "via": ["solution", "statement"]}
 {"parent": "McFadden1974.MLE.strictConcaveOn_L_and_unique_max", "child": "McFadden1974_MLE_Model", "via": ["statement"]}

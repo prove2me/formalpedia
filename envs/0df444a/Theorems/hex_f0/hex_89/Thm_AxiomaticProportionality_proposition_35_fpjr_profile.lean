@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_89.Thm_AxiomaticProportionality_proposition_35_fpjr_profile
 -- name    : AxiomaticProportionality.proposition_35_fpjr_profile
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:39:25.376728+00:00
 -- url     : https://prove2.me/theorems/f0892cc2-27db-5993-9494-fe9b4513635b

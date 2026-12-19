@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_21.Thm_CrystallineSemistableComparison_cstSmooth_of_side
 -- name    : CrystallineSemistableComparison.cstSmooth_of_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-19T05:52:31.566426+00:00
 -- url     : https://prove2.me/theorems/31214af9-0a6b-5fb3-9bbf-c0976861d097

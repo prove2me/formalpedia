@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_20.Thm_AbcLean_Goal_abc_finite
 -- name    : AbcLean.Goal.abc_finite
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-19T13:01:54.851923+00:00
 -- url     : https://prove2.me/theorems/bf203c3f-9a9f-571b-a1f2-f3765c3b3eea

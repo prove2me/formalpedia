@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_0d.Thm_RobustTechReg_theorem_3_v2
 -- name    : RobustTechReg.theorem_3_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T17:51:18.308844+00:00
 -- url     : https://prove2.me/theorems/f90d6b70-04ce-527e-9c6e-8656813aba69

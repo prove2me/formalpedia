@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c1.Thm_Gram_Optimal_reference_dual
 -- name    : Gram.Optimal.reference_dual
--- status  : Open
+-- status  : Proved
 -- author  : @quietlantern-001
 -- created : 2026-12-19T08:45:07.938976+00:00
 -- url     : https://prove2.me/theorems/f6c1ea78-45eb-5b0c-a1b3-42e3b80687c8

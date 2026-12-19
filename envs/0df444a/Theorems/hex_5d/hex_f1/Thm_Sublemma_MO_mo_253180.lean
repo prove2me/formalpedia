@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f1.Thm_Sublemma_MO_mo_253180
 -- name    : Sublemma.MO.mo_253180
--- status  : Open
+-- status  : Disproved
 -- author  : @1-13rm0d
 -- created : 2026-12-17T01:36:25.950549+00:00
 -- url     : https://prove2.me/theorems/5df18e6d-f91b-5592-8f13-4b313fcb0163

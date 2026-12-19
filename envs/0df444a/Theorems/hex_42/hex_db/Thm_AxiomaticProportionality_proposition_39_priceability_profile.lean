@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_db.Thm_AxiomaticProportionality_proposition_39_priceability_profile
 -- name    : AxiomaticProportionality.proposition_39_priceability_profile
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:39:42.717099+00:00
 -- url     : https://prove2.me/theorems/42db5746-4481-5eeb-b4dc-54539445145d

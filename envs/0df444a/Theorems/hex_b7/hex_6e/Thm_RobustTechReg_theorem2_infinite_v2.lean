@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_6e.Thm_RobustTechReg_theorem2_infinite_v2
 -- name    : RobustTechReg.theorem2_infinite_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T10:31:24.228573+00:00
 -- url     : https://prove2.me/theorems/b76e3632-fd29-576c-8de0-5bbdc5dcc9bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_fb.Thm_SharedBregman20261210_two_scale_substitution
 -- name    : SharedBregman20261210.two_scale_substitution
--- status  : Open
+-- status  : Proved
 -- author  : @Somehow
 -- created : 2026-12-10T10:34:00.78374+00:00
 -- url     : https://prove2.me/theorems/56fbf4f8-c985-5a54-aa7f-6bf48c5b3a12

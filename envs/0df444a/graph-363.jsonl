@@ -10646,9 +10646,9 @@
 {"parent": "GlobalTheory.UPoinc.USum.exists_lab", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsClassicalPointCentredClosedPointArithmetic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UPoinc.USum.exists_lab", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UPoinc.USum.exists_lab", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGaloisAutConjugateFieldPointsCoverStatement", "via": ["solution", "statement"]}
-{"parent": "AxiomaticProportionality.proposition_22_weak_ejr_plus", "child": "AxiomaticProportionality_PartyList", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_22_weak_ejr_plus", "child": "AxiomaticProportionality_Axioms", "via": ["statement"]}
-{"parent": "AxiomaticProportionality.proposition_22_weak_ejr_plus", "child": "AxiomaticProportionality_VariantNotions", "via": ["statement"]}
+{"parent": "AxiomaticProportionality.proposition_22_weak_ejr_plus", "child": "AxiomaticProportionality_PartyList", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_22_weak_ejr_plus", "child": "AxiomaticProportionality_Axioms", "via": ["solution", "statement"]}
+{"parent": "AxiomaticProportionality.proposition_22_weak_ejr_plus", "child": "AxiomaticProportionality_VariantNotions", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp11_k1786", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mum.traitInv_eqv_value", "child": "GlobalTheory.DeRham.IsPolForm.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mum.traitInv_eqv_value", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_6a.Thm_RunIntersect_Tight_ri_components_ge
 -- name    : RunIntersect.Tight.ri_components_ge
--- status  : Open
+-- status  : Proved
 -- author  : @quietlantern-001
 -- created : 2026-12-19T09:12:14.198171+00:00
 -- url     : https://prove2.me/theorems/686a3dad-f086-521b-8646-6825c9309f5a

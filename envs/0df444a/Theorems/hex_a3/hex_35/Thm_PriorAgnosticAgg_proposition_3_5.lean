@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_35.Thm_PriorAgnosticAgg_proposition_3_5
 -- name    : PriorAgnosticAgg.proposition_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:27:17.407837+00:00
 -- url     : https://prove2.me/theorems/a3357c0f-bcff-518c-8257-6ff156c4cb52
