@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e6.Thm_CompanionTheory_Exh_multisegments_of
 -- name    : CompanionTheory.Exh.multisegments_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:55:58.940526+00:00
 -- url     : https://prove2.me/theorems/a7e6d1bc-e0d5-5339-b78a-e0bcb850bf97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_c1.Thm_CompanionTheory_Groth_ClsOfF_segCl
 -- name    : CompanionTheory.Groth.ClsOfF.segCl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:56:32.432487+00:00
 -- url     : https://prove2.me/theorems/d5c17fc2-1750-5c06-8fdc-ef9d2cc9904f

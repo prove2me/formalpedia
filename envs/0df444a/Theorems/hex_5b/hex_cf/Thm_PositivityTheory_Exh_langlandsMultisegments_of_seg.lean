@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_cf.Thm_PositivityTheory_Exh_langlandsMultisegments_of_seg
 -- name    : PositivityTheory.Exh.langlandsMultisegments_of_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:30:48.943718+00:00
 -- url     : https://prove2.me/theorems/5bcf74b1-94c2-50e4-9ccb-24b462e873bf

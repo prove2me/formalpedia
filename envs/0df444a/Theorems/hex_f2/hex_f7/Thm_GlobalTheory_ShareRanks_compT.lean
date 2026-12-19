@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f7.Thm_GlobalTheory_ShareRanks_compT
 -- name    : GlobalTheory.ShareRanks.compT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:32:19.101648+00:00
 -- url     : https://prove2.me/theorems/f2f7759d-b71d-5560-8f45-34c8e3119202

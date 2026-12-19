@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_f5.Thm_GlobalTheory_CompanionTheory_SegFineCons_exists_cusp_word
 -- name    : GlobalTheory.CompanionTheory.SegFineCons.exists_cusp_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:40:15.667431+00:00
 -- url     : https://prove2.me/theorems/44f52dfb-fecc-5f9d-99f2-90eb759462dd

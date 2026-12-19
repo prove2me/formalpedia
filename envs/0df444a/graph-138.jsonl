@@ -40143,7 +40143,7 @@
 {"parent": "PositivityTheory.ThKClose.Partner.match_of_polMatch", "child": "Development_WeilBound_ThetaLifts_ConeHypotheses_IsLocallyConstantFinprodEvalV", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKClose.Partner.match_of_polMatch", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKClose.Partner.match_of_polMatch", "child": "Development_WeilBound_ThetaLifts_WeilDomination_MatchEx", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.Gal.TP.Loc.contraIrr", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
+{"parent": "UpperTheory.Gal.TP.Loc.contraIrr", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.TP.Loc.contraIrr", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SesqMapBijective", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.TP.Loc.contraIrr", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_SatakeLifts_PairOfLiftAlt", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Gal.TP.Loc.contraIrr", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_SatakeLifts_ContraIrr", "via": ["solution", "statement"]}
@@ -42241,22 +42241,22 @@
 {"parent": "GlobalTheory.TwistFactorCompare.ties_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConstRelIffTwistFactorAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwistFactorCompare.ties_iff", "child": "GlobalTheory.ZM.TMap.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwistFactorCompare.ties_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaEqZeroOfReal", "via": ["solution", "statement"]}
-{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsSubquotientProdReorderedCuspSupport", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__DepthZeroJacquetInjective_c3bc9a59fdc232f4", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HasFiniteLengthOfIsIrreducible", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Formalism.HN.twist", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_InSupportOfIsSubquotient", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "GlobalTheory.CuspRep.CG.IsCsd.twist", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsInSupportOfMultiProd", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_NotInSupportOfSubsingleton", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_ExistsCellOfIsSubquotient", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsEquivDetCharacterOfIrreducibleRankLeOne", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ThetaMod", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_CuspidalPairIrreducibleProductStatement", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NonemptyEquivOfRangeEq", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ParabolicProductEquivProductOfPartitionStatement", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__UnlinkedProductIrreducible_fff344d9bb1525d2", "via": ["statement"]}
+{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsSubquotientProdReorderedCuspSupport", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__DepthZeroJacquetInjective_c3bc9a59fdc232f4", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HasFiniteLengthOfIsIrreducible", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Formalism.HN.twist", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_InSupportOfIsSubquotient", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "GlobalTheory.CuspRep.CG.IsCsd.twist", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsInSupportOfMultiProd", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_NotInSupportOfSubsingleton", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_ExistsCellOfIsSubquotient", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsEquivDetCharacterOfIrreducibleRankLeOne", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ThetaMod", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_CuspidalPairIrreducibleProductStatement", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NonemptyEquivOfRangeEq", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ParabolicProductEquivProductOfPartitionStatement", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__UnlinkedProductIrreducible_fff344d9bb1525d2", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.NcReal.JX.NOf.iQ_eq", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_RowVGram", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.NcReal.JX.NOf.iQ_eq", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_LeadingMinorIntegrality", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.NcReal.JX.NOf.iQ_eq", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_ReImESymmAdd", "via": ["solution", "statement"]}
@@ -67741,9 +67741,9 @@
 {"parent": "GlobalTheory.ThLoc.LocPull.fourCopiesHermitianForm_eq_sum_blocks", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LocalNormalisationTransportIsometry", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThLoc.LocPull.fourCopiesHermitianForm_eq_sum_blocks", "child": "Formalism_LocalToGlobal_KernelLattices_KerStd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThLoc.LocPull.fourCopiesHermitianForm_eq_sum_blocks", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ThetaZJetsThree", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.finX_spectralRedivisionFullChoices", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FinXSpectralRedivisionFullChoicesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finX_spectralRedivisionFullChoices", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FinXSpectralRedivisionFullChoices", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finX_spectralRedivisionFullChoices", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ECure", "via": ["statement"]}
+{"parent": "GlobalTheory.T.finX_spectralRedivisionFullChoices", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FinXSpectralRedivisionFullChoicesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finX_spectralRedivisionFullChoices", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FinXSpectralRedivisionFullChoices", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finX_spectralRedivisionFullChoices", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ECure", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.CP.radial_polynomial_of_truncation", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGTSSLMat", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.CP.radial_polynomial_of_truncation", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPRCoreCut", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.CP.radial_polynomial_of_truncation", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPRCPCoreAsm", "via": ["solution", "statement"]}
@@ -69398,12 +69398,12 @@
 {"parent": "GlobalTheory.TwistFactorCompare.constRel_iff_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConstRelIffTwistFactorAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwistFactorCompare.constRel_iff_norm", "child": "GlobalTheory.ZM.TMap.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwistFactorCompare.constRel_iff_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaEqZeroOfReal", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.BCT.finiteDimensional_fixed_openSubgroup_GLw", "child": "Formalism.MainNotions.WeightFamilies.ClosedAbsoluteShare.fixed", "via": ["statement"]}
+{"parent": "GlobalTheory.BCT.finiteDimensional_fixed_openSubgroup_GLw", "child": "Formalism.MainNotions.WeightFamilies.ClosedAbsoluteShare.fixed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.finiteDimensional_fixed_openSubgroup_GLw", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_HasSatakeGLOfIsSatVecGL", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.finiteDimensional_fixed_openSubgroup_GLw", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteDimensionalFixedOpenSubgroupGLw", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.finiteDimensional_fixed_openSubgroup_GLw", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsContinuousPadic", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.BCT.finiteDimensional_fixed_openSubgroup_GLw", "child": "Formalism.MainNotions.WeightAlgebra.ClosedFixedPowerForm.fixed", "via": ["statement"]}
-{"parent": "GlobalTheory.BCT.finiteDimensional_fixed_openSubgroup_GLw", "child": "Formalism.MainNotions.WeightAlgebra.ClosedSupNormFirstForm.fixed", "via": ["statement"]}
+{"parent": "GlobalTheory.BCT.finiteDimensional_fixed_openSubgroup_GLw", "child": "Formalism.MainNotions.WeightAlgebra.ClosedFixedPowerForm.fixed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BCT.finiteDimensional_fixed_openSubgroup_GLw", "child": "Formalism.MainNotions.WeightAlgebra.ClosedSupNormFirstForm.fixed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.finiteDimensional_fixed_openSubgroup_GLw", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IrreducibleAdmissibleGL", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.finiteDimensional_fixed_openSubgroup_GLw", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GaloisRepOfPolarizedCuspidal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SemilocalBasis.stdLat_eq_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsClassFam", "via": ["solution", "statement"]}
@@ -72980,9 +72980,9 @@
 {"parent": "GlobalTheory.CompanionTheory.ModelS.FDer.sum_dif", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InducedFunctionDerivativeAtOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitIdxDec.smul_eq_zero_of_mem_half", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RelIndexMovedHomLatticeEqProdHalvesSplitPlace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitIdxDec.smul_eq_zero_of_mem_half", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HalfLat", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv_cupCharClassProf_of_prime", "child": "GroundTheory_ProfiniteCohomology_LocalClassFormation_CupSymbolUnramified", "via": ["statement"]}
-{"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv_cupCharClassProf_of_prime", "child": "GroundTheory_ProfiniteCohomology_LocalClassFormation_CupSymbolPrime", "via": ["statement"]}
-{"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv_cupCharClassProf_of_prime", "child": "GroundTheory_LocalFields_LocalArtinBaseChange", "via": ["statement"]}
+{"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv_cupCharClassProf_of_prime", "child": "GroundTheory_ProfiniteCohomology_LocalClassFormation_CupSymbolUnramified", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv_cupCharClassProf_of_prime", "child": "GroundTheory_ProfiniteCohomology_LocalClassFormation_CupSymbolPrime", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv_cupCharClassProf_of_prime", "child": "GroundTheory_LocalFields_LocalArtinBaseChange", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.selfDual_pair_nondeg", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SelfDualHermitianLatticeExistsNonzeroPairing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.selfDual_pair_nondeg", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_TrueColumnWeightSpreadLeTwoMulScale", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_RecHeightSWith", "via": ["statement"]}
@@ -73163,21 +73163,21 @@
 {"parent": "PositivityTheory.CW.HighestWeightKernel.mem_of_eig", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirAlgebra_MulMulSubMulMulEqAdd", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.CW.HighestWeightKernel.mem_of_eig", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_CasselmanWallach_SmoothSeminormAndSobolevBounds", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.CW.HighestWeightKernel.mem_of_eig", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_CasselmanWallach_KTypesFiniteOfHighestWeight", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsSubquotientProdReorderedCuspSupport", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__DepthZeroJacquetInjective_c3bc9a59fdc232f4", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_NotInSupportOfSubsingleton", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HasFiniteLengthOfIsIrreducible", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Formalism.HN.twist", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_ExistsCellOfIsSubquotient", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_InSupportOfIsSubquotient", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "GlobalTheory.CuspRep.CG.IsCsd.twist", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsEquivDetCharacterOfIrreducibleRankLeOne", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ThetaMod", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NonemptyEquivOfRangeEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsSubquotientProdReorderedCuspSupportStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__UnlinkedProductIrreducible_fff344d9bb1525d2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsInSupportOfMultiProd", "via": ["statement"]}
+{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsSubquotientProdReorderedCuspSupport", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__DepthZeroJacquetInjective_c3bc9a59fdc232f4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_NotInSupportOfSubsingleton", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HasFiniteLengthOfIsIrreducible", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Formalism.HN.twist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_ExistsCellOfIsSubquotient", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_InSupportOfIsSubquotient", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "GlobalTheory.CuspRep.CG.IsCsd.twist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsEquivDetCharacterOfIrreducibleRankLeOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ThetaMod", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NonemptyEquivOfRangeEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsSubquotientProdReorderedCuspSupportStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__UnlinkedProductIrreducible_fff344d9bb1525d2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsInSupportOfMultiProd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.CtLevel.character_det_integralGL_eq_one_of_unramified", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DgMatOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.CtLevel.character_det_integralGL_eq_one_of_unramified", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.CtLevel.character_det_integralGL_eq_one_of_unramified", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BlockLevelsEqIntegralGLOfUnramified", "via": ["solution", "statement"]}

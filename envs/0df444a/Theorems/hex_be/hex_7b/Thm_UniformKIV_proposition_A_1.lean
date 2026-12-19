@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_7b.Thm_UniformKIV_proposition_A_1
 -- name    : UniformKIV.proposition_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:26:10.525908+00:00
 -- url     : https://prove2.me/theorems/be7b4d85-7194-5661-b996-c55a3bd8db62

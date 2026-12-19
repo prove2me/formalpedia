@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f2.Thm_CompanionTheory_Groth_GrothendieckSingleMultiplication_jhMult_rev_le_one
 -- name    : CompanionTheory.Groth.GrothendieckSingleMultiplication.jhMult_rev_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:58:24.437061+00:00
 -- url     : https://prove2.me/theorems/faf20594-b9e5-5a4a-9858-fe2d607914da

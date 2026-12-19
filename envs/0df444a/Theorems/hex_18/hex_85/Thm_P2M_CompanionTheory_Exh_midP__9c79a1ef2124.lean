@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_85.Thm_P2M_CompanionTheory_Exh_midP__9c79a1ef2124
 -- name    : P2M_CompanionTheory_Exh_midP__9c79a1ef2124
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:50:43.239501+00:00
 -- url     : https://prove2.me/theorems/18858727-dba4-5d47-8258-cbff204cf0ee

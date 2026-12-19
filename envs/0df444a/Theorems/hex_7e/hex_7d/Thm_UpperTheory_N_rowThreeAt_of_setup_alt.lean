@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_7d.Thm_UpperTheory_N_rowThreeAt_of_setup_alt
 -- name    : UpperTheory.N.rowThreeAt_of_setup_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:34:33.449518+00:00
 -- url     : https://prove2.me/theorems/7e7db357-1112-5c26-9d84-109ee55be0b3

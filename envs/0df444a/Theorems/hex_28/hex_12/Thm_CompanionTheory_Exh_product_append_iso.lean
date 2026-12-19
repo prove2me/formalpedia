@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_12.Thm_CompanionTheory_Exh_product_append_iso
 -- name    : CompanionTheory.Exh.product_append_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:20:00.086487+00:00
 -- url     : https://prove2.me/theorems/2812c585-a06c-5010-87f9-b26694ad8606

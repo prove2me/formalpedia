@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_9a.Thm_P2M_GlobalTheory_segmentRepresentation__9ca6a73bbf9d
 -- name    : P2M_GlobalTheory_segmentRepresentation__9ca6a73bbf9d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:47:09.231972+00:00
 -- url     : https://prove2.me/theorems/b29a9dc0-8797-5d48-8921-208100ce4685

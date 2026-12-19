@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_5a.Thm_UpperTheory_V_Af_countQ
 -- name    : UpperTheory.V.Af.countQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T18:50:05.139382+00:00
 -- url     : https://prove2.me/theorems/635a51ff-632d-5169-bade-ad91dc226869

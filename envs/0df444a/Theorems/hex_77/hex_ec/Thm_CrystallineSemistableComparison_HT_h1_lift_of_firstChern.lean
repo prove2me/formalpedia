@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ec.Thm_CrystallineSemistableComparison_HT_h1_lift_of_firstChern
 -- name    : CrystallineSemistableComparison.HT.h1_lift_of_firstChern
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:58:32.533734+00:00
 -- url     : https://prove2.me/theorems/77ec1e72-736c-5481-a910-2282372a4b29

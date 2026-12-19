@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f2.Thm_GlobalTheory_HilbertThetaSeries_ThetaLevel_main_ne
 -- name    : GlobalTheory.HilbertThetaSeries.ThetaLevel.main_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T17:31:24.699612+00:00
 -- url     : https://prove2.me/theorems/28f27e64-1d13-5e94-a5fd-13b5da2692c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_35.Thm_GlobalTheory_T_exists_triangular_frames_good_primes
 -- name    : GlobalTheory.T.exists_triangular_frames_good_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:56:44.077122+00:00
 -- url     : https://prove2.me/theorems/4235b284-35a9-54d9-a537-7ca928906a49

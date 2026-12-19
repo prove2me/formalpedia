@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_42.Thm_GlobalTheory_T_unlinked_commute_of_irreducible
 -- name    : GlobalTheory.T.unlinked_commute_of_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:39:28.286181+00:00
 -- url     : https://prove2.me/theorems/8842f4e6-a968-5ef4-99ce-e86c8e30fe70

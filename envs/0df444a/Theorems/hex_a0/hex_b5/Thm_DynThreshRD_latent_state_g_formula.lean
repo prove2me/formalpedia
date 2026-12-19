@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b5.Thm_DynThreshRD_latent_state_g_formula
 -- name    : DynThreshRD.latent_state_g_formula
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:45:23.359487+00:00
 -- url     : https://prove2.me/theorems/a0b5033e-8d07-5263-8cd8-82220f6c2855

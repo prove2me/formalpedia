@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b5.Thm_AsymptoticSpectra_connectivity_spectrum
 -- name    : AsymptoticSpectra.connectivity_spectrum
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-17T18:32:17.728041+00:00
 -- url     : https://prove2.me/theorems/73b52086-0a77-5e0c-8be7-ce001a648d0a

@@ -9,7 +9,7 @@
 -- statement:
 --   Write $F_\beta=(X^3-(17/2)X-136\beta)^6$; its ordinary row of degree $m$ is $(D^{18-m}F_\beta)(z)=0$. For every $\Re\beta\ge0$, $\Im\beta>0$, there is $z:\operatorname{Fin}8\to\mathbb C$ with $(D^{17-i}F_\beta)(z_i)=0$ for every index, $z_0=0$, and both coordinates nondecreasing. The last vertex has positive imaginary part and squared real part greater than $26/5$. Write $S_8(\beta,z)=(5440/13)\beta^2z^2-(92480/429)\beta^2-56\beta z^5+(680/3)\beta z^3-(5780/39)\beta z+z^8-(28/3)z^6+(595/24)z^4-(1445/78)z^2+24565/13728$, $\alpha_8=(91-3\sqrt{429})/1360$, $b_8=13/55-27\sqrt{429}/4840$. For a correction $E$ at $z$ with positive coordinates, put $A=\Re E/\Re z$, $B=\Im E/\Im z$, $C=(3A-B)/2$. The last vertex satisfies the selected eighth-row inverse, $A\le9/1000$, $B\le0$, $C\le73/4000$, and wedge at least $26/5$.
 -- source:
---   Preserved formal source snapshot /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/sixth_power/join78/SixthPrefixEight.lean, lines 89-103, SHA-256 298cbada5a001dda8c83a4098620f5bbb2522b189ffc52ce12f2c3829634a102.
+--   Preserved formal source snapshot submission_sync/new_formal/sixth_power/join78/SixthPrefixEight.lean, lines 89-103, SHA-256 298cbada5a001dda8c83a4098620f5bbb2522b189ffc52ce12f2c3829634a102.
 
 import Mathlib
 import Definitions.hex_c6.hex_55.Def_DerivativeChainPrivate_SixthOcticErrorDerivative

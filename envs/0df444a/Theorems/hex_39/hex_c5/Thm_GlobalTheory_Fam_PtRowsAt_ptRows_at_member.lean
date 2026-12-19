@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_c5.Thm_GlobalTheory_Fam_PtRowsAt_ptRows_at_member
 -- name    : GlobalTheory.Fam.PtRowsAt.ptRows_at_member
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:09:52.815193+00:00
 -- url     : https://prove2.me/theorems/39c58df7-62a4-53b6-9559-2711afd4d836

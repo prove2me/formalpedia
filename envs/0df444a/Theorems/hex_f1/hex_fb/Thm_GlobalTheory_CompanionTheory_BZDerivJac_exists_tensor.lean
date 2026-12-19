@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_fb.Thm_GlobalTheory_CompanionTheory_BZDerivJac_exists_tensor
 -- name    : GlobalTheory.CompanionTheory.BZDerivJac.exists_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:20:36.215616+00:00
 -- url     : https://prove2.me/theorems/f1fbc091-2124-5c6d-bca1-f7115913be96

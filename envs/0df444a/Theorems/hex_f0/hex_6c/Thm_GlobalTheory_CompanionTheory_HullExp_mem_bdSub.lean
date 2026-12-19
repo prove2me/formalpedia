@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_6c.Thm_GlobalTheory_CompanionTheory_HullExp_mem_bdSub
 -- name    : GlobalTheory.CompanionTheory.HullExp.mem_bdSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:27:15.852792+00:00
 -- url     : https://prove2.me/theorems/f06c5e85-605e-5b3c-83cb-621f80711c37

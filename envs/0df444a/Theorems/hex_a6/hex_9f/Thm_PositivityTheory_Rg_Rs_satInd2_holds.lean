@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_9f.Thm_PositivityTheory_Rg_Rs_satInd2_holds
 -- name    : PositivityTheory.Rg.Rs.satInd2_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:48:16.448486+00:00
 -- url     : https://prove2.me/theorems/a69fee40-52ca-562b-97ac-b8242e56d80e

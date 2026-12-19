@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_49.Thm_UpperTheory_V_Z_J_levelKU
 -- name    : UpperTheory.V.Z.J.levelKU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T18:10:03.553732+00:00
 -- url     : https://prove2.me/theorems/da49cd17-073f-543b-9904-9b4404cfd43d

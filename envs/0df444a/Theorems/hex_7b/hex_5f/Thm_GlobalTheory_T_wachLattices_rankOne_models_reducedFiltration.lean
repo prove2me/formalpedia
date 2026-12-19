@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_5f.Thm_GlobalTheory_T_wachLattices_rankOne_models_reducedFiltration
 -- name    : GlobalTheory.T.wachLattices_rankOne_models_reducedFiltration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:11:57.041107+00:00
 -- url     : https://prove2.me/theorems/7b5f134d-29c2-58f5-9cd3-302398ff2d6f

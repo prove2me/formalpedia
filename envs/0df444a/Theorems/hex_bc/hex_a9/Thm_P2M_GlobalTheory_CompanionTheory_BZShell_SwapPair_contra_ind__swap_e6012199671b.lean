@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a9.Thm_P2M_GlobalTheory_CompanionTheory_BZShell_SwapPair_contra_ind__swap_e6012199671b
 -- name    : P2M_GlobalTheory_CompanionTheory_BZShell_SwapPair_contra_ind__swap_e6012199671b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:41:26.152401+00:00
 -- url     : https://prove2.me/theorems/bca9b2de-6dac-5ce1-9d83-b1a420e740b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f9.Thm_PlaceboDiscontinuity_theorem_2_variance_consistent
 -- name    : PlaceboDiscontinuity.theorem_2_variance_consistent
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T23:25:53.611798+00:00
 -- url     : https://prove2.me/theorems/72f94cde-3e26-5f8d-828c-f0edc12def87

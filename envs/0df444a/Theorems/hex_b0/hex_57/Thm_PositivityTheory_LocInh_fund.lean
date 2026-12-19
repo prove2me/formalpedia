@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_57.Thm_PositivityTheory_LocInh_fund
 -- name    : PositivityTheory.LocInh.fund
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:58:16.012584+00:00
 -- url     : https://prove2.me/theorems/b05700a6-ea2a-58cd-b345-0e0739a28931

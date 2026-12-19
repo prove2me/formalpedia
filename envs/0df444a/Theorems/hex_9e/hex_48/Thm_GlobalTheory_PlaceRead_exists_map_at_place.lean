@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_48.Thm_GlobalTheory_PlaceRead_exists_map_at_place
 -- name    : GlobalTheory.PlaceRead.exists_map_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T18:15:15.578341+00:00
 -- url     : https://prove2.me/theorems/9e48d16d-56be-59ab-b8a6-f2aea0cf4646

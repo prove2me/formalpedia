@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1e.Thm_GroundTheory_PAdicHodge_gal_smul_theta_logTeich
 -- name    : GroundTheory.PAdicHodge.gal_smul_theta_logTeich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:59:00.94703+00:00
 -- url     : https://prove2.me/theorems/131e7446-97a3-55d4-8515-689d91b0112f

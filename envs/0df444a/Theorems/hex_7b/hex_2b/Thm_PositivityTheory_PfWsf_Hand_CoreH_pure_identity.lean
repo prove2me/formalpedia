@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_2b.Thm_PositivityTheory_PfWsf_Hand_CoreH_pure_identity
 -- name    : PositivityTheory.PfWsf.Hand.CoreH.pure_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:32:23.032754+00:00
 -- url     : https://prove2.me/theorems/7b2b4597-2b56-5cb6-a185-aad4c2c68f26

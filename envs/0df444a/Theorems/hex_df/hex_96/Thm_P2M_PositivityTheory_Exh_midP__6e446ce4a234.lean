@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_96.Thm_P2M_PositivityTheory_Exh_midP__6e446ce4a234
 -- name    : P2M_PositivityTheory_Exh_midP__6e446ce4a234
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:55:20.416826+00:00
 -- url     : https://prove2.me/theorems/df962d1a-7bd9-594b-84b9-9aee01644b55

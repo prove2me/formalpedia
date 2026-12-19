@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_cf.Thm_period_ring_base_base_fs_ker
 -- name    : period_ring_base.base_fs_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T23:01:29.716081+00:00
 -- url     : https://prove2.me/theorems/5ecf12cd-bcbc-519c-bd88-a6cc0805c43d

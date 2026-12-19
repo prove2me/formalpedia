@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_3c.Thm_GlobalTheory_ParaToral_exists_vec
 -- name    : GlobalTheory.ParaToral.exists_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T09:30:23.571017+00:00
 -- url     : https://prove2.me/theorems/773cc23e-7616-552b-b40b-b705fd406cb2

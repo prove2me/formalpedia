@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_9a.Thm_GlobalTheory_CompanionTheory_CuspPairSub_jm_le_one
 -- name    : GlobalTheory.CompanionTheory.CuspPairSub.jm_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:26:06.029212+00:00
 -- url     : https://prove2.me/theorems/ee9a9d91-d54b-54f8-9673-4d2c13098a42

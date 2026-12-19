@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_6e.Thm_GlobalTheory_T_mbar_semipositive_nef_small_r
 -- name    : GlobalTheory.T.mbar_semipositive_nef_small_r
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T07:41:47.348908+00:00
 -- url     : https://prove2.me/theorems/6e6ebef6-d434-5683-b46d-5d2eed058478

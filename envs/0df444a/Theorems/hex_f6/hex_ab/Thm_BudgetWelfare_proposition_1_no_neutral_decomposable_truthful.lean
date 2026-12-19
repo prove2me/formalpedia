@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ab.Thm_BudgetWelfare_proposition_1_no_neutral_decomposable_truthful
 -- name    : BudgetWelfare.proposition_1_no_neutral_decomposable_truthful
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:25:49.605468+00:00
 -- url     : https://prove2.me/theorems/f6abea8c-f2a0-5214-805a-110a3cd0a242

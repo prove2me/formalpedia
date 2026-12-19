@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_c5.Thm_GlobalTheory_CompanionTheory_AdjQuot_adjQuot
 -- name    : GlobalTheory.CompanionTheory.AdjQuot.adjQuot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:45:11.298418+00:00
 -- url     : https://prove2.me/theorems/d7c5e171-d401-5dcf-b382-c1559ae57f97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_28.Thm_MultidimBFM_corollary_4_3
 -- name    : MultidimBFM.corollary_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:23:24.072703+00:00
 -- url     : https://prove2.me/theorems/e4289af7-b08a-5318-bfbb-b0f9dbc56586

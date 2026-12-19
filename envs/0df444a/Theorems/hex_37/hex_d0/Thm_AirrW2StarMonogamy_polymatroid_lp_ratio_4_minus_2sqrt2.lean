@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d0.Thm_AirrW2StarMonogamy_polymatroid_lp_ratio_4_minus_2sqrt2
 -- name    : AirrW2StarMonogamy.polymatroid_lp_ratio_4_minus_2sqrt2
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-18T18:53:38.524345+00:00
 -- url     : https://prove2.me/theorems/37d08b36-dbf5-55df-8d61-eedbdc2e4155

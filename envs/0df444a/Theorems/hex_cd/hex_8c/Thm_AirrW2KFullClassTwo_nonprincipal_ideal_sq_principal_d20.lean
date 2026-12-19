@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8c.Thm_AirrW2KFullClassTwo_nonprincipal_ideal_sq_principal_d20
 -- name    : AirrW2KFullClassTwo.nonprincipal_ideal_sq_principal_d20
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-18T18:43:36.516026+00:00
 -- url     : https://prove2.me/theorems/cd8cae37-3aab-5271-b40e-1d2eb503b5da

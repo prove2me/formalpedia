@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f2.Thm_GlobalTheory_T_finite_infinite_pair_bounds
 -- name    : GlobalTheory.T.finite_infinite_pair_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:53:47.823558+00:00
 -- url     : https://prove2.me/theorems/fef2407a-8a9e-5829-9028-22372197df97

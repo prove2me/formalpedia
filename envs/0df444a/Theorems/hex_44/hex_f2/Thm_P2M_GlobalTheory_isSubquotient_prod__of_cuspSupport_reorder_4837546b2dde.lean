@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_f2.Thm_P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde
 -- name    : P2M_GlobalTheory_isSubquotient_prod__of_cuspSupport_reorder_4837546b2dde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:57:31.534015+00:00
 -- url     : https://prove2.me/theorems/44f21c4e-a79a-5817-a11c-afa495fe2d7f

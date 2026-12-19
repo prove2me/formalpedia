@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b1.Thm_GlobalTheory_CompanionTheory_LkSegExists_exists_isLSeg
 -- name    : GlobalTheory.CompanionTheory.LkSegExists.exists_isLSeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:11:43.923431+00:00
 -- url     : https://prove2.me/theorems/51b15595-8b15-5512-8022-7ba2ea2ed8a9

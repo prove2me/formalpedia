@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_cf.Thm_CompanionTheory_Groth_grothendieckRingPolynomial_of_seg
 -- name    : CompanionTheory.Groth.grothendieckRingPolynomial_of_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:31:20.293357+00:00
 -- url     : https://prove2.me/theorems/6dcf6446-6a21-560a-a919-f31263093b5e

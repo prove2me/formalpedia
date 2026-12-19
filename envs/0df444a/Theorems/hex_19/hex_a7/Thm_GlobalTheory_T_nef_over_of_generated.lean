@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a7.Thm_GlobalTheory_T_nef_over_of_generated
 -- name    : GlobalTheory.T.nef_over_of_generated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:28:19.898378+00:00
 -- url     : https://prove2.me/theorems/19a737ae-dcd8-5aad-864e-9bf81b50d158

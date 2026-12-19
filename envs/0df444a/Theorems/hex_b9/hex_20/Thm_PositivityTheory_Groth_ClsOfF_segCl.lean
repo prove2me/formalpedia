@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_20.Thm_PositivityTheory_Groth_ClsOfF_segCl
 -- name    : PositivityTheory.Groth.ClsOfF.segCl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:55:57.828482+00:00
 -- url     : https://prove2.me/theorems/b92014c6-dd44-5f83-b3d9-05a16b4d9e04

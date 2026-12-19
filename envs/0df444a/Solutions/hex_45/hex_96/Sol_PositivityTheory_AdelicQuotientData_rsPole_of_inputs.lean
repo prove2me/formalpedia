@@ -1,0 +1,224 @@
+-- Prove2me | solution 1 for PositivityTheory.AdelicQuotientData.rsPole_of_inputs
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-19T03:46:28.035633+00:00
+-- url     : https://prove2.me/submissions/a161094e-c3da-4135-a45b-2f278533bd3a
+
+import Definitions.hex_a4.hex_2d.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_QuadraticTransferFirst
+import Definitions.hex_19.hex_55.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_QuadraticTransferReal
+import Definitions.hex_14.hex_8e.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_BaseRankDimension
+import Definitions.hex_3e.hex_56.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_VectorMeasureTranspose
+import Definitions.hex_8a.hex_e5.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_CornerEmbeddingGL
+import Definitions.hex_5e.hex_a9.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_ColumnBlockEquiv
+import Definitions.hex_49.hex_9b.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_UnipotentMeasureProperties
+import Definitions.hex_c2.hex_80.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_UnipotentBlockMeasure
+import Definitions.hex_b6.hex_b0.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_KatoClassHeckeEulerFactorRelation
+import Definitions.hex_45.hex_c8.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_MeasureInverseInduction
+import Definitions.hex_d1.hex_1f.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_CosetIntegralMeasure
+import Definitions.hex_30.hex_fd.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_OneMoreColumnOf
+import Definitions.hex_01.hex_36.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_FundamentalDomainCentre
+import Definitions.hex_ca.hex_1f.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_VolumeShellOf
+import Definitions.hex_73.hex_70.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_TableDegreeThreeBase
+import Definitions.hex_cc.hex_e8.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_PrimePairSetFirst
+import Definitions.hex_14.hex_a7.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_PrimePairSetSecond
+import Definitions.hex_77.hex_21.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_CubicPeriodConstant
+import Definitions.hex_0d.hex_bf.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_WeightCoefficients
+import Definitions.hex_ec.hex_6d.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_TableDegreeOneUnipotent
+import Definitions.hex_7e.hex_b3.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_RhoSigmaFinite
+import Definitions.hex_70.hex_a1.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_HeightParamNonneg
+import Definitions.hex_11.hex_4c.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_CuspDecayShortRow
+import Definitions.hex_66.hex_73.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_DeterminantHeight
+import Definitions.hex_a1.hex_25.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_SeparatedThetaSum
+import Definitions.hex_49.hex_30.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_ThetaDecayingFunction
+import Definitions.hex_6a.hex_8d.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_EuclideanHeightMul
+import Definitions.hex_18.hex_e0.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_RowsCompactSum
+import Definitions.hex_27.hex_21.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_ExponentialDecomposition
+import Definitions.hex_20.hex_15.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_AdmissibleVectors
+import Definitions.hex_c9.hex_a3.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_TorusPowerExponential
+import Definitions.hex_80.hex_fe.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_LogNormEstimates
+import Definitions.hex_e8.hex_99.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_HeightBoundSetup
+import Definitions.hex_4c.hex_53.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_LogBallEstimates
+import Definitions.hex_11.hex_c6.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_SquareIntegralBound
+import Definitions.hex_86.hex_63.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_LocalAlgebraPowers
+import Definitions.hex_48.hex_d9.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_PsiDeterminantFlag
+import Definitions.hex_c5.hex_d6.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_SmoothVectorHyp
+import Definitions.hex_2f.hex_be.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_WeightInverseContinuity
+import Definitions.hex_d8.hex_d4.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_LocalUnramifiedOf
+import Definitions.hex_8c.hex_a1.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_SphericalIntegralStep
+import Definitions.hex_2a.hex_9a.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_BlockInfGL
+import Definitions.hex_7a.hex_a5.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_UpperBlockProducts
+import Definitions.hex_14.hex_09.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_BlockMirrorMap
+import Definitions.hex_66.hex_28.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_LevelScalarAction
+import Definitions.hex_ba.hex_39.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_DminNonneg
+import Definitions.hex_6e.hex_c6.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_KsecOf
+import Definitions.hex_45.hex_25.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_TransformEmbeddingBlocks
+import Definitions.hex_47.hex_55.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_NormAverageBound
+import Definitions.hex_6b.hex_4a.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_HeightDropSingle
+import Definitions.hex_cb.hex_a3.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_LastRowIntegral
+import Definitions.hex_a3.hex_78.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_KuOf
+import Definitions.hex_a9.hex_5e.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_UnipotentZeroOfLevel
+import Definitions.hex_d2.hex_70.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_KernelLessSecondOf
+import Definitions.hex_16.hex_c3.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_LastRowCutoffOf
+import Definitions.hex_73.hex_5a.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_PoissonCutoffAlgebra
+import Definitions.hex_21.hex_db.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_KernelEqualityFirstOf
+import Definitions.hex_09.hex_d1.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_KernelEqualitySecondOf
+import Definitions.hex_20.hex_3d.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_CuspOrthogonalityOf
+import Definitions.hex_26.hex_f7.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_LApply
+import Definitions.hex_6f.hex_7c.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_PRSPole
+import Definitions.hex_1a.hex_7d.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_RsPoleOfInputs
+import Theorems.hex_3a.hex_63.Thm_Formalism_BehrendSets_Sums_hK1
+import Theorems.hex_82.hex_6f.Thm_Formalism_FourierDecayAlt_P_NFx4_SX_M1
+import Theorems.hex_1f.hex_a9.Thm_Formalism_IndefR_Links_RealDat3_height_change_of_D0
+import Theorems.hex_47.hex_af.Thm_Formalism_L2_SG_Pf_BunEx_Unip_D1
+import Theorems.hex_cc.hex_40.Thm_Formalism_L2_SG_Pf_sum_wt_mul_massS_le_inv_pow_mul_total_mass
+import Theorems.hex_1f.hex_c0.Thm_Formalism_LFunctionChainParameters_PrimeWindowSizeBounds_Facts_M1
+import Theorems.hex_a6.hex_c8.Thm_Formalism_MainNotions_ColumnSystems_Pf_Col_H0
+import Theorems.hex_ba.hex_ae.Thm_Formalism_MainNotions_ColumnSystems_Pf_Std_Q1
+import Theorems.hex_01.hex_36.Thm_Formalism_MainNotions_ColumnSystems_Pf_kept_block_at_of_pair_level_chain_threshold
+import Theorems.hex_52.hex_1d.Thm_Formalism_MainNotions_G_GLWeightTheory_height_bound_of_weights
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_fa.hex_0f.Thm_P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b
+import Theorems.hex_54.hex_51.Thm_PositivityTheory_AdelicQuotientData_algebraic_modulus_one_of_finiteOrder_char
+import Theorems.hex_6d.hex_37.Thm_PositivityTheory_AdelicQuotientData_closedSubgroup_cutoff_exists
+import Theorems.hex_5e.hex_90.Thm_PositivityTheory_AdelicQuotientData_corner_embedding_of
+import Theorems.hex_b3.hex_2f.Thm_PositivityTheory_AdelicQuotientData_coset_integration_of
+import Theorems.hex_49.hex_3b.Thm_PositivityTheory_AdelicQuotientData_crystalline_clause_of_admitted
+import Theorems.hex_d9.hex_32.Thm_PositivityTheory_AdelicQuotientData_cusp_decay_short_row_of
+import Theorems.hex_2e.hex_9d.Thm_PositivityTheory_AdelicQuotientData_cusp_orthogonality_of
+import Theorems.hex_16.hex_3e.Thm_PositivityTheory_AdelicQuotientData_determinant_basic_of_G0
+import Theorems.hex_a7.hex_92.Thm_PositivityTheory_AdelicQuotientData_duality_diagonalClass_of_affineProperBaseChange
+import Theorems.hex_cd.hex_e7.Thm_PositivityTheory_AdelicQuotientData_finite_place_of_jump_windows
+import Theorems.hex_a5.hex_6b.Thm_PositivityTheory_AdelicQuotientData_firstCohomologyBound_of_boundaryBound
+import Theorems.hex_be.hex_2a.Thm_PositivityTheory_AdelicQuotientData_fourier_column_of
+import Theorems.hex_3f.hex_62.Thm_PositivityTheory_AdelicQuotientData_fundamental_domain_of
+import Theorems.hex_d9.hex_ca.Thm_PositivityTheory_AdelicQuotientData_galois_fixed_adelic_matrices_descend
+import Theorems.hex_18.hex_5c.Thm_PositivityTheory_AdelicQuotientData_global_level_of
+import Theorems.hex_db.hex_fe.Thm_PositivityTheory_AdelicQuotientData_height_bound_of_weights
+import Theorems.hex_00.hex_8f.Thm_PositivityTheory_AdelicQuotientData_height_change_of_D0
+import Theorems.hex_35.hex_05.Thm_PositivityTheory_AdelicQuotientData_infinite_place_step_of
+import Theorems.hex_3e.hex_ee.Thm_PositivityTheory_AdelicQuotientData_isUnit_last_join
+import Theorems.hex_ee.hex_20.Thm_PositivityTheory_AdelicQuotientData_kept_block_at_of_pair_level_chain_threshold
+import Theorems.hex_91.hex_ec.Thm_PositivityTheory_AdelicQuotientData_kernel_equality_first_of
+import Theorems.hex_63.hex_9e.Thm_PositivityTheory_AdelicQuotientData_kernel_equality_second_of
+import Theorems.hex_96.hex_52.Thm_PositivityTheory_AdelicQuotientData_kernel_less_first_of
+import Theorems.hex_49.hex_bd.Thm_PositivityTheory_AdelicQuotientData_kernel_less_second_of
+import Theorems.hex_3c.hex_d2.Thm_PositivityTheory_AdelicQuotientData_kir_of
+import Theorems.hex_c8.hex_ff.Thm_PositivityTheory_AdelicQuotientData_koszulThree_of_det
+import Theorems.hex_6f.hex_03.Thm_PositivityTheory_AdelicQuotientData_ksec_of
+import Theorems.hex_a9.hex_1e.Thm_PositivityTheory_AdelicQuotientData_ku_of
+import Theorems.hex_e7.hex_8a.Thm_PositivityTheory_AdelicQuotientData_ky_of
+import Theorems.hex_03.hex_54.Thm_PositivityTheory_AdelicQuotientData_last_row_cutoff_of
+import Theorems.hex_84.hex_6e.Thm_PositivityTheory_AdelicQuotientData_last_row_integral_of
+import Theorems.hex_1d.hex_ed.Thm_PositivityTheory_AdelicQuotientData_linear_change_variables_of
+import Theorems.hex_2c.hex_39.Thm_PositivityTheory_AdelicQuotientData_localHeckeAlgebra_statement
+import Theorems.hex_23.hex_6f.Thm_PositivityTheory_AdelicQuotientData_local_unramified_of
+import Theorems.hex_d7.hex_39.Thm_PositivityTheory_AdelicQuotientData_log_norm_estimate_of_Q
+import Theorems.hex_38.hex_6b.Thm_PositivityTheory_AdelicQuotientData_mean_convergence_of
+import Theorems.hex_c7.hex_50.Thm_PositivityTheory_AdelicQuotientData_mem_unipotent_fixer_of
+import Theorems.hex_66.hex_8d.Thm_PositivityTheory_AdelicQuotientData_minkowski_bound_of
+import Theorems.hex_ba.hex_4c.Thm_PositivityTheory_AdelicQuotientData_moderate_growth_of
+import Theorems.hex_27.hex_30.Thm_PositivityTheory_AdelicQuotientData_monic_polynomial_is_matrix_charpoly
+import Theorems.hex_a7.hex_ca.Thm_PositivityTheory_AdelicQuotientData_nm_agrees_with_twisted_norm_sigmaGL
+import Theorems.hex_a7.hex_57.Thm_PositivityTheory_AdelicQuotientData_one_more_column_of
+import Theorems.hex_8e.hex_2e.Thm_PositivityTheory_AdelicQuotientData_open_decomposition_of_G0
+import Theorems.hex_8e.hex_00.Thm_PositivityTheory_AdelicQuotientData_p1_holds
+import Theorems.hex_37.hex_64.Thm_PositivityTheory_AdelicQuotientData_p2_of
+import Theorems.hex_67.hex_2e.Thm_PositivityTheory_AdelicQuotientData_poisson_base_holds
+import Theorems.hex_d6.hex_d0.Thm_PositivityTheory_AdelicQuotientData_poisson_cutoff_of
+import Theorems.hex_ab.hex_20.Thm_PositivityTheory_AdelicQuotientData_rows_compact_of_bound
+import Theorems.hex_8d.hex_35.Thm_PositivityTheory_AdelicQuotientData_rspole_of
+import Theorems.hex_d8.hex_01.Thm_PositivityTheory_AdelicQuotientData_secondCohomologyBound_of_boundaryBound
+import Theorems.hex_f3.hex_c4.Thm_PositivityTheory_AdelicQuotientData_short_rows_embedding_of
+import Theorems.hex_53.hex_e0.Thm_PositivityTheory_AdelicQuotientData_spherical_function_of
+import Theorems.hex_b5.hex_79.Thm_PositivityTheory_AdelicQuotientData_sum_wt_mul_massS_le_inv_pow_mul_total_mass
+import Theorems.hex_18.hex_20.Thm_PositivityTheory_AdelicQuotientData_theta_bound_holds
+import Theorems.hex_64.hex_4f.Thm_PositivityTheory_AdelicQuotientData_theta_decaying_of_bound
+import Theorems.hex_79.hex_87.Thm_PositivityTheory_AdelicQuotientData_torus_exponential_of_open
+import Theorems.hex_dd.hex_37.Thm_PositivityTheory_AdelicQuotientData_transform_embedding_of
+import Theorems.hex_7e.hex_db.Thm_PositivityTheory_AdelicQuotientData_twistedGeometricSide_unfolding
+import Theorems.hex_3a.hex_96.Thm_PositivityTheory_AdelicQuotientData_unipotent_integral_of
+import Theorems.hex_13.hex_a5.Thm_PositivityTheory_AdelicQuotientData_unitaryGroupGeometricSide_of_quotient_identities
+import Theorems.hex_25.hex_8a.Thm_PositivityTheory_AdelicQuotientData_volume_shell_of
+import Theorems.hex_98.hex_d2.Thm_ReciprocityTheory_ChartRestriction_G_DVR_galois_fixed_adelic_matrices_descend
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain MeasureTheory Matrix Topology Filter
+open GlobalTheory.CuspGeneric GlobalTheory.CuspRep GlobalTheory.UnitaryBC GlobalTheory.DiscSpec PositivityTheory.jumpWindows PositivityTheory.RgJS
+open GroundTheory.Automorphic GroundTheory.Automorphic.FourierWhittaker GroundTheory.Automorphic.Reduction GroundTheory.Automorphic.Spherical
+open scoped ENNReal ComplexConjugate
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+open PositivityTheory PositivityTheory.AdelicQuotientData
+namespace PositivityTheory.AdelicQuotientData
+theorem _root_.solution (eJS2G0 : jumpWindows.G0) (eCAUCHY : CAUCHY) (eJS2S1 : jumpWindows.S1) (eJS1L7 : JacquetShalikaLocal.L7) (eJS1L12 : JacquetShalikaLocal.lift_levelP_alt₂) (eJS2G5 : jumpWindows.G5) (eJS2S7 : jumpWindows.S7) (eJS2S10 : jumpWindows.MirabolicColumnBlock) (eJS2G5b : jumpWindows.G5b) (eJS2S2 : jumpWindows.S2) (eJS2S9 : jumpWindows.S9) (eJS2G1 : jumpWindows.G1) (eJS2G1b : jumpWindows.AlmostEverywhereSpherical) (eJS2G2c : jumpWindows.G2c) (eJS2G2a : jumpWindows.G2a) (eJS2G11 : jumpWindows.FourierUniquenessMirabolic) (eJS2S4 : jumpWindows.S4) (eJS2S8 : jumpWindows.S8) (eJS2G14 : jumpWindows.CuspidalIrreducibleSubrep) (eJS2SmoNorm : jumpWindows.SmoNorm) (eBlkJacquetShalikaBound : GlobalTheory.Published.JacquetShalikaBound) (eJS2G10 : jumpWindows.StandardCharacterExists) : RSPole :=
+  have hQ1 : Q1 := isUnit_last_join
+  have hQ2 : Q2 := closedSubgroup_cutoff_exists
+  have hD0 : D0 := determinant_basic_of_G0 eJS2G0
+  have hMOD0 : AdelicLinearChange := linear_change_variables_of hD0
+  have hK5e : CornerEmbedding := corner_embedding_of eJS2G0
+  have hMOD1 : ColumnConjugationMeasure := algebraic_modulus_one_of_finiteOrder_char hMOD0 hK5e
+  have hN0 : N0 := mem_unipotent_fixer_of
+  have hN1 : N1 := monic_polynomial_is_matrix_charpoly hD0 hMOD1
+  have hN2 : N2 := nm_agrees_with_twisted_norm_sigmaGL hD0 eJS2G0
+  have hN3 : N3 := galois_fixed_adelic_matrices_descend hD0 hN0 hN1
+  have hN4a : CosetIntegralParabolic := coset_integration_of hN0 hN1 hN3
+  have hN4b : OneMoreAdelicColumn := one_more_column_of hD0 hN0 hN1 hN3 hMOD1
+  have hW0 : W0 := fundamental_domain_of hQ1 hD0 hN3
+  have hV1 : V1 := volume_shell_of hQ1 hQ2 hD0 hN3 hW0
+  have hP0 : P0 := poisson_base_holds
+  have hP1 : P1 := p1_holds hN0 hP0
+  have hP2 : P2 := p2_of hP1
+  have hP3 : P3 := crystalline_clause_of_admitted
+  have hU1 : U1 := twistedGeometricSide_unfolding hQ1 hQ2 hN0 hN3 hN4a hN4b hP0 hP1 hP2
+  have hU2 : U2 := unitaryGroupGeometricSide_of_quotient_identities hU1 hP1
+  have hU0 : U0 := unipotent_integral_of hQ1 hQ2 hN0 hN3 hN4a
+  have hH0 : H0 := height_change_of_D0 hD0
+  have hG1d : CuspDecayShortRowColumn := cusp_decay_short_row_of hD0 hH0
+  have hG2m : MinkowskiBoundAlt := minkowski_bound_of hD0
+  have hG3t : ThetaSeriesBound := theta_bound_holds
+  have hG4t : ThetaDecaying := theta_decaying_of_bound hD0 hN0 hH0 hG3t
+  have hK1 : K1 := firstCohomologyBound_of_boundaryBound hD0 hH0
+  have hG5t : RowsInCompactSet := rows_compact_of_bound hD0 hN0 hH0 hG3t hK1
+  have hC0 : C0 := open_decomposition_of_G0 eJS2G0
+  have hC1 : C1 := sum_wt_mul_massS_le_inv_pow_mul_total_mass hQ1 hQ2 hN2 hN3
+  have hC2 : C2 := torus_exponential_of_open eJS2G0 hC0 hC1
+  have hD1 : D1 := log_norm_estimate_of_Q hQ1 hD0 hN3 hC0
+  have hE1 : E1 := height_bound_of_weights hD0 hW0 hV1
+  have hE2 : E2 := duality_diagonalClass_of_affineProperBaseChange hD0 hV1 hE1
+  have hM0 : M0 := moderate_growth_of hD0 hN0 hP2 hU0 hU2 hV1 hG4t
+  have hK8a : LocalHeckeAlgebra := localHeckeAlgebra_statement
+  have hM1 : M1 := mean_convergence_of eJS2G0 hD0 hP2 hC0 hC2 hD1 hM0 hK8a eCAUCHY
+  have hK2 : K2 := secondCohomologyBound_of_boundaryBound hH0 hK1
+  have hK3 : K3 := koszulThree_of_det eJS2S1 hH0 hG1d hK1
+  have hK7 : K7 := local_unramified_of eJS1L7 eJS1L12 eJS2G0 eJS2G5
+  have hK8 : K8 := spherical_function_of eJS2G0 eJS2G5 hC0 hK7
+  have hK4a : InfinitePlaceStep := infinite_place_step_of eJS2S7 eJS2S10 eJS2G0 eJS2G5 eJS2G5b hP2
+  have hK4b : FinitePlaceStep := finite_place_of_jump_windows eJS2S2 eJS2S9 eJS2S10 eJS2G0 eJS2G5 eJS2G5b hP2
+  have hK4 : K4 := kept_block_at_of_pair_level_chain_threshold eJS2S10 eJS2G0 hK4a hK4b
+  have hK9 : K9 := global_level_of eJS2G0 eJS2G1 eJS2G1b eJS2G2c eJS2G5 hK8
+  have hKIR : KIR := kir_of eJS2S2 eJS2G0 eJS2G2a eJS2G2c eJS2G5 eJS2G5b hK2 hK3 hK4 hK9
+  have hKSec : KSec := ksec_of eJS2G2c eJS2G5 hG1d hK9
+  have hK5a : TransformsEmbedding := transform_embedding_of eJS2G11 hP0 hP1 hP2 hK5e
+  have hK5b : FourierSeriesColumn := fourier_column_of hN0 hP0 hP1 hK5e
+  have hK5c : ShortRowsEmbedding := short_rows_embedding_of hD0 hG2m hK1 hK5e
+  have hK6 : K6 := last_row_integral_of eJS2G0 hK5e hK8
+  have hKU : KU := ku_of eJS2G5 hD0
+  have hKLt1 : KLt1 := kernel_less_first_of eJS2G0 eJS2G5 hD0 hP2 hC0 hK1 hK5e hK5a hK5b hK5c hK6 hK7 hK8 hK8a hKU
+  have hKLt2 : KLt2 := kernel_less_second_of hD0 hN0 hH0 hG5t hK1 hK5e hK5a hK5b hK5c hK6
+  have hK11 : LastRowCutoff := last_row_cutoff_of eJS2S4 eJS2S8 eJS2G0
+  have hK12 : PoissonCutoffFormula := poisson_cutoff_of hD0 hMOD0 hN0 hH0 hG3t hK1
+  have hKEq1 : KEq1 := kernel_equality_first_of eJS2G0 eJS2G5 hD0 hN0 hP2 hP3 hC0 hG5t hK1 hK7 hK8 hK8a hKU
+  have hKEq2 : KEq2 := kernel_equality_second_of hD0 hN0 hH0 hG4t hG5t hK12
+  have hORT : ORT := cusp_orthogonality_of eJS2G14 eJS2SmoNorm hQ2 hD0 hN3 hW0
+  have hKY : KY := ky_of hW0
+  have hRSPole : RSPole := rspole_of eBlkJacquetShalikaBound eJS2G1 eJS2G10 hW0 hE2 hM1 hKIR hKSec hK5e hKLt1 hKLt2 hK11 hKEq1 hKEq2 hORT hKY
+  hRSPole
+end PositivityTheory.AdelicQuotientData

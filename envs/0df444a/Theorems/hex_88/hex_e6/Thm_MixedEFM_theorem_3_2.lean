@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e6.Thm_MixedEFM_theorem_3_2
 -- name    : MixedEFM.theorem_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T16:28:04.876952+00:00
 -- url     : https://prove2.me/theorems/88e6dbb9-58a0-58b2-aae9-7b2f65f20903

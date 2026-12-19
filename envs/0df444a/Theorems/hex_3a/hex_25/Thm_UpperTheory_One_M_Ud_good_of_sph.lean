@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_25.Thm_UpperTheory_One_M_Ud_good_of_sph
 -- name    : UpperTheory.One.M.Ud.good_of_sph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:37:59.495089+00:00
 -- url     : https://prove2.me/theorems/3a25cdde-dab2-542b-9d38-3bc6ebc007e7

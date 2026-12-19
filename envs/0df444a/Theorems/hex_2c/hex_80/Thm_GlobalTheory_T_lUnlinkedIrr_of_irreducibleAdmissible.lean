@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_80.Thm_GlobalTheory_T_lUnlinkedIrr_of_irreducibleAdmissible
 -- name    : GlobalTheory.T.lUnlinkedIrr_of_irreducibleAdmissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:04:31.490666+00:00
 -- url     : https://prove2.me/theorems/2c8063f7-9671-5b21-8235-1d5d18afe597

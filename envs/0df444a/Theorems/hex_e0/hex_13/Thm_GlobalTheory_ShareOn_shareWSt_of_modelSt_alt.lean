@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_13.Thm_GlobalTheory_ShareOn_shareWSt_of_modelSt_alt
 -- name    : GlobalTheory.ShareOn.shareWSt_of_modelSt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:55:05.930808+00:00
 -- url     : https://prove2.me/theorems/e013fa5a-8305-51c8-b3b1-c33b40af7d0f

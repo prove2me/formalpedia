@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_1e.Thm_GlobalTheory_Mem_R3_Rw_StateChecks_Pre2_std_lift
 -- name    : GlobalTheory.Mem.R3.Rw.StateChecks.Pre2.std_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:34:24.507418+00:00
 -- url     : https://prove2.me/theorems/9f1e42dc-cb36-53b1-a0bd-5c2f0add998a

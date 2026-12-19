@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_51.Thm_GlobalTheory_NLink_InertStep_main_alt_alt
 -- name    : GlobalTheory.NLink.InertStep.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:42:13.454042+00:00
 -- url     : https://prove2.me/theorems/e451c334-105d-596b-8fa1-8c5539926143

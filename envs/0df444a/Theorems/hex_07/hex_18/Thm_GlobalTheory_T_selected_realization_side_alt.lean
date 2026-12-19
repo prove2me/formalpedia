@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_18.Thm_GlobalTheory_T_selected_realization_side_alt
 -- name    : GlobalTheory.T.selected_realization_side_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T12:05:43.156939+00:00
 -- url     : https://prove2.me/theorems/07185ddd-0499-55e9-a66a-387593544e3d

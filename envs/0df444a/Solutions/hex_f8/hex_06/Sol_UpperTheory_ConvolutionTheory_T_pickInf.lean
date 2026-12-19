@@ -1,0 +1,49 @@
+-- Prove2me | solution 1 for UpperTheory.ConvolutionTheory.T.pickInf
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-19T03:53:46.08069+00:00
+-- url     : https://prove2.me/submissions/1417e6ac-8825-411d-be82-ec38487c1e65
+
+import Mathlib
+import Definitions.hex_57.hex_83.Def_Development_AutomorphicArithmetic_Foundations_Convolution_TraceSplitting_SplitStable
+import Definitions.hex_d2.hex_25.Def_Development_AutomorphicArithmetic_Foundations_Convolution_IntegrableConvolution_TensSmooth
+import Definitions.hex_b5.hex_1b.Def_Development_AutomorphicArithmetic_Foundations_Convolution_IntegrableConvolution_InfSplit
+import Definitions.hex_ab.hex_50.Def_Development_AutomorphicArithmetic_Foundations_Convolution_IntegrableConvolution_ArchBasic
+import Definitions.hex_c6.hex_ec.Def_Development_AutomorphicArithmetic_Foundations_Convolution_IntegrableConvolution_BumpEx
+import Definitions.hex_54.hex_3b.Def_Development_AutomorphicArithmetic_Foundations_Convolution_IntegrableConvolution_ArchSlotEx
+import Definitions.hex_08.hex_87.Def_Development_AutomorphicArithmetic_Foundations_Convolution_IntegrableConvolution_IntPow
+import Definitions.hex_68.hex_68.Def_Development_AutomorphicArithmetic_Foundations_Convolution_IntegrableConvolution_AmpSlot
+import Definitions.hex_29.hex_2c.Def_Development_AutomorphicArithmetic_Foundations_Convolution_IntegrableConvolution_PairPosition
+import Definitions.hex_95.hex_e3.Def_Development_AutomorphicArithmetic_Foundations_Convolution_TraceSplitting_PickInf
+import Theorems.hex_48.hex_6d.Thm_UpperTheory_ConvolutionTheory_T_Port_pickInf_of
+import Theorems.hex_5e.hex_6f.Thm_Formalism_FourierDecayAlt_P_LEx1_L1
+import Theorems.hex_ff.hex_81.Thm_Formalism_FourierDecayAlt_P_LEx2_L1
+import Theorems.hex_cf.hex_ee.Thm_Formalism_MainNotions_Proposition5Numerics_IsMH_C
+import Theorems.hex_68.hex_c2.Thm_UpperTheory_ConvolutionTheory_L1_ampPosition
+import Theorems.hex_6b.hex_9d.Thm_UpperTheory_ConvolutionTheory_L1_archBasic
+import Theorems.hex_59.hex_09.Thm_UpperTheory_ConvolutionTheory_L1_archPositionEx
+import Theorems.hex_eb.hex_86.Thm_UpperTheory_ConvolutionTheory_L1_bumpEx
+import Theorems.hex_6d.hex_02.Thm_UpperTheory_ConvolutionTheory_L1_infSplit
+import Theorems.hex_26.hex_b9.Thm_UpperTheory_ConvolutionTheory_L1_pairPosition
+import Theorems.hex_a1.hex_3d.Thm_UpperTheory_ConvolutionTheory_L1_sqOp
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open MeasureTheory NumberField IsDedekindDomain Filter
+open GroundTheory.Automorphic GroundTheory.Automorphic.Reduction GroundTheory.Automorphic.RightCosetSpace GroundTheory.Automorphic.AutomorphicForm
+open GroundTheory.Automorphic.CuspidalSpectrum GroundTheory.Global GroundTheory.Global.SemiLocal
+open PositivityTheory.Rg.Tf.Core PositivityTheory.Rg.Tf.Geo UpperTheory.ConvolutionTheory.C UpperTheory.ConvolutionTheory.L1
+open scoped ComplexConjugate
+open UpperTheory.ConvolutionTheory.L1
+namespace UpperTheory.ConvolutionTheory.T
+theorem _root_.solution :
+    UpperTheory.ConvolutionTheory.T.PickInf := UpperTheory.ConvolutionTheory.T.Port.pickInf_of infSplit archBasic bumpEx archPositionEx sqOp ampPosition pairPosition
+end UpperTheory.ConvolutionTheory.T

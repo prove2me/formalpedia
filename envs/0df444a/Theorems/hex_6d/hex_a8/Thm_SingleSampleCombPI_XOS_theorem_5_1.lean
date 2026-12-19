@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_a8.Thm_SingleSampleCombPI_XOS_theorem_5_1
 -- name    : SingleSampleCombPI.XOS.theorem_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T09:11:21.330595+00:00
 -- url     : https://prove2.me/theorems/6da8587a-ddcb-480a-ad0c-f05c09dda57f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d4.Thm_GlobalTheory_T_irreducible_split_exact_twistCount_product
 -- name    : GlobalTheory.T.irreducible_split_exact_twistCount_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:41:07.109393+00:00
 -- url     : https://prove2.me/theorems/9fd488b6-09fb-54a4-94ce-bab28de78256

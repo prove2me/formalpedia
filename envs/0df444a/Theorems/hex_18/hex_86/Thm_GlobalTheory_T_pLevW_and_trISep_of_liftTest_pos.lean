@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_86.Thm_GlobalTheory_T_pLevW_and_trISep_of_liftTest_pos
 -- name    : GlobalTheory.T.pLevW_and_trISep_of_liftTest_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T03:12:25.00499+00:00
 -- url     : https://prove2.me/theorems/1886542f-40a4-5b7e-a26f-ef781f65f24b

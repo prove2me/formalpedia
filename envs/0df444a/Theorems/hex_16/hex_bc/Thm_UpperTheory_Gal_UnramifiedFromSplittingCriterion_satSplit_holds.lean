@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_bc.Thm_UpperTheory_Gal_UnramifiedFromSplittingCriterion_satSplit_holds
 -- name    : UpperTheory.Gal.UnramifiedFromSplittingCriterion.satSplit_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:25:31.573257+00:00
 -- url     : https://prove2.me/theorems/16bc03b2-1435-5754-b2ab-2438fa69470e

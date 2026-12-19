@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_4a.Thm_GlobalTheory_Mem_R3_RsA_frames_enl
 -- name    : GlobalTheory.Mem.R3.RsA.frames_enl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:43:33.687505+00:00
 -- url     : https://prove2.me/theorems/084a97df-b559-5c45-9ac1-7ed290140151

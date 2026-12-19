@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_07.Thm_NadelVanishingSeparation_NSI_pointSeparationPair
 -- name    : NadelVanishingSeparation.NSI.pointSeparationPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T04:34:52.586788+00:00
 -- url     : https://prove2.me/theorems/a9075fdb-38c7-58f9-bb66-3e0a53febbaf

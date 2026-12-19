@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_72.Thm_GlobalTheory_BigOn_ontoX_of_twist_shares_exp_alt
 -- name    : GlobalTheory.BigOn.ontoX_of_twist_shares_exp_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:08:42.287351+00:00
 -- url     : https://prove2.me/theorems/9e7231c8-bd10-54b0-95ff-a16aa73a7c54

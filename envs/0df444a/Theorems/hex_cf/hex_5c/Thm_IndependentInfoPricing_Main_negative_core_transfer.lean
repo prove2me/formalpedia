@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_5c.Thm_IndependentInfoPricing_Main_negative_core_transfer
 -- name    : IndependentInfoPricing.Main.negative_core_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:34:42.356147+00:00
 -- url     : https://prove2.me/theorems/cf5c8875-c027-4bc0-9acf-3165a20cfe6a

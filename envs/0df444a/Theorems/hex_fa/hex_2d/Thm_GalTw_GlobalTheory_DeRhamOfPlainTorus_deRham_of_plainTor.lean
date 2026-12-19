@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_2d.Thm_GalTw_GlobalTheory_DeRhamOfPlainTorus_deRham_of_plainTor
 -- name    : GalTw.GlobalTheory.DeRhamOfPlainTorus.deRham_of_plainTor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T17:05:59.452121+00:00
 -- url     : https://prove2.me/theorems/fa2da444-b04b-5b9b-bcf9-a87a9991cfd1

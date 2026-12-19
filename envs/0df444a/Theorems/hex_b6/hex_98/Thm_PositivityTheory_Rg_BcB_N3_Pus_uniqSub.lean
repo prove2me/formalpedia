@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_98.Thm_PositivityTheory_Rg_BcB_N3_Pus_uniqSub
 -- name    : PositivityTheory.Rg.BcB.N3.Pus.uniqSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:38:46.441322+00:00
 -- url     : https://prove2.me/theorems/b69833e2-24ef-5b3d-afb5-156b8ed7ab29

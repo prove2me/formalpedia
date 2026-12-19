@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_15.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_HE_interp_euclid
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.HE.interp_euclid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:13:24.50921+00:00
 -- url     : https://prove2.me/theorems/b2158b30-b914-5967-a235-c32ee4d92317

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c8.Thm_GlobalTheory_Fc_RL_at_row_df
 -- name    : GlobalTheory.Fc.RL.at_row_df
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T00:15:03.352176+00:00
 -- url     : https://prove2.me/theorems/69c8f5c1-cbbc-59f7-b752-03359205c382

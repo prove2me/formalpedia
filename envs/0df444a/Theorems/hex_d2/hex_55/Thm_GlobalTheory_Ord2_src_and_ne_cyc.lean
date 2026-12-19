@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_55.Thm_GlobalTheory_Ord2_src_and_ne_cyc
 -- name    : GlobalTheory.Ord2.src_and_ne_cyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T19:01:26.907358+00:00
 -- url     : https://prove2.me/theorems/d255e685-6fa5-5e60-8c75-c782696ab440

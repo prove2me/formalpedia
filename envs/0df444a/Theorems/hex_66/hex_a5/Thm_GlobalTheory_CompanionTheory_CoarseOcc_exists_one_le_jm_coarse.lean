@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a5.Thm_GlobalTheory_CompanionTheory_CoarseOcc_exists_one_le_jm_coarse
 -- name    : GlobalTheory.CompanionTheory.CoarseOcc.exists_one_le_jm_coarse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:41:18.447054+00:00
 -- url     : https://prove2.me/theorems/66a59bfd-7225-58d3-89ae-761fc6aa77e1

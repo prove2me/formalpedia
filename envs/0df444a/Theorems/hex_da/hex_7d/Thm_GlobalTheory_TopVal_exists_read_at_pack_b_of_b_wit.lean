@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_7d.Thm_GlobalTheory_TopVal_exists_read_at_pack_b_of_b_wit
 -- name    : GlobalTheory.TopVal.exists_read_at_pack_b_of_b_wit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:51:38.082043+00:00
 -- url     : https://prove2.me/theorems/da7d927d-058f-5744-8a06-5fae747b4f74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e6.Thm_PolynomialSampling137_OneThird_Supplement_lemma_9
 -- name    : PolynomialSampling137.OneThird.Supplement.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T07:48:48.703849+00:00
 -- url     : https://prove2.me/theorems/57e6b8e9-d39e-4dcd-9086-744d26149e34

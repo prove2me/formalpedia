@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f1.Thm_IndependentInfoPricing_Main_half_tail_approximation
 -- name    : IndependentInfoPricing.Main.half_tail_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:33:12.005529+00:00
 -- url     : https://prove2.me/theorems/11f12ab5-7095-4b98-9407-7e4c73f2d93e

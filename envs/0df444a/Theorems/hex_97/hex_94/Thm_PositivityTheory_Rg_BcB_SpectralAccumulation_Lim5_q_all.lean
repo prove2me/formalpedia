@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_94.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Lim5_q_all
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Lim5.q_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:34:33.202526+00:00
 -- url     : https://prove2.me/theorems/9794f2be-caa9-57dc-bf8d-d1ebaf324f42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_1c.Thm_GlobalTheory_Svd_servH_row_linkR_alt
 -- name    : GlobalTheory.Svd.servH_row_linkR_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T18:08:59.574031+00:00
 -- url     : https://prove2.me/theorems/091cce28-62e5-5065-857d-3f2e4c094197

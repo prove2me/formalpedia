@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_af.Thm_GlobalTheory_LowerInterp_kron_at
 -- name    : GlobalTheory.LowerInterp.kron_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:17:41.514358+00:00
 -- url     : https://prove2.me/theorems/15afbd71-4947-5ac2-be74-3918290e56c6

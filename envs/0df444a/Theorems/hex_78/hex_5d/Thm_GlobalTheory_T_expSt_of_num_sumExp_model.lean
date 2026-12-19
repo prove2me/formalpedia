@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_5d.Thm_GlobalTheory_T_expSt_of_num_sumExp_model
 -- name    : GlobalTheory.T.expSt_of_num_sumExp_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:46:47.466487+00:00
 -- url     : https://prove2.me/theorems/785d9017-ac16-50c5-a7af-fe513492af8d

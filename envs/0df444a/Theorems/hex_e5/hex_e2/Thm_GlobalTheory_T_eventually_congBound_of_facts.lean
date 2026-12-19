@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e2.Thm_GlobalTheory_T_eventually_congBound_of_facts
 -- name    : GlobalTheory.T.eventually_congBound_of_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:38:28.052956+00:00
 -- url     : https://prove2.me/theorems/e5e2ac6c-f82e-5267-88ac-57cd0cfda121

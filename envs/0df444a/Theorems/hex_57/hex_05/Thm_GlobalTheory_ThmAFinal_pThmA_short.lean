@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_05.Thm_GlobalTheory_ThmAFinal_pThmA_short
 -- name    : GlobalTheory.ThmAFinal.pThmA_short
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-17T23:21:44.617049+00:00
 -- url     : https://prove2.me/theorems/5705a443-9fa5-53d7-be32-e8883a45a9eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_90.Thm_GlobalTheory_CompanionTheory_Shuffle2_exists_row
 -- name    : GlobalTheory.CompanionTheory.Shuffle2.exists_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:49:18.509717+00:00
 -- url     : https://prove2.me/theorems/aa9092ff-f5ef-5530-9e61-da19bb4a3d5c

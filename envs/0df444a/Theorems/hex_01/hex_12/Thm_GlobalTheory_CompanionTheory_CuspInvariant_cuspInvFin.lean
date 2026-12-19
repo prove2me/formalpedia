@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_12.Thm_GlobalTheory_CompanionTheory_CuspInvariant_cuspInvFin
 -- name    : GlobalTheory.CompanionTheory.CuspInvariant.cuspInvFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T00:11:02.128642+00:00
 -- url     : https://prove2.me/theorems/01128fae-9d43-58a1-8039-6ef6074c3f8a

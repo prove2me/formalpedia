@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_44.Thm_GlobalTheory_T_hecke_service_global_reciprocity
 -- name    : GlobalTheory.T.hecke_service_global_reciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T19:08:11.183896+00:00
 -- url     : https://prove2.me/theorems/da44b2df-1d0c-5d22-b540-c6d800207110

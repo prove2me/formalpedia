@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_43.Thm_PositivityTheory_Exh_lUnlinkedIrr_of_seg
 -- name    : PositivityTheory.Exh.lUnlinkedIrr_of_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T18:30:21.44358+00:00
 -- url     : https://prove2.me/theorems/83434c0f-0835-5879-9cdb-410347a6eebf

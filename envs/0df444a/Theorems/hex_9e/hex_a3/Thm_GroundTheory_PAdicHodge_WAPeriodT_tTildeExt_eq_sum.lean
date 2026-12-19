@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a3.Thm_GroundTheory_PAdicHodge_WAPeriodT_tTildeExt_eq_sum
 -- name    : GroundTheory.PAdicHodge.WAPeriodT.tTildeExt_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-19T00:02:46.275324+00:00
 -- url     : https://prove2.me/theorems/9ea35d1a-acb1-59bb-b731-0b4690e0ad4f

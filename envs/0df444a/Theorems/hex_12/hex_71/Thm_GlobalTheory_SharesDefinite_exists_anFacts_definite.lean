@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_71.Thm_GlobalTheory_SharesDefinite_exists_anFacts_definite
 -- name    : GlobalTheory.SharesDefinite.exists_anFacts_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:11:03.475511+00:00
 -- url     : https://prove2.me/theorems/12719629-1b12-5677-a9c1-657fb2d531fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_fa.Thm_GlobalTheory_T_equalMultiplicities_rowTest_of_sameGroupTransfer
 -- name    : GlobalTheory.T.equalMultiplicities_rowTest_of_sameGroupTransfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T23:53:16.503034+00:00
 -- url     : https://prove2.me/theorems/4cfa96f4-dd26-5c63-af62-354cc7950c61

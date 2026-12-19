@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_14.Thm_NumberField_exists_isUnramifiedIn_le_sup_of_prime_ne
 -- name    : NumberField.exists_isUnramifiedIn_le_sup_of_prime_ne
--- status  : Open
+-- status  : Proved
 -- author  : @ebayuser
 -- created : 2026-10-04T09:27:49.330648+00:00
 -- url     : https://prove2.me/theorems/3914fe85-3946-4172-9997-7045d1813ed2

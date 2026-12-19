@@ -3927,12 +3927,12 @@
 {"parent": "GlobalTheory.SliceLeft.resS_up_fst", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_AllPositions", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FrameCongruentSubOneMulVecMemIdealLatticeComplet", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsSumFrame", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FrameCongruentSubOneMulVecMemIdealLatticeComplet", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualSplitComponentIsLatticeStabilizerEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelic_siegelWeil_coefficient_eq", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeil_ArchimedeanSiegelWeil_PlaceIntegrals_AdelicSiegelWeilCoefficientEqStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelic_siegelWeil_coefficient_eq", "child": "ReciprocityTheory.L2DbarEstimates.Ck.db", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelic_siegelWeil_coefficient_eq", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelic_siegelWeil_coefficient_eq", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GramNear", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelic_siegelWeil_coefficient_eq", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeil_ArchimedeanSiegelWeil_PlaceIntegrals_AdelicSiegelWeilCoefficientEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.adelic_siegelWeil_coefficient_eq", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
+{"parent": "GlobalTheory.T.adelic_siegelWeil_coefficient_eq", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeil_ArchimedeanSiegelWeil_PlaceIntegrals_AdelicSiegelWeilCoefficientEqStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelic_siegelWeil_coefficient_eq", "child": "ReciprocityTheory.L2DbarEstimates.Ck.db", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelic_siegelWeil_coefficient_eq", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelic_siegelWeil_coefficient_eq", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GramNear", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelic_siegelWeil_coefficient_eq", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeil_ArchimedeanSiegelWeil_PlaceIntegrals_AdelicSiegelWeilCoefficientEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.adelic_siegelWeil_coefficient_eq", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.CntFormula.RowsMassW.GluedLatticeMass.stabFix_eq", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CountingFormula_RowsMassOf", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.CntFormula.RowsMassW.GluedLatticeMass.stabFix_eq", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CountingFormula_IsomFixIff", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.CntFormula.RowsMassW.GluedLatticeMass.stabFix_eq", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GluingMassHolds", "via": ["solution", "statement"]}
@@ -7254,32 +7254,32 @@
 {"parent": "Formalism.MainNotions.TestSideCounting.dualM", "child": "Formalism.L2.G.Model.flat_lam", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.TestSideCounting.dualM", "child": "Formalism.L2.G.Model.w_ne", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.TestSideCounting.dualM", "child": "Formalism.L2.G.Model.la_tw_inv", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsAddHaarMeasureUnipMeasure", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmoothAutomorphicOpenInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmMemArchSmooth", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsGrowthUniform", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchLieDerivativeExists", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDimOfAnnihilatingPolyEigenspaces", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreTranslatePreservesCuspSpace", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LinearOdeValueDeterminedByShifts", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RapidDecayOfOneParabolicBounds", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_CuspFormsHeight", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalMemOfLeSup", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreDerivativeLieAction", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "GroundTheory_PAdicHodge_NormalizedTrace", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdeleModuleDetDiagUnitsPosIdele", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "GroundTheory_AutomorphicForms_AutomorphicFormSpaces_GKStable", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalAddOfKill", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InvariantOfLieOneLEqZero", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsLeftInvariantOfIsAutForm", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemL2OfBoundedContinuousInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_CuspInvariantsFinite_CuspInvFin", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalGeneralizedSpaceSpanClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsOpenLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspRapidDecaySiegelGL_ef5aadc944433f57", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LieOneLMemZalg", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteGeneralizedEigenspaceCofiniteDecomposition", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_DecayUniform", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsAddHaarMeasureUnipMeasure", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmoothAutomorphicOpenInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmMemArchSmooth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsGrowthUniform", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchLieDerivativeExists", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDimOfAnnihilatingPolyEigenspaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreTranslatePreservesCuspSpace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LinearOdeValueDeterminedByShifts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RapidDecayOfOneParabolicBounds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_CuspFormsHeight", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalMemOfLeSup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreDerivativeLieAction", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "GroundTheory_PAdicHodge_NormalizedTrace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdeleModuleDetDiagUnitsPosIdele", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "GroundTheory_AutomorphicForms_AutomorphicFormSpaces_GKStable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalAddOfKill", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InvariantOfLieOneLEqZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsLeftInvariantOfIsAutForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemL2OfBoundedContinuousInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_CuspInvariantsFinite_CuspInvFin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalGeneralizedSpaceSpanClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsOpenLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspRapidDecaySiegelGL_ef5aadc944433f57", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LieOneLMemZalg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteGeneralizedEigenspaceCofiniteDecomposition", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_DecayUniform", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.unfTh_apply", "child": "Formalism_LocalToGlobal_Columns_Record", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.unfTh_apply", "child": "Formalism_LocalToGlobal_KernelLattices_ColInst", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.unfTh_apply", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_PeriodLatticeFinitelyGenerated", "via": ["solution", "statement"]}
@@ -7884,12 +7884,12 @@
 {"parent": "PositivityTheory.jumpWindows.bounded_invariant_functions_in_L2", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_SmoothVectorEstimates_BoundedInvariantL2", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.jumpWindows.bounded_invariant_functions_in_L2", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_SmoothVectorEstimates_WhittakerVanishingImpliesZero", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.jumpWindows.bounded_invariant_functions_in_L2", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsFiniteMeasureQuotMeasure", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.split_local_of_green", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SplitLocalOfGreenStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.split_local_of_green", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.T.split_local_of_green", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsTypeGroupBlockLift", "via": ["statement"]}
-{"parent": "GlobalTheory.T.split_local_of_green", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__DepthZeroInertia_36e5d1c092e6294f", "via": ["statement"]}
-{"parent": "GlobalTheory.T.split_local_of_green", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SplitLocalOfGreen", "via": ["statement"]}
-{"parent": "GlobalTheory.T.split_local_of_green", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_GoodIdempotentFixesOfOnlySeriesOfLabelActs", "via": ["statement"]}
+{"parent": "GlobalTheory.T.split_local_of_green", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SplitLocalOfGreenStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.split_local_of_green", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.split_local_of_green", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsTypeGroupBlockLift", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.split_local_of_green", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__DepthZeroInertia_36e5d1c092e6294f", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.split_local_of_green", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SplitLocalOfGreen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.split_local_of_green", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_GoodIdempotentFixesOfOnlySeriesOfLabelActs", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RowsIdentificationFstEqOneOfFiniteAdelic", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_SerFixOne", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RowsIdentificationFstEqOneOfFiniteAdelic", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RowsIdentificationFstEqOneOfFiniteAdelic", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ExistsReduction", "via": ["statement"]}
@@ -17738,31 +17738,31 @@
 {"parent": "GlobalTheory.AnyLevel.exists_conj_lattice_map", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_PermutesRefl", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AnyLevel.exists_conj_lattice_map", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ConjugationActsOnCmTorsionByMultiplication", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AnyLevel.exists_conj_lattice_map", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CyclotomicCharacterEqCmMultiplierNorm", "via": ["solution", "statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsAddHaarMeasureUnipMeasure", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmoothAutomorphicOpenInvariant", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmMemArchSmooth", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalGeneralizedSpaceSpanClosedStatement", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsGrowthUniform", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchLieDerivativeExists", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RapidDecayOfOneParabolicBounds", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_CuspFormsHeight", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalMemOfLeSup", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreDerivativeLieActionStatement", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdeleModuleDetDiagUnitsPosIdele", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreTranslatePreservesCuspSpaceStatement", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_FiniteGLInvariants_AffineLieInvariants_InvariantOfLieOneLEqZero", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteGeneralizedEigenspaceCofiniteDecompositionStatement", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "GroundTheory_AutomorphicForms_AutomorphicFormSpaces_GKStable", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalAddOfKill", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsLeftInvariantOfIsAutForm", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemL2OfBoundedContinuousInvariant", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_CuspInvariantsFinite_CuspInvFin", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LinearOdeValueDeterminedByShiftsStatement", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsOpenLevel", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspRapidDecaySiegelGL_ef5aadc944433f57", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LieOneLMemZalg", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDimOfAnnihilatingPolyEigenspacesStatement", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_DecayUniform", "via": ["statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsAddHaarMeasureUnipMeasure", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmoothAutomorphicOpenInvariant", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmMemArchSmooth", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalGeneralizedSpaceSpanClosedStatement", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsGrowthUniform", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchLieDerivativeExists", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RapidDecayOfOneParabolicBounds", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_CuspFormsHeight", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalMemOfLeSup", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreDerivativeLieActionStatement", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdeleModuleDetDiagUnitsPosIdele", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreTranslatePreservesCuspSpaceStatement", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_FiniteGLInvariants_AffineLieInvariants_InvariantOfLieOneLEqZero", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteGeneralizedEigenspaceCofiniteDecompositionStatement", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "GroundTheory_AutomorphicForms_AutomorphicFormSpaces_GKStable", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalAddOfKill", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsLeftInvariantOfIsAutForm", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemL2OfBoundedContinuousInvariant", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_CuspInvariantsFinite_CuspInvFin", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LinearOdeValueDeterminedByShiftsStatement", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsOpenLevel", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspRapidDecaySiegelGL_ef5aadc944433f57", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LieOneLMemZalg", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDimOfAnnihilatingPolyEigenspacesStatement", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_DecayUniform", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RatWeilOp.schA_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsLocallyConstantFinprodSchwartzBruhatFiniteAdel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RatWeilOp.schA_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StandardAdelicCharacterNontrivialAtPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RatWeilOp.schA_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsStdCharNegOneOfStandardTraceAdelicAddChar", "via": ["solution", "statement"]}
@@ -33888,31 +33888,31 @@
 {"parent": "GlobalTheory.CompanionTheory.ThetaOrbit.summable_of_tsum_enorm_lt_top", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RangeVecMulLinearEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ThetaOrbit.summable_of_tsum_enorm_lt_top", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SchwartzBoundFiniteInfinite", "via": ["solution", "statement"]}
 {"parent": "CityNTRU.ntru_correct", "child": "CityNTRU", "via": ["solution", "statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsAddHaarMeasureUnipMeasure", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmoothAutomorphicOpenInvariant", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmMemArchSmooth", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalGeneralizedSpaceSpanClosedStatement", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsGrowthUniform", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchLieDerivativeExists", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RapidDecayOfOneParabolicBounds", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_CuspFormsHeight", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalMemOfLeSup", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreDerivativeLieActionStatement", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdeleModuleDetDiagUnitsPosIdele", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreTranslatePreservesCuspSpaceStatement", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_FiniteGLInvariants_AffineLieInvariants_InvariantOfLieOneLEqZero", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteGeneralizedEigenspaceCofiniteDecompositionStatement", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "GroundTheory_AutomorphicForms_AutomorphicFormSpaces_GKStable", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalAddOfKill", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsLeftInvariantOfIsAutForm", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemL2OfBoundedContinuousInvariant", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_CuspInvariantsFinite_CuspInvFin", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LinearOdeValueDeterminedByShiftsStatement", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsOpenLevel", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspRapidDecaySiegelGL_ef5aadc944433f57", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LieOneLMemZalg", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDimOfAnnihilatingPolyEigenspacesStatement", "via": ["statement"]}
-{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_DecayUniform", "via": ["statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsAddHaarMeasureUnipMeasure", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmoothAutomorphicOpenInvariant", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmMemArchSmooth", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalGeneralizedSpaceSpanClosedStatement", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsGrowthUniform", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchLieDerivativeExists", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RapidDecayOfOneParabolicBounds", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_CuspFormsHeight", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalMemOfLeSup", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreDerivativeLieActionStatement", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdeleModuleDetDiagUnitsPosIdele", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreTranslatePreservesCuspSpaceStatement", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_FiniteGLInvariants_AffineLieInvariants_InvariantOfLieOneLEqZero", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteGeneralizedEigenspaceCofiniteDecompositionStatement", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "GroundTheory_AutomorphicForms_AutomorphicFormSpaces_GKStable", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalAddOfKill", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsLeftInvariantOfIsAutForm", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemL2OfBoundedContinuousInvariant", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_CuspInvariantsFinite_CuspInvFin", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LinearOdeValueDeterminedByShiftsStatement", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsOpenLevel", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspRapidDecaySiegelGL_ef5aadc944433f57", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LieOneLMemZalg", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDimOfAnnihilatingPolyEigenspacesStatement", "via": ["solution", "statement"]}
+{"parent": "CuspFormAutomorphicBounds.cuspFin_pos", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_DecayUniform", "via": ["solution", "statement"]}
 {"parent": "CityRegev.dual_cpa", "child": "CityRegev", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LatHatStab.putAt_mul", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LatHatStab.putAt_mul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMemKAtAlt", "via": ["solution", "statement"]}

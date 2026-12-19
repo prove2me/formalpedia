@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.CommAlg.FlagIndependence.main
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-19T03:52:38.911107+00:00
+-- url     : https://prove2.me/submissions/cd562998-07af-4c93-aa00-01003f0d0161
+
+import Mathlib
+import Definitions.hex_0d.hex_c2.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_StatementsBundles
+import Definitions.hex_6c.hex_66.Def_Development_WeilBound_CoreStatements_TorusUniformisation_ChowMahlerFamilies_XSFlagindep
+import Definitions.hex_fd.hex_88.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_VerticalDivisorsCommute
+import Definitions.hex_a5.hex_4a.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_PairNumberPullbackStatement
+import Definitions.hex_4e.hex_2e.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_ExistsHeckeCorrespondenceOnIntegralShimuraModelStatement
+import Definitions.hex_92.hex_12.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FlagIndependence
+import Theorems.hex_70.hex_ba.Thm_GlobalTheory_CompanionTheory_CommAlg_VerticalDivisors_verticalDivisorsCommute
+import Theorems.hex_65.hex_a0.Thm_GlobalTheory_T_exists_heckeCorrespondence_on_integral_shimuraModel
+import Theorems.hex_4a.hex_3d.Thm_GlobalTheory_T_pair_number_pullback
+import Theorems.hex_96.hex_e8.Thm_PositivityTheory_Xgn_A_s_flagindep_of_items
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.CommAlg GlobalTheory.CompanionTheory.CommAlg.FlagIndependence
+open GroundTheory.Heights₂.Heights.NumbersDVR
+namespace GlobalTheory.CompanionTheory.CommAlg.FlagIndependence
+theorem _root_.solution : GroundTheory.Heights₂.Heights.NumbersDVR.FlagIndependence.Statement :=
+  PositivityTheory.Xgn.A_s_flagindep.of_items GlobalTheory.CompanionTheory.CommAlg.VerticalDivisors.verticalDivisorsCommute
+    GlobalTheory.T.pair_number_pullback GlobalTheory.T.exists_heckeCorrespondence_on_integral_shimuraModel
+end GlobalTheory.CompanionTheory.CommAlg.FlagIndependence

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_55.Thm_CuspFormAutomorphicBounds_cuspFin
 -- name    : CuspFormAutomorphicBounds.cuspFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T01:00:07.688642+00:00
 -- url     : https://prove2.me/theorems/9c5586f8-75dc-53fd-93a2-84930c0abd45

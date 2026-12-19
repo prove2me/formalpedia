@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0d.Thm_GlobalTheory_T_characters_match_bundle_alt
 -- name    : GlobalTheory.T.characters_match_bundle_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:42:07.602389+00:00
 -- url     : https://prove2.me/theorems/e90d7820-2191-547b-8510-03f02c7e8a25

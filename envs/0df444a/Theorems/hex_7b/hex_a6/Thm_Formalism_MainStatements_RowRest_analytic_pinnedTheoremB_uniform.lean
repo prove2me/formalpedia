@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_a6.Thm_Formalism_MainStatements_RowRest_analytic_pinnedTheoremB_uniform
 -- name    : Formalism.MainStatements.RowRest.analytic_pinnedTheoremB_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-19T00:02:02.052883+00:00
 -- url     : https://prove2.me/theorems/7ba684dd-517b-5084-9562-0028741b63b7

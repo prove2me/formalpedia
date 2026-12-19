@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_25.Thm_GlobalTheory_T_nef_induced_model_dominant_weight
 -- name    : GlobalTheory.T.nef_induced_model_dominant_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T07:28:01.829484+00:00
 -- url     : https://prove2.me/theorems/4525a283-d9ec-5fb5-ae71-b9ab0524ac8a

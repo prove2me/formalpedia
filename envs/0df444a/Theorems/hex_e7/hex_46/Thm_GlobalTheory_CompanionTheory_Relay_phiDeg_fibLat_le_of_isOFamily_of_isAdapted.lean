@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_46.Thm_GlobalTheory_CompanionTheory_Relay_phiDeg_fibLat_le_of_isOFamily_of_isAdapted
 -- name    : GlobalTheory.CompanionTheory.Relay.phiDeg_fibLat_le_of_isOFamily_of_isAdapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:54.627781+00:00
 -- url     : https://prove2.me/theorems/e746f53f-bfed-59dc-b376-20e4e36ebae6

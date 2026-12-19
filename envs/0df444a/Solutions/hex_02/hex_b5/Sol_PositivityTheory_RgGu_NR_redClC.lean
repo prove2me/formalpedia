@@ -1,0 +1,47 @@
+-- Prove2me | solution 1 for PositivityTheory.RgGu.NR.redClC
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-19T01:28:39.398412+00:00
+-- url     : https://prove2.me/submissions/cddc1f90-d741-496d-9d90-3357fdcb169b
+
+import Definitions.hex_f3.hex_03.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_CuspPairIrr
+import Definitions.hex_6f.hex_10.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_PosMkIff
+import Definitions.hex_7c.hex_6c.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_ComplementaryOf
+import Definitions.hex_39.hex_06.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_Compact
+import Definitions.hex_07.hex_6d.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_BoundB
+import Definitions.hex_22.hex_fd.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_ConjProd
+import Definitions.hex_a7.hex_e6.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_ConjDual
+import Definitions.hex_61.hex_1e.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_ThetaContra
+import Definitions.hex_42.hex_dd.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_PiTensorTwist
+import Definitions.hex_07.hex_b6.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_SomeRed
+import Definitions.hex_30.hex_e3.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_SegmentJacquetSubquotients_RhoNuRhoOfC
+import Definitions.hex_66.hex_26.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_SegmentJacquetSubquotients_RhoNuRhoReducibleC
+import Theorems.hex_a1.hex_8f.Thm_PositivityTheory_RgGu_NR_boundB
+import Theorems.hex_52.hex_f8.Thm_PositivityTheory_RgGu_NR_compact
+import Theorems.hex_af.hex_95.Thm_PositivityTheory_RgGu_NR_complementary_of
+import Theorems.hex_b4.hex_29.Thm_PositivityTheory_RgGu_NR_conjDual
+import Theorems.hex_07.hex_76.Thm_PositivityTheory_RgGu_NR_conjProd
+import Theorems.hex_3a.hex_91.Thm_PositivityTheory_RgGu_NR_cuspPairIrr
+import Theorems.hex_47.hex_c3.Thm_PositivityTheory_RgGu_NR_cuspUnit
+import Theorems.hex_f8.hex_e5.Thm_PositivityTheory_RgGu_NR_herm_ofB
+import Theorems.hex_cc.hex_7d.Thm_PositivityTheory_RgGu_NR_prodModel
+import Theorems.hex_7b.hex_b1.Thm_PositivityTheory_RgGu_NR_redCl_ofC
+import Theorems.hex_aa.hex_c0.Thm_PositivityTheory_RgGu_NR_signature
+import Theorems.hex_7b.hex_b1.Thm_PositivityTheory_RgGu_NR_someRed_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.RgGu PositivityTheory.RgGu.NR
+variable (k : Type) [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k]
+namespace PositivityTheory.RgGu.NR
+theorem _root_.solution : RedCl k :=
+  redCl_ofC k (someRed_of k (complementary_of signature) (compact k) (boundB k) (herm_ofB k (conjProd k) (conjDual k))
+    (prodModel k)) (cuspUnit k) (cuspPairIrr k)
+end PositivityTheory.RgGu.NR

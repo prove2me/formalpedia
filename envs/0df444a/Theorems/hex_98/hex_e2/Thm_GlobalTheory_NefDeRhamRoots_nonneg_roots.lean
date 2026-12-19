@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e2.Thm_GlobalTheory_NefDeRhamRoots_nonneg_roots
 -- name    : GlobalTheory.NefDeRhamRoots.nonneg_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T02:20:40.831485+00:00
 -- url     : https://prove2.me/theorems/98e26bda-29e4-557a-943f-9a2dc2b69905

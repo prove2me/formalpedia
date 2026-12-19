@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_98.Thm_GlobalTheory_Unframe_rat_and_xiBdd
 -- name    : GlobalTheory.Unframe.rat_and_xiBdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:42.013367+00:00
 -- url     : https://prove2.me/theorems/1d9800f6-b1f2-5c6c-b080-dbec78052e14

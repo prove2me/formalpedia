@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_3b.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_Leaf2Aux_Grow_exists_kill
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Grow.exists_kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:49:15.114379+00:00
 -- url     : https://prove2.me/theorems/573b7123-da9b-5525-88ff-0aa2fae842bc

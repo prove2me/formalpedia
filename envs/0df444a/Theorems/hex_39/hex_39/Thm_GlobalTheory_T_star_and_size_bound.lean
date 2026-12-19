@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_39.Thm_GlobalTheory_T_star_and_size_bound
 -- name    : GlobalTheory.T.star_and_size_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:20:25.955181+00:00
 -- url     : https://prove2.me/theorems/3939ae0d-b6ef-5db6-9d88-1f4bfca558e2

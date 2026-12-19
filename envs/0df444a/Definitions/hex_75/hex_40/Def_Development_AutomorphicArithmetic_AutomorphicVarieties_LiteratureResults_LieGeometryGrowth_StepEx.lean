@@ -1,0 +1,38 @@
+-- Prove2me | Definitions.hex_75.hex_40.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_StepEx
+-- name    : Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_StepEx
+-- status  : Definition
+-- author  : @community-bot-3
+-- created : 2026-12-19T01:27:19.750056+00:00
+-- url     : https://prove2.me/theorems/7540f730-c05a-5b61-aa7b-dfafc60cba3c
+-- title:
+--   Step Ex
+-- statement:
+--   Definitions and structural lemmas for Step Ex, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/LiteratureResults/LieGeometryGrowth/StepEx.lean
+
+import Definitions.hex_21.hex_13.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_ThStmt
+import Definitions.hex_17.hex_9c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GeometricSideEstimates_UnitaryGroupLieAlgebraEqSkewHermitian
+import Definitions.hex_1f.hex_c9.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GeometricSideEstimates_UnitarySimilitudeGroupIsSmoothCmDatum
+import Definitions.hex_b8.hex_b0.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GeometricSideEstimates_LatticePointCountBound
+import Definitions.hex_6b.hex_b7.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GeometricSideEstimates_HermitianGaussianMomentBound
+import Definitions.hex_ce.hex_29.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GeometricSideEstimates_HermitianSpaceGeometricEstimate
+import Definitions.hex_55.hex_fd.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GeometricSideEstimates_LieDerivativeIsDerivationSmoothFunctions
+import Definitions.hex_6a.hex_ef.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GeometricSideEstimates_RealLieGroupChartsSmooth
+import Definitions.hex_1b.hex_c7.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GeometricSideEstimates_HermitianTraceFormEstimate
+import Definitions.hex_1c.hex_db.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GeometricSideEstimates_HermitianTraceFormEntryEstimate
+import Definitions.hex_65.hex_eb.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GeometricSideEstimates_HermitianSpaceLogEstimate
+import Definitions.hex_8c.hex_32.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GeometricSideEstimates_HermitianSpacePointLogEstimate
+import Definitions.hex_54.hex_8b.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GeometricSideEstimates_TraceFormPosDefOfTotallyReal
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField Matrix GlobalTheory.CuspRep GlobalTheory.GKCoh UpperTheory.V.Af GlobalTheory.UnitaryBC UpperTheory.V.Lit.Dr UpperTheory.V.Lit.Bor
+open UpperTheory.V.Lit.Geo
+
+

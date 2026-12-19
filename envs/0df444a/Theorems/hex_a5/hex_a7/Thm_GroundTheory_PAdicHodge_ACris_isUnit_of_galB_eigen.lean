@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a7.Thm_GroundTheory_PAdicHodge_ACris_isUnit_of_galB_eigen
 -- name    : GroundTheory.PAdicHodge.ACris.isUnit_of_galB_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:29:06.321199+00:00
 -- url     : https://prove2.me/theorems/a5a76dc1-840f-5474-9db9-0bd79f9930a4

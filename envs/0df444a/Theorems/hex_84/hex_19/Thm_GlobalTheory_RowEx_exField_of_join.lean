@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_19.Thm_GlobalTheory_RowEx_exField_of_join
 -- name    : GlobalTheory.RowEx.exField_of_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:22:18.736608+00:00
 -- url     : https://prove2.me/theorems/8419f82a-e956-5816-819e-08922b9a4828

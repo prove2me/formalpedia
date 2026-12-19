@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_47.Thm_ReputationExit_proposition_5_v2
 -- name    : ReputationExit.proposition_5_v2
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T19:00:43.954307+00:00
 -- url     : https://prove2.me/theorems/e84737a2-5f9d-50af-ac79-08b89d389ba7

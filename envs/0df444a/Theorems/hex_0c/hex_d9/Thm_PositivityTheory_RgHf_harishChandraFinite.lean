@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d9.Thm_PositivityTheory_RgHf_harishChandraFinite
 -- name    : PositivityTheory.RgHf.harishChandraFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:05:07.919225+00:00
 -- url     : https://prove2.me/theorems/0cd9d823-bc1e-5bdf-9463-29b602690d75

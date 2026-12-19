@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_17.Thm_UpperTheory_V_Z_J_congruenceNumberUnitaryThree_of
 -- name    : UpperTheory.V.Z.J.congruenceNumberUnitaryThree_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T18:38:39.574665+00:00
 -- url     : https://prove2.me/theorems/6a177bfa-1aba-52f3-a453-fd7e42f1311a

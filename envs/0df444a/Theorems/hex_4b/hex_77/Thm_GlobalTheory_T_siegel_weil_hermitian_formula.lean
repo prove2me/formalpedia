@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_77.Thm_GlobalTheory_T_siegel_weil_hermitian_formula
 -- name    : GlobalTheory.T.siegel_weil_hermitian_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:32:58.300498+00:00
 -- url     : https://prove2.me/theorems/4b778b91-7b8c-5bfb-a1cf-6a09aed4f9e0

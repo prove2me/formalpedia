@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_17.Thm_GlobalTheory_CompanionTheory_Shuffle2_exists_cell_data
 -- name    : GlobalTheory.CompanionTheory.Shuffle2.exists_cell_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:48:52.555483+00:00
 -- url     : https://prove2.me/theorems/8517d5ab-51d5-5e7b-a1ed-d39b946e6d60

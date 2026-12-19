@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b8.Thm_RobustTechReg_lemma_3
 -- name    : RobustTechReg.lemma_3
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:48:56.320581+00:00
 -- url     : https://prove2.me/theorems/57b8a022-8a55-53de-b0d2-e69ce4f57b81

@@ -37102,16 +37102,16 @@
 {"parent": "GRHReadableT098", "child": "GRHReadableT083", "via": ["statement"]}
 {"parent": "GRHReadableT098", "child": "GRHReadableT076", "via": ["statement"]}
 {"parent": "GRHReadableT098", "child": "GRHReadableT078", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsConstantsIndexBoundHypothesesLiftWeightsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "Formalism_LocalToGlobal_Divisibility_NumbersLemmas", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GoodLiftOnto", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TraceLatticeLeThetaLatticeAtPlace", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ParametersOkOfLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsDeltaDelAtOwnAt", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RunsHoldOfTies", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_DepthCond", "via": ["statement"]}
+{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsConstantsIndexBoundHypothesesLiftWeightsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "Formalism_LocalToGlobal_Divisibility_NumbersLemmas", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GoodLiftOnto", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TraceLatticeLeThetaLatticeAtPlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ParametersOkOfLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsDeltaDelAtOwnAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RunsHoldOfTies", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.runsHold_of_ties", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_DepthCond", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocM.tanEv_resM", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocM.tanEv_resM", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocM.tanEv_resM", "child": "GlobalTheory.UU.TorusCompat.trans", "via": ["solution", "statement"]}
@@ -77561,9 +77561,9 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k3418", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.PairMembershipBlocks.X_mem_supp", "child": "Formalism_SharpRestriction_GrowthBounds_PlaneCoefficients_PmatDetMem", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.PairMembershipBlocks.X_mem_supp", "child": "Formalism_SharpRestriction_GrowthBounds_PlaneCoefficients_PlaneCoeffOneTTens", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.finite_constant_holds", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FinConstFor", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finite_constant_holds", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_FiniteConstantHoldsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finite_constant_holds", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_FiniteConstantHolds", "via": ["statement"]}
+{"parent": "GlobalTheory.T.finite_constant_holds", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FinConstFor", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finite_constant_holds", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_FiniteConstantHoldsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finite_constant_holds", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_FiniteConstantHolds", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k3365", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_9_4_8", "child": "RamanujanLostNotebook_PartI_ch09_ch09G", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_9_4_8", "child": "RamanujanLostNotebook_PartI_shared_qPoch", "via": ["solution", "statement"]}
@@ -86334,25 +86334,25 @@
 {"parent": "P2M_FubiniStudyChowHeightFormula__Adr_red_cover_d96cf512f39e", "child": "Development_WeilBound_CoreStatements_AbelianHeightsDuality_DividedPowerAlgebras_TagIso", "via": ["solution", "statement"]}
 {"parent": "P2M_FubiniStudyChowHeightFormula__Adr_red_cover_d96cf512f39e", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
 {"parent": "P2M_FubiniStudyChowHeightFormula__Adr_red_cover_d96cf512f39e", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsPageRunRecordSubFour", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "GlobalTheory.Published.HeckeLAdicCharacter.full", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_FieldSmallIffOpo", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCmAdeleUnitCharacterReadingHeckeChar", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTwistPlacesAboveK", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "UpperTheory.MUQ.mu", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsCoreJOfChiOKNoVol", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_NotIsUnitNatCastPrimeRingOfIntegers", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharacterIdeleCharacterMatchUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsThresholdRunHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRichRecordOverChoices", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsDeltaDelAtOwnAt", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "GlobalTheory.MemLoc.TateTwist.full", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "GlobalTheory.IndefiniteRowSideFullHecke.FockOrthogonalDecomposition.KfinTied.some", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsFrameOfRichRec", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "GlobalTheory.IndefiniteRowSideFullHecke.BarTorsionGenerators.LongNoCommonZero.full", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsFullRunHoldsOfCore", "via": ["statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsPageRunRecordSubFour", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "GlobalTheory.Published.HeckeLAdicCharacter.full", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_FieldSmallIffOpo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCmAdeleUnitCharacterReadingHeckeChar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTwistPlacesAboveK", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsCoreJOfChiOKNoVol", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_NotIsUnitNatCastPrimeRingOfIntegers", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharacterIdeleCharacterMatchUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsThresholdRunHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRichRecordOverChoices", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsDeltaDelAtOwnAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "GlobalTheory.MemLoc.TateTwist.full", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "GlobalTheory.IndefiniteRowSideFullHecke.FockOrthogonalDecomposition.KfinTied.some", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsFrameOfRichRec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "GlobalTheory.IndefiniteRowSideFullHecke.BarTorsionGenerators.LongNoCommonZero.full", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_all", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsFullRunHoldsOfCore", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DualCon.lbIso_of_isEmpty", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DualCon.lbIso_of_isEmpty", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SameIdIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DualCon.lbIso_of_isEmpty", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
@@ -86718,23 +86718,23 @@
 {"parent": "GlobalTheory.LocM.tanEv_comb", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TanEvLinearCombination", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocM.tanEv_comb", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocM.tanEv_comb", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsPageRunRecordSubFour", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "GlobalTheory.Published.HeckeLAdicCharacter.full", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_FieldSmallIffOpo", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCmAdeleUnitCharacterReadingHeckeChar", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTwistPlacesAboveK", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_NotIsUnitNatCastPrimeRingOfIntegers", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsCoreJOfChiOKNoVol", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharacterIdeleCharacterMatchUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsThresholdRunHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRichRecordOverChoices", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsDeltaDelAtOwnAt", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "GlobalTheory.MemLoc.TateTwist.full", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsFrameOfRichRec", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "GlobalTheory.IndefiniteRowSideFullHecke.BarTorsionGenerators.LongNoCommonZero.full", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsFullRunHoldsOfCore", "via": ["statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsPageRunRecordSubFour", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "GlobalTheory.Published.HeckeLAdicCharacter.full", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_FieldSmallIffOpo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCmAdeleUnitCharacterReadingHeckeChar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTwistPlacesAboveK", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_NotIsUnitNatCastPrimeRingOfIntegers", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsCoreJOfChiOKNoVol", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharacterIdeleCharacterMatchUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsThresholdRunHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRichRecordOverChoices", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsDeltaDelAtOwnAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "GlobalTheory.MemLoc.TateTwist.full", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsFrameOfRichRec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "GlobalTheory.IndefiniteRowSideFullHecke.BarTorsionGenerators.LongNoCommonZero.full", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.CoreWit.exists_runsHold", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsFullRunHoldsOfCore", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.Glob.WEq.dSgn_det", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_FiniteResidueFieldAdicCompletionIntegers", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.Glob.WEq.dSgn_det", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_HasseNormTheoremQuadraticExtension", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.Glob.WEq.dSgn_det", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLagrangianDecompositionInert", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d9.Thm_PositivityTheory_Pf1_SegRepC_Uniq_exists_unique_irred_sub
 -- name    : PositivityTheory.Pf1.SegRepC.Uniq.exists_unique_irred_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:12:37.958036+00:00
 -- url     : https://prove2.me/theorems/18d917f8-4b32-5c82-85a5-19f577e24a8e

@@ -9,7 +9,7 @@
 -- statement:
 --   Write $S_8(\beta,z)=(5440/13)\beta^2z^2-(92480/429)\beta^2-56\beta z^5+(680/3)\beta z^3-(5780/39)\beta z+z^8-(28/3)z^6+(595/24)z^4-(1445/78)z^2+24565/13728$, $\alpha_8=(91-3\sqrt{429})/1360$, $b_8=13/55-27\sqrt{429}/4840$. For a correction $E$ at $z$ with positive coordinates, put $A=\Re E/\Re z$, $B=\Im E/\Im z$, $C=(3A-B)/2$. If $\Re\beta\ge0$, $\Re z,\Im z>0$, $(\Re z)^2\ge4$, and $\beta/z=\alpha_8z^2-b_8+E_8(z)/z$, then $(\Re z)^2>26/5$, $A\le9/1000$, $B\le0$, $C\le73/4000$, and $(\Re z)^2-3(\Im z)^2\ge26/5$.
 -- source:
---   Preserved formal source snapshot /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/sixth_power/join78/SixthOcticBounds.lean, lines 7-38, SHA-256 a5bbd83b5a6239ee1e1d15b9c295df2deb2042c5090c436b3185cbfe03e7c5dc.
+--   Preserved formal source snapshot submission_sync/new_formal/sixth_power/join78/SixthOcticBounds.lean, lines 7-38, SHA-256 a5bbd83b5a6239ee1e1d15b9c295df2deb2042c5090c436b3185cbfe03e7c5dc.
 
 import Mathlib
 import Definitions.hex_c6.hex_55.Def_DerivativeChainPrivate_SixthOcticErrorDerivative

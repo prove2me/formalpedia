@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_0c.Thm_GlobalTheory_GalLoc_RowParamAt_rowParam_atMem
 -- name    : GlobalTheory.GalLoc.RowParamAt.rowParam_atMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T13:24:18.757354+00:00
 -- url     : https://prove2.me/theorems/200c0fc4-82f5-5c68-ab57-f4bea29406e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_9d.Thm_GlobalTheory_T_exists_fineAdelicDatum_of_hypotheses
 -- name    : GlobalTheory.T.exists_fineAdelicDatum_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T09:15:41.035829+00:00
 -- url     : https://prove2.me/theorems/789de1dc-b3f5-564b-a692-68e7c2626a53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_18.Thm_GlobalTheory_rowNGP_of_siegelWeil
 -- name    : GlobalTheory.rowNGP_of_siegelWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-19T00:04:00.274574+00:00
 -- url     : https://prove2.me/theorems/93187ad1-aa34-52ef-839d-53ba657073be

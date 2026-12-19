@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_b1.Thm_GlobalTheory_T_segment_jacquet_all
 -- name    : GlobalTheory.T.segment_jacquet_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:44:21.004159+00:00
 -- url     : https://prove2.me/theorems/50b17bd3-2e0e-5efe-bfcf-20f78dbeef5d

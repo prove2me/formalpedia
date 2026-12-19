@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_17.Thm_MixedEFM_observation_1
 -- name    : MixedEFM.observation_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T18:09:49.104713+00:00
 -- url     : https://prove2.me/theorems/a917f71e-3c32-5447-a021-6e6c63fc48ef

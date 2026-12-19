@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_79.Thm_NadelVanishingSeparation_NSI_nadelVanishingAndNonKltDivisor
 -- name    : NadelVanishingSeparation.NSI.nadelVanishingAndNonKltDivisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T04:41:10.81305+00:00
 -- url     : https://prove2.me/theorems/b7792c56-56d5-55fc-a831-8c36eb892669

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_07.Thm_GlobalTheory_T_fine_jacquet_segment_induction
 -- name    : GlobalTheory.T.fine_jacquet_segment_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:35:17.142873+00:00
 -- url     : https://prove2.me/theorems/4307887d-4d73-597c-a371-d856ff57e278

@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for GlobalTheory.Fc.S0.PublishedUnitaryGroupTheorems.geometricLemma
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-19T01:53:01.090674+00:00
+-- url     : https://prove2.me/submissions/54702d93-8839-46d6-85a3-adc3d4630e47
+
+import Definitions.hex_53.hex_bf.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_DiscreteSpectrumResidualClassification
+import Definitions.hex_95.hex_5c.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_BhattScholzeCrystallineLattices
+import Definitions.hex_3e.hex_db.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_BernsteinUnitaryProductIrreducibleBis
+import Definitions.hex_0a.hex_30.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_LocalRepresentationTheoryHypotheses
+import Definitions.hex_94.hex_70.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_GeometricGaloisRepCompatibility
+import Definitions.hex_db.hex_85.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_BernsteinUnitaryProductIrreducibleTer
+import Theorems.hex_d7.hex_b4.Thm_GlobalTheory_CompanionTheory_Published_bernsteinZelevinskyFiniteness
+import Theorems.hex_c9.hex_cb.Thm_GlobalTheory_geometricLemma_of_filtration
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.Fc GlobalTheory.Fc.S0
+namespace GlobalTheory.Fc.S0
+namespace PublishedUnitaryGroupTheorems
+theorem _root_.solution (P : _root_.GlobalTheory.Fc.S0.PublishedUnitaryGroupTheorems) : GlobalTheory.Published.GeometricLemma :=
+  GlobalTheory.geometricLemma_of_filtration P.bernsteinZelevinskyFiniteness P.geometricLemmaFiltration
+end PublishedUnitaryGroupTheorems
+end GlobalTheory.Fc.S0

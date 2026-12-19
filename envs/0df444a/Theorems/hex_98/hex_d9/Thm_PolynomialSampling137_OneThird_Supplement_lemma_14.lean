@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d9.Thm_PolynomialSampling137_OneThird_Supplement_lemma_14
 -- name    : PolynomialSampling137.OneThird.Supplement.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T07:50:34.40048+00:00
 -- url     : https://prove2.me/theorems/98d9b781-389a-4a3a-9f78-1e9e604d42c9

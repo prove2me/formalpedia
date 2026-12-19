@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c3.Thm_UniformKIV_bootstrap_coupling_asymptotic
 -- name    : UniformKIV.bootstrap_coupling_asymptotic
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T23:53:07.738912+00:00
 -- url     : https://prove2.me/theorems/cfc37de1-0948-57c9-b6c8-d4c98e33860f

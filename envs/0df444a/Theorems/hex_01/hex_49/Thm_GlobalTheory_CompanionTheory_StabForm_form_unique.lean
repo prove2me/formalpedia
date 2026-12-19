@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_49.Thm_GlobalTheory_CompanionTheory_StabForm_form_unique
 -- name    : GlobalTheory.CompanionTheory.StabForm.form_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:38:30.426598+00:00
 -- url     : https://prove2.me/theorems/0149045c-f6d5-5114-8a7e-bc6dbd3af9e7

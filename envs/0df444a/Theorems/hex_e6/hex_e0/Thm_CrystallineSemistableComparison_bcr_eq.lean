@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e0.Thm_CrystallineSemistableComparison_bcr_eq
 -- name    : CrystallineSemistableComparison.bcr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:10:38.609832+00:00
 -- url     : https://prove2.me/theorems/e6e056c4-8aac-5fcd-8017-2148c37eea8d

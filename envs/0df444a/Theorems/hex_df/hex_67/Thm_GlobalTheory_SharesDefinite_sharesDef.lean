@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_67.Thm_GlobalTheory_SharesDefinite_sharesDef
 -- name    : GlobalTheory.SharesDefinite.sharesDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:06:22.709588+00:00
 -- url     : https://prove2.me/theorems/df6720f1-9cc6-5e47-8c63-3277662e2a15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_35.Thm_GroundTheory_PAdicHodge_ACris_bCris_isRegular
 -- name    : GroundTheory.PAdicHodge.ACris.bCris_isRegular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:29:35.320688+00:00
 -- url     : https://prove2.me/theorems/3635ee3d-5d89-59e1-8673-01b0c576d67e

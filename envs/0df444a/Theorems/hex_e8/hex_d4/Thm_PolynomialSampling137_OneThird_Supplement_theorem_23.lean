@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d4.Thm_PolynomialSampling137_OneThird_Supplement_theorem_23
 -- name    : PolynomialSampling137.OneThird.Supplement.theorem_23
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T07:56:47.658867+00:00
 -- url     : https://prove2.me/theorems/e8d4d6bc-2e72-4d35-a9d9-5abc88ed3da3

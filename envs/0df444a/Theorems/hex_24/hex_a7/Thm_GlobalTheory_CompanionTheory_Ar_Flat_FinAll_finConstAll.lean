@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a7.Thm_GlobalTheory_CompanionTheory_Ar_Flat_FinAll_finConstAll
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.FinAll.finConstAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:10:46.273481+00:00
 -- url     : https://prove2.me/theorems/24a779fa-8b58-59cf-a9d7-07292cba69e5

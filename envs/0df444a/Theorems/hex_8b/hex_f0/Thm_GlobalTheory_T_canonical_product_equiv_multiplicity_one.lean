@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f0.Thm_GlobalTheory_T_canonical_product_equiv_multiplicity_one
 -- name    : GlobalTheory.T.canonical_product_equiv_multiplicity_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:54:07.675088+00:00
 -- url     : https://prove2.me/theorems/8bf0f2f2-18a5-5aa3-a2b7-55a43c43ae93

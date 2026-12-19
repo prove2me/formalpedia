@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_81.Thm_GlobalTheory_T_chrEq_mu0_of_bWit
 -- name    : GlobalTheory.T.chrEq_mu0_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:32:35.699477+00:00
 -- url     : https://prove2.me/theorems/1481d59f-a3c2-51ea-a598-bcd420251f4d

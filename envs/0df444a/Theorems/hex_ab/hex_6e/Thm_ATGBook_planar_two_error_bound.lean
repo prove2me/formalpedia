@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_6e.Thm_ATGBook_planar_two_error_bound
 -- name    : ATGBook.planar_two_error_bound
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-17T19:25:03.570419+00:00
 -- url     : https://prove2.me/theorems/ab6e324a-9185-59b3-823d-888a94695871

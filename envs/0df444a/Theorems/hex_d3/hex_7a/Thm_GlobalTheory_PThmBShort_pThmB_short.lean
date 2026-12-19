@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_7a.Thm_GlobalTheory_PThmBShort_pThmB_short
 -- name    : GlobalTheory.PThmBShort.pThmB_short
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-17T23:43:49.365488+00:00
 -- url     : https://prove2.me/theorems/d37a2ae8-9f9b-5883-b38e-0e4afaa56b56

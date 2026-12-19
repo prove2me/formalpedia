@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_0f.Thm_BorsukRetracts_isANR_compact_iff_metric
 -- name    : BorsukRetracts.isANR_compact_iff_metric
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-18T13:45:27.649121+00:00
 -- url     : https://prove2.me/theorems/400f1d15-62e3-5bed-9f5e-bfb726c14fd0

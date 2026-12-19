@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_a2.Thm_PosNegVotes_theorem_4_pav_constant_tight
 -- name    : PosNegVotes.theorem_4_pav_constant_tight
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:35:15.212165+00:00
 -- url     : https://prove2.me/theorems/60a2fe6c-4479-51a8-a2e6-7a51b57c4e7c

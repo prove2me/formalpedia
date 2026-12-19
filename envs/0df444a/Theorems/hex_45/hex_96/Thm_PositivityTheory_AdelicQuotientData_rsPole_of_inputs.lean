@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_96.Thm_PositivityTheory_AdelicQuotientData_rsPole_of_inputs
 -- name    : PositivityTheory.AdelicQuotientData.rsPole_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:37:57.065091+00:00
 -- url     : https://prove2.me/theorems/45962f1f-770a-5b5e-9bfb-9044248a4429

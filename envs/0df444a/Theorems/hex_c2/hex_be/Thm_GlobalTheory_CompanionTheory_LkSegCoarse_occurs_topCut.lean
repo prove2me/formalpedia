@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_be.Thm_GlobalTheory_CompanionTheory_LkSegCoarse_occurs_topCut
 -- name    : GlobalTheory.CompanionTheory.LkSegCoarse.occurs_topCut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:34:02.670042+00:00
 -- url     : https://prove2.me/theorems/c2be5f00-1ad3-5023-adf8-3972b018a774

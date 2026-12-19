@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_99.Thm_MultidimBFM_theorem_4_12
 -- name    : MultidimBFM.theorem_4_12
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:26:41.504281+00:00
 -- url     : https://prove2.me/theorems/0c99a016-5873-53d2-adce-24a630f9b36b

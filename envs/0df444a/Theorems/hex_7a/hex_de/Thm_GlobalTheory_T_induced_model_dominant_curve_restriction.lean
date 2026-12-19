@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_de.Thm_GlobalTheory_T_induced_model_dominant_curve_restriction
 -- name    : GlobalTheory.T.induced_model_dominant_curve_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T07:21:36.886436+00:00
 -- url     : https://prove2.me/theorems/7adeb825-cd9a-54a8-bc44-8a3a06bdd6c4

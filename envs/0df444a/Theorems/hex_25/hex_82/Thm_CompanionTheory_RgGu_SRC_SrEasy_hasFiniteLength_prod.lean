@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_82.Thm_CompanionTheory_RgGu_SRC_SrEasy_hasFiniteLength_prod
 -- name    : CompanionTheory.RgGu.SRC.SrEasy.hasFiniteLength_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:50:48.153483+00:00
 -- url     : https://prove2.me/theorems/25828765-636c-557f-9958-f058d791d20a

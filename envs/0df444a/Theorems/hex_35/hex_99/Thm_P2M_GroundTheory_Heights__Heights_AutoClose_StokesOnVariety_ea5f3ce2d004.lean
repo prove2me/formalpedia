@@ -1,0 +1,46 @@
+-- Prove2me | Theorems.hex_35.hex_99.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_StokesOnVariety_ea5f3ce2d004
+-- name    : P2M_GroundTheory_Heights__Heights_AutoClose_StokesOnVariety_ea5f3ce2d004
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-19T01:51:38.848592+00:00
+-- url     : https://prove2.me/theorems/35992d9f-4d40-5001-9ba0-6f216882a877
+-- title:
+--   P2 M Ground Theory Heights  Heights Auto Close Stokes On Variety ea5f3ce2d004: P2 M Ground Theory Heights  Heights Auto Close Stokes On Variety ea5f3ce2d004
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Auto Close Stokes On Variety ea5f3ce2d004 construction uses the P2 M Ground Theory Heights  Heights Auto Close Stokes On Variety ea5f3ce2d004 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/LocalFiniteness/HilbertSamuelIrreducibleBasicOpenConnected.lean#L35-L36
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/LocalFiniteness/HilbertSamuelIrreducibleBasicOpenConnected.lean#L35-L36
+
+import Definitions.hex_67.hex_9c.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_HilbertSamuelGrowthOffHypersurfacePolynomial
+import Definitions.hex_a4.hex_7b.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_FieldNumbersLocalIntegralClosureFinite
+import Definitions.hex_78.hex_fa.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_HilbertSamuelUnbranchedPartConnected
+import Definitions.hex_cd.hex_3d.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_PHeightRecR
+import Definitions.hex_90.hex_8e.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_POrbitDivVertical
+import Definitions.hex_5b.hex_60.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_Assembly
+import Definitions.hex_ae.hex_f7.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCutOffTube
+import Definitions.hex_b5.hex_e0.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PConeLocalLength
+import Definitions.hex_df.hex_d5.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PDegZeroLocFrac
+import Definitions.hex_7a.hex_8e.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PFibreFinite
+import Definitions.hex_0e.hex_b2.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PLocalizedQuotientLength
+import Definitions.hex_de.hex_c9.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PSemilocalFiniteRank
+import Definitions.hex_e5.hex_b4.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase
+import Definitions.hex_c2.hex_59.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_IrreducibleConnected_PIrreducibleBasicOpenConnected
+import Definitions.hex_1f.hex_ed.Def_GroundTheory_HeightsAndTheta_Heights_IntegralModels_PSpreadStep
+import Definitions.hex_55.hex_cd.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_AssemblyBundles
+import Definitions.hex_8a.hex_09.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_ZeroLeDivCycle
+import Definitions.hex_0b.hex_fc.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_HilbertSamuelIrreducibleBasicOpenConnected
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+
+theorem P2M_GroundTheory_Heights__Heights_AutoClose_StokesOnVariety_ea5f3ce2d004 : GroundTheory.Heights₂.Heights.StokesOnVariety.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«AutoClose».«StokesOnVariety» := P2M_GroundTheory_Heights__Heights_AutoClose_StokesOnVariety_ea5f3ce2d004

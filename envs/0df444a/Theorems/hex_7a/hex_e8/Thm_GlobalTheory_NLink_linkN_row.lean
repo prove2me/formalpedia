@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_e8.Thm_GlobalTheory_NLink_linkN_row
 -- name    : GlobalTheory.NLink.linkN_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T00:38:50.097642+00:00
 -- url     : https://prove2.me/theorems/7ae8af69-d8fd-53aa-986c-f80209b18bb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_1c.Thm_P2M_GlobalTheory_T_twist_character_matches_witness__325f4d69e296
 -- name    : P2M_GlobalTheory_T_twist_character_matches_witness__325f4d69e296
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:41:54.101301+00:00
 -- url     : https://prove2.me/theorems/d91ca612-0324-5fd7-9b23-ba1676d2c1ef

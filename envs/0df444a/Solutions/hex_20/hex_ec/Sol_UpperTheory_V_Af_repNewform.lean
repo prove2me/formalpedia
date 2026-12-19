@@ -1,0 +1,283 @@
+-- Prove2me | solution 1 for UpperTheory.V.Af.repNewform
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-19T02:00:05.598967+00:00
+-- url     : https://prove2.me/submissions/b13e9a6b-75e6-46c5-9952-ae12cdd75688
+
+import Definitions.hex_be.hex_41.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PublishedTheorems_RepNewform
+import Definitions.hex_45.hex_3d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_TemperedLocalComponents_PNewform
+import Definitions.hex_83.hex_65.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_TemperedLocalComponents_StrongMultOneReal
+import Definitions.hex_75.hex_35.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HermitianTwists_CentChar
+import Definitions.hex_7e.hex_58.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_CrystallineBaseChange_HolVec
+import Definitions.hex_f3.hex_c9.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_CrystallineBaseChange_MinNew
+import Definitions.hex_f8.hex_17.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_NewformCoefficients_Places
+import Definitions.hex_7d.hex_9c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_VolMap
+import Definitions.hex_b0.hex_e8.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_StripFub
+import Definitions.hex_36.hex_05.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_StripIm
+import Definitions.hex_0e.hex_5f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_TailFin
+import Definitions.hex_46.hex_8d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_FdNull
+import Definitions.hex_1d.hex_65.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_VolumeOpenPosUpperHalfPlane
+import Definitions.hex_a4.hex_1e.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_StripIntAlt
+import Definitions.hex_c6.hex_1c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_FdCount
+import Definitions.hex_de.hex_3b.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_UnfMMp
+import Definitions.hex_45.hex_41.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_RowBij
+import Definitions.hex_d4.hex_e2.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_RowRep
+import Definitions.hex_1d.hex_01.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_Unfold
+import Definitions.hex_09.hex_25.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_GcdSum
+import Definitions.hex_e7.hex_6a.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_NsqPos
+import Definitions.hex_65.hex_da.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_KerLow
+import Definitions.hex_d9.hex_5a.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_KerDiff
+import Definitions.hex_8c.hex_ac.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_NotSummableTwo
+import Definitions.hex_77.hex_61.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_OneLeNorm
+import Definitions.hex_e2.hex_0e.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_ZLow
+import Definitions.hex_ca.hex_ad.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_ZInt
+import Definitions.hex_4a.hex_de.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_HalfLeIm
+import Definitions.hex_fd.hex_f6.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_TBdd
+import Definitions.hex_c7.hex_94.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_IntOnOfBdd
+import Definitions.hex_85.hex_75.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_ClsExKey
+import Definitions.hex_e4.hex_e8.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_ClsProp
+import Definitions.hex_31.hex_e6.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_LBd
+import Definitions.hex_38.hex_41.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_NicePet
+import Definitions.hex_03.hex_fd.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_PetChar
+import Definitions.hex_05.hex_f0.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_LineExp
+import Definitions.hex_3e.hex_ec.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_MelSum
+import Definitions.hex_f4.hex_ef.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_RankSum
+import Definitions.hex_41.hex_76.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_Rankin
+import Definitions.hex_cc.hex_01.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_ArFact
+import Definitions.hex_b9.hex_5d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_ArSumTerm
+import Definitions.hex_21.hex_0b.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_Imports
+import Definitions.hex_51.hex_50.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_Deplete
+import Definitions.hex_ad.hex_85.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HermitianTwists_Descend2
+import Definitions.hex_cc.hex_59.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HermitianTwists_LowTwo
+import Definitions.hex_35.hex_13.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HermitianTwists_HolTwo
+import Definitions.hex_11.hex_41.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HermitianTwists_CuspZero
+import Definitions.hex_6e.hex_e7.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HermitianTwists_SatHerm
+import Definitions.hex_9a.hex_e4.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HermitianTwists_HermOf
+import Definitions.hex_a2.hex_45.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HermitianTwists_EigOfLow
+import Definitions.hex_6c.hex_fa.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HermitianTwists_UnitTw
+import Definitions.hex_36.hex_2d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HermitianTwists_EvPl
+import Definitions.hex_08.hex_c5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HermitianTwists_NewHerm
+import Definitions.hex_98.hex_e5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HermitianTwists_PolyInj
+import Definitions.hex_b4.hex_a8.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_TEq
+import Definitions.hex_24.hex_68.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_PetRe
+import Definitions.hex_26.hex_86.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AutomorphicRankinSelberg_CharEq2
+import Definitions.hex_13.hex_69.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_TemperedLocalComponents_PRepNew
+import Theorems.hex_84.hex_b5.Thm_Formalism_BehrendSets_E3_core
+import Theorems.hex_1a.hex_9e.Thm_Formalism_CountingSumsFrames_RoomIProof_core
+import Theorems.hex_3d.hex_8b.Thm_Formalism_FourierDecayAlt_P_B1_core
+import Theorems.hex_01.hex_9f.Thm_Formalism_FourierDecayAlt_P_B2x9_swap
+import Theorems.hex_f6.hex_f7.Thm_Formalism_FourierDecayAlt_P_BetaSesquilinearity_core
+import Theorems.hex_a9.hex_99.Thm_Formalism_FourierDecayAlt_P_Dx1_Rel_core
+import Theorems.hex_77.hex_c8.Thm_Formalism_FourierDecayAlt_P_Dx2_SL_core
+import Theorems.hex_b8.hex_1d.Thm_Formalism_FourierDecayAlt_P_EtaleIntegralityFacts_core
+import Theorems.hex_69.hex_eb.Thm_Formalism_FourierDecayAlt_P_Fr5_core
+import Theorems.hex_93.hex_71.Thm_Formalism_FourierDecayAlt_P_G9_core
+import Theorems.hex_34.hex_9c.Thm_Formalism_FourierDecayAlt_P_HenselRootsBounded_core
+import Theorems.hex_3c.hex_85.Thm_Formalism_FourierDecayAlt_P_HermitianFormNormLemmas_B_core
+import Theorems.hex_b0.hex_33.Thm_Formalism_FourierDecayAlt_P_HermitianFormNormLemmas_D3_core
+import Theorems.hex_75.hex_56.Thm_Formalism_FourierDecayAlt_P_InverseBoundedFixedPoint_Adic_core
+import Theorems.hex_1b.hex_00.Thm_Formalism_FourierDecayAlt_P_NthRootMeasurability_core
+import Theorems.hex_ef.hex_91.Thm_Formalism_FourierDecayAlt_P_ScalarCastIdentities_core
+import Theorems.hex_1c.hex_c0.Thm_Formalism_FourierDecayAlt_P_StrictBoxOrder_core
+import Theorems.hex_67.hex_27.Thm_Formalism_FourierDecayAlt_Q_LeftMultiplicationRule_core
+import Theorems.hex_b0.hex_cb.Thm_Formalism_GM_ProgressionMeanBounds_swap
+import Theorems.hex_c6.hex_0f.Thm_Formalism_GM_leadingTermLemmas_core
+import Theorems.hex_71.hex_eb.Thm_Formalism_HermitianLattices_Ext_L3_PinD_core
+import Theorems.hex_0d.hex_51.Thm_Formalism_HermitianLattices_Ext_L3_WCC_core
+import Theorems.hex_48.hex_89.Thm_Formalism_HermitianLattices_Ext_PrimesInProgressions_DHF_core
+import Theorems.hex_1f.hex_d7.Thm_Formalism_IndefR_LatticeTransfer_core
+import Theorems.hex_75.hex_0b.Thm_Formalism_InvariantFactorPaths_BranchingDimensions_Branch_core
+import Theorems.hex_d7.hex_18.Thm_Formalism_L2_Col_Fields_Ok_core
+import Theorems.hex_ad.hex_30.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_StabFin_core
+import Theorems.hex_fe.hex_f9.Thm_Formalism_L2_SG_Pf_LatDictZ_Z0_SGC_core
+import Theorems.hex_cd.hex_4a.Thm_Formalism_L2_SG_Pf_LocUnramP_core
+import Theorems.hex_82.hex_41.Thm_Formalism_L2_SG_Pf_VanishNConj_core
+import Theorems.hex_e6.hex_ae.Thm_Formalism_L2_S_Pv_SmoothIrredBK_core
+import Theorems.hex_5a.hex_39.Thm_Formalism_L2_Th1_F_EtaEis_core
+import Theorems.hex_e4.hex_f4.Thm_Formalism_L2_Th1_F_ThreeTermRelation_core
+import Theorems.hex_14.hex_ee.Thm_Formalism_L2_Th1_H_TripleData_swap
+import Theorems.hex_5e.hex_63.Thm_Formalism_LatticeBaseChangeAlt_LatticeIndexBis_core
+import Theorems.hex_4c.hex_dc.Thm_Formalism_MainNotions_BridgeLemma_TfFacts_core
+import Theorems.hex_b3.hex_65.Thm_Formalism_MainNotions_FormalGroupSystem_Pf_Cnt_core
+import Theorems.hex_06.hex_e2.Thm_Formalism_MainNotions_FormalGroupSystem_Pf_core
+import Theorems.hex_06.hex_0e.Thm_Formalism_MainNotions_G_symbolGeneratorData_core
+import Theorems.hex_8e.hex_21.Thm_Formalism_NG_QuotientPowerLengths_core
+import Theorems.hex_f6.hex_cd.Thm_Formalism_NormUnitaryCountingLemmas_H1OnPoints_core
+import Theorems.hex_86.hex_00.Thm_Formalism_ThetaLiftIndependence_GaussOperatorLemmas_core
+import Theorems.hex_23.hex_1a.Thm_Formalism_TruncatedSeriesCounting_TruncatedSeriesCountingIdentities_DetPolyCore_core
+import Theorems.hex_35.hex_93.Thm_GlobalTheory_AbDual_IsPerfect_swap
+import Theorems.hex_89.hex_1a.Thm_GlobalTheory_AbLaw_CechOne_IsCocycle_swap
+import Theorems.hex_70.hex_82.Thm_GlobalTheory_ChooseForms_core
+import Theorems.hex_0c.hex_67.Thm_GlobalTheory_ChowHt_IsChowFormInt_pos
+import Theorems.hex_3a.hex_8c.Thm_GlobalTheory_CycInertial_core
+import Theorems.hex_8e.hex_68.Thm_GlobalTheory_EndCalc_Rep_cmp
+import Theorems.hex_12.hex_8f.Thm_GlobalTheory_FamSiegel_core
+import Theorems.hex_97.hex_0e.Thm_GlobalTheory_FinWeil_IsHeis_swap
+import Theorems.hex_f4.hex_c1.Thm_GlobalTheory_FrameCmp_Bas_cmp
+import Theorems.hex_50.hex_e6.Thm_GlobalTheory_GLq_LabelModel_pos
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_b7.hex_b6.Thm_GlobalTheory_IndefiniteRowSideFullHecke_IsotypicSignedParameters_IsFdegPar_pos
+import Theorems.hex_e2.hex_a3.Thm_GlobalTheory_InertChar_core
+import Theorems.hex_13.hex_98.Thm_GlobalTheory_InertDoubleCoset_core
+import Theorems.hex_eb.hex_6f.Thm_GlobalTheory_IsSymplecticBasisOfType_swap
+import Theorems.hex_9f.hex_b1.Thm_GlobalTheory_IsSymplecticBasis_swap
+import Theorems.hex_90.hex_96.Thm_GlobalTheory_IsSymplecticFamily_swap
+import Theorems.hex_68.hex_1c.Thm_GlobalTheory_JetSer_IntTrans_core
+import Theorems.hex_f8.hex_b8.Thm_GlobalTheory_Mem_Lift_IsKerSys_swap
+import Theorems.hex_75.hex_84.Thm_GlobalTheory_QuadSymbol_NormIndex_core
+import Theorems.hex_d4.hex_c0.Thm_GlobalTheory_ResOrder_core
+import Theorems.hex_9e.hex_4f.Thm_GlobalTheory_SS_Dil_core
+import Theorems.hex_23.hex_00.Thm_GlobalTheory_SS_FrobTorsion_core
+import Theorems.hex_9b.hex_76.Thm_GlobalTheory_SS_LinCore_core
+import Theorems.hex_67.hex_1c.Thm_GlobalTheory_SectionRingIso_core
+import Theorems.hex_c4.hex_21.Thm_GlobalTheory_SignedHC_HePair_swap
+import Theorems.hex_b3.hex_85.Thm_GlobalTheory_SqZero_IsAway_swap
+import Theorems.hex_17.hex_7b.Thm_GlobalTheory_SymLin_core
+import Theorems.hex_06.hex_ea.Thm_GlobalTheory_TorsFrameInt_core
+import Theorems.hex_7b.hex_64.Thm_GlobalTheory_UT_CoefVal_HV_cmp
+import Theorems.hex_35.hex_be.Thm_GlobalTheory_UT_MixedConv_core
+import Theorems.hex_d4.hex_4f.Thm_GlobalTheory_UU_SpecialPairing_core
+import Theorems.hex_b5.hex_d0.Thm_GlobalTheory_UU_SymSec_core
+import Theorems.hex_e8.hex_3a.Thm_GlobalTheory_UnRep_WeakApprox_core
+import Theorems.hex_4d.hex_0b.Thm_GlobalTheory_ZH_MulExtend_core
+import Theorems.hex_c7.hex_1d.Thm_GlobalTheory_ZM_SymmCommutant_core
+import Theorems.hex_68.hex_31.Thm_MassDataMassesW_NLev_core
+import Theorems.hex_0e.hex_ba.Thm_P2M_GlobalTheory_Grow_ModGrowth__swap_882dfb18aec7
+import Theorems.hex_a2.hex_95.Thm_PIW_AdelicOrbitU_core
+import Theorems.hex_ef.hex_88.Thm_PI_ScalarPairDr_W_core
+import Theorems.hex_29.hex_64.Thm_PI_SzEatI_W_core
+import Theorems.hex_3f.hex_0c.Thm_PI_TwistedEisensteinNonvanishing_W_core
+import Theorems.hex_98.hex_e8.Thm_PI_UnitaryGroupMassFormula_IdCellInSW_core
+import Theorems.hex_55.hex_75.Thm_PsiCondAllPf_core
+import Theorems.hex_9f.hex_fd.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_MI_core
+import Theorems.hex_c2.hex_df.Thm_UpperTheory_V_Af_Nf_places
+import Theorems.hex_cd.hex_d4.Thm_UpperTheory_V_Af_Rn_centChar
+import Theorems.hex_d3.hex_d2.Thm_UpperTheory_V_Af_Rn_eigOfLow
+import Theorems.hex_85.hex_40.Thm_UpperTheory_V_Af_Rn_evPl
+import Theorems.hex_10.hex_28.Thm_UpperTheory_V_Af_Rn_hermOf
+import Theorems.hex_8a.hex_78.Thm_UpperTheory_V_Af_Rn_holAll_of
+import Theorems.hex_f3.hex_f9.Thm_UpperTheory_V_Af_Rn_holTwo
+import Theorems.hex_83.hex_84.Thm_UpperTheory_V_Af_Rn_lowTwo
+import Theorems.hex_ff.hex_81.Thm_UpperTheory_V_Af_Rn_newAE_of
+import Theorems.hex_1c.hex_b4.Thm_UpperTheory_V_Af_Rn_newHerm
+import Theorems.hex_bf.hex_d5.Thm_UpperTheory_V_Af_Rn_noLow
+import Theorems.hex_5b.hex_d6.Thm_UpperTheory_V_Af_Rn_polyInj
+import Theorems.hex_5b.hex_c0.Thm_UpperTheory_V_Af_Rn_repNewform_of
+import Theorems.hex_f6.hex_7d.Thm_UpperTheory_V_Af_Rn_satHerm
+import Theorems.hex_0c.hex_6a.Thm_UpperTheory_V_Af_Rn_sl2Two
+import Theorems.hex_6c.hex_5d.Thm_UpperTheory_V_Af_Rn_unitTw
+import Theorems.hex_36.hex_75.Thm_UpperTheory_V_Af_Rs_arFact
+import Theorems.hex_7e.hex_3b.Thm_UpperTheory_V_Af_Rs_arSum
+import Theorems.hex_0b.hex_ca.Thm_UpperTheory_V_Af_Rs_charEq2
+import Theorems.hex_21.hex_11.Thm_UpperTheory_V_Af_Rs_clsEx
+import Theorems.hex_e0.hex_2e.Thm_UpperTheory_V_Af_Rs_clsProp
+import Theorems.hex_39.hex_0f.Thm_UpperTheory_V_Af_Rs_cmp
+import Theorems.hex_f7.hex_d9.Thm_UpperTheory_V_Af_Rs_core
+import Theorems.hex_e2.hex_1e.Thm_UpperTheory_V_Af_Rs_deplete
+import Theorems.hex_3f.hex_04.Thm_UpperTheory_V_Af_Rs_fdCount
+import Theorems.hex_c9.hex_08.Thm_UpperTheory_V_Af_Rs_fdFin
+import Theorems.hex_cb.hex_f1.Thm_UpperTheory_V_Af_Rs_fdNull
+import Theorems.hex_82.hex_bd.Thm_UpperTheory_V_Af_Rs_fdPos
+import Theorems.hex_6a.hex_49.Thm_UpperTheory_V_Af_Rs_gcdSum
+import Theorems.hex_df.hex_ea.Thm_UpperTheory_V_Af_Rs_kerBd
+import Theorems.hex_ac.hex_d6.Thm_UpperTheory_V_Af_Rs_kerDiff
+import Theorems.hex_c9.hex_6e.Thm_UpperTheory_V_Af_Rs_kerLow
+import Theorems.hex_a9.hex_88.Thm_UpperTheory_V_Af_Rs_lBd
+import Theorems.hex_33.hex_b2.Thm_UpperTheory_V_Af_Rs_melSum
+import Theorems.hex_0d.hex_73.Thm_UpperTheory_V_Af_Rs_nicePet
+import Theorems.hex_82.hex_cf.Thm_UpperTheory_V_Af_Rs_pars
+import Theorems.hex_a3.hex_b6.Thm_UpperTheory_V_Af_Rs_petChar
+import Theorems.hex_2a.hex_7a.Thm_UpperTheory_V_Af_Rs_rankSum
+import Theorems.hex_7c.hex_58.Thm_UpperTheory_V_Af_Rs_rankin
+import Theorems.hex_29.hex_11.Thm_UpperTheory_V_Af_Rs_rowBij
+import Theorems.hex_3e.hex_a4.Thm_UpperTheory_V_Af_Rs_rowRep
+import Theorems.hex_a4.hex_fc.Thm_UpperTheory_V_Af_Rs_stripFub
+import Theorems.hex_3e.hex_d6.Thm_UpperTheory_V_Af_Rs_stripIm
+import Theorems.hex_61.hex_c0.Thm_UpperTheory_V_Af_Rs_stripInt
+import Theorems.hex_20.hex_24.Thm_UpperTheory_V_Af_Rs_swap
+import Theorems.hex_91.hex_62.Thm_UpperTheory_V_Af_Rs_tBdd
+import Theorems.hex_30.hex_f0.Thm_UpperTheory_V_Af_Rs_tEq
+import Theorems.hex_d6.hex_6b.Thm_UpperTheory_V_Af_Rs_tTop
+import Theorems.hex_cc.hex_e0.Thm_UpperTheory_V_Af_Rs_unfM
+import Theorems.hex_f3.hex_61.Thm_UpperTheory_V_Af_Rs_unfold
+import Theorems.hex_eb.hex_bc.Thm_UpperTheory_V_Af_Rs_volMap
+import Theorems.hex_3f.hex_f8.Thm_UpperTheory_V_Af_Rs_wTop
+import Theorems.hex_fb.hex_bb.Thm_UpperTheory_V_Af_Rs_zDiff
+import Theorems.hex_3c.hex_6e.Thm_UpperTheory_V_Af_Rs_zInt
+import Theorems.hex_1f.hex_5d.Thm_UpperTheory_V_Af_Rs_zLow
+import Theorems.hex_0d.hex_a7.Thm_UpperTheory_V_Af_newformRep
+import Theorems.hex_04.hex_d7.Thm_UpperTheory_V_Af_strongMultOneReal
+import Theorems.hex_e3.hex_99.Thm_UpperTheory_V_Aut_LiftRingStatement_core
+import Theorems.hex_39.hex_b6.Thm_UpperTheory_V_Base_places
+import Theorems.hex_79.hex_1f.Thm_UpperTheory_V_Br_holVec
+import Theorems.hex_37.hex_07.Thm_UpperTheory_V_Br_minNew
+import Theorems.hex_05.hex_4c.Thm_UpperTheory_V_Sd_Wc_centChar
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+namespace UpperTheory.V.Af
+theorem _root_.solution :
+    UpperTheory.V.Published.RepNewform := by
+  have hVolMap : UpperTheory.V.Af.Rs.VolMap := UpperTheory.V.Af.Rs.volMap
+  have hStripFub : UpperTheory.V.Af.Rs.StripFub := UpperTheory.V.Af.Rs.stripFub hVolMap
+  have hStripIm : UpperTheory.V.Af.Rs.StripIm := UpperTheory.V.Af.Rs.stripIm hVolMap
+  have hFdFin : UpperTheory.V.Af.Rs.FdFin := UpperTheory.V.Af.Rs.fdFin hStripIm hVolMap
+  have hFdNull : UpperTheory.V.Af.Rs.FdNull := UpperTheory.V.Af.Rs.fdNull hVolMap
+  have hFdPos : UpperTheory.V.Af.Rs.FdPos := UpperTheory.V.Af.Rs.fdPos hVolMap
+  have hStripInt : UpperTheory.V.Af.Rs.StripInt := UpperTheory.V.Af.Rs.stripInt hStripIm
+  have hFdCount : UpperTheory.V.Af.Rs.FdCount := UpperTheory.V.Af.Rs.fdCount hFdNull
+  have hUnfM : UpperTheory.V.Af.Rs.UnfM := UpperTheory.V.Af.Rs.unfM hFdFin hFdCount
+  have hRowBij : UpperTheory.V.Af.Rs.RowBij := UpperTheory.V.Af.Rs.rowBij
+  have hRowRep : UpperTheory.V.Af.Rs.RowRep := UpperTheory.V.Af.Rs.rowRep
+  have hUnfold : UpperTheory.V.Af.Rs.Unfold := UpperTheory.V.Af.Rs.unfold hFdFin hUnfM hRowBij
+  have hGcdSum : UpperTheory.V.Af.Rs.GcdSum := UpperTheory.V.Af.Rs.gcdSum
+  have hKerBd : UpperTheory.V.Af.Rs.KerBd := UpperTheory.V.Af.Rs.kerBd
+  have hKerLow : UpperTheory.V.Af.Rs.KerLow := UpperTheory.V.Af.Rs.kerLow
+  have hKerDiff : UpperTheory.V.Af.Rs.KerDiff := UpperTheory.V.Af.Rs.kerDiff
+  have hWTop : UpperTheory.V.Af.Rs.WTop := UpperTheory.V.Af.Rs.wTop
+  have hZDiff : UpperTheory.V.Af.Rs.ZDiff := UpperTheory.V.Af.Rs.zDiff hKerBd hKerDiff hWTop
+  have hZLow : UpperTheory.V.Af.Rs.ZLow := UpperTheory.V.Af.Rs.zLow hKerBd hKerLow hWTop
+  have hZInt : UpperTheory.V.Af.Rs.ZInt := UpperTheory.V.Af.Rs.zInt hFdFin hKerBd hWTop
+  have hSwap : UpperTheory.V.Af.Rs.Swap := UpperTheory.V.Af.Rs.swap hFdFin hKerBd hWTop
+  have hTBdd : UpperTheory.V.Af.Rs.TBdd := UpperTheory.V.Af.Rs.tBdd hFdFin hZDiff hZInt
+  have hTTop : UpperTheory.V.Af.Rs.TTop := UpperTheory.V.Af.Rs.tTop hFdFin hFdPos hWTop hZDiff hZLow hZInt
+  have hClsEx : UpperTheory.V.Af.Rs.ClsEx := UpperTheory.V.Af.Rs.clsEx hRowBij
+  have hClsProp : UpperTheory.V.Af.Rs.ClsProp := UpperTheory.V.Af.Rs.clsProp hRowRep
+  have hLBd : UpperTheory.V.Af.Rs.LBd := UpperTheory.V.Af.Rs.lBd
+  have hNicePet : UpperTheory.V.Af.Rs.NicePet := UpperTheory.V.Af.Rs.nicePet
+  have hPetChar : UpperTheory.V.Af.Rs.PetChar := UpperTheory.V.Af.Rs.petChar
+  have hPars : UpperTheory.V.Af.Rs.Pars := UpperTheory.V.Af.Rs.pars
+  have hMelSum : UpperTheory.V.Af.Rs.MelSum := UpperTheory.V.Af.Rs.melSum
+  have hRankSum : UpperTheory.V.Af.Rs.RankSum := UpperTheory.V.Af.Rs.rankSum hStripFub hStripInt hNicePet hPars hMelSum
+  have hRankin : UpperTheory.V.Af.Rs.Rankin := UpperTheory.V.Af.Rs.rankin hStripFub hStripInt hNicePet hPars hRankSum
+  have hArFact : UpperTheory.V.Af.Rs.ArFact := UpperTheory.V.Af.Rs.arFact
+  have hArSum : UpperTheory.V.Af.Rs.ArSum := UpperTheory.V.Af.Rs.arSum
+  have hCmp : UpperTheory.V.Af.Rs.Cmp := UpperTheory.V.Af.Rs.cmp hRankSum hRankin hArFact hArSum
+  have hDeplete : UpperTheory.V.Af.Rs.Deplete := UpperTheory.V.Af.Rs.deplete
+  have hSl2Two : UpperTheory.V.Af.Rn.Sl2Two := UpperTheory.V.Af.Rn.sl2Two
+  have hLowTwo : UpperTheory.V.Af.Rn.LowTwo := UpperTheory.V.Af.Rn.lowTwo hSl2Two
+  have hHolTwo : UpperTheory.V.Af.Rn.HolTwo := UpperTheory.V.Af.Rn.holTwo hLowTwo
+  have hNoLow : UpperTheory.V.Af.Rn.NoLow := UpperTheory.V.Af.Rn.noLow UpperTheory.V.Af.Rn.centChar
+  have hSatHerm : UpperTheory.V.Af.Rn.SatHerm := UpperTheory.V.Af.Rn.satHerm
+  have hHermOf : UpperTheory.V.Af.Rn.HermOf := UpperTheory.V.Af.Rn.hermOf
+  have hEigOfLow : UpperTheory.V.Af.Rn.EigOfLow := UpperTheory.V.Af.Rn.eigOfLow UpperTheory.V.Af.Rn.centChar
+  have hUnitTw : UpperTheory.V.Af.Rn.UnitTw := UpperTheory.V.Af.Rn.unitTw
+  have hEvPl : UpperTheory.V.Af.Rn.EvPl := UpperTheory.V.Af.Rn.evPl
+  have hNewHerm : UpperTheory.V.Af.Rn.NewHerm := UpperTheory.V.Af.Rn.newHerm UpperTheory.V.Af.newformRep hUnitTw hHermOf hSatHerm
+  have hPolyInj : UpperTheory.V.Af.Rn.PolyInj := UpperTheory.V.Af.Rn.polyInj
+  have hTEq : UpperTheory.V.Af.Rs.TEq := UpperTheory.V.Af.Rs.tEq hRowBij hStripInt hUnfold hGcdSum hKerBd hSwap hLBd
+  have hCore : UpperTheory.V.Af.Rs.Core := UpperTheory.V.Af.Rs.core hTBdd hTTop hClsEx hClsProp hTEq hLBd hNicePet hPetChar hCmp
+  have hCharEq2 : UpperTheory.V.Af.Rs.CharEq2 := UpperTheory.V.Af.Rs.charEq2 hCore hDeplete
+  exact UpperTheory.V.Af.Rn.repNewform_of
+    (UpperTheory.V.Af.Rn.newAE_of hUnitTw hHermOf (UpperTheory.V.Af.Rn.holAll_of UpperTheory.V.Br.holVec hHolTwo hNoLow) hEigOfLow hSatHerm hEvPl hNewHerm
+      UpperTheory.V.Br.minNew hCharEq2)
+    hEvPl hPolyInj (fun w => (UpperTheory.V.Af.Nf.places w).1.pos) UpperTheory.V.Af.newformRep UpperTheory.V.Af.strongMultOneReal
+end UpperTheory.V.Af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_62.Thm_GlobalTheory_T_rational_row_series
 -- name    : GlobalTheory.T.rational_row_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T17:39:39.611491+00:00
 -- url     : https://prove2.me/theorems/2b62f13d-cb50-5322-b2e4-a05bfc580d6d

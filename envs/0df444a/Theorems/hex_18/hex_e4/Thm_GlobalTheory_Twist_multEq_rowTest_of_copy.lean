@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e4.Thm_GlobalTheory_Twist_multEq_rowTest_of_copy
 -- name    : GlobalTheory.Twist.multEq_rowTest_of_copy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T23:51:00.66483+00:00
 -- url     : https://prove2.me/theorems/18e4d59f-4952-5b81-8b41-f5f371b8d75c

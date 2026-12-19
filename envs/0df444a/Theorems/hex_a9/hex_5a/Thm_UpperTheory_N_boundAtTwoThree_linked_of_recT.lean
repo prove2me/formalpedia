@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_5a.Thm_UpperTheory_N_boundAtTwoThree_linked_of_recT
 -- name    : UpperTheory.N.boundAtTwoThree_linked_of_recT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T01:35:11.012627+00:00
 -- url     : https://prove2.me/theorems/a95adf5b-9fd3-5f90-80d7-d76feef69aa2

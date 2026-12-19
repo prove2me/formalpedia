@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_16.Thm_IndependentInfoPricing_Main_weighted_shielding
 -- name    : IndependentInfoPricing.Main.weighted_shielding
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:34:20.355333+00:00
 -- url     : https://prove2.me/theorems/691639a6-15ec-44bc-9bed-995da87804c1

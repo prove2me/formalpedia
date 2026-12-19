@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b5.Thm_GlobalTheory_T_cuspidal_mirabolic_invariant_pairing_scalar
 -- name    : GlobalTheory.T.cuspidal_mirabolic_invariant_pairing_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:13:23.759597+00:00
 -- url     : https://prove2.me/theorems/c2b52b9b-1b28-5647-9679-4f862ac73a90

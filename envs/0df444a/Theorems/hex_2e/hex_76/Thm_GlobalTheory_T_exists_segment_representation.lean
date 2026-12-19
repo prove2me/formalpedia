@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_76.Thm_GlobalTheory_T_exists_segment_representation
 -- name    : GlobalTheory.T.exists_segment_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T08:30:06.316916+00:00
 -- url     : https://prove2.me/theorems/2e76ff44-5255-5957-a467-75557c8552ab

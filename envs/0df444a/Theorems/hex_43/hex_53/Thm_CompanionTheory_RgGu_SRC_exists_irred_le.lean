@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_53.Thm_CompanionTheory_RgGu_SRC_exists_irred_le
 -- name    : CompanionTheory.RgGu.SRC.exists_irred_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:50:50.675478+00:00
 -- url     : https://prove2.me/theorems/4353bfc0-21af-52b1-98c7-090f76a49a97

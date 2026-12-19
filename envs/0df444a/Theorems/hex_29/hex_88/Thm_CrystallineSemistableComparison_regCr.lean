@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_88.Thm_CrystallineSemistableComparison_regCr
 -- name    : CrystallineSemistableComparison.regCr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:31:37.433133+00:00
 -- url     : https://prove2.me/theorems/29886c72-a7ef-5ffa-8fb9-6a991f28edbf

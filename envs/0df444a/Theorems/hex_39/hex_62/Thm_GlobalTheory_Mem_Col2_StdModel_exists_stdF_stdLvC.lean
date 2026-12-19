@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_62.Thm_GlobalTheory_Mem_Col2_StdModel_exists_stdF_stdLvC
 -- name    : GlobalTheory.Mem.Col2.StdModel.exists_stdF_stdLvC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:10.069157+00:00
 -- url     : https://prove2.me/theorems/3962ad5e-5bb3-5beb-84da-661c5c057efb

@@ -79773,8 +79773,8 @@
 {"parent": "Formalism.L2.PairingIndexBounds.PowerSeriesNecessity.cc_expS", "child": "Formalism_SharpRestriction_GrowthBounds_FormalGroupSystem", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.UnusedSlot80.InvW.exists_dvd_pow_of_not_isUnit_dvr", "child": "Formalism_SharpRestriction_LevelLetterCocycles_IsUnitOfMk", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.UnusedSlot80.InvW.exists_dvd_pow_of_not_isUnit_dvr", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ExistsDvdPowOfNotIsUnitDvr", "via": ["solution", "statement"]}
-{"parent": "PinwheelDensity.ExactRange.Cover.coverB_m5PB6", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["statement"]}
-{"parent": "PinwheelDensity.ExactRange.Cover.coverB_m5PB6", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["statement"]}
+{"parent": "PinwheelDensity.ExactRange.Cover.coverB_m5PB6", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["solution", "statement"]}
+{"parent": "PinwheelDensity.ExactRange.Cover.coverB_m5PB6", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ModulusParabolicProjFactor", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsCIndValue", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_FlatTheorem_FlatDegreeBound_at_example_57b23e2d985d", "child": "GroundTheory_HeightsAndTheta_Heights_FlatDegree_Statements", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.CrystallineLiftingInputs.Tools.smulS_sum", "child": "Formalism_SharpRestriction_LevelLetterCocycles_FrobeniusPowerCongruenceOfAdmitted", "via": ["solution", "statement"]}

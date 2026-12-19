@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_6e.Thm_P2M_CrystallineSemistableComparison_HT__C_qC_c9fd1920fc27
 -- name    : P2M_CrystallineSemistableComparison_HT__C_qC_c9fd1920fc27
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:28:47.999627+00:00
 -- url     : https://prove2.me/theorems/2a6e78bd-a133-527c-9cac-9729ae2b357a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_46.Thm_GlobalTheory_T_frame_function_finite_norm
 -- name    : GlobalTheory.T.frame_function_finite_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:57:23.914168+00:00
 -- url     : https://prove2.me/theorems/c74655cd-25a3-5c55-8bbb-1542889e4e9b

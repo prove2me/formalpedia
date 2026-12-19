@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_9e.Thm_UniformKIV_proposition_2
 -- name    : UniformKIV.proposition_2
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:26:10.724487+00:00
 -- url     : https://prove2.me/theorems/8e9e9d34-5f52-5106-b0c5-09e624256b3f

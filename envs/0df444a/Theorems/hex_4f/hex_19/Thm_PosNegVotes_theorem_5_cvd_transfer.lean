@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_19.Thm_PosNegVotes_theorem_5_cvd_transfer
 -- name    : PosNegVotes.theorem_5_cvd_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:32:36.763719+00:00
 -- url     : https://prove2.me/theorems/4f192e1c-b660-5e9d-8a2c-53f30d0b77b7

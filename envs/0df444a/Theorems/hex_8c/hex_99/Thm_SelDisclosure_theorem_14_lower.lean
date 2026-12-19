@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_99.Thm_SelDisclosure_theorem_14_lower
 -- name    : SelDisclosure.theorem_14_lower
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T00:08:35.586119+00:00
 -- url     : https://prove2.me/theorems/8c9926b2-b74b-58cc-a036-858cfe2b31c7

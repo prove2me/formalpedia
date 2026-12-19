@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_7a.Thm_GlobalTheory_T_rows_b_and_local_lifts
 -- name    : GlobalTheory.T.rows_b_and_local_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:05:02.150416+00:00
 -- url     : https://prove2.me/theorems/d17a0f4a-84f6-5eeb-87cd-219fcf2d2b6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e6.Thm_GlobalTheory_HeightCounting_Up_MvTw_moved_tw
 -- name    : GlobalTheory.HeightCounting.Up.MvTw.moved_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T23:54:22.948611+00:00
 -- url     : https://prove2.me/theorems/a1e6737b-5d19-5ac7-ad07-82c4e0778d72

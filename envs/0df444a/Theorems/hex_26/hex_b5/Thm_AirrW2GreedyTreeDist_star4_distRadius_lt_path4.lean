@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b5.Thm_AirrW2GreedyTreeDist_star4_distRadius_lt_path4
 -- name    : AirrW2GreedyTreeDist.star4_distRadius_lt_path4
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-18T18:26:08.014252+00:00
 -- url     : https://prove2.me/theorems/26b592a2-84d8-5fef-9328-f4c281bb7de4

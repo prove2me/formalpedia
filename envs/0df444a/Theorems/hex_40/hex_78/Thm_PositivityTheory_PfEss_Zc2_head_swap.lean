@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_78.Thm_PositivityTheory_PfEss_Zc2_head_swap
 -- name    : PositivityTheory.PfEss.Zc2.head_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:43:52.610485+00:00
 -- url     : https://prove2.me/theorems/4078fa17-dea4-5239-bcb3-1eacc7cef5f4

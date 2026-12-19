@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_bf.Thm_GlobalTheory_T_small_estimate
 -- name    : GlobalTheory.T.small_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:12:27.486626+00:00
 -- url     : https://prove2.me/theorems/cbbf1df2-c2ca-59d9-a406-18bbc0fecc33

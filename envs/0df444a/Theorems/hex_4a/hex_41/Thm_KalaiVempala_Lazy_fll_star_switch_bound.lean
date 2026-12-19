@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_41.Thm_KalaiVempala_Lazy_fll_star_switch_bound
 -- name    : KalaiVempala.Lazy.fll_star_switch_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T08:44:11.754428+00:00
 -- url     : https://prove2.me/theorems/4a417d95-6e34-42f7-84ac-17fd6d28c742

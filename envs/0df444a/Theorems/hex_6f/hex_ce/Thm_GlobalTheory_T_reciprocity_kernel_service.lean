@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ce.Thm_GlobalTheory_T_reciprocity_kernel_service
 -- name    : GlobalTheory.T.reciprocity_kernel_service
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T18:39:02.260601+00:00
 -- url     : https://prove2.me/theorems/6fcedd09-ca2d-5513-8ee9-cc555410573c

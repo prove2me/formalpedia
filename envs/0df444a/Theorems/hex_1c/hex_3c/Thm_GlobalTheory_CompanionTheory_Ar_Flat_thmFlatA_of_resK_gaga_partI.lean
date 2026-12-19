@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_3c.Thm_GlobalTheory_CompanionTheory_Ar_Flat_thmFlatA_of_resK_gaga_partI
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.thmFlatA_of_resK_gaga_partI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:11:20.746396+00:00
 -- url     : https://prove2.me/theorems/1c3ce32b-ca50-5dd5-a7bc-c0f517053cc4

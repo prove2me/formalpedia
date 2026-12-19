@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_56.Thm_InventoryExperimentBias_lemma_3
 -- name    : InventoryExperimentBias.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:21:29.615184+00:00
 -- url     : https://prove2.me/theorems/e4567ec0-d325-58ce-a2c7-2b7da3575b57

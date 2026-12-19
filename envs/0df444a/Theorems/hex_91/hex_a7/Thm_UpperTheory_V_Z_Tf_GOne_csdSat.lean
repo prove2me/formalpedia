@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a7.Thm_UpperTheory_V_Z_Tf_GOne_csdSat
 -- name    : UpperTheory.V.Z.Tf.GOne.csdSat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T13:41:39.513787+00:00
 -- url     : https://prove2.me/theorems/91a72ff3-196a-5faa-9a9b-c70e22eadeda

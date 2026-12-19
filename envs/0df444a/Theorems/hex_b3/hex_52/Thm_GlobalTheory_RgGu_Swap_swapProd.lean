@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_52.Thm_GlobalTheory_RgGu_Swap_swapProd
 -- name    : GlobalTheory.RgGu.Swap.swapProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:20:55.32339+00:00
 -- url     : https://prove2.me/theorems/b3521512-a202-555a-82a1-030c1cd97e1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b1.Thm_GlobalTheory_InputsAtRecord_sharesAt_all
 -- name    : GlobalTheory.InputsAtRecord.sharesAt_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:48:21.834208+00:00
 -- url     : https://prove2.me/theorems/f9b1ab1e-64a0-5303-9807-4fb5c0b46abe

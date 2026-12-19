@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_56.Thm_CompanionTheory_RgGu_NR_DerFin_finLen
 -- name    : CompanionTheory.RgGu.NR.DerFin.finLen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:52:05.083326+00:00
 -- url     : https://prove2.me/theorems/76564ff0-d6f6-54d7-b6ee-f65783b26309

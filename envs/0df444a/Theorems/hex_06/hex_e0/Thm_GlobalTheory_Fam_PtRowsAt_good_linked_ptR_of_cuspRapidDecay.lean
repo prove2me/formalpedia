@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e0.Thm_GlobalTheory_Fam_PtRowsAt_good_linked_ptR_of_cuspRapidDecay
 -- name    : GlobalTheory.Fam.PtRowsAt.good_linked_ptR_of_cuspRapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:16.067499+00:00
 -- url     : https://prove2.me/theorems/06e00a90-d058-54ff-9751-a193276e1fe1

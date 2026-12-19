@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_8f.Thm_GlobalTheory_T_theoremE_corollaryA_closing_all_data
 -- name    : GlobalTheory.T.theoremE_corollaryA_closing_all_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:10:44.465268+00:00
 -- url     : https://prove2.me/theorems/de8f200d-8abd-5b1e-b223-e44d3a84e35e

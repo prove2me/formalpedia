@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_50.Thm_GlobalTheory_NLink_rowsAD_in_setting
 -- name    : GlobalTheory.NLink.rowsAD_in_setting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:17:58.781564+00:00
 -- url     : https://prove2.me/theorems/a2503d81-d225-53b0-8332-ec77211f4758

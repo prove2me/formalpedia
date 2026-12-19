@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ba.Thm_GlobalTheory_CompanionTheory_WhitFree_pure_identity
 -- name    : GlobalTheory.CompanionTheory.WhitFree.pure_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:10:19.603406+00:00
 -- url     : https://prove2.me/theorems/c3ba0f64-411c-5b62-a584-002722e0e3db

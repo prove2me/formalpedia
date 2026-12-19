@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_9f.Thm_GlobalTheory_Mem_R3_Rw_Mv_exists_moved
 -- name    : GlobalTheory.Mem.R3.Rw.Mv.exists_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T23:46:24.618783+00:00
 -- url     : https://prove2.me/theorems/ec9ff623-f35d-580c-9111-2ce0b612f623

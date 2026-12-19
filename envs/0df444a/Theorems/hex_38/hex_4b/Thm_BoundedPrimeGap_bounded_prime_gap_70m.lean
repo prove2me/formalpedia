@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_4b.Thm_BoundedPrimeGap_bounded_prime_gap_70m
 -- name    : BoundedPrimeGap.bounded_prime_gap_70m
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-14T06:42:58.579702+00:00
 -- url     : https://prove2.me/theorems/384b0d1a-7b66-59b6-b69b-74e5e1c40e86

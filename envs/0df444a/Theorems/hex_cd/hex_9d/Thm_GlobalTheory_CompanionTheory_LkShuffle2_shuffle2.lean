@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_9d.Thm_GlobalTheory_CompanionTheory_LkShuffle2_shuffle2
 -- name    : GlobalTheory.CompanionTheory.LkShuffle2.shuffle2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:41.573354+00:00
 -- url     : https://prove2.me/theorems/cd9d38d2-75ff-5e31-bda7-59fa9b5479ed

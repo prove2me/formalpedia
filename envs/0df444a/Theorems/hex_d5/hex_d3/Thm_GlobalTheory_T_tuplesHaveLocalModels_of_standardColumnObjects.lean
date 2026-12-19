@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d3.Thm_GlobalTheory_T_tuplesHaveLocalModels_of_standardColumnObjects
 -- name    : GlobalTheory.T.tuplesHaveLocalModels_of_standardColumnObjects
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T14:17:03.649348+00:00
 -- url     : https://prove2.me/theorems/d5d3d2d9-21a1-51c7-ad46-51a501c18f13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_f9.Thm_IndependentInfoPricing_Main_diagonal_ratio_diverges
 -- name    : IndependentInfoPricing.Main.diagonal_ratio_diverges
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:33:44.901099+00:00
 -- url     : https://prove2.me/theorems/c0f914a7-96f0-423a-bb0c-8fe1cd1dc9c0

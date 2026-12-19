@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_22.Thm_GlobalTheory_BigOn_ontoX_of_classicalTheorems
 -- name    : GlobalTheory.BigOn.ontoX_of_classicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T13:00:11.465434+00:00
 -- url     : https://prove2.me/theorems/52228ad8-e661-5bdd-98e7-0f286db8258a

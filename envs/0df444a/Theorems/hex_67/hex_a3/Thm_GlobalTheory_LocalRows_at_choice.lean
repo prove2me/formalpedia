@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_a3.Thm_GlobalTheory_LocalRows_at_choice
 -- name    : GlobalTheory.LocalRows.at_choice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-19T00:06:30.835491+00:00
 -- url     : https://prove2.me/theorems/67a33eeb-590a-54fa-9086-9825851f498e

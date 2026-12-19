@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_fc.Thm_StrictCQ_Scaled_bounded_multipliers_kkt
 -- name    : StrictCQ.Scaled.bounded_multipliers_kkt
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T20:57:44.977106+00:00
 -- url     : https://prove2.me/theorems/f1fcc712-e325-410b-b22b-0c934fb04660

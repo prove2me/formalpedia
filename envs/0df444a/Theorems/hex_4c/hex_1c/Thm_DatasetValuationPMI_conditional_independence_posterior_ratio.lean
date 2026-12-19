@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_1c.Thm_DatasetValuationPMI_conditional_independence_posterior_ratio
 -- name    : DatasetValuationPMI.conditional_independence_posterior_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T16:27:12.032379+00:00
 -- url     : https://prove2.me/theorems/4c1cd02f-9abd-5ba9-9ed5-6f6063757fdc

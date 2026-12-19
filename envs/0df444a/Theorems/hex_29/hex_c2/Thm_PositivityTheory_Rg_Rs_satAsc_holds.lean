@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c2.Thm_PositivityTheory_Rg_Rs_satAsc_holds
 -- name    : PositivityTheory.Rg.Rs.satAsc_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:18:28.887079+00:00
 -- url     : https://prove2.me/theorems/29c2f155-2210-595d-aadc-0a15ee55dfc2

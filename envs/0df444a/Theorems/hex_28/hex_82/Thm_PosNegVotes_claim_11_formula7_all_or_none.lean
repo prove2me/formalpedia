@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_82.Thm_PosNegVotes_claim_11_formula7_all_or_none
 -- name    : PosNegVotes.claim_11_formula7_all_or_none
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:30:29.168681+00:00
 -- url     : https://prove2.me/theorems/28820972-2b68-53ed-8882-03c991990768

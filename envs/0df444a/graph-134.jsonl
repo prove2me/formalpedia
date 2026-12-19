@@ -6479,19 +6479,19 @@
 {"parent": "GlobalTheory.GenMass.Norms.prod_natPow", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GlobSet", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GenMass.Norms.prod_natPow", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_MmIntOfEZ", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GenMass.Norms.prod_natPow", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_InVolumesAtOfSWS", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RingSpecNormalisedCharacterEq", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalLanglandsSpehProductStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RecProductSpehSatake", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Formalism_SharpRestriction_LevelLetterCocycles_SphericalInertData", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsGenericOfIsLocComp", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_RecT", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsIrreducibleSecondFactorOfIrreducibleProductStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_FinIso", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__IsComplementaryProductOfIsCuspidal_082c08aa1e1eebec", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HasSatakeGLOfHasSatakeParametersPrincipalSeriesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StandardCosocleGL_b40d423be58a90da", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HasSupportOfIsSubquotientProdIrr", "via": ["statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RingSpecNormalisedCharacterEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalLanglandsSpehProductStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RecProductSpehSatake", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Formalism_SharpRestriction_LevelLetterCocycles_SphericalInertData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsGenericOfIsLocComp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_RecT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsIrreducibleSecondFactorOfIrreducibleProductStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_FinIso", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__IsComplementaryProductOfIsCuspidal_082c08aa1e1eebec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HasSatakeGLOfHasSatakeParametersPrincipalSeriesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StandardCosocleGL_b40d423be58a90da", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recSpeh_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HasSupportOfIsSubquotientProdIrr", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TC.ChiOffQ.glAdeleReplaceComponentByOne_component", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLevelJCharacterEqMemberOffPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TC.ChiOffQ.glAdeleReplaceComponentByOne_component", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ChartWiden", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TC.ChiOffQ.glAdeleReplaceComponentByOne_component", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_Afsplit", "via": ["solution", "statement"]}
@@ -10745,11 +10745,11 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.IntTors.injective_of_charZero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsWeightZeroSectionUnitIntegralTorsionPoint", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.IntTors.injective_of_charZero", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ExistsCompleteDVRCompletionIntegralIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.IntTors.injective_of_charZero", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_ZhangDimensionPushDownGrassmannianHeightBounds", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.isAdmissible_cuspSubmodule", "child": "GroundTheory_AutomorphicForms_UnitaryAdmissible_Scalar", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.isAdmissible_cuspSubmodule", "child": "GroundTheory_AutomorphicForms_UnitaryAdmissible_FiltrationCocycleLiftCriterion", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.isAdmissible_cuspSubmodule", "child": "GroundTheory_AutomorphicForms_UnitaryAdmissible", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.isAdmissible_cuspSubmodule", "child": "GroundTheory_AutomorphicForms_UnitaryAdmissible_CuspFinite", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.isAdmissible_cuspSubmodule", "child": "GroundTheory_AutomorphicForms_UnitaryAdmissible_CuspScalar", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.isAdmissible_cuspSubmodule", "child": "GroundTheory_AutomorphicForms_UnitaryAdmissible_Scalar", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.isAdmissible_cuspSubmodule", "child": "GroundTheory_AutomorphicForms_UnitaryAdmissible_FiltrationCocycleLiftCriterion", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.isAdmissible_cuspSubmodule", "child": "GroundTheory_AutomorphicForms_UnitaryAdmissible", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.isAdmissible_cuspSubmodule", "child": "GroundTheory_AutomorphicForms_UnitaryAdmissible_CuspFinite", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.isAdmissible_cuspSubmodule", "child": "GroundTheory_AutomorphicForms_UnitaryAdmissible_CuspScalar", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_k3986", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalArtinHasNormGroups", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsTotallyPositiveApproxAtFinitePlaces", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalArtinHasNormGroups", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CompletionEmbeddingCompatibleClosuresStatement", "via": ["statement"]}
@@ -28360,7 +28360,7 @@
 {"parent": "GlobalTheory.CompanionTheory.BetaRed.beta_red", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SquarePull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BetaRed.beta_red", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_CrSEqOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BetaRed.beta_red", "child": "P2M_SchFnPtTw_f300f6c82fe8", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BetaRed.beta_red", "child": "GlobalTheory.DeRham.IsPolForm.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BetaRed.beta_red", "child": "GlobalTheory.DeRham.IsPolForm.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DefU.gl_ext_evGL", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ContinuousMapPFin", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DefU.gl_ext_evGL", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsContinuousRetractionOntoUnitaryArchimedean", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.continuous_restrictScalarsHom_maximalRealSubfield", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RingSpecNormalisedCharacterEq", "via": ["solution", "statement"]}
@@ -44699,14 +44699,14 @@
 {"parent": "Development_AbelianVarietyTheory_Definitions_Divisors_EndValuedForm11Coeffs", "child": "ReciprocityTheory.L2DbarEstimates.Ck.sub", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Definitions_Divisors_EndValuedForm11Coeffs", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BetaRed.square_pull", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_CechPairings_Imports", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BetaRed.square_pull", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BetaRed.square_pull", "child": "P2M_UpperTheory_Reformulated_B_Yra6_main__a2338a73d0d9", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BetaRed.square_pull", "child": "P2M_UpperTheory_Reformulated_B_Yhc2_le_span_singleton_of_forall_mem_eq__73902d423e3a", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BetaRed.square_pull", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BetaRed.square_pull", "child": "P2M_UpperTheory_Reformulated_B_Yra6_main__a2338a73d0d9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BetaRed.square_pull", "child": "P2M_UpperTheory_Reformulated_B_Yhc2_le_span_singleton_of_forall_mem_eq__73902d423e3a", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BetaRed.square_pull", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_ZariskiEtaleLifting_IsFirstChernClassOfLineBundle", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BetaRed.square_pull", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SquarePull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BetaRed.square_pull", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_CrSEqOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BetaRed.square_pull", "child": "P2M_SchFnPtTw_f300f6c82fe8", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BetaRed.square_pull", "child": "GlobalTheory.DeRham.IsPolForm.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BetaRed.square_pull", "child": "GlobalTheory.DeRham.IsPolForm.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AnReadModel.semiPos_sq", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_VolumeBallOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AnReadModel.semiPos_sq", "child": "ReciprocityTheory_L2DbarEstimates_PlurisubharmonicCharts_AApproxC", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AnReadModel.semiPos_sq", "child": "ReciprocityTheory_L2DbarEstimates_ChartDerivatives_InhHasFDerivAtNormSq", "via": ["solution", "statement"]}
@@ -47427,10 +47427,10 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_DerivativeAlongLieAlgebraPreservesSmoothSpace", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousOnAtTau", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_DerivativeAlongLieAlgebraPreservesSmoothSpace", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RWordRTrAdelic", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_DerivativeAlongLieAlgebraPreservesSmoothSpace", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspForm_of_mem_summand", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsContinuous", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspForm_of_mem_summand", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsAreCuspForms", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspForm_of_mem_summand", "child": "GroundTheory_AutomorphicForms_DiscreteSpectrumAbstract", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspForm_of_mem_summand", "child": "GroundTheory_AutomorphicForms_GKModules_KernelCalculus", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspForm_of_mem_summand", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsContinuous", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspForm_of_mem_summand", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsAreCuspForms", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspForm_of_mem_summand", "child": "GroundTheory_AutomorphicForms_DiscreteSpectrumAbstract", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspForm_of_mem_summand", "child": "GroundTheory_AutomorphicForms_GKModules_KernelCalculus", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CapelliTrace.sum_Eop", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ContinuousConjFin", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CapelliTrace.sum_Eop", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LieOneLMemZalg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CapelliTrace.sum_Eop", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_QdetTopThreeOrders", "via": ["solution", "statement"]}
@@ -52382,19 +52382,19 @@
 {"parent": "GlobalTheory.VacuumFockLaws.vacuumFock_of_thetaSquareIntegrable", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_VacuumFockOfThetaSquareIntegrable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacuumFockLaws.vacuumFock_of_thetaSquareIntegrable", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PureTensorOInjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacuumFockLaws.vacuumFock_of_thetaSquareIntegrable", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_VacuumFockVectors", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RingSpecNormalisedCharacterEq", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalLanglandsSpehProductStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RecProductSpehSatake", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Formalism_SharpRestriction_LevelLetterCocycles_SphericalInertData", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsGenericOfIsLocComp", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_RecT", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsIrreducibleSecondFactorOfIrreducibleProductStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_FinIso", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__IsComplementaryProductOfIsCuspidal_082c08aa1e1eebec", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HasSatakeGLOfHasSatakeParametersPrincipalSeriesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StandardCosocleGL_b40d423be58a90da", "via": ["statement"]}
-{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HasSupportOfIsSubquotientProdIrr", "via": ["statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RingSpecNormalisedCharacterEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalLanglandsSpehProductStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RecProductSpehSatake", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Formalism_SharpRestriction_LevelLetterCocycles_SphericalInertData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsGenericOfIsLocComp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_RecT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsIrreducibleSecondFactorOfIrreducibleProductStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_FinIso", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__IsComplementaryProductOfIsCuspidal_082c08aa1e1eebec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HasSatakeGLOfHasSatakeParametersPrincipalSeriesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StandardCosocleGL_b40d423be58a90da", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FormDict.RecTLaws.recLaws_recT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HasSupportOfIsSubquotientProdIrr", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.KapMul.ratF_norm", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsUnifAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.KapMul.ratF_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KappaConstantMulOfCoprimeEllipticPolynomials", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.KapMul.ratF_norm", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TwistedCentralizerIsNormOneTorus", "via": ["solution", "statement"]}
@@ -53446,10 +53446,10 @@
 {"parent": "GlobalTheory.Mem.TorsionRam.dvd_discr_torsionField", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DvdDiscrTorsionField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.TorsionRam.dvd_discr_torsionField", "child": "Development_AbelianVarietyTheory_PublishedTheorems_PublishedFoundations_NonemptyAlgHomOfIsRayOfDvd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.TorsionRam.dvd_discr_torsionField", "child": "Development_AbelianVarietyTheory_PublishedTheorems_WeberRayClassFields_WeberRayFieldSt", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.isZKFinite_subset_range_cuspToL2", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsContinuous", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.isZKFinite_subset_range_cuspToL2", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsAreCuspForms", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.isZKFinite_subset_range_cuspToL2", "child": "GroundTheory_AutomorphicForms_DiscreteSpectrumAbstract", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.isZKFinite_subset_range_cuspToL2", "child": "GroundTheory_AutomorphicForms_GKModules_KernelCalculus", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.isZKFinite_subset_range_cuspToL2", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsContinuous", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.isZKFinite_subset_range_cuspToL2", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsAreCuspForms", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.isZKFinite_subset_range_cuspToL2", "child": "GroundTheory_AutomorphicForms_DiscreteSpectrumAbstract", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.isZKFinite_subset_range_cuspToL2", "child": "GroundTheory_AutomorphicForms_GKModules_KernelCalculus", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.omPart_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FStarFwd", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.omPart_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FStarOmPart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ProjVar.Var.phiBir_hyp", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_MemRiemannRochSpaceIffRegularAtEverywhere", "via": ["solution", "statement"]}
@@ -54680,10 +54680,10 @@
 {"parent": "GroundTheory.ProfCoh.unitsInvariantsOpenEquiv_smul", "child": "GroundTheory_ProfiniteCohomology_LocalEulerCharacteristic_SubsingletonCohomologyOneGalUnitsSubgroupOf", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.ProfCoh.unitsInvariantsOpenEquiv_smul", "child": "GroundTheory_ProfiniteCohomology_LocalEulerCharacteristic_H0IsoHomCohomologyClassZero", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.ProfCoh.unitsInvariantsOpenEquiv_smul", "child": "GroundTheory_ProfiniteCohomology_LocalEulerCharacteristic_AdditiveDefs", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspForm_of_isZKFinite", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsContinuous", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspForm_of_isZKFinite", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsAreCuspForms", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspForm_of_isZKFinite", "child": "GroundTheory_AutomorphicForms_DiscreteSpectrumAbstract", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspForm_of_isZKFinite", "child": "GroundTheory_AutomorphicForms_GKModules_KernelCalculus", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspForm_of_isZKFinite", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsContinuous", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspForm_of_isZKFinite", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsAreCuspForms", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspForm_of_isZKFinite", "child": "GroundTheory_AutomorphicForms_DiscreteSpectrumAbstract", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspForm_of_isZKFinite", "child": "GroundTheory_AutomorphicForms_GKModules_KernelCalculus", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_smooth_closed_cf93e627470a", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_SmoothVectorsInvariantSubspace", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_smooth_closed_cf93e627470a", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_IsSmoothVec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WeilPower.weilIs_pow", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_WeilPairingPowPolAVEqProdField", "via": ["solution", "statement"]}
@@ -59001,13 +59001,13 @@
 {"parent": "GlobalTheory.TypeSum.Elliptic.le_wordNorm", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsHermitianJmBracket", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TypeSum.Elliptic.le_wordNorm", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_InvSqrtTwo", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TypeSum.Elliptic.le_wordNorm", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_EllipticEstimateWordLeOnePlusLaplacianPow", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.finiteDimensional_of_eigen", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.finiteDimensional_of_eigen", "child": "GroundTheory_AutomorphicForms_UnitaryAdmissible_CuspFinite", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.finiteDimensional_of_eigen", "child": "GroundTheory_AutomorphicForms_AutomorphicFormSpaces_GKStableConv", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.finiteDimensional_of_eigen", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsMeasure", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.finiteDimensional_of_eigen", "child": "GroundTheory.Automorphic.AutomorphicForm.isExpLieAlgebra", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.finiteDimensional_of_eigen", "child": "GroundTheory_AutomorphicForms_UnitaryAdmissible_CuspCentral", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.finiteDimensional_of_eigen", "child": "GroundTheory_AutomorphicForms_AutomorphicFormSpaces_GKStableLaplacian", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.finiteDimensional_of_eigen", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.finiteDimensional_of_eigen", "child": "GroundTheory_AutomorphicForms_UnitaryAdmissible_CuspFinite", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.finiteDimensional_of_eigen", "child": "GroundTheory_AutomorphicForms_AutomorphicFormSpaces_GKStableConv", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.finiteDimensional_of_eigen", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsMeasure", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.finiteDimensional_of_eigen", "child": "GroundTheory.Automorphic.AutomorphicForm.isExpLieAlgebra", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.finiteDimensional_of_eigen", "child": "GroundTheory_AutomorphicForms_UnitaryAdmissible_CuspCentral", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.UnitaryAdmissible.finiteDimensional_of_eigen", "child": "GroundTheory_AutomorphicForms_AutomorphicFormSpaces_GKStableLaplacian", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteFinrankLineBundleSectionsFiniteEtale", "child": "GlobalTheory.QCoh.pointOfPrime_primeIdealOf", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteFinrankLineBundleSectionsFiniteEtale", "child": "GlobalTheory.Kempf.interSheaf_obj_obj_obj", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteFinrankLineBundleSectionsFiniteEtale", "child": "GlobalTheory.interNumOn_id", "via": ["statement"]}
@@ -64458,9 +64458,9 @@
 {"parent": "GlobalTheory.BCGal.cont_sumRep", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ExistsInertiaCharpolyFactorOfTameType", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCGal.cont_sumRep", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_AwayRepIsoLoc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCGal.cont_sumRep", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ThetaMod", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.hasContRep_integrated_archRep", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_IsHilbertSchmidtOfAeEqDual", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.hasContRep_integrated_archRep", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsBase", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.hasContRep_integrated_archRep", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsContRep", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.hasContRep_integrated_archRep", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_IsHilbertSchmidtOfAeEqDual", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.hasContRep_integrated_archRep", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsBase", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.hasContRep_integrated_archRep", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsContRep", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DiscreteSum.multIn_eq_ncard", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DiscreteSum.multIn_eq_ncard", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_IsCompactOperatorOfIsHilbertSchmidt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DiscreteSum.multIn_eq_ncard", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_InnerEqZeroOfNotUEquiv", "via": ["solution", "statement"]}
@@ -78878,7 +78878,7 @@
 {"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_contRep_of_zkFinite", "child": "GroundTheory_AutomorphicForms_AutomorphicFormSpaces_GKStable", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_contRep_of_zkFinite", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsContinuous", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_contRep_of_zkFinite", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_DecayUniform", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_contRep_of_zkFinite", "child": "GroundTheory.Automorphic.AutomorphicForm.IsSmoothKZ.uAction", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_contRep_of_zkFinite", "child": "GroundTheory.Automorphic.AutomorphicForm.IsSmoothKZ.uAction", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_contRep_of_zkFinite", "child": "GroundTheory_AutomorphicForms_GKModules_VectorKernel", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_contRep_of_zkFinite", "child": "GroundTheory.Automorphic.AutomorphicForm.isExpLieAlgebra", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_contRep_of_zkFinite", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsMeasure", "via": ["solution", "statement"]}
@@ -98867,7 +98867,7 @@
 {"parent": "GlobalTheory.T.norm_dualExponential_le_of_ainf_valued", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.norm_dualExponential_le_of_ainf_valued", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormDualExponentialLeOfAinfValued", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.norm_dualExponential_le_of_ainf_valued", "child": "Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.norm_dualExponential_le_of_ainf_valued", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.T.norm_dualExponential_le_of_ainf_valued", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.norm_dualExponential_le_of_ainf_valued", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_HTBasis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.norm_dualExponential_le_of_ainf_valued", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormDualExponentialLeOfAinfValuedStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.norm_dualExponential_le_of_ainf_valued", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ExpStar", "via": ["solution", "statement"]}

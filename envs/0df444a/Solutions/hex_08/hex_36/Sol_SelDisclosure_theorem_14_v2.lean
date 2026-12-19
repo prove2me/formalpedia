@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SelDisclosure.theorem_14_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-19T00:09:32.081605+00:00
 -- url     : https://prove2.me/submissions/15bbd982-52d6-4aba-b2fc-389cb9777a2f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_d2.hex_9a.Def_SelDisclosure_MainTextData

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_32.Thm_DynThreshRD_kernel_localization
 -- name    : DynThreshRD.kernel_localization
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:46:21.695641+00:00
 -- url     : https://prove2.me/theorems/9c32d562-8c63-59d1-990b-f9c500bb67a3

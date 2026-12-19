@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_60.Thm_PositivityTheory_Exh_lOrderFree_of
 -- name    : PositivityTheory.Exh.lOrderFree_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:55:40.830652+00:00
 -- url     : https://prove2.me/theorems/1d605a13-68dc-5c86-a7c6-149a4ba211e5

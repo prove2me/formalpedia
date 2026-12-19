@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_26.Thm_GroundTheory_PAdicHodge_WAPeriodT_tildeFrob_tTilde
 -- name    : GroundTheory.PAdicHodge.WAPeriodT.tildeFrob_tTilde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-19T00:04:39.765323+00:00
 -- url     : https://prove2.me/theorems/69263656-2561-5b93-a74a-48690f538dcf

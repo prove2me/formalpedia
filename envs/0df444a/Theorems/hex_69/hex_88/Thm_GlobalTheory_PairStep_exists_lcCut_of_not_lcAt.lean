@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_88.Thm_GlobalTheory_PairStep_exists_lcCut_of_not_lcAt
 -- name    : GlobalTheory.PairStep.exists_lcCut_of_not_lcAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T02:05:09.506144+00:00
 -- url     : https://prove2.me/theorems/698801e2-3a2d-55de-a56b-6843989502ba

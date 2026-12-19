@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_17.Thm_AirrW2PICodeN19_pi_code_t1_min_blocklength_7
 -- name    : AirrW2PICodeN19.pi_code_t1_min_blocklength_7
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-18T18:43:36.7728+00:00
 -- url     : https://prove2.me/theorems/7517def3-f04a-553f-a880-43dd03efba1d

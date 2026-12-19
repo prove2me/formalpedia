@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_62.Thm_GlobalTheory_T_exists_movedRowLiftData_to_fittingStages
 -- name    : GlobalTheory.T.exists_movedRowLiftData_to_fittingStages
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T23:50:29.435061+00:00
 -- url     : https://prove2.me/theorems/c062bd22-a815-5371-ab12-7a054cac40f6

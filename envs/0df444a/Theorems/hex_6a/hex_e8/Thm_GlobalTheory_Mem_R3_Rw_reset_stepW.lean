@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e8.Thm_GlobalTheory_Mem_R3_Rw_reset_stepW
 -- name    : GlobalTheory.Mem.R3.Rw.reset_stepW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T22:58:56.617091+00:00
 -- url     : https://prove2.me/theorems/6ae8d0af-66c9-5bab-869d-ba866d666832

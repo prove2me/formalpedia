@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_fb.Thm_LanglandsFunctorialityGeneral_global_functoriality_nd
 -- name    : LanglandsFunctorialityGeneral.global_functoriality_nd
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-06T22:28:30.774754+00:00
 -- url     : https://prove2.me/theorems/21fb741f-443a-5f86-9a52-4f34cf81dcd9

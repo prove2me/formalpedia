@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e4.Thm_GlobalTheory_T_localLifting_of_blochKato_tateDuality_eulerChar
 -- name    : GlobalTheory.T.localLifting_of_blochKato_tateDuality_eulerChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:13:28.298061+00:00
 -- url     : https://prove2.me/theorems/49e4f0f2-5be5-566b-98c4-087eb6a21bce

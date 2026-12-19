@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_83.Thm_SingleSampleCombPI_XOS_Supplement_lemma_3_3
 -- name    : SingleSampleCombPI.XOS.Supplement.lemma_3_3
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-11-15T17:40:59.1164+00:00
 -- url     : https://prove2.me/theorems/76832007-2a79-4e7b-b58b-e8d66bf6cc9c

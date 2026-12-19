@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_1a.Thm_GlobalTheory_T_exists_adelic_fourier_expansion_of_lift
 -- name    : GlobalTheory.T.exists_adelic_fourier_expansion_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T15:15:13.972208+00:00
 -- url     : https://prove2.me/theorems/9c1a7c3c-b96b-5cb3-b30d-24e2540c6f90

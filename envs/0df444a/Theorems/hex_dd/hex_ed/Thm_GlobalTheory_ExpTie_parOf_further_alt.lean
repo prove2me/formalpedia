@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ed.Thm_GlobalTheory_ExpTie_parOf_further_alt
 -- name    : GlobalTheory.ExpTie.parOf_further_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:14:44.429489+00:00
 -- url     : https://prove2.me/theorems/dded8973-be0a-56d8-aed6-202d780454e4

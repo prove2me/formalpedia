@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_97.Thm_RobustTechReg_proposition_3
 -- name    : RobustTechReg.proposition_3
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:50:32.781019+00:00
 -- url     : https://prove2.me/theorems/1897fdd7-4d3f-5e39-b12b-08010aab6cd7

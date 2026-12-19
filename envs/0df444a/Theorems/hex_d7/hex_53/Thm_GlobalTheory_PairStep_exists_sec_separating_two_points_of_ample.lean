@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_53.Thm_GlobalTheory_PairStep_exists_sec_separating_two_points_of_ample
 -- name    : GlobalTheory.PairStep.exists_sec_separating_two_points_of_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T03:27:21.960834+00:00
 -- url     : https://prove2.me/theorems/d753a31e-43b7-52f0-9c71-14200157f4b9

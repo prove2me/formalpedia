@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f9.Thm_GlobalTheory_T_export_from_reciprocity_theorems
 -- name    : GlobalTheory.T.export_from_reciprocity_theorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:27:40.949369+00:00
 -- url     : https://prove2.me/theorems/4ef9df06-1c74-5635-b0fc-6a52c37a7db9

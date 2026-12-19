@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_37.Thm_GlobalTheory_HeightCounting_SerMove_ioCl_of_link
 -- name    : GlobalTheory.HeightCounting.SerMove.ioCl_of_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T13:19:54.776623+00:00
 -- url     : https://prove2.me/theorems/b137204b-9b52-515c-a4ce-820df70274da

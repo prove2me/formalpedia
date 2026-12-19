@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e8.Thm_GlobalTheory_CompanionTheory_LkSegFine2_jm_perm_prod
 -- name    : GlobalTheory.CompanionTheory.LkSegFine2.jm_perm_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:01:56.154391+00:00
 -- url     : https://prove2.me/theorems/36e8c8ff-ca65-57c5-9390-533fb0b90c16

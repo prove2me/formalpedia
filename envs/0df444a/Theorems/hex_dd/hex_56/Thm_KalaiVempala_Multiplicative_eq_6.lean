@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_56.Thm_KalaiVempala_Multiplicative_eq_6
 -- name    : KalaiVempala.Multiplicative.eq_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T07:52:39.441684+00:00
 -- url     : https://prove2.me/theorems/dd5652b3-39a4-4555-8ec6-72bfcb513680

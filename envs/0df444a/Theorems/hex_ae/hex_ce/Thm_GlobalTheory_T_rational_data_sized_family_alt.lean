@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ce.Thm_GlobalTheory_T_rational_data_sized_family_alt
 -- name    : GlobalTheory.T.rational_data_sized_family_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T04:33:07.104478+00:00
 -- url     : https://prove2.me/theorems/aeceb940-d892-5e62-b988-989b0cf51482

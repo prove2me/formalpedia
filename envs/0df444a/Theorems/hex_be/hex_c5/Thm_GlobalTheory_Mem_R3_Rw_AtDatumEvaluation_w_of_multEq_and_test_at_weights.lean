@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c5.Thm_GlobalTheory_Mem_R3_Rw_AtDatumEvaluation_w_of_multEq_and_test_at_weights
 -- name    : GlobalTheory.Mem.R3.Rw.AtDatumEvaluation.w_of_multEq_and_test_at_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-19T00:00:06.019093+00:00
 -- url     : https://prove2.me/theorems/bec580b0-ea86-5d08-8272-382f5a363ac2

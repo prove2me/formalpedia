@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a7.Thm_GlobalTheory_CompanionTheory_LimV_FdV_fd_typed
 -- name    : GlobalTheory.CompanionTheory.LimV.FdV.fd_typed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:34.063326+00:00
 -- url     : https://prove2.me/theorems/bca7601b-2f6b-5cab-86c2-cb6de1147bb8

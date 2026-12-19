@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_d5.Thm_GlobalTheory_Mem_R3_LiftsAt_lu_of_multEq_at_data
 -- name    : GlobalTheory.Mem.R3.LiftsAt.lu_of_multEq_at_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-19T00:03:11.497166+00:00
 -- url     : https://prove2.me/theorems/05d5db1e-ce8b-54aa-9059-a7113d25fce6

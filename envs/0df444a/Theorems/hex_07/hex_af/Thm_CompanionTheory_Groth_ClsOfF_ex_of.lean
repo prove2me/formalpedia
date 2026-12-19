@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_af.Thm_CompanionTheory_Groth_ClsOfF_ex_of
 -- name    : CompanionTheory.Groth.ClsOfF.ex_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:56:05.280191+00:00
 -- url     : https://prove2.me/theorems/07af18da-ead0-5019-8292-0170f5ef3e37

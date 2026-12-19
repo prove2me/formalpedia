@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ed.Thm_IndependentInfoPricing_Main_Supplement_two_item_approximation
 -- name    : IndependentInfoPricing.Main.Supplement.two_item_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T09:52:26.82559+00:00
 -- url     : https://prove2.me/theorems/12edb07b-350d-44f2-86c4-cdaae4a314de

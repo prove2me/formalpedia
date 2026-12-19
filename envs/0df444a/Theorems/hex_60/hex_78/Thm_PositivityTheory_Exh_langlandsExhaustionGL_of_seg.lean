@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_78.Thm_PositivityTheory_Exh_langlandsExhaustionGL_of_seg
 -- name    : PositivityTheory.Exh.langlandsExhaustionGL_of_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:30:58.146639+00:00
 -- url     : https://prove2.me/theorems/6078a51b-e2d7-524b-b901-6cfaf01e6af7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_70.Thm_GlobalTheory_CompanionTheory_LkSegSocle_exists_isSocle_prodIrr_dec
 -- name    : GlobalTheory.CompanionTheory.LkSegSocle.exists_isSocle_prodIrr_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:00.08424+00:00
 -- url     : https://prove2.me/theorems/f1706cfc-04e0-5381-a5ee-0356c57d87c3

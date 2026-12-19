@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_3e.Thm_GlobalTheory_T_rec_product_speh_satake
 -- name    : GlobalTheory.T.rec_product_speh_satake
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T18:48:06.878192+00:00
 -- url     : https://prove2.me/theorems/673e0fd8-8e35-5237-8cb0-9af62524b707

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a7.Thm_ConstructiveBundling_corollary_5
 -- name    : ConstructiveBundling.corollary_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:33:10.098201+00:00
 -- url     : https://prove2.me/theorems/35a768f5-1002-503f-a38a-7354d644e596

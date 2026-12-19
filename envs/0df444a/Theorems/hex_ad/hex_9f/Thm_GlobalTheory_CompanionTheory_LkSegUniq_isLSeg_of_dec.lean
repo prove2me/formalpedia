@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_9f.Thm_GlobalTheory_CompanionTheory_LkSegUniq_isLSeg_of_dec
 -- name    : GlobalTheory.CompanionTheory.LkSegUniq.isLSeg_of_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T10:25:21.444138+00:00
 -- url     : https://prove2.me/theorems/ad9fb90d-5969-5de9-a1d0-eb6b98ced10a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e8.Thm_GlobalTheory_BigOn_CoreWit_exists_all
 -- name    : GlobalTheory.BigOn.CoreWit.exists_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:42:48.552014+00:00
 -- url     : https://prove2.me/theorems/3ce8f4b2-f7d4-5526-a9c2-cca8c2298364

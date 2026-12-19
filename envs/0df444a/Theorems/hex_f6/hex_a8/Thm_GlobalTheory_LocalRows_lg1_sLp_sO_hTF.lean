@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a8.Thm_GlobalTheory_LocalRows_lg1_sLp_sO_hTF
 -- name    : GlobalTheory.LocalRows.lg1_sLp_sO_hTF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-19T00:09:15.493481+00:00
 -- url     : https://prove2.me/theorems/f6a89664-80bc-5cfb-9a0e-49db3da0b708

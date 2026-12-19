@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_69.Thm_GlobalTheory_FlatVertDeg_topSelf_comb_eq_zero
 -- name    : GlobalTheory.FlatVertDeg.topSelf_comb_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T07:10:45.069636+00:00
 -- url     : https://prove2.me/theorems/9869c4a8-4944-561a-853a-29711e110c15

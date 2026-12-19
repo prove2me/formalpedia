@@ -9,7 +9,7 @@
 -- statement:
 --   Let natural n, $k\ge2$, and real a,b satisfy $$b^{n+2}=[1+(k-1)a^{n+2}]/k.$$ Then the defined source and child obey the complex polynomial identity $$P_{n,k,a}^{\prime}=(n+2)k\,Q_{n,k,b}.$$ No positivity hypothesis on the radii is imposed.
 -- source:
---   New formal source /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/gini/DivisorActualFamily.lean, lines 67-88, SHA-256 9557ef1636f6669f928453ab9b9ca60695735ae8cfbe01b0db9bb987c90869c6. This new Lean code is not present in commit 21d2a2ac5cd4b4e6263cbc715dd5f925427fc976. Mathematical source: private analytic checkpoint d69f598e254dee1915468fa93b3e33b8e1b5b7d6, /Users/amal/.codex/worktrees/q1-q2-unified-20261025/derivative-chain-prize/research-results/unified-20261025/proofs/TRANSPORT_NO_GO.md, Sections 1-5, SHA-256 65bd4415daa590832808ea570d591ae862689459fcd4ec90f9b1b278fa8104e2.
+--   New formal source submission_sync/new_formal/gini/DivisorActualFamily.lean, lines 67-88, SHA-256 9557ef1636f6669f928453ab9b9ca60695735ae8cfbe01b0db9bb987c90869c6. This new Lean code is not present in commit 21d2a2ac5cd4b4e6263cbc715dd5f925427fc976. Mathematical source: private analytic checkpoint d69f598e254dee1915468fa93b3e33b8e1b5b7d6, research-results/unified-20261025/proofs/TRANSPORT_NO_GO.md, Sections 1-5, SHA-256 65bd4415daa590832808ea570d591ae862689459fcd4ec90f9b1b278fa8104e2.
 
 import Mathlib
 import Definitions.hex_38.hex_c6.Def_DerivativeChainGini_DivisorActualFamily

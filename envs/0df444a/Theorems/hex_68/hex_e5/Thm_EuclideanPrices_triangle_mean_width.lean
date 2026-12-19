@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e5.Thm_EuclideanPrices_triangle_mean_width
 -- name    : EuclideanPrices.triangle_mean_width
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-15T18:46:45.662106+00:00
 -- url     : https://prove2.me/theorems/68e5e1c5-2a2a-51f6-84df-fbbb76fc8af2

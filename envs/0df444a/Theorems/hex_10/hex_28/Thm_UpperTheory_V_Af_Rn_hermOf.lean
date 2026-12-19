@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_28.Thm_UpperTheory_V_Af_Rn_hermOf
 -- name    : UpperTheory.V.Af.Rn.hermOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T19:21:39.909108+00:00
 -- url     : https://prove2.me/theorems/10280745-f602-55a9-8237-7f140833a345

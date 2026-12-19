@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_e9.Thm_GlobalTheory_NQ_relay_and_arc_inputs
 -- name    : GlobalTheory.NQ.relay_and_arc_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:55:43.507744+00:00
 -- url     : https://prove2.me/theorems/19e9bde0-4922-52af-b92a-266a9f10a26a

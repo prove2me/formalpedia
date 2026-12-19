@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_c5.Thm_CrystallineSemistableComparison_HT_h1_lift_galois
 -- name    : CrystallineSemistableComparison.HT.h1_lift_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:22:34.593433+00:00
 -- url     : https://prove2.me/theorems/58c52d02-fcfc-5c51-841f-db4294d91125

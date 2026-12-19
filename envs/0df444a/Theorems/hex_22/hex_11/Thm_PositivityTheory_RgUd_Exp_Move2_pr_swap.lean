@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_11.Thm_PositivityTheory_RgUd_Exp_Move2_pr_swap
 -- name    : PositivityTheory.RgUd.Exp.Move2.pr_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:47:16.901818+00:00
 -- url     : https://prove2.me/theorems/2211a132-0457-5dcf-bb7b-44c8a3bc19da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_8d.Thm_GlobalTheory_T_reducible_cuspidal_pair_nongeneric_subquotient
 -- name    : GlobalTheory.T.reducible_cuspidal_pair_nongeneric_subquotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:26:31.890637+00:00
 -- url     : https://prove2.me/theorems/358da2c2-acef-5ea6-aaab-9cff2b62c541

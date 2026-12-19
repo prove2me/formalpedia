@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_1b.Thm_RobustTechReg_lemma_7_v2
 -- name    : RobustTechReg.lemma_7_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T18:10:34.319696+00:00
 -- url     : https://prove2.me/theorems/221bd312-ae02-561a-becd-1e793b459ccf

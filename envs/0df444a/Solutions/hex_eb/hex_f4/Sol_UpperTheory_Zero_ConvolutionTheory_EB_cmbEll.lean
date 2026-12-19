@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for UpperTheory.Zero.ConvolutionTheory.EB.cmbEll
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-19T02:09:17.484091+00:00
+-- url     : https://prove2.me/submissions/b9750925-918e-4db5-8eae-c5b4a2713010
+
+import Definitions.hex_76.hex_e6.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_CmbEllOf
+import Definitions.hex_92.hex_2a.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_CmbTest
+import Definitions.hex_45.hex_3c.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_SeenFam
+import Definitions.hex_c3.hex_c2.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_PositionTest
+import Definitions.hex_f4.hex_5f.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_VcStHolds
+import Definitions.hex_fa.hex_67.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_EntEmpty
+import Definitions.hex_ad.hex_eb.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_CmbEll
+import Theorems.hex_82.hex_b0.Thm_PositivityTheory_Rg_BcB_F_FinConv_positionTest
+import Theorems.hex_84.hex_f8.Thm_UpperTheory_Zero_ConvolutionTheory_EB_cmbEll_of
+import Theorems.hex_51.hex_64.Thm_UpperTheory_Zero_ConvolutionTheory_EB_cmbTest
+import Theorems.hex_57.hex_0e.Thm_UpperTheory_Zero_ConvolutionTheory_EB_ffAlg
+import Theorems.hex_29.hex_59.Thm_UpperTheory_Zero_ConvolutionTheory_EB_lefL
+import Theorems.hex_d7.hex_fd.Thm_UpperTheory_Zero_ConvolutionTheory_EB_positionTest
+import Theorems.hex_a5.hex_1d.Thm_UpperTheory_Zero_ConvolutionTheory_EB_seenFam
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+open UpperTheory.Zero.ConvolutionTheory.EB
+namespace UpperTheory.Zero.ConvolutionTheory.EB
+theorem _root_.solution :
+    UpperTheory.Zero.ConvolutionTheory.EB.CmbEll := cmbEll_of cmbTest seenFam positionTest lefL ffAlg
+end UpperTheory.Zero.ConvolutionTheory.EB

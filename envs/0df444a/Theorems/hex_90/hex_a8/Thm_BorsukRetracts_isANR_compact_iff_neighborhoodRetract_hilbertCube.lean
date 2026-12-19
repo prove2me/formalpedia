@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a8.Thm_BorsukRetracts_isANR_compact_iff_neighborhoodRetract_hilbertCube
 -- name    : BorsukRetracts.isANR_compact_iff_neighborhoodRetract_hilbertCube
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-18T13:43:14.974927+00:00
 -- url     : https://prove2.me/theorems/90a81edd-e0e4-584a-80b8-ff391e8f8fee

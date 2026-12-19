@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f7.Thm_CrystallineSemistableComparison_Pb_wittCohomology_finite_length
 -- name    : CrystallineSemistableComparison.Pb.wittCohomology_finite_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:35:57.681792+00:00
 -- url     : https://prove2.me/theorems/5bf7479a-1e36-5e17-a485-8eeaf6357dbc

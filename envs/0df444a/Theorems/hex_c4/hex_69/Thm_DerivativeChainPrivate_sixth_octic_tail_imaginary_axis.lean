@@ -9,7 +9,7 @@
 -- statement:
 --   Use the exact fixed certificate functions $P_8,R_8,T_8$, odd polynomial $p_8$, tail $t_8$, full error $e_8=p_8+t_8$ and correction $E_8$ from the definition bundles. For every real $x$ with $x^2\le1/4$, $\Re t_8(\mathrm i x)=0$.
 -- source:
---   Preserved formal source snapshot /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/sixth_power/join78/SixthOcticAxes.lean, lines 30-43, SHA-256 2ec4e88439371b7a4da7beb93826ee14d17e4f60a66c29480d5f2d284d933384.
+--   Preserved formal source snapshot submission_sync/new_formal/sixth_power/join78/SixthOcticAxes.lean, lines 30-43, SHA-256 2ec4e88439371b7a4da7beb93826ee14d17e4f60a66c29480d5f2d284d933384.
 
 import Mathlib
 import Definitions.hex_ff.hex_eb.Def_DerivativeChainPrivate_SixthOcticTail

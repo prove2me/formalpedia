@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c0.Thm_GlobalTheory_HeightCounting_Up_ChoiceEx_choices_exist
 -- name    : GlobalTheory.HeightCounting.Up.ChoiceEx.choices_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T18:53:45.472286+00:00
 -- url     : https://prove2.me/theorems/a3c05f34-05e0-5102-ab31-b2819e8fa442

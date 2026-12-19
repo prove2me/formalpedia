@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_85.Thm_GlobalTheory_CompanionTheory_FinitePart_mem_of_toL2_mem_irreducible
 -- name    : GlobalTheory.CompanionTheory.FinitePart.mem_of_toL2_mem_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:26:14.465412+00:00
 -- url     : https://prove2.me/theorems/f2856a48-dbdf-5c85-b7d6-97c42a12f1d5

@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_07.hex_40.Thm_UpperTheory_V_Z_Tf_GlobalTraceComparison_Th_stUnit
+-- name    : UpperTheory.V.Z.Tf.GlobalTraceComparison.Th.stUnit
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-12-19T01:41:49.060488+00:00
+-- url     : https://prove2.me/theorems/07405419-1092-597e-a85f-1c5c1e02704c
+-- title:
+--   Th: st Unit
+-- statement:
+--   The Th construction uses the st Unit property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/TraceFormula/GlobalTraceComparison/OrbitalCosetFiniteness/StUnit.lean#L12-L13
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/TraceFormula/GlobalTraceComparison/OrbitalCosetFiniteness/StUnit.lean#L12-L13
+
+import Definitions.hex_ad.hex_c5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_OrbitalCosetFiniteness_OrbFub
+import Definitions.hex_3b.hex_67.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_OrbitalCosetFiniteness_TwSwap
+import Definitions.hex_2e.hex_68.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_OrbitalCosetFiniteness_AvgConst
+import Definitions.hex_3a.hex_eb.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_OrbitalCosetFiniteness_CvRing
+import Definitions.hex_bd.hex_8d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_OrbitalCosetFiniteness_CvGelfand
+import Definitions.hex_85.hex_74.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_OrbitalCosetFiniteness_TrGDiagPow
+import Definitions.hex_6f.hex_12.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_OrbitalCosetFiniteness_ThetaInvolutionFacts
+import Definitions.hex_00.hex_b2.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_OrbitalCosetFiniteness_IsIntIffV
+import Definitions.hex_56.hex_6f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_OrbitalCosetFiniteness_LocalFieldTopologyFacts
+import Definitions.hex_4c.hex_2e.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_OrbitalCosetFiniteness_StUnit
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+open UpperTheory.V.Z.Tf.GlobalTraceComparison.Th
+
+theorem UpperTheory.V.Z.Tf.GlobalTraceComparison.Th.stUnit : UpperTheory.V.Z.Tf.GlobalTraceComparison.StUnit := by sorry

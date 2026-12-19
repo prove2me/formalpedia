@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_8c.Thm_GlobalTheory_T_exists_hubData_admJ_setup
 -- name    : GlobalTheory.T.exists_hubData_admJ_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:24:32.524491+00:00
 -- url     : https://prove2.me/theorems/ab8c9692-0138-5c23-a488-6b77c2c2e68c

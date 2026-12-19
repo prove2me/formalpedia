@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_41.Thm_GlobalTheory_TheoremBQD_main_of_alt
 -- name    : GlobalTheory.TheoremBQD.main_of_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:33:29.863121+00:00
 -- url     : https://prove2.me/theorems/3c4121b4-a0c2-5213-bf14-91ca3d0ad3c6

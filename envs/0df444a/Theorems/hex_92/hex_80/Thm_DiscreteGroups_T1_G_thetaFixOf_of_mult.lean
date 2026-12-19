@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_80.Thm_DiscreteGroups_T1_G_thetaFixOf_of_mult
 -- name    : DiscreteGroups.T1.G.thetaFixOf_of_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:15:16.317008+00:00
 -- url     : https://prove2.me/theorems/92802801-04e4-5b58-b32e-a4524fe25ad0

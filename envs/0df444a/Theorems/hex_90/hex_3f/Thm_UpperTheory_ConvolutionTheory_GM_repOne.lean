@@ -1,0 +1,47 @@
+-- Prove2me | Theorems.hex_90.hex_3f.Thm_UpperTheory_ConvolutionTheory_GM_repOne
+-- name    : UpperTheory.ConvolutionTheory.GM.repOne
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-12-19T01:03:08.523169+00:00
+-- url     : https://prove2.me/theorems/903f1338-4f50-5d71-b1c6-22b8a0187026
+-- title:
+--   GM: rep One
+-- statement:
+--   The GM construction uses the rep One property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/GeneralizedMeasures/RepOne.lean#L201-L304
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/GeneralizedMeasures/RepOne.lean#L201-L304
+
+import Definitions.hex_79.hex_39.Def_Development_AutomorphicArithmetic_Foundations_Convolution_GeneralizedMeasures_HeckeFinAlt
+import Definitions.hex_01.hex_43.Def_Development_AutomorphicArithmetic_Foundations_Convolution_GeneralizedMeasures_ConvSpec
+import Definitions.hex_1b.hex_ca.Def_Development_AutomorphicArithmetic_Foundations_Convolution_GeneralizedMeasures_HeckeFin
+import Definitions.hex_8a.hex_87.Def_Development_AutomorphicArithmetic_Foundations_Convolution_GeneralizedMeasures_UiwFin
+import Definitions.hex_54.hex_23.Def_Development_AutomorphicArithmetic_Foundations_Convolution_GeneralizedMeasures_PolyMem
+import Definitions.hex_31.hex_d4.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_KernelTransforms_NormIntLe
+import Definitions.hex_ec.hex_e2.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_KernelTransforms_CommPrj
+import Definitions.hex_aa.hex_3d.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_KernelTransforms_TensApply
+import Definitions.hex_c7.hex_2c.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_KernelTransforms_LocEmb
+import Definitions.hex_40.hex_f3.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_KernelTransforms_RrTens
+import Definitions.hex_aa.hex_51.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_KernelTransforms_CompatEx
+import Definitions.hex_8b.hex_6a.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_KernelTransforms_UiwPow
+import Definitions.hex_e7.hex_8f.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_KernelTransforms_HopBasic
+import Definitions.hex_b8.hex_3f.Def_Development_AutomorphicArithmetic_Foundations_Convolution_GeneralizedMeasures_RepOne
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory NumberField IsDedekindDomain MvPolynomial Filter
+open GroundTheory.Automorphic GroundTheory.Automorphic.Reduction GroundTheory.Automorphic.RightCosetSpace
+open GroundTheory.Automorphic.AutomorphicForm GroundTheory.Automorphic.CuspidalSpectrum UpperTheory.ConvolutionTheory.C PositivityTheory.Rg.Tf.Core PositivityTheory.Rg.Tf.Geo
+open GroundTheory.Global GroundTheory.Global.SemiLocal GroundTheory.Automorphic.Spherical
+open UpperTheory.ConvolutionTheory UpperTheory.ConvolutionTheory.GM
+open scoped InnerProductSpace
+set_option maxHeartbeats 1000000
+
+theorem UpperTheory.ConvolutionTheory.GM.repOne :
+    RepOne := by sorry

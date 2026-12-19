@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_cb.Thm_GroundTheory_Automorphic_Parabolic_hasFiniteLength_jacquetRep
 -- name    : GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:47:57.691592+00:00
 -- url     : https://prove2.me/theorems/a3cbd2e3-867d-5352-9f45-8803ec6a7701

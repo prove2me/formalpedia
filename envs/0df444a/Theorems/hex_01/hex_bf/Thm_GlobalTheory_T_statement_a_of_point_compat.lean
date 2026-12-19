@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_bf.Thm_GlobalTheory_T_statement_a_of_point_compat
 -- name    : GlobalTheory.T.statement_a_of_point_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T23:57:56.811139+00:00
 -- url     : https://prove2.me/theorems/01bf0a1c-10f8-5aa1-8f00-92c0eba195aa

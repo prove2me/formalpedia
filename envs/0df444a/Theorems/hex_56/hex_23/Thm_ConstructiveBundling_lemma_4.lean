@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_23.Thm_ConstructiveBundling_lemma_4
 -- name    : ConstructiveBundling.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:32:57.820626+00:00
 -- url     : https://prove2.me/theorems/56234d12-a8bd-554e-9fcf-961c19e390d8

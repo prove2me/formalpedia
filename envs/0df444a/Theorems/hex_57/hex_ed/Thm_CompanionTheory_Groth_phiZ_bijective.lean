@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ed.Thm_CompanionTheory_Groth_phiZ_bijective
 -- name    : CompanionTheory.Groth.phiZ_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T11:02:18.261311+00:00
 -- url     : https://prove2.me/theorems/57ed861f-75e7-5512-b622-41007040b2e5

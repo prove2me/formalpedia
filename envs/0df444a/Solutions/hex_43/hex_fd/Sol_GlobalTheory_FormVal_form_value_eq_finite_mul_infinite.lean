@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for GlobalTheory.FormVal.form_value_eq_finite_mul_infinite
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-19T00:37:05.585156+00:00
+-- url     : https://prove2.me/submissions/8f5a1b4e-66ae-430f-84df-5e86cc6a43c7
+
+import Definitions.hex_53.hex_bf.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_DiscreteSpectrumResidualClassification
+import Definitions.hex_88.hex_f5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteInfiniteFormBounds
+import Definitions.hex_cb.hex_fc.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_BernsteinUnitaryProductIrreducible
+import Definitions.hex_0d.hex_59.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteInfiniteFormBoundsStatement
+import Definitions.hex_e5.hex_1d.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_FormValueFiniteInfiniteFactorization
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_7b.hex_51.Thm_GlobalTheory_FormVal_form_fin_inf_of
+import Theorems.hex_49.hex_3c.Thm_GlobalTheory_T_baseTupleGoodForm_values_bounded_by_classSum
+import Theorems.hex_7a.hex_25.Thm_GlobalTheory_T_integralGoodForm_values_mem_scaledDualWeylLattice
+import Theorems.hex_c2.hex_b1.Thm_GlobalTheory_T_kernelLossBound_nonneg_and_level_card_le_exp
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Datum Formalism.IndefR.Links Formalism.L2.DIV
+open IsDedekindDomain NumberField Matrix GlobalTheory.ChiGrid GlobalTheory.FunObj GlobalTheory.RowTest GlobalTheory.RowClaim GlobalTheory.TestLat GlobalTheory.SumSize
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.FormVal
+namespace GlobalTheory.FormVal
+theorem _root_.solution : _root_.GlobalTheory.FunPr.ThetaLocalInputs → FinFormK ∧ InfFormK := fun _ =>
+  form_fin_inf_of GlobalTheory.T.integralGoodForm_values_mem_scaledDualWeylLattice GlobalTheory.T.baseTupleGoodForm_values_bounded_by_classSum GlobalTheory.T.kernelLossBound_nonneg_and_level_card_le_exp
+end GlobalTheory.FormVal

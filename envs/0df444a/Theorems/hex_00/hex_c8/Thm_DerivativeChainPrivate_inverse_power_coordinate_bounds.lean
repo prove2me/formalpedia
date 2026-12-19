@@ -9,7 +9,7 @@
 -- statement:
 --   For natural $q$ and $z=x+iy$ with $x,y>0$, $|\Re(z^{-q-1})/x|\le x^{-q-2}$ and $|\Im(z^{-q-1})/y|\le(q+1)x^{-q-2}$.
 -- source:
---   Preserved formal source snapshot /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/sixth_power/join78/InversePowerCoordinates.lean, lines 8-59, SHA-256 0ba4ed1f230fc8ee6c4a7f6f64180cc1c8fa9bd50285e1f1e157b75ef4c79286.
+--   Preserved formal source snapshot submission_sync/new_formal/sixth_power/join78/InversePowerCoordinates.lean, lines 8-59, SHA-256 0ba4ed1f230fc8ee6c4a7f6f64180cc1c8fa9bd50285e1f1e157b75ef4c79286.
 
 import Mathlib
 import Definitions.hex_68.hex_b9.Def_DerivativeChainPrivate_foundations

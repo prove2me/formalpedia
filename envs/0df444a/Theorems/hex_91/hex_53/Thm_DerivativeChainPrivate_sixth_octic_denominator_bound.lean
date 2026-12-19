@@ -9,7 +9,7 @@
 -- statement:
 --   Use the exact fixed certificate functions $P_8,R_8,T_8$, odd polynomial $p_8$, tail $t_8$, full error $e_8=p_8+t_8$ and correction $E_8$ from the definition bundles. For every complex argument satisfying $|u|\le3/10$, $\sqrt{R_8(u)}+P_8(u)\ne0$ and $|1/(\sqrt{R_8(u)}+P_8(u))|\le5$.
 -- source:
---   Preserved formal source snapshot /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/sixth_power/join78/SixthOcticSlit.lean, lines 104-118, SHA-256 67aa5d06279bc377e130819f0739f653fc81e4fafeb8c7801b850a9493fb8e62.
+--   Preserved formal source snapshot submission_sync/new_formal/sixth_power/join78/SixthOcticSlit.lean, lines 104-118, SHA-256 67aa5d06279bc377e130819f0739f653fc81e4fafeb8c7801b850a9493fb8e62.
 
 import Mathlib
 import Definitions.hex_26.hex_8a.Def_DerivativeChainPrivate_SixthOcticAlgebra

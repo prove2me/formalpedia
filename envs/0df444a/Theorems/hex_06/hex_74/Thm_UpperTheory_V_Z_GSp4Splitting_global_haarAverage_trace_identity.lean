@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_74.Thm_UpperTheory_V_Z_GSp4Splitting_global_haarAverage_trace_identity
 -- name    : UpperTheory.V.Z.GSp4Splitting.global_haarAverage_trace_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:34.681142+00:00
 -- url     : https://prove2.me/theorems/06740680-0f10-50b2-8a91-d7bab673d922

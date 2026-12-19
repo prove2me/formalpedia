@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_b2.Thm_GlobalTheory_T_kollarTwoPointSeparation_of_nadelVanishing
 -- name    : GlobalTheory.T.kollarTwoPointSeparation_of_nadelVanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T04:25:20.801308+00:00
 -- url     : https://prove2.me/theorems/8cb261e3-4a65-5c8d-b243-a6fe2b6a23c9

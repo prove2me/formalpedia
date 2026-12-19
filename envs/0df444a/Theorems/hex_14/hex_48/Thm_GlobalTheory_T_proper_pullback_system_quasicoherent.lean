@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_48.Thm_GlobalTheory_T_proper_pullback_system_quasicoherent
 -- name    : GlobalTheory.T.proper_pullback_system_quasicoherent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:31.279024+00:00
 -- url     : https://prove2.me/theorems/1448895c-e04e-5e34-b978-7df10ed77182

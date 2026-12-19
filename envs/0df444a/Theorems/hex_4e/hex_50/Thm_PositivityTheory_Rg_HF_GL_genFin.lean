@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_50.Thm_PositivityTheory_Rg_HF_GL_genFin
 -- name    : PositivityTheory.Rg.HF.GL.genFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:30:17.459502+00:00
 -- url     : https://prove2.me/theorems/4e50071a-0ef4-5361-97ff-4a52a16aaac9

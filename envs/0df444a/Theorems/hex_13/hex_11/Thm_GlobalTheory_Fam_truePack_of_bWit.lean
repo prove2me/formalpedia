@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_11.Thm_GlobalTheory_Fam_truePack_of_bWit
 -- name    : GlobalTheory.Fam.truePack_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:02:41.164229+00:00
 -- url     : https://prove2.me/theorems/13112165-8b03-5ced-8948-c90ff0c16c4f

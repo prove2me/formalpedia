@@ -2079,7 +2079,7 @@
 {"parent": "NetPriceDisc.Random.lemma_5_2", "child": "NetPriceDisc_Random_Model", "via": ["solution", "statement"]}
 {"parent": "NetPriceDisc.Random.lemma_5_3", "child": "NetPriceDisc_Random_Model", "via": ["solution", "statement"]}
 {"parent": "NetPriceDisc.Random.lemma_5_5_i", "child": "NetPriceDisc_Random_Model", "via": ["solution", "statement"]}
-{"parent": "NetPriceDisc.Random.lemma_5_5_ii", "child": "NetPriceDisc_Random_Model", "via": ["statement"]}
+{"parent": "NetPriceDisc.Random.lemma_5_5_ii", "child": "NetPriceDisc_Random_Model", "via": ["solution", "statement"]}
 {"parent": "NetPriceDisc.Random.theorem_5_1", "child": "NetPriceDisc.Random.eq_14", "via": ["solution"]}
 {"parent": "NetPriceDisc.Random.theorem_5_1", "child": "NetPriceDisc.Random.eq_29", "via": ["solution"]}
 {"parent": "NetPriceDisc.Random.theorem_5_1", "child": "NetPriceDisc.Random.footnote_6", "via": ["solution"]}

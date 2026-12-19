@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_0a.Thm_PositivityTheory_RgGu_NR_nuPair
 -- name    : PositivityTheory.RgGu.NR.nuPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:56:00.100541+00:00
 -- url     : https://prove2.me/theorems/c90ab0be-cdeb-5642-8912-a2504ecfb273

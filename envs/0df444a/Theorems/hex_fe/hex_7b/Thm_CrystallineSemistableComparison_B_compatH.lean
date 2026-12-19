@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_7b.Thm_CrystallineSemistableComparison_B_compatH
 -- name    : CrystallineSemistableComparison.B.compatH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:39:52.209374+00:00
 -- url     : https://prove2.me/theorems/fe7bcaf9-fa83-5867-ba06-dd37fbcae56e

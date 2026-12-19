@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_5a.Thm_PositivityTheory_Groth_GrothendieckPhiBijection_msupp_seg
 -- name    : PositivityTheory.Groth.GrothendieckPhiBijection.msupp_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:32:22.625651+00:00
 -- url     : https://prove2.me/theorems/7f5ad1e8-4c0c-506a-b6fc-65ddeb5a86f1

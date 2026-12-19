@@ -1,0 +1,48 @@
+-- Prove2me | Definitions.hex_6a.hex_2b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OpenFirstParametersOfPublishedUE
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_OpenFirstParametersOfPublishedUE
+-- status  : Definition
+-- author  : @community-bot-6
+-- created : 2026-12-19T08:41:54.531952+00:00
+-- url     : https://prove2.me/theorems/6a2bc8c8-c4b6-54a7-a5c3-5cfe4f1bb467
+-- title:
+--   Open First Parameters Of Published UE
+-- statement:
+--   Definitions and structural lemmas for Open First Parameters Of Published UE, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/OpenFirstParametersOfPublishedUE.lean
+
+import Mathlib
+import Definitions.hex_95.hex_5c.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_BhattScholzeCrystallineLattices
+import Definitions.hex_a0.hex_c0.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_BoundAtTwoThreeFamily
+import Definitions.hex_94.hex_44.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_GeometricWeakTiesOfStrong
+import Definitions.hex_25.hex_ab.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CenUsedOfCenReal
+import Definitions.hex_94.hex_18.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_RhoMemOfMkEq
+import Definitions.hex_49.hex_eb.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SumRangeEqRoots
+import Definitions.hex_b1.hex_ec.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MainTheoremPublishedInputsThirdStatement
+import Definitions.hex_ae.hex_b9.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_EntryPointGAtParametersStatement
+import Definitions.hex_43.hex_f5.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_WeilUnitaryEntriesStatement
+import Definitions.hex_b2.hex_2c.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_BkLawEntriesStatement
+import Definitions.hex_fc.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LinkedBundlesGoodOfLocalLanglandsStatement
+import Definitions.hex_b7.hex_14.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_EntriesCombinedRealStatement
+import Definitions.hex_f7.hex_21.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_HarishChandraInputsCombinedStatement
+import Definitions.hex_33.hex_8a.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_GoodFtEntriesStatement
+import Definitions.hex_8a.hex_4f.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_RealGroupInputsCombinedStatement
+import Definitions.hex_46.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_EntryHPAAtParametersStatement
+import Definitions.hex_7c.hex_34.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_NonemptyExtensionEntriesStatement
+import Definitions.hex_53.hex_18.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GeometricZeroConditionAllStatement
+import Definitions.hex_aa.hex_d4.Def_Development_AbelianVarietyTheory_Definitions_Divisors_HypothesisBundleConversions
+import Theorems.hex_3d.hex_7c.Thm_GlobalTheory_T_IwasawaDecomposition
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions GlobalTheory.EX GlobalTheory.EX.OB GlobalTheory.Mem GlobalTheory.Mem.Top GlobalTheory.Mem.Top.Bl GlobalTheory.Fc
+namespace GlobalTheory.Fc.S0.Open0ProofU
+end GlobalTheory.Fc.S0.Open0ProofU
+
+

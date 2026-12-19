@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_fa.Thm_GlobalTheory_CompanionTheory_Ar_Flat_finConst_of_all_hosts
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.finConst_of_all_hosts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:02:54.255802+00:00
 -- url     : https://prove2.me/theorems/1dfa5582-4ffe-5222-a955-772a4a397d03

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_a2.Thm_PositivityTheory_RgUd_Exp_Move2_moveFirst
 -- name    : PositivityTheory.RgUd.Exp.Move2.moveFirst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:48:27.404637+00:00
 -- url     : https://prove2.me/theorems/c8a2fbc8-0f1e-55b4-bcc4-bc8ec81a96a9

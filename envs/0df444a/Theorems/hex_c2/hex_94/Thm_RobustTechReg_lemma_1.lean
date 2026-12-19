@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_94.Thm_RobustTechReg_lemma_1
 -- name    : RobustTechReg.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:49:20.381834+00:00
 -- url     : https://prove2.me/theorems/c2940f18-f238-5bba-97bb-1db4653f0cf6

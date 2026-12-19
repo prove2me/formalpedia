@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_9b.Thm_GlobalTheory_CompanionTheory_GE_step_integral
 -- name    : GlobalTheory.CompanionTheory.GE.step_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:27:26.877309+00:00
 -- url     : https://prove2.me/theorems/af9b1e42-8ab7-5e74-9b73-350581ca099f

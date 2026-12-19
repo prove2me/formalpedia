@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_bc.Thm_GlobalTheory_CompanionTheory_FinitePart_enoughCompact_Rcusp
 -- name    : GlobalTheory.CompanionTheory.FinitePart.enoughCompact_Rcusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:24:15.280146+00:00
 -- url     : https://prove2.me/theorems/88bcd4d5-319f-559b-b2f5-7004b2784781

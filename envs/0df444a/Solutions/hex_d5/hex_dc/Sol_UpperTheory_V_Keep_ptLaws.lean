@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for UpperTheory.V.Keep.ptLaws
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-19T03:03:02.514489+00:00
+-- url     : https://prove2.me/submissions/69360d07-f571-44b9-be0a-73e48782d296
+
+import Definitions.hex_aa.hex_a4.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_UpperTriangularPlaces_NormalValuationBounds_ValLtOneIff
+import Definitions.hex_b5.hex_f1.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_UpperTriangularPlaces_NormalValuationBounds_InfCyc
+import Definitions.hex_92.hex_e6.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_UpperTriangularPlaces_NormalValuationBounds_NeOfPair
+import Definitions.hex_0f.hex_99.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_UpperTriangularPlaces_NormalValuationBounds_MemDec
+import Definitions.hex_a1.hex_47.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_UpperTriangularPlaces_NormalValuationBounds_UpTri
+import Definitions.hex_3a.hex_db.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_UpperTriangularPlaces_NormalValuationBounds_ExistsNormal
+import Definitions.hex_5b.hex_5c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_UpperTriangularPlaces_NormalValuationBounds_CharpolyScalar
+import Definitions.hex_54.hex_0b.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_UpperTriangularPlaces_NormalValuationBounds_CommLeRbar
+import Definitions.hex_75.hex_3f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_UpperTriangularPlaces_PtLaws
+import Theorems.hex_65.hex_f1.Thm_UpperTheory_V_Keep_flagF
+import Theorems.hex_df.hex_10.Thm_UpperTheory_V_Keep_flagQ
+import Theorems.hex_47.hex_4d.Thm_UpperTheory_V_Keep_ineOf
+import Theorems.hex_60.hex_10.Thm_UpperTheory_V_Keep_ineQ
+import Theorems.hex_49.hex_8b.Thm_UpperTheory_V_Keep_infCyc
+import Theorems.hex_2a.hex_74.Thm_UpperTheory_V_Keep_ptLaws_of
+import Theorems.hex_54.hex_18.Thm_UpperTheory_V_Keep_unlF
+import Theorems.hex_23.hex_45.Thm_UpperTheory_V_Keep_unlL
+import Theorems.hex_89.hex_4b.Thm_UpperTheory_V_Keep_upTri
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+namespace UpperTheory.V.Keep
+theorem _root_.solution : UpperTheory.V.Keep.PtLaws :=
+  UpperTheory.V.Keep.ptLaws_of UpperTheory.V.Keep.flagF UpperTheory.V.Keep.infCyc UpperTheory.V.Keep.unlF UpperTheory.V.Keep.unlL UpperTheory.V.Keep.upTri UpperTheory.V.Keep.flagQ UpperTheory.V.Keep.ineOf UpperTheory.V.Keep.ineQ
+end UpperTheory.V.Keep

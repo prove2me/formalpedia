@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_8a.Thm_GlobalTheory_RgGu_reorder
 -- name    : GlobalTheory.RgGu.reorder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:43:47.636749+00:00
 -- url     : https://prove2.me/theorems/9d8a8312-4cb6-5f6b-881d-a03e59714c26

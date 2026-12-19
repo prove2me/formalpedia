@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ad.Thm_PositivityTheory_Pf1_CLGD_K_LocalParameterTwist_charpoly_eq_at
 -- name    : PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.charpoly_eq_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:42:51.866065+00:00
 -- url     : https://prove2.me/theorems/74adcd04-6041-5376-8336-182777262148

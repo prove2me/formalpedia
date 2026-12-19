@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_51.Thm_GlobalTheory_NLink_splitPrime_hyps
 -- name    : GlobalTheory.NLink.splitPrime_hyps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:03:30.565215+00:00
 -- url     : https://prove2.me/theorems/1d51a02e-a863-5d94-9e6b-5f261288869a

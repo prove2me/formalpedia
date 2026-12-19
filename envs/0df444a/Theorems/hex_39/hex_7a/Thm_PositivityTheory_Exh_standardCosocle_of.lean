@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7a.Thm_PositivityTheory_Exh_standardCosocle_of
 -- name    : PositivityTheory.Exh.standardCosocle_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:55:30.576928+00:00
 -- url     : https://prove2.me/theorems/397ae4db-d057-5a97-90a4-054485964208

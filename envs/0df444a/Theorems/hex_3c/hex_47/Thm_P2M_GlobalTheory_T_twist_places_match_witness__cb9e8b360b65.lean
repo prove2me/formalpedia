@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_47.Thm_P2M_GlobalTheory_T_twist_places_match_witness__cb9e8b360b65
 -- name    : P2M_GlobalTheory_T_twist_places_match_witness__cb9e8b360b65
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:51.071403+00:00
 -- url     : https://prove2.me/theorems/3c470eac-475e-5d74-8b79-b5886bc4eda0

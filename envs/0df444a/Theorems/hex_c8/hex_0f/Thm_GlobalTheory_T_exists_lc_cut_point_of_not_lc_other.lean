@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_0f.Thm_GlobalTheory_T_exists_lc_cut_point_of_not_lc_other
 -- name    : GlobalTheory.T.exists_lc_cut_point_of_not_lc_other
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T02:22:31.065473+00:00
 -- url     : https://prove2.me/theorems/c80f6d3e-60ff-54e5-8dee-b166bac1b54c

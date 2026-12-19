@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_8f.hex_c4.Thm_CVQKD_Resolution_pairSectorProjection_normalizedCoherent
+-- name    : CVQKD.Resolution.pairSectorProjection_normalizedCoherent
+-- status  : Proved
+-- author  : @Anthony Leverrier
+-- created : 2026-12-19T08:15:03.988581+00:00
+-- url     : https://prove2.me/theorems/8fc43864-98d7-5104-b071-dbd8303fc8da
+-- title:
+--   pair Sector Projection normalized Coherent (Resolution.SectorProjection)
+-- statement:
+--   In the `CVQKD.Resolution.SectorProjection` component of *Anthony Leverrier, "Finite-key security of discrete-modulation CVQKD", Lean 4 release aleverrier/dm-cvqkd@e5494b5467b6*, this theorem (`CVQKD.Resolution.pairSectorProjection_normalizedCoherent`) establishes the formalized property **pair Sector Projection normalized Coherent** within the phase-space resolution of the identity and coherent-state integration formulas framework.
+--
+--   It serves as a verified dependency in the end-to-end proof of `CVQKD.Discrete.Tests.radial_covariance_security` and `CVQKD.Discrete.Tests.refined_security` (topological level 2, importing 6 definition bundles and 2 child platform theorems).
+--
+--   **Formalization Note:** Formalized verbatim as `CVQKD.Resolution.pairSectorProjection_normalizedCoherent` from `aleverrier/dm-cvqkd` at commit `e5494b5467b6fa07980dbcdc03ee4e838f9ba84f` (signature: `theorem CVQKD.Resolution.pairSectorProjection_normalizedCoherent (n : ℕ) (hn : 0 < n) (A : ParameterMatrix) (hA : A ∈ matrixBall) (k : ℕ) : pairSectorProjection n k (normalizedCoherent n A) = normalizedSector n k A`). Research proposed and directed by Anthony Leverrier; proof developed and formalized in Lean 4 by OpenAI's AI assistant; migrated to Prove2.me (including pure-Mathlib replacement of internal Physlib/QuantumInfo proof helpers) and verified by Antigravity.
+-- source:
+--   Anthony Leverrier, "Finite-key security of discrete-modulation CVQKD", Lean 4 release aleverrier/dm-cvqkd@e5494b5467b6; https://github.com/aleverrier/dm-cvqkd/blob/e5494b5467b6fa07980dbcdc03ee4e838f9ba84f/formal/CVQKD/Resolution/SectorProjection.lean#L61-L70
+
+import Definitions.hex_0b.hex_19.Def_CVQKD_Fock_Coherent
+import Definitions.hex_4a.hex_5a.Def_CVQKD_Fock_FiniteCoherent
+import Definitions.hex_0d.hex_4b.Def_CVQKD_Fock_Occupation
+import Definitions.hex_7e.hex_81.Def_CVQKD_Fock_Spectrum
+import Definitions.hex_df.hex_24.Def_CVQKD_Resolution_SectorProjection
+import Definitions.hex_32.hex_ae.Def_CVQKD_Resolution_Sectors
+
+noncomputable section
+open scoped BigOperators ComplexOrder
+open MvPolynomial
+open CVQKD
+open CVQKD.Resolution
+open CVQKD.Fock
+
+theorem CVQKD.Resolution.pairSectorProjection_normalizedCoherent (n : ℕ) (hn : 0 < n) (A : ParameterMatrix)
+    (hA : A ∈ matrixBall) (k : ℕ) :
+    pairSectorProjection n k (normalizedCoherent n A) = normalizedSector n k A := by sorry

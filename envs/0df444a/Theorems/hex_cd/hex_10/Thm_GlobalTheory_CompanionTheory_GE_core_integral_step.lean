@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_10.Thm_GlobalTheory_CompanionTheory_GE_core_integral_step
 -- name    : GlobalTheory.CompanionTheory.GE.core_integral_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:36.119992+00:00
 -- url     : https://prove2.me/theorems/cd10a027-bd2d-5c28-af99-8a52e7d7539f

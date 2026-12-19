@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_cc.Thm_GlobalTheory_DownLift_nonvanishing_of_down_lift
 -- name    : GlobalTheory.DownLift.nonvanishing_of_down_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:55:25.027921+00:00
 -- url     : https://prove2.me/theorems/d4cc6b33-4507-5652-898b-d45758b12835

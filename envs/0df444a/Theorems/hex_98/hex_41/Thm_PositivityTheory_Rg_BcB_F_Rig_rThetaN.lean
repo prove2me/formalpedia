@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_41.Thm_PositivityTheory_Rg_BcB_F_Rig_rThetaN
 -- name    : PositivityTheory.Rg.BcB.F.Rig.rThetaN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:46:20.112484+00:00
 -- url     : https://prove2.me/theorems/98415362-3d58-5b8b-aec7-5eef6affd9a6

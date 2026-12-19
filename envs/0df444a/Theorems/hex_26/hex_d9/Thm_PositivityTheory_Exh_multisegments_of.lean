@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d9.Thm_PositivityTheory_Exh_multisegments_of
 -- name    : PositivityTheory.Exh.multisegments_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:55:55.137088+00:00
 -- url     : https://prove2.me/theorems/26d9e2e1-4eb2-5547-bbc4-42c7c0fe6111

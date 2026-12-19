@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_df.Thm_CompanionTheory_PfEss_Zc2_cs_reorderord
 -- name    : CompanionTheory.PfEss.Zc2.cs_reorderord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:21:09.520598+00:00
 -- url     : https://prove2.me/theorems/38dfe411-4602-58b7-b713-bd343f839f27

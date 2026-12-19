@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ba.Thm_DiscreteGroups_T1_G_CP_orthAct_holds
 -- name    : DiscreteGroups.T1.G.CP.orthAct_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:17.138339+00:00
 -- url     : https://prove2.me/theorems/2ebaf22a-56d9-519e-994c-0615dbbdc4d5

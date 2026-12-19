@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5d.Thm_ARTreeCover_observation_1
 -- name    : ARTreeCover.observation_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T20:56:31.662348+00:00
 -- url     : https://prove2.me/theorems/015d1ee1-a4a7-4c71-b988-c15fea7fa6fe

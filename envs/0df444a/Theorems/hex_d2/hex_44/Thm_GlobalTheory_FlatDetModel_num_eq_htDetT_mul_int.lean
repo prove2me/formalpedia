@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_44.Thm_GlobalTheory_FlatDetModel_num_eq_htDetT_mul_int
 -- name    : GlobalTheory.FlatDetModel.num_eq_htDetT_mul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T07:37:50.783484+00:00
 -- url     : https://prove2.me/theorems/d24498d9-c9ea-57cf-a249-233d619dd847

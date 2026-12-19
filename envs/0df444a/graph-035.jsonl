@@ -43777,30 +43777,30 @@
 {"parent": "PolynomialPackingMM_IntegerRecursion_PackingOperations", "child": "PolynomialPackingMM_IntegerRecursion_Packing", "via": ["statement"]}
 {"parent": "PolynomialPackingMM_IntegerRecursion_RecursiveCompiler", "child": "PolynomialPackingMM_IntegerRecursion_IntegerProgram", "via": ["statement"]}
 {"parent": "PolynomialSampling137.OneThird.Supplement.lemma_10", "child": "PolynomialSampling137_OneThird_Supplement_BinaryFields", "via": ["statement"]}
-{"parent": "PolynomialSampling137.OneThird.Supplement.lemma_14", "child": "PolynomialSampling137_OneThird_Supplement_FlatSources", "via": ["statement"]}
-{"parent": "PolynomialSampling137.OneThird.Supplement.lemma_15", "child": "PolynomialSampling137_OneThird_Supplement_FlatSources", "via": ["statement"]}
-{"parent": "PolynomialSampling137.OneThird.Supplement.lemma_18", "child": "PolynomialSampling137_OneThird_Supplement_FlatSources", "via": ["statement"]}
+{"parent": "PolynomialSampling137.OneThird.Supplement.lemma_14", "child": "PolynomialSampling137_OneThird_Supplement_FlatSources", "via": ["solution", "statement"]}
+{"parent": "PolynomialSampling137.OneThird.Supplement.lemma_15", "child": "PolynomialSampling137_OneThird_Supplement_FlatSources", "via": ["solution", "statement"]}
+{"parent": "PolynomialSampling137.OneThird.Supplement.lemma_18", "child": "PolynomialSampling137_OneThird_Supplement_FlatSources", "via": ["solution", "statement"]}
 {"parent": "PolynomialSampling137.OneThird.Supplement.lemma_27", "child": "PolynomialSampling137_OneThird_Supplement_BinaryFields", "via": ["statement"]}
-{"parent": "PolynomialSampling137.OneThird.Supplement.lemma_28", "child": "PolynomialSampling137_OneThird_Supplement_Circuits", "via": ["statement"]}
-{"parent": "PolynomialSampling137.OneThird.Supplement.lemma_29", "child": "PolynomialSampling137_OneThird_Supplement_Circuits", "via": ["statement"]}
-{"parent": "PolynomialSampling137.OneThird.Supplement.lemma_30", "child": "PolynomialSampling137_OneThird_Supplement_Circuits", "via": ["statement"]}
-{"parent": "PolynomialSampling137.OneThird.Supplement.lemma_9", "child": "PolynomialSampling137_OneThird_Supplement_FlatSources", "via": ["statement"]}
+{"parent": "PolynomialSampling137.OneThird.Supplement.lemma_28", "child": "PolynomialSampling137_OneThird_Supplement_Circuits", "via": ["solution", "statement"]}
+{"parent": "PolynomialSampling137.OneThird.Supplement.lemma_29", "child": "PolynomialSampling137_OneThird_Supplement_Circuits", "via": ["solution", "statement"]}
+{"parent": "PolynomialSampling137.OneThird.Supplement.lemma_30", "child": "PolynomialSampling137_OneThird_Supplement_Circuits", "via": ["solution", "statement"]}
+{"parent": "PolynomialSampling137.OneThird.Supplement.lemma_9", "child": "PolynomialSampling137_OneThird_Supplement_FlatSources", "via": ["solution", "statement"]}
 {"parent": "PolynomialSampling137.OneThird.Supplement.proposition_26", "child": "PolynomialSampling137_OneThird_Supplement_BinaryFields", "via": ["statement"]}
 {"parent": "PolynomialSampling137.OneThird.Supplement.proposition_26", "child": "PolynomialSampling137_OneThird_Supplement_Circuits", "via": ["statement"]}
 {"parent": "PolynomialSampling137.OneThird.Supplement.theorem_12", "child": "PolynomialSampling137_OneThird_Supplement_Multiscale", "via": ["statement"]}
 {"parent": "PolynomialSampling137.OneThird.Supplement.theorem_16", "child": "PolynomialSampling137_OneThird_Supplement_FlatSources", "via": ["statement"]}
 {"parent": "PolynomialSampling137.OneThird.Supplement.theorem_19", "child": "PolynomialSampling137_OneThird_Supplement_FlatSources", "via": ["statement"]}
 {"parent": "PolynomialSampling137.OneThird.Supplement.theorem_22", "child": "PolynomialSampling137_OneThird_Supplement_InverseConstructor", "via": ["statement"]}
-{"parent": "PolynomialSampling137.OneThird.Supplement.theorem_23", "child": "PolynomialSampling137_OneThird_Supplement_Circuits", "via": ["statement"]}
+{"parent": "PolynomialSampling137.OneThird.Supplement.theorem_23", "child": "PolynomialSampling137_OneThird_Supplement_Circuits", "via": ["solution", "statement"]}
 {"parent": "PolynomialSampling137.OneThird.Supplement.theorem_32", "child": "PolynomialSampling137_OneThird_Supplement_BinaryFields", "via": ["statement"]}
-{"parent": "PolynomialSampling137.OneThird.eq_10", "child": "PolynomialSampling137_OneThird_FiniteProbability", "via": ["statement"]}
+{"parent": "PolynomialSampling137.OneThird.eq_10", "child": "PolynomialSampling137_OneThird_FiniteProbability", "via": ["solution", "statement"]}
 {"parent": "PolynomialSampling137.OneThird.eq_9", "child": "PolynomialSampling137_OneThird_FiniteProbability", "via": ["solution", "statement"]}
 {"parent": "PolynomialSampling137.OneThird.lemma_2", "child": "PolynomialSampling137_OneThird_AffineCubes", "via": ["solution", "statement"]}
-{"parent": "PolynomialSampling137.OneThird.one_third_product_separation", "child": "PolynomialSampling137_OneThird_BooleanSources", "via": ["statement"]}
-{"parent": "PolynomialSampling137.OneThird.one_third_product_separation", "child": "PolynomialSampling137_OneThird_FiniteProbability", "via": ["statement"]}
+{"parent": "PolynomialSampling137.OneThird.one_third_product_separation", "child": "PolynomialSampling137_OneThird_BooleanSources", "via": ["solution", "statement"]}
+{"parent": "PolynomialSampling137.OneThird.one_third_product_separation", "child": "PolynomialSampling137_OneThird_FiniteProbability", "via": ["solution", "statement"]}
 {"parent": "PolynomialSampling137.OneThird.theorem_1", "child": "PolynomialSampling137_OneThird_BooleanSources", "via": ["statement"]}
-{"parent": "PolynomialSampling137.OneThird.theorem_3", "child": "PolynomialSampling137_OneThird_AffineCubes", "via": ["statement"]}
-{"parent": "PolynomialSampling137.OneThird.theorem_3", "child": "PolynomialSampling137_OneThird_FiniteProbability", "via": ["statement"]}
+{"parent": "PolynomialSampling137.OneThird.theorem_3", "child": "PolynomialSampling137_OneThird_AffineCubes", "via": ["solution", "statement"]}
+{"parent": "PolynomialSampling137.OneThird.theorem_3", "child": "PolynomialSampling137_OneThird_FiniteProbability", "via": ["solution", "statement"]}
 {"parent": "PolynomialSampling137_OneThird_AffineCubes", "child": "PolynomialSampling137_OneThird_BooleanSources", "via": ["statement"]}
 {"parent": "PolynomialSampling137_OneThird_Supplement_BinaryFields", "child": "PolynomialSampling137_OneThird_Supplement_FlatSources", "via": ["statement"]}
 {"parent": "PolynomialSampling137_OneThird_Supplement_BitAlgorithms", "child": "CookPvsNP_StackModel", "via": ["statement"]}
@@ -88190,10 +88190,10 @@
 {"parent": "ProcessingNetworks.PacketNetworks.schedule_usage_lipschitz", "child": "ProcessingNetworks_PacketNetworks_ProcessesAndFluidModel", "via": ["solution", "statement"]}
 {"parent": "ProcessingNetworks.PacketNetworks.stability_implies_subcritical", "child": "ProcessingNetworks_PacketNetworks_MarkovianPolicy", "via": ["solution", "statement"]}
 {"parent": "ProcessingNetworks.PacketNetworks.stability_implies_subcritical", "child": "ProcessingNetworks_PacketNetworks_SubcriticalRegion", "via": ["solution", "statement"]}
-{"parent": "ProcessingNetworks.PathCompact.corollary_A_9", "child": "ProcessingNetworks_PathCompact_ConvergesUOC", "via": ["statement"]}
-{"parent": "ProcessingNetworks.PathCompact.corollary_A_9", "child": "RBMSensitivity_IsRCLL", "via": ["statement"]}
-{"parent": "ProcessingNetworks.PathCompact.lemma_A_10", "child": "ProcessingNetworks_PathCompact_ConvergesUOC", "via": ["statement"]}
-{"parent": "ProcessingNetworks.PathCompact.lemma_A_10", "child": "RBMSensitivity_IsRCLL", "via": ["statement"]}
+{"parent": "ProcessingNetworks.PathCompact.corollary_A_9", "child": "ProcessingNetworks_PathCompact_ConvergesUOC", "via": ["solution", "statement"]}
+{"parent": "ProcessingNetworks.PathCompact.corollary_A_9", "child": "RBMSensitivity_IsRCLL", "via": ["solution", "statement"]}
+{"parent": "ProcessingNetworks.PathCompact.lemma_A_10", "child": "ProcessingNetworks_PathCompact_ConvergesUOC", "via": ["solution", "statement"]}
+{"parent": "ProcessingNetworks.PathCompact.lemma_A_10", "child": "RBMSensitivity_IsRCLL", "via": ["solution", "statement"]}
 {"parent": "ProcessingNetworks.PathCompact.lemma_A_10_pointwise", "child": "ProcessingNetworks_PathCompact_ConvergesUOC", "via": ["solution", "statement"]}
 {"parent": "ProcessingNetworks.PathCompact.lemma_A_10_pointwise", "child": "RBMSensitivity_IsRCLL", "via": ["solution", "statement"]}
 {"parent": "ProcessingNetworks.PathCompact.lemma_A_11", "child": "ProcessingNetworks_PathCompact_ConvergesUOC", "via": ["solution", "statement"]}

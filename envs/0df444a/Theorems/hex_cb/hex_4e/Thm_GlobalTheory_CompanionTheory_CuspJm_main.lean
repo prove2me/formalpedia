@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4e.Thm_GlobalTheory_CompanionTheory_CuspJm_main
 -- name    : GlobalTheory.CompanionTheory.CuspJm.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:55:31.374797+00:00
 -- url     : https://prove2.me/theorems/cb4e87a8-c01b-565d-8e28-639134b97459

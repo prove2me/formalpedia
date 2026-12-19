@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_18.Thm_UpperTheory_N_at23_family_alt
 -- name    : UpperTheory.N.at23_family_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T01:37:52.69953+00:00
 -- url     : https://prove2.me/theorems/ba183cec-abf6-572c-ab85-f7b0f52ee7af

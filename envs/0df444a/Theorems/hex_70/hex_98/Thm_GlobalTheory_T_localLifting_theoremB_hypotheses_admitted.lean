@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_98.Thm_GlobalTheory_T_localLifting_theoremB_hypotheses_admitted
 -- name    : GlobalTheory.T.localLifting_theoremB_hypotheses_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:08:31.566484+00:00
 -- url     : https://prove2.me/theorems/7098b214-97ec-56dc-b49f-449a0c202a54

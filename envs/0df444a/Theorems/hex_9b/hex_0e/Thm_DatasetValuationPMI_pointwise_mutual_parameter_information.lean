@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_0e.Thm_DatasetValuationPMI_pointwise_mutual_parameter_information
 -- name    : DatasetValuationPMI.pointwise_mutual_parameter_information
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T18:06:33.971763+00:00
 -- url     : https://prove2.me/theorems/9b0eec19-301b-54b7-91ea-e0ece42cc682

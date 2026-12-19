@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_e7.Thm_GlobalTheory_T_parameter_of_discrete_series_ray_alt
 -- name    : GlobalTheory.T.parameter_of_discrete_series_ray_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T09:56:38.344919+00:00
 -- url     : https://prove2.me/theorems/cee711b7-edbb-5cfa-8ebd-d93e9aa2cf56

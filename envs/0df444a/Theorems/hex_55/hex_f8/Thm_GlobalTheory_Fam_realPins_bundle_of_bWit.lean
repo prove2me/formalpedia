@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_f8.Thm_GlobalTheory_Fam_realPins_bundle_of_bWit
 -- name    : GlobalTheory.Fam.realPins_bundle_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:46:02.781714+00:00
 -- url     : https://prove2.me/theorems/55f8b412-63f9-5b81-82b9-3e80ee7f75f0

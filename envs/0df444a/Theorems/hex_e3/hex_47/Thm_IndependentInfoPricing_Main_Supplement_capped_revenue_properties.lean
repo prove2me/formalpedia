@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_47.Thm_IndependentInfoPricing_Main_Supplement_capped_revenue_properties
 -- name    : IndependentInfoPricing.Main.Supplement.capped_revenue_properties
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T09:48:57.429211+00:00
 -- url     : https://prove2.me/theorems/e3470388-163a-44e6-9435-88a346814c67

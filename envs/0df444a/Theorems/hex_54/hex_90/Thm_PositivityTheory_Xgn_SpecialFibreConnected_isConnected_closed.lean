@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_90.Thm_PositivityTheory_Xgn_SpecialFibreConnected_isConnected_closed
 -- name    : PositivityTheory.Xgn.SpecialFibreConnected.isConnected_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:42:58.671312+00:00
 -- url     : https://prove2.me/theorems/5490c60f-7340-502c-95f7-9e20c75cad47

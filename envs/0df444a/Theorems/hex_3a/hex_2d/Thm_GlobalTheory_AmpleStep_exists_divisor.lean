@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_2d.Thm_GlobalTheory_AmpleStep_exists_divisor
 -- name    : GlobalTheory.AmpleStep.exists_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T00:42:48.016166+00:00
 -- url     : https://prove2.me/theorems/3a2df0db-0b7c-5498-9b39-ca0dd65bca99

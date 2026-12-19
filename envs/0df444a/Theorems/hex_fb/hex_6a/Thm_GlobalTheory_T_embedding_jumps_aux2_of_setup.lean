@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_6a.Thm_GlobalTheory_T_embedding_jumps_aux2_of_setup
 -- name    : GlobalTheory.T.embedding_jumps_aux2_of_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:35:29.442868+00:00
 -- url     : https://prove2.me/theorems/fb6a1297-a110-5a9d-b6fc-5c08e9455f00

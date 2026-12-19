@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c4.Thm_GlobalTheory_ExpTie_rows_big_alt
 -- name    : GlobalTheory.ExpTie.rows_big_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:10:16.99401+00:00
 -- url     : https://prove2.me/theorems/93c4497e-46fe-5d10-b239-d9d61fa1917a

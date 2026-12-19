@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_a0.Thm_GlobalTheory_Fam_realPins_of_bWit
 -- name    : GlobalTheory.Fam.realPins_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:00:52.563457+00:00
 -- url     : https://prove2.me/theorems/99a0d530-7b4f-5bd3-ba31-d587170248af

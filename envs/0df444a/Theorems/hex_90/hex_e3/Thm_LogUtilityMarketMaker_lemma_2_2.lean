@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e3.Thm_LogUtilityMarketMaker_lemma_2_2
 -- name    : LogUtilityMarketMaker.lemma_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:31:15.359714+00:00
 -- url     : https://prove2.me/theorems/90e32468-9b3c-55b0-856f-44cbb7fe2f16

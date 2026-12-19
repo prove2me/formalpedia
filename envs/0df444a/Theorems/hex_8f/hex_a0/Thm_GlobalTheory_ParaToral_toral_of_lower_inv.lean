@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_a0.Thm_GlobalTheory_ParaToral_toral_of_lower_inv
 -- name    : GlobalTheory.ParaToral.toral_of_lower_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T09:14:27.584829+00:00
 -- url     : https://prove2.me/theorems/8fa06bfc-28aa-51fb-a7be-f0c9dffa1d25

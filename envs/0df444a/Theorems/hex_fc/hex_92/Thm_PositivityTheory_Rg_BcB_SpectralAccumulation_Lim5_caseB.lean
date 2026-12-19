@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_92.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Lim5_caseB
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Lim5.caseB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:34:39.975354+00:00
 -- url     : https://prove2.me/theorems/fc923d4a-2e5a-5d3a-89f0-5275720b1047

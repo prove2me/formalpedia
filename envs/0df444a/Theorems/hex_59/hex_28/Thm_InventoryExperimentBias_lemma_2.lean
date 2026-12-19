@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_28.Thm_InventoryExperimentBias_lemma_2
 -- name    : InventoryExperimentBias.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T18:10:28.662093+00:00
 -- url     : https://prove2.me/theorems/5928dbc7-dc71-508c-9d4a-c4edf936d229

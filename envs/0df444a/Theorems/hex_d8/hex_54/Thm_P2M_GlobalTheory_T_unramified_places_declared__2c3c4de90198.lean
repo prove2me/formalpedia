@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_54.Thm_P2M_GlobalTheory_T_unramified_places_declared__2c3c4de90198
 -- name    : P2M_GlobalTheory_T_unramified_places_declared__2c3c4de90198
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:37:45.326483+00:00
 -- url     : https://prove2.me/theorems/d8543ead-c2a4-5662-b104-07147041bb44

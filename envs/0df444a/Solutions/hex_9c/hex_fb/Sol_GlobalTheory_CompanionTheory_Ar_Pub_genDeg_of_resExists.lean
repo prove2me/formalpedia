@@ -1,0 +1,70 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.Ar.Pub.genDeg_of_resExists
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-19T06:18:02.899641+00:00
+-- url     : https://prove2.me/submissions/a7b4c4b4-5dac-47c3-aa11-425449b1e01b
+
+import Mathlib
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed
+import Definitions.hex_23.hex_f7.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt
+import Definitions.hex_be.hex_7b.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRes
+import Definitions.hex_f8.hex_01.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement
+import Definitions.hex_6d.hex_8a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_RationalSections_ThmISt
+import Definitions.hex_3b.hex_84.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MixedFieldContraction_ContractMixedFieldStatement
+import Definitions.hex_17.hex_d9.Def_P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__PoincareLelong_e61d89ea90cf58ae
+import Definitions.hex_17.hex_09.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PFCoord
+import Definitions.hex_a6.hex_d8.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_GenDeg
+import Definitions.hex_09.hex_af.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ChangeOfModel
+import Definitions.hex_1b.hex_4d.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ExistsUnique
+import Definitions.hex_ab.hex_cc.Def_GroundTheory_HeightsAndTheta_Heights_Intersections_PullWMemFibre
+import Definitions.hex_90.hex_3d.Def_GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly
+import Definitions.hex_8f.hex_3d.Def_GroundTheory_HeightsAndTheta_Heights_SemipositiveHeights_SemilocResidueDegOfFibreIncomp
+import Definitions.hex_88.hex_5a.Def_GroundTheory_HeightsAndTheta_Heights_SemipositiveHeights_FibreIncomp
+import Definitions.hex_d7.hex_96.Def_GroundTheory_HeightsAndTheta_Heights_SemipositiveHeights_PtsIntegrable
+import Definitions.hex_29.hex_0c.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_NumbersDVRC3ResidualContractionComponent
+import Definitions.hex_f3.hex_f4.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FibreDim
+import Definitions.hex_88.hex_6c.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_DegreeAndCoordinatesOfResolution
+import Theorems.hex_0a.hex_4c.Thm_GlobalTheory_CompanionTheory_Ar_Giv_fibreDim
+import Theorems.hex_44.hex_78.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_chart_norm_count_28b5a472e049
+import Theorems.hex_e7.hex_b2.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_FibreIncomp_full_2582686f02d6
+import Theorems.hex_df.hex_fd.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_PtsIntegrable_of_resExists_0c0b15db79e9
+import Theorems.hex_87.hex_7c.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_projDeg_all_ebe034e91fcf
+import Theorems.hex_9e.hex_23.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_semilocMaxIdeals_of_fibreIncomp_eb3ce2d3c673
+import Theorems.hex_05.hex_75.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_semilocResidueDeg_of_fibreIncomp_90199bbf521a
+import Theorems.hex_92.hex_b2.Thm_P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionCycle_of_remaining_4466388bdff7
+import Theorems.hex_7f.hex_3c.Thm_P2M_GroundTheory_Heights__Heights_Inter_IntersectionWithSection_proof_1a599d8bdc97
+import Theorems.hex_1c.hex_0c.Thm_P2M_GroundTheory_Heights__Heights_Inter_PullbackDegreeCount_of_remaining_c77cd15dc455
+import Theorems.hex_7d.hex_7d.Thm_P2M_GroundTheory_Heights__Heights_Inter_pullbackDensity_holds_full_a1eb90db1a4f
+import Theorems.hex_db.hex_90.Thm_P2M_GroundTheory_Heights__Heights_Inter_pullbackPushforward_holds_full_b0e4ddd24a31
+import Theorems.hex_3c.hex_a8.Thm_P2M_GroundTheory_Heights__Heights_Targets_GenDeg_of_pts_d1b6acffbdad
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Pub
+open GroundTheory.Heights₂.Heights
+namespace GlobalTheory.CompanionTheory.Ar.Pub
+theorem _root_.solution (hE : ReciprocityTheory.ChartRestriction.G.Geo.ResExistsStatement) :
+    ReciprocityTheory.ChartRestriction.G.AI.I4.GenDegStatement := by
+  have hPts : ReciprocityTheory.ChartRestriction.G.Geo.PtsIntegrableStatement :=
+    GroundTheory.Heights₂.Heights.ForSecondHalf.PtsIntegrable.of_resExists hE
+  have hFI : GroundTheory.Heights₂.Heights.Inter.FibreIncomp.Statement :=
+    GroundTheory.Heights₂.Heights.ForSecondHalf.FibreIncomp.full
+  have hFD : ReciprocityTheory.ChartRestriction.G.AI.I4.FibreDimStatement := GlobalTheory.CompanionTheory.Ar.Giv.fibreDim
+  have hSec : GroundTheory.Heights₂.Heights.Inter.IntersectionWithSection.Statement :=
+    GroundTheory.Heights₂.Heights.Inter.IntersectionWithSection.proof hE GroundTheory.Heights₂.Heights.Inter.pullbackPushforward_holds.full
+      (GroundTheory.Heights₂.Heights.Inter.PullbackDegreeCount.of_remaining
+        GroundTheory.Heights₂.Heights.AutoClose.chart_norm_count hFD)
+      GroundTheory.Heights₂.Heights.Inter.pullbackDensity_holds.full
+  have hCyc : GroundTheory.Heights₂.Heights.Inter.ArithmeticIntersectionCycle.Statement :=
+    GroundTheory.Heights₂.Heights.Inter.ArithmeticIntersectionCycle.of_remaining GroundTheory.Heights₂.Heights.ForSecondHalf.projDeg_all hFI
+      (GroundTheory.Heights₂.Heights.ForSecondHalf.semilocMaxIdeals_of_fibreIncomp hFI)
+      (GroundTheory.Heights₂.Heights.ForSecondHalf.semilocResidueDeg_of_fibreIncomp hFI hFD) hFD
+  exact GroundTheory.Heights₂.Heights.Targets.GenDeg.of_pts hPts hSec hCyc
+end GlobalTheory.CompanionTheory.Ar.Pub

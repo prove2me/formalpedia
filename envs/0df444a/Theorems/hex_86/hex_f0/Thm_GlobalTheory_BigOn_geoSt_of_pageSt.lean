@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f0.Thm_GlobalTheory_BigOn_geoSt_of_pageSt
 -- name    : GlobalTheory.BigOn.geoSt_of_pageSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:58:24.597216+00:00
 -- url     : https://prove2.me/theorems/86f05745-874f-5292-9836-bafdaeafb426

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ef.Thm_GroundTheory_PAdicHodge_ACris_isUnit_of_forall_galB_eq_mul
 -- name    : GroundTheory.PAdicHodge.ACris.isUnit_of_forall_galB_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:31:00.147759+00:00
 -- url     : https://prove2.me/theorems/2bef6d2d-8650-5a63-8f87-37254a42ca08

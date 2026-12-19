@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_69.Thm_GlobalTheory_PairStep_two_point_induction
 -- name    : GlobalTheory.PairStep.two_point_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T03:12:56.809733+00:00
 -- url     : https://prove2.me/theorems/8b69daec-808c-55c0-9459-07d96bb6d816

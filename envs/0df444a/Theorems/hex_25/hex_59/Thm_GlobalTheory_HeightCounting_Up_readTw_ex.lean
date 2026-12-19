@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_59.Thm_GlobalTheory_HeightCounting_Up_readTw_ex
 -- name    : GlobalTheory.HeightCounting.Up.readTw_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T23:52:09.71387+00:00
 -- url     : https://prove2.me/theorems/25592132-cff9-5020-912f-e9184b75e6f2

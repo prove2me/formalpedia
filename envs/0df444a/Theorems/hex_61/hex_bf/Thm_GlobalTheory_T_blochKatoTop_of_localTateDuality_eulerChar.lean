@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_bf.Thm_GlobalTheory_T_blochKatoTop_of_localTateDuality_eulerChar
 -- name    : GlobalTheory.T.blochKatoTop_of_localTateDuality_eulerChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:21.838618+00:00
 -- url     : https://prove2.me/theorems/61bf32ec-6c95-531c-88cc-c47c1ec6aba0

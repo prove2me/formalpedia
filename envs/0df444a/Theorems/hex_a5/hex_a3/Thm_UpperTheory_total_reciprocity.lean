@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a3.Thm_UpperTheory_total_reciprocity
 -- name    : UpperTheory.total_reciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T14:52:23.708493+00:00
 -- url     : https://prove2.me/theorems/a5a3ae01-db79-5459-a4ab-dd6148173246

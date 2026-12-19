@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_fd.Thm_UpperTheory_Lit_Full_data
 -- name    : UpperTheory.Lit.Full.data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:44:41.999695+00:00
 -- url     : https://prove2.me/theorems/c7fde53c-f786-5d69-a701-29148b2d7647

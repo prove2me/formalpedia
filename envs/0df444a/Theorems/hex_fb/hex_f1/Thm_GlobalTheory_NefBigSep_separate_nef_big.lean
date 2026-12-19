@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f1.Thm_GlobalTheory_NefBigSep_separate_nef_big
 -- name    : GlobalTheory.NefBigSep.separate_nef_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T04:04:47.357849+00:00
 -- url     : https://prove2.me/theorems/fbf12772-31dc-501b-9d8a-42d672b2ce3d

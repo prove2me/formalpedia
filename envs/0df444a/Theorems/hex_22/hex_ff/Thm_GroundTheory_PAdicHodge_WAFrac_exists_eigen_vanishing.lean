@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ff.Thm_GroundTheory_PAdicHodge_WAFrac_exists_eigen_vanishing
 -- name    : GroundTheory.PAdicHodge.WAFrac.exists_eigen_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-19T00:04:20.876906+00:00
 -- url     : https://prove2.me/theorems/22ff9580-add3-513f-bb74-f4aa1d2b44f0

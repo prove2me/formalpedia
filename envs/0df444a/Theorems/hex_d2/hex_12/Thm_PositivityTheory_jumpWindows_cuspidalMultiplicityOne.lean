@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_12.Thm_PositivityTheory_jumpWindows_cuspidalMultiplicityOne
 -- name    : PositivityTheory.jumpWindows.cuspidalMultiplicityOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:24.009283+00:00
 -- url     : https://prove2.me/theorems/d212c684-ef46-5997-947c-57e375935f93

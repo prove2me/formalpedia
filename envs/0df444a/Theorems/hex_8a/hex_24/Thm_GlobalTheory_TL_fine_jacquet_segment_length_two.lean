@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_24.Thm_GlobalTheory_TL_fine_jacquet_segment_length_two
 -- name    : GlobalTheory.TL.fine_jacquet_segment_length_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:10.865736+00:00
 -- url     : https://prove2.me/theorems/8a24da5a-43ee-57bd-9754-fce184e428ee

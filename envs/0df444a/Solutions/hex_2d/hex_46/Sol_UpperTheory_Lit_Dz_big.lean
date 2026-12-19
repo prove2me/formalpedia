@@ -1,0 +1,41 @@
+-- Prove2me | solution 1 for UpperTheory.Lit.Dz.big
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-19T08:40:05.711041+00:00
+-- url     : https://prove2.me/submissions/9646d652-c22e-4a96-ad9d-7c079f7cb760
+
+import Definitions.hex_a3.hex_5d.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_FockModels_DzNarrow
+import Definitions.hex_66.hex_36.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_FockModels_DepthZeroInertiaBigOfNarrowBig
+import Definitions.hex_9d.hex_18.Def_Development_WeilBound_CoreStatements_StandardPublishedResults_StandardTheoremStatements_GlobalArtinReciprocity
+import Mathlib
+import Definitions.hex_11.hex_63.Def_Development_DiscreteGroups_GlobalIrreducibility_SerLocOfTiesLe
+import Definitions.hex_cd.hex_aa.Def_Development_DiscreteGroups_GlobalIrreducibility_ActKEEqSelfLe
+import Definitions.hex_a3.hex_70.Def_Development_DiscreteGroups_GlobalIrreducibility_RegularLocalOfDepthZero
+import Definitions.hex_27.hex_55.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GoodFiberTypesAll
+import Definitions.hex_ee.hex_3f.Def_Development_DiscreteGroups_GlobalIrreducibility_TameUniformizerPower
+import Definitions.hex_12.hex_8c.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TameUniformizerPowerStatement
+import Definitions.hex_d2.hex_15.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LabelTameCharacterStatement
+import Definitions.hex_ce.hex_ea.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RegularLocalOfDepthZeroStatement
+import Definitions.hex_9c.hex_26.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsRepresentationComponentStatement
+import Definitions.hex_ed.hex_8b.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_CentralOfTameCoupledStatement
+import Definitions.hex_a8.hex_95.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_RowTruthOfLabelTieStatement
+import Definitions.hex_69.hex_b2.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_FockModels_DzSwap
+import Theorems.hex_6d.hex_50.Thm_PositivityTheory_Stage1_PM_globalArtinReciprocity
+import Theorems.hex_e6.hex_57.Thm_UpperTheory_Lit_Dz_depthZeroInertiaBig_of_narrowBig
+import Theorems.hex_ef.hex_4e.Thm_UpperTheory_Lit_Dz_narrowBig
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.Lit UpperTheory.Lit.Dz
+namespace UpperTheory.Lit.Dz
+theorem _root_.solution (hL : GlobalTheory.Published.LocalLanglandsGL) : DiscreteGroups.sglob.DzType.DepthZeroInertiaBig :=
+  depthZeroInertiaBig_of_narrowBig (narrowBig PositivityTheory.Stage1.PM.globalArtinReciprocity hL)
+    PositivityTheory.Stage1.PM.globalArtinReciprocity hL
+end UpperTheory.Lit.Dz

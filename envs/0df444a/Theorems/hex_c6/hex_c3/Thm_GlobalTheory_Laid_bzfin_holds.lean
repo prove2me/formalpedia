@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c3.Thm_GlobalTheory_Laid_bzfin_holds
 -- name    : GlobalTheory.Laid.bzfin_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:39:51.363351+00:00
 -- url     : https://prove2.me/theorems/c6c3dad0-1f3e-5276-bc60-f742dcabe393

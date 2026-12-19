@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_88.Thm_ConstructiveBundling_lemma_3
 -- name    : ConstructiveBundling.lemma_3
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:32:47.363927+00:00
 -- url     : https://prove2.me/theorems/2f8849fb-9b69-52c7-a5b3-d4ded18a0074

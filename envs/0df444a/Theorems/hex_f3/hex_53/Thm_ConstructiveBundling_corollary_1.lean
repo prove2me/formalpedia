@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_53.Thm_ConstructiveBundling_corollary_1
 -- name    : ConstructiveBundling.corollary_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:33:04.178483+00:00
 -- url     : https://prove2.me/theorems/f353cb26-1dbd-53ac-8517-806086dc61ae

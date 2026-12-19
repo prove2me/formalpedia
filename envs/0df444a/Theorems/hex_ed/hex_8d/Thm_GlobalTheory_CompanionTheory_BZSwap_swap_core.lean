@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_8d.Thm_GlobalTheory_CompanionTheory_BZSwap_swap_core
 -- name    : GlobalTheory.CompanionTheory.BZSwap.swap_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:32:51.576787+00:00
 -- url     : https://prove2.me/theorems/ed8dcf30-cf3a-59ad-a722-5610c44d62a0

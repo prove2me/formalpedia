@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_53.Thm_GlobalTheory_CompanionTheory_SegFine2_jm_term_eq_zero
 -- name    : GlobalTheory.CompanionTheory.SegFine2.jm_term_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:11.420571+00:00
 -- url     : https://prove2.me/theorems/52534987-d75c-5ddf-9b22-5cf7680707e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_5c.Thm_GlobalTheory_CompanionTheory_SegZRep_exists_isSocle
 -- name    : GlobalTheory.CompanionTheory.SegZRep.exists_isSocle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T08:33:21.100881+00:00
 -- url     : https://prove2.me/theorems/b75ca609-5ec3-5683-9f09-be8ab4a39667

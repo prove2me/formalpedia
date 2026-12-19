@@ -1,0 +1,41 @@
+-- Prove2me | Theorems.hex_05.hex_b5.Thm_UpperTheory_Gal_CertificateRingHomMap_expSum_holds
+-- name    : UpperTheory.Gal.CertificateRingHomMap.expSum_holds
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-12-19T01:57:22.074391+00:00
+-- url     : https://prove2.me/theorems/05b541c9-ac80-55b8-bdc1-23093fad7a4f
+-- title:
+--   Certificate Ring Hom Map: exp Sum holds
+-- statement:
+--   The Certificate Ring Hom Map construction uses the exp Sum holds property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ProjectiveAutomorphicHecke/CharConjHolds.lean#L26-L26
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ProjectiveAutomorphicHecke/CharConjHolds.lean#L26-L26
+
+import Mathlib
+import Definitions.hex_08.hex_c0.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_NhdsBasisLevelSubgroup
+import Definitions.hex_1c.hex_64.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IntegralStructures_GeometricFlagBases_PrimeLevelLocalization_PVecWt
+import Definitions.hex_20.hex_f8.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PThLoc
+import Definitions.hex_45.hex_b4.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PTrRho
+import Definitions.hex_43.hex_e7.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PTrSch
+import Definitions.hex_23.hex_f8.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PSchHom
+import Definitions.hex_b2.hex_55.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PCharConj
+import Definitions.hex_7f.hex_b7.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PWtCore
+import Definitions.hex_85.hex_60.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PAutEx
+import Definitions.hex_47.hex_f1.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PWtAtOf
+import Definitions.hex_0e.hex_fb.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PEpsIff
+import Definitions.hex_7d.hex_68.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PExpSum
+import Definitions.hex_d7.hex_ec.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PExpCore
+import Definitions.hex_72.hex_ce.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_CharConjHolds
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.Gal UpperTheory.Gal.CertificateRingHomMap
+
+theorem UpperTheory.Gal.CertificateRingHomMap.expSum_holds : ExpSum := by sorry

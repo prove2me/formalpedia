@@ -1,0 +1,45 @@
+-- Prove2me | solution 1 for UpperTheory.Gal.InertialTypesAlt.L.elemLoc
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-19T04:11:40.612563+00:00
+-- url     : https://prove2.me/submissions/40b67ceb-f3c7-4206-a2a2-6c6f70bc9013
+
+import Definitions.hex_40.hex_51.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_ElemLocOf
+import Definitions.hex_1c.hex_d0.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_StrictNear
+import Definitions.hex_95.hex_6f.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_OneField
+import Definitions.hex_f6.hex_b6.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_ScalarCover
+import Definitions.hex_f6.hex_9d.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_NormOpen
+import Definitions.hex_11.hex_a1.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_NormDiag
+import Definitions.hex_4d.hex_b1.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_StrictMap
+import Definitions.hex_db.hex_b2.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_VolRatio
+import Definitions.hex_30.hex_8a.Def_Development_AutomorphicArithmetic_Foundations_Convolution_TwistedLocalOrbits_BallSub
+import Definitions.hex_69.hex_d3.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_ElemLoc
+import Theorems.hex_bf.hex_f8.Thm_Formalism_HermitianLatticeCounting_Final_LocalIntegralStructure_volRatio
+import Theorems.hex_93.hex_0e.Thm_Formalism_NormUnitaryCountingLemmas_Final_h1
+import Theorems.hex_2a.hex_32.Thm_ReciprocityTheory_PGsh_L2_h1
+import Theorems.hex_a9.hex_ec.Thm_UpperTheory_ConvolutionTheory_Loc_ballSub
+import Theorems.hex_9e.hex_da.Thm_UpperTheory_Gal_InertialTypesAlt_L_align
+import Theorems.hex_61.hex_07.Thm_UpperTheory_Gal_InertialTypesAlt_L_elemLoc_of
+import Theorems.hex_30.hex_aa.Thm_UpperTheory_Gal_InertialTypesAlt_L_normDiag
+import Theorems.hex_96.hex_c6.Thm_UpperTheory_Gal_InertialTypesAlt_L_normOpen
+import Theorems.hex_6a.hex_5e.Thm_UpperTheory_Gal_InertialTypesAlt_L_oneField
+import Theorems.hex_64.hex_35.Thm_UpperTheory_Gal_InertialTypesAlt_L_reps
+import Theorems.hex_ff.hex_46.Thm_UpperTheory_Gal_InertialTypesAlt_L_suppE
+import Theorems.hex_7e.hex_c9.Thm_UpperTheory_Gal_InertialTypesAlt_L_volRatio
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+open UpperTheory.Gal.InertialTypesAlt.L
+namespace UpperTheory.Gal.InertialTypesAlt.L
+theorem _root_.solution :
+    UpperTheory.Gal.InertialTypesAlt.L.ElemLoc := elemLoc_of suppE oneField reps normOpen normDiag align volRatio
+  (fun E _ _ _ _ n r h0 h1 => UpperTheory.ConvolutionTheory.Loc.ballSub E n r h0 h1)
+end UpperTheory.Gal.InertialTypesAlt.L

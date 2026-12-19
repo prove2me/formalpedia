@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_0c.Thm_GlobalTheory_BigTop_Fun_Close_fun0Fit_close
 -- name    : GlobalTheory.BigTop.Fun.Close.fun0Fit_close
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T05:14:05.628196+00:00
 -- url     : https://prove2.me/theorems/d10cf241-da54-5ada-b809-2669e445be92

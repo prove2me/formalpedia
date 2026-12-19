@@ -1,0 +1,89 @@
+-- Prove2me | solution 1 for GlobalTheory.CovHtAll.height_of_steps
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-19T08:56:16.528476+00:00
+-- url     : https://prove2.me/submissions/6d6bc954-7029-4e13-9ab0-91bdd86abf4c
+
+import Mathlib
+import Definitions.hex_44.hex_5a.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsX
+import Definitions.hex_1d.hex_49.Def_Development_AbelianVarietyTheory_Definitions_Divisors_HypothesesX
+import Definitions.hex_0d.hex_28.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GrothendieckDeformation_ff6b09ea23de3379
+import Definitions.hex_e2.hex_ca.Def_Development_AbelianVarietyTheory_Definitions_Divisors_WellChosen
+import Definitions.hex_a8.hex_33.Def_Development_AbelianVarietyTheory_Definitions_Divisors_HypothesesY
+import Definitions.hex_b0.hex_6e.Def_Development_AbelianVarietyTheory_Definitions_Divisors_BudgetAt
+import Definitions.hex_f7.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf
+import Definitions.hex_4d.hex_14.Def_Development_AbelianVarietyTheory_Definitions_Divisors_EightDvdNCol
+import Definitions.hex_4f.hex_79.Def_Development_AbelianVarietyTheory_Definitions_Divisors_QuoIff
+import Definitions.hex_00.hex_8e.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SemiposAtOfPositive
+import Definitions.hex_12.hex_d1.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ToroidalCompactificationBis_b38c45fba9756034
+import Definitions.hex_67.hex_ce.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__InterNumDetNonposSplitTorus_5d88468f172fc0c3
+import Definitions.hex_52.hex_e7.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ScholzeWeinsteinB_b46feb887be11d09
+import Definitions.hex_47.hex_84.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeightOfMeanBoundStatement
+import Definitions.hex_a7.hex_22.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ShortOfInputs
+import Definitions.hex_92.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GeometricOfPublishedInputsStatement
+import Definitions.hex_7c.hex_c9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CarryingSectionIntegralFrame
+import Definitions.hex_1c.hex_23.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCarryingSectionOrdersStatement
+import Definitions.hex_37.hex_d0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BudgetOfSizeAndWeight
+import Definitions.hex_6e.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DeepStOfSrcSt
+import Definitions.hex_85.hex_87.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SourceStatementOfSlopeStatement
+import Definitions.hex_d2.hex_32.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SlopeStatementOfInputsStatement
+import Definitions.hex_0e.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_InputsOfScholzeWeinsteinStatement
+import Definitions.hex_84.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReferenceWeightOfDeepGood
+import Definitions.hex_88.hex_0a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HostBoundHolds
+import Definitions.hex_03.hex_6d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeightBoundHolds
+import Definitions.hex_f1.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeightBoundOfDeepGood
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_74.hex_6c.Thm_Formalism_FourierDecayAlt_P_MAx2_R2_hT
+import Theorems.hex_1c.hex_18.Thm_Formalism_MainNotions_Lnk_Mod_hm
+import Theorems.hex_6a.hex_e5.Thm_Formalism_MainNotions_PlaneGram_TwistData_ChOK_dg
+import Theorems.hex_d8.hex_ff.Thm_GlobalTheory_AbLaw_SecKernel_Computes_refine
+import Theorems.hex_b2.hex_14.Thm_GlobalTheory_CovHt_BudgetPf_budget
+import Theorems.hex_19.hex_b7.Thm_GlobalTheory_CovHt_DeepOfSrc_deepSt_of_srcSt
+import Theorems.hex_0d.hex_56.Thm_GlobalTheory_CovHt_ShortPf_short
+import Theorems.hex_1c.hex_65.Thm_GlobalTheory_CovMult_multC_of_refW
+import Theorems.hex_50.hex_68.Thm_GlobalTheory_CovTop_Sizes_hostN
+import Theorems.hex_2e.hex_7e.Thm_GlobalTheory_CovTop_WtShape_wtN
+import Theorems.hex_37.hex_f3.Thm_GlobalTheory_DimPartsCompare_DimPartsAny_first
+import Theorems.hex_87.hex_a9.Thm_GlobalTheory_Phase_IsMu_ph
+import Theorems.hex_f9.hex_9d.Thm_GlobalTheory_RefSum_refW_of_size
+import Theorems.hex_45.hex_f0.Thm_GlobalTheory_SW_MinkowskiProductBounds_short
+import Theorems.hex_f4.hex_bb.Thm_GlobalTheory_T_exists_carrying_section_orders
+import Theorems.hex_d8.hex_8c.Thm_GlobalTheory_T_geometric_of_published_inputs
+import Theorems.hex_6e.hex_4f.Thm_GlobalTheory_T_height_of_mean_bound
+import Theorems.hex_f0.hex_ea.Thm_GlobalTheory_T_inputs_of_scholze_weinstein
+import Theorems.hex_20.hex_45.Thm_GlobalTheory_T_slope_statement_of_inputs
+import Theorems.hex_56.hex_7d.Thm_GlobalTheory_T_source_statement_of_slope
+import Theorems.hex_01.hex_f2.Thm_GlobalTheory_ZH_ClosedImm_Alone_short
+import Theorems.hex_eb.hex_bd.Thm_GlobalTheory_ZH_FibTorus_OnlyShort_short
+import Theorems.hex_29.hex_3e.Thm_GlobalTheory_ZH_TwSec_Cob_refine
+import Theorems.hex_36.hex_13.Thm_ReciprocityTheory_L2DbarEstimates_C_reg
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.MainNotions Formalism.L2.Pj Formalism.BasicNotions.TH Formalism.L2.Theta ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.FD GlobalTheory.AllWt GlobalTheory.CompHt GlobalTheory.CovTop GlobalTheory.BigTop GlobalTheory.CovHt
+open GlobalTheory GlobalTheory.CovHtAll
+namespace GlobalTheory.CovHtAll
+theorem _root_.solution : GlobalTheory.CovTop.HypothesesXH → GlobalTheory.Published.GrothendieckDeformation → GlobalTheory.HSCore.Quoted →
+    HypothesesY → Hypotheses2 → HypothesesH → Known₂ → GlobalTheory.Published.ToroidalForFanKS →
+    GlobalTheory.Published.SemiAbelianLieSeminegative → GlobalTheory.Published.ScholzeWeinsteinB → DeepGood → Size → Deg → FlatDeg → Height := by
+  intro pxh gd hq py p2 ph q hks hsl hsw dg sz dd fd
+  have px : GlobalTheory.CovTop.HypothesesX := pxh.toClassicalTheoremsX
+  have hShort : Short := GlobalTheory.CovHt.ShortPf.short p2 dg sz fd
+  have hGeom : Geom := GlobalTheory.T.geometric_of_published_inputs px gd hq p2 ph.sieg hks hsl dg sz
+  have hMult : MultC := GlobalTheory.CovMult.multC_of_refW (GlobalTheory.RefSum.refW_of_size p2 dg sz fd) (GlobalTheory.T.exists_carrying_section_orders p2 ph dg sz fd)
+  have hBudget : Budget := GlobalTheory.CovHt.BudgetPf.budget GlobalTheory.CovTop.Sizes.hostN GlobalTheory.CovTop.WtShape.wtN sz
+  have hSlope : SlopeSt := GlobalTheory.T.slope_statement_of_inputs pxh py p2 ph (GlobalTheory.T.inputs_of_scholze_weinstein pxh p2 ph q hsw)
+  have hDeep : DeepSt := GlobalTheory.CovHt.DeepOfSrc.deepSt_of_srcSt p2 ph (GlobalTheory.T.source_statement_of_slope pxh p2 ph q.reg hSlope)
+  refine GlobalTheory.T.height_of_mean_bound px p2 dg sz dd hShort hGeom hMult hBudget ?_
+  obtain ⟨C, hC, h⟩ := hDeep
+  refine ⟨C, hC, fun D T hT hm => ?_⟩
+  first | exact h D T hT | exact h D T hT hm
+end GlobalTheory.CovHtAll

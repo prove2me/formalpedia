@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_52.Thm_GalTw_GlobalTheory_SphUnr_equiv_prodIrr_chars
 -- name    : GalTw.GlobalTheory.SphUnr.equiv_prodIrr_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:03:59.064032+00:00
 -- url     : https://prove2.me/theorems/2952a69f-287c-5fae-b2f3-eb90061615ff

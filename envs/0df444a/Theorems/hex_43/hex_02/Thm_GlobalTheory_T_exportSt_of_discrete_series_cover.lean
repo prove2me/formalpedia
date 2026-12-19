@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_02.Thm_GlobalTheory_T_exportSt_of_discrete_series_cover
 -- name    : GlobalTheory.T.exportSt_of_discrete_series_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:59:19.274338+00:00
 -- url     : https://prove2.me/theorems/43029ca5-3c31-587b-8dae-49ea35ed4f59

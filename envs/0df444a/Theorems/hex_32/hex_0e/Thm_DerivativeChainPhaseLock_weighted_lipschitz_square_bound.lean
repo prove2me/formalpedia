@@ -31,7 +31,7 @@
 --
 --   Formalization Note. Natural-number subtraction is truncated. Named functions, index embeddings and field projections use their exact imported definitions.
 -- source:
---   New frozen formal source /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/phase_lock/LipschitzSecondMoment.lean, lines 26-52, SHA-256 ecbeb327439275d399ee0eb7bd384374faf9ffb7d2216b1eb37f0bc6cc4ff7fb. The source manifest pins the author receipts and analytic provenance. This new code is not attributed to the older public checkpoint. Shared canonical history and prefix interfaces. The phase26 and prefix-core19 frozen author manifests supply exact proof receipts and source provenance; no extension or new global U is included.
+--   New frozen formal source submission_sync/new_formal/phase_lock/LipschitzSecondMoment.lean, lines 26-52, SHA-256 ecbeb327439275d399ee0eb7bd384374faf9ffb7d2216b1eb37f0bc6cc4ff7fb. The source manifest pins the author receipts and analytic provenance. This new code is not attributed to the older public checkpoint. Shared canonical history and prefix interfaces. The phase26 and prefix-core19 frozen author manifests supply exact proof receipts and source provenance; no extension or new global U is included.
 
 import Mathlib
 set_option autoImplicit false

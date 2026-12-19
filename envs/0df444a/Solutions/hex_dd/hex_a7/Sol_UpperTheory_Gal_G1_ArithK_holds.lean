@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for UpperTheory.Gal.G1.ArithK_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-19T01:17:07.577687+00:00
+-- url     : https://prove2.me/submissions/258f42eb-bcf0-4a35-9a1f-81d4f9eb5225
+
+import Mathlib
+import Definitions.hex_b0.hex_ea.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_SphericalCoordinates_AlgebraEquivSetup_SetupBasicHolds
+import Definitions.hex_96.hex_9f.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_PAdicHensel_PadicUnitNormHolds
+import Definitions.hex_0a.hex_58.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_PAdicHensel_PAuxPrime
+import Definitions.hex_69.hex_9e.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_PAdicHensel_PArithK
+import Definitions.hex_53.hex_33.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_PAdicHensel_PScOf
+import Definitions.hex_7c.hex_e5.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_PAdicHensel_PRootAt
+import Definitions.hex_43.hex_4b.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_PAdicHensel_PStdForm
+import Definitions.hex_d1.hex_d0.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_PAdicHensel_ExistsAuxiliaryPrime
+import Theorems.hex_2f.hex_a6.Thm_UpperTheory_Gal_G1_pArithK
+import Theorems.hex_b4.hex_81.Thm_UpperTheory_Gal_W2_Seed_BarEx_holds
+import Theorems.hex_39.hex_4e.Thm_UpperTheory_Gal_W2_Seed_CEx_holds
+import Theorems.hex_be.hex_23.Thm_UpperTheory_Gal_W2_Seed_CodiffGen_holds
+import Theorems.hex_ce.hex_49.Thm_UpperTheory_Gal_W2_Seed_CodiffUnit_holds
+import Theorems.hex_4b.hex_c5.Thm_UpperTheory_Gal_W2_Seed_DeltaEx_holds
+import Theorems.hex_b1.hex_ff.Thm_UpperTheory_Gal_W2_Seed_IdemEx_holds
+import Theorems.hex_10.hex_f2.Thm_UpperTheory_Gal_W2_Seed_PerfOf_holds
+import Theorems.hex_75.hex_92.Thm_UpperTheory_Gal_W2_Seed_PosGen_holds
+import Theorems.hex_d7.hex_ac.Thm_UpperTheory_Gal_W2_Seed_QuadEx_holds
+import Theorems.hex_09.hex_80.Thm_UpperTheory_Gal_W2_Seed_RealGen_holds
+import Theorems.hex_17.hex_85.Thm_UpperTheory_Gal_W2_Seed_UnitMod_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory.Gal.W2.Seed
+open UpperTheory UpperTheory.Gal UpperTheory.Gal.G1
+namespace UpperTheory.Gal.G1
+theorem _root_.solution : ArithK := pArithK BarEx_holds QuadEx_holds CEx_holds UnitMod_holds CodiffGen_holds CodiffUnit_holds IdemEx_holds RealGen_holds PosGen_holds DeltaEx_holds PerfOf_holds
+end UpperTheory.Gal.G1

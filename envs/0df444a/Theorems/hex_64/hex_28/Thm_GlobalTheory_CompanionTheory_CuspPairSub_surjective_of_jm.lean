@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_28.Thm_GlobalTheory_CompanionTheory_CuspPairSub_surjective_of_jm
 -- name    : GlobalTheory.CompanionTheory.CuspPairSub.surjective_of_jm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:24:20.467745+00:00
 -- url     : https://prove2.me/theorems/642857af-cc2c-5c5c-afe0-8839c3530edb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_a3.Thm_GlobalTheory_T_cuspFormBasisShares_indefinite_liftIndex
 -- name    : GlobalTheory.T.cuspFormBasisShares_indefinite_liftIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:07:50.865247+00:00
 -- url     : https://prove2.me/theorems/cca3742b-cf6a-5abf-8972-d630a1f56f01

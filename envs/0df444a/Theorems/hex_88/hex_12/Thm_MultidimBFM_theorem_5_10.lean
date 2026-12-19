@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_12.Thm_MultidimBFM_theorem_5_10
 -- name    : MultidimBFM.theorem_5_10
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:41:40.742067+00:00
 -- url     : https://prove2.me/theorems/8812a256-d020-5cd0-ab9d-911608320c2f

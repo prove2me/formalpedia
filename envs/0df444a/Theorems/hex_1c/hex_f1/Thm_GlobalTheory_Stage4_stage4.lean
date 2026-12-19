@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f1.Thm_GlobalTheory_Stage4_stage4
 -- name    : GlobalTheory.Stage4.stage4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T03:16:40.995281+00:00
 -- url     : https://prove2.me/theorems/1cf1417c-21e6-535b-aeba-9e2170b7ec46

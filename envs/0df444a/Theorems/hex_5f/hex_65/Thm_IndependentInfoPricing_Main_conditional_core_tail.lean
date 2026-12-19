@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_65.Thm_IndependentInfoPricing_Main_conditional_core_tail
 -- name    : IndependentInfoPricing.Main.conditional_core_tail
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:33:01.387759+00:00
 -- url     : https://prove2.me/theorems/5f650853-3d03-47b9-ab5a-02e02d6e8441

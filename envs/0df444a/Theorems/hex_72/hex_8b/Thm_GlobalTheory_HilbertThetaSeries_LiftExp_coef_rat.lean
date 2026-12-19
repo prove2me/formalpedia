@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_8b.Thm_GlobalTheory_HilbertThetaSeries_LiftExp_coef_rat
 -- name    : GlobalTheory.HilbertThetaSeries.LiftExp.coef_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T15:53:38.966638+00:00
 -- url     : https://prove2.me/theorems/728bb913-2c35-59e3-b4a8-c605a7d5887f

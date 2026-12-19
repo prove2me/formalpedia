@@ -1,0 +1,41 @@
+-- Prove2me | Theorems.hex_9c.hex_2c.Thm_UpperTheory_V_Lit_Geo_g2
+-- name    : UpperTheory.V.Lit.Geo.g2
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-19T01:39:20.926494+00:00
+-- url     : https://prove2.me/theorems/9c2ce57a-7228-5da1-8b13-1179c30790c4
+-- title:
+--   Geo: g2
+-- statement:
+--   The Geo construction uses the g2 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/LiteratureResults/LieGeometryGrowth/ImportsVariant.lean#L16-L18
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/LiteratureResults/LieGeometryGrowth/ImportsVariant.lean#L16-L18
+
+import Definitions.hex_9e.hex_20.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_FNonneg
+import Definitions.hex_d0.hex_78.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_G2Assumption
+import Definitions.hex_03.hex_49.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_CsLamEx
+import Definitions.hex_0c.hex_62.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_CsDescEx
+import Definitions.hex_75.hex_8d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_CsDescFun
+import Definitions.hex_4f.hex_18.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_CsRapidAll
+import Definitions.hex_40.hex_3a.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_CsCorrSz
+import Definitions.hex_6a.hex_20.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_CsDecP
+import Definitions.hex_ac.hex_62.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_CsDecK
+import Definitions.hex_7f.hex_c4.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_Imports
+import Definitions.hex_26.hex_d1.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_CsGeoSum
+import Definitions.hex_58.hex_07.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_CsGeoRet
+import Definitions.hex_08.hex_e3.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_CsSupp
+import Definitions.hex_60.hex_a6.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_ImportsVariant
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory.V.Lit.Geo
+
+theorem UpperTheory.V.Lit.Geo.g2 :
+    G2 := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_bb.Thm_GlobalTheory_Fam_truePack_of_bWit_alt
 -- name    : GlobalTheory.Fam.truePack_of_bWit_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:07:43.532331+00:00
 -- url     : https://prove2.me/theorems/febb4ded-50ac-5f5b-b8f8-cd16200ddfc8

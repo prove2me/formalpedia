@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_04.Thm_AsymptoticSpectra_thm9_9_log_star_convex
 -- name    : AsymptoticSpectra.thm9_9_log_star_convex
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-17T19:04:34.322478+00:00
 -- url     : https://prove2.me/theorems/a7043be7-0d8e-5f3f-acc5-227309c77a22

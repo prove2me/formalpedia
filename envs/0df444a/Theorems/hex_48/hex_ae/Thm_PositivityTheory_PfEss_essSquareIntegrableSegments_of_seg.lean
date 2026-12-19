@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ae.Thm_PositivityTheory_PfEss_essSquareIntegrableSegments_of_seg
 -- name    : PositivityTheory.PfEss.essSquareIntegrableSegments_of_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:32:57.224467+00:00
 -- url     : https://prove2.me/theorems/48aefabf-2a6d-50a9-bf06-0e5ab10f50ab

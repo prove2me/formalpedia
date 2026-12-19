@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_1e.Thm_GlobalTheory_HilbertThetaSeries_LiftExp_det_toInf
 -- name    : GlobalTheory.HilbertThetaSeries.LiftExp.det_toInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T15:37:29.646838+00:00
 -- url     : https://prove2.me/theorems/291ec999-487f-59c5-b967-a1cab243dfd4

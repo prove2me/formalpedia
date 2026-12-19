@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e1.Thm_TIESharp_bsSlotLaw_scaling
 -- name    : TIESharp.bsSlotLaw_scaling
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T04:01:26.376574+00:00
 -- url     : https://prove2.me/theorems/20e1ea78-8021-463e-aeec-3aae722b416d

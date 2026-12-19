@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c1.Thm_CrystallineSemistableComparison_bcr_frac
 -- name    : CrystallineSemistableComparison.bcr_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:32:07.82662+00:00
 -- url     : https://prove2.me/theorems/00c16ce4-3d29-5867-bee9-1c03f881644c

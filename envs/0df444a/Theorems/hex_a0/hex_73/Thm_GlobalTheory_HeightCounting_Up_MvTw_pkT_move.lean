@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_73.Thm_GlobalTheory_HeightCounting_Up_MvTw_pkT_move
 -- name    : GlobalTheory.HeightCounting.Up.MvTw.pkT_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T23:54:02.772745+00:00
 -- url     : https://prove2.me/theorems/a073d58b-0f01-5e73-9f27-1d6e259ab5a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b7.Thm_GlobalTheory_CompanionTheory_LkSegFine2_jm_term_eq_zero
 -- name    : GlobalTheory.CompanionTheory.LkSegFine2.jm_term_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:53.533038+00:00
 -- url     : https://prove2.me/theorems/63b78ada-ca31-53e5-96f2-1adbd36a9abf

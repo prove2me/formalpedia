@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ad.Thm_UpperTheory_ConvolutionTheory_R2_cen
 -- name    : UpperTheory.ConvolutionTheory.R2.cen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T16:09:32.569677+00:00
 -- url     : https://prove2.me/theorems/9eadc93a-072a-575b-8da3-08fb564fd6ee

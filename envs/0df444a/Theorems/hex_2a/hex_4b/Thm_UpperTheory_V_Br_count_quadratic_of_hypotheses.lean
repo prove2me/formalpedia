@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_4b.Thm_UpperTheory_V_Br_count_quadratic_of_hypotheses
 -- name    : UpperTheory.V.Br.count_quadratic_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T17:19:54.395486+00:00
 -- url     : https://prove2.me/theorems/2a4b838c-96bc-5d62-8f69-f29661d437d0

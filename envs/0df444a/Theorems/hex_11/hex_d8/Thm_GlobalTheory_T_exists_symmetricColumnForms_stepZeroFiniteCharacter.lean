@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_d8.Thm_GlobalTheory_T_exists_symmetricColumnForms_stepZeroFiniteCharacter
 -- name    : GlobalTheory.T.exists_symmetricColumnForms_stepZeroFiniteCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:32:50.813482+00:00
 -- url     : https://prove2.me/theorems/11d80c27-85e1-5b98-ab3a-def70448fdb3

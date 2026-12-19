@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_07.Thm_GlobalTheory_CovHt_Link_slope_le
 -- name    : GlobalTheory.CovHt.Link.slope_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T07:43:25.837522+00:00
 -- url     : https://prove2.me/theorems/0b07e8c1-358e-5479-8f8c-18e9a3552793

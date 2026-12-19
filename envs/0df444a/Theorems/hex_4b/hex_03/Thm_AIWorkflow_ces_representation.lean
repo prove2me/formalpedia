@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_03.Thm_AIWorkflow_ces_representation
 -- name    : AIWorkflow.ces_representation
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:32:28.44407+00:00
 -- url     : https://prove2.me/theorems/4b038bef-f6db-5d81-bb49-b78952a95806

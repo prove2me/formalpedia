@@ -4108,16 +4108,16 @@
 {"parent": "GlobalTheory.T.half_at_small_place", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClassesAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.half_at_small_place", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.half_at_small_place", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HalfAtSmallPlace", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExponentOfRecordVsFormulas", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Formalism_MirabolicMackeyTheory_MirabolicMackeyProofs_RamBasic", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExponentDatumLeOfPrimePowerLatticeInclusionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExpansionOfNumericsModel", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrimePowerLatticeInclusionOfLocalModelsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Development_AutomorphicArithmetic_PrimeDiscriminants_ExcSet", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SumExponentLogLeOfCut", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SumExpSt", "via": ["statement"]}
+{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExponentOfRecordVsFormulas", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Formalism_MirabolicMackeyTheory_MirabolicMackeyProofs_RamBasic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExponentDatumLeOfPrimePowerLatticeInclusionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExpansionOfNumericsModel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrimePowerLatticeInclusionOfLocalModelsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Development_AutomorphicArithmetic_PrimeDiscriminants_ExcSet", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SumExponentLogLeOfCut", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Asm.expSt_of", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SumExpSt", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.hxm_adI_dil", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.hxm_adI_dil", "child": "Formalism.L2.Col.BasePi.mem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.hxm_adI_dil", "child": "Formalism_LocalToGlobal_Columns_TiedMvB", "via": ["solution", "statement"]}

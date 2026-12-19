@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_08.Thm_GlobalTheory_T_exists_logCanonical_cut_angehrnSiu_induction
 -- name    : GlobalTheory.T.exists_logCanonical_cut_angehrnSiu_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T03:11:14.948604+00:00
 -- url     : https://prove2.me/theorems/23085b4d-f145-5f93-b221-078eced680e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_19.Thm_GlobalTheory_CompanionTheory_TypeSpace_exists_typeSpace
 -- name    : GlobalTheory.CompanionTheory.TypeSpace.exists_typeSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:52:27.276619+00:00
 -- url     : https://prove2.me/theorems/9619f2c8-1e3f-5e0c-b32e-abc3b8a07608

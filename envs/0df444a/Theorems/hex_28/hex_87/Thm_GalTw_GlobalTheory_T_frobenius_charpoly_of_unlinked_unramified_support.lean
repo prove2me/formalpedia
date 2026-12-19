@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_87.Thm_GalTw_GlobalTheory_T_frobenius_charpoly_of_unlinked_unramified_support
 -- name    : GalTw.GlobalTheory.T.frobenius_charpoly_of_unlinked_unramified_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T14:39:57.142328+00:00
 -- url     : https://prove2.me/theorems/2887e9d6-baac-527b-931e-78061222e678

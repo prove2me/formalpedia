@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b7.Thm_GlobalTheory_Mem_R3_Rw_CopyRead_read_copyN
 -- name    : GlobalTheory.Mem.R3.Rw.CopyRead.read_copyN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T14:06:51.562907+00:00
 -- url     : https://prove2.me/theorems/85b747a9-79e9-57f6-8e2b-645583aa6c99

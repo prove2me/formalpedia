@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_9d.Thm_PositivityTheory_AdelicQuotientData_cusp_orthogonality_of
 -- name    : PositivityTheory.AdelicQuotientData.cusp_orthogonality_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:17:22.038487+00:00
 -- url     : https://prove2.me/theorems/2e9d4bc6-3c80-5210-bad9-368940545874

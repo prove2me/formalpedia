@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_52.Thm_GlobalTheory_T_localConstants_from_admitted_local_Galois_statements
 -- name    : GlobalTheory.T.localConstants_from_admitted_local_Galois_statements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:28:29.483484+00:00
 -- url     : https://prove2.me/theorems/e8521067-5b1a-50cf-a2ab-79c3bc8de479

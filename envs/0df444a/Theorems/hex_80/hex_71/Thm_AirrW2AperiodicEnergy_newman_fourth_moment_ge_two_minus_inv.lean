@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_71.Thm_AirrW2AperiodicEnergy_newman_fourth_moment_ge_two_minus_inv
 -- name    : AirrW2AperiodicEnergy.newman_fourth_moment_ge_two_minus_inv
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-18T18:21:13.692425+00:00
 -- url     : https://prove2.me/theorems/80713c81-4923-5717-b4bd-6771f0aa780c

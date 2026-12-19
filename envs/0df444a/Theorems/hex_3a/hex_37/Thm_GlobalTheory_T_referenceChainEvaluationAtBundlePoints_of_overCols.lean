@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_37.Thm_GlobalTheory_T_referenceChainEvaluationAtBundlePoints_of_overCols
 -- name    : GlobalTheory.T.referenceChainEvaluationAtBundlePoints_of_overCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:33:22.199491+00:00
 -- url     : https://prove2.me/theorems/3a37a6f4-2c80-5bfe-b3e5-4cd50cc46c01

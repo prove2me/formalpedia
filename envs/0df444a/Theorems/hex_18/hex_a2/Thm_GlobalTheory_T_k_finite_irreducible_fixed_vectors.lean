@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a2.Thm_GlobalTheory_T_k_finite_irreducible_fixed_vectors
 -- name    : GlobalTheory.T.k_finite_irreducible_fixed_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:36:09.534897+00:00
 -- url     : https://prove2.me/theorems/18a200ed-a199-5ba9-83c2-b69e31fd45e5

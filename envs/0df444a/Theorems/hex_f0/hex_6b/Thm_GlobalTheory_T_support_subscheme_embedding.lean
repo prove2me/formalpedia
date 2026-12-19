@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_6b.Thm_GlobalTheory_T_support_subscheme_embedding
 -- name    : GlobalTheory.T.support_subscheme_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:31:52.525992+00:00
 -- url     : https://prove2.me/theorems/f06bb8b7-7bc7-5ff4-8ce5-3da0c7e02938

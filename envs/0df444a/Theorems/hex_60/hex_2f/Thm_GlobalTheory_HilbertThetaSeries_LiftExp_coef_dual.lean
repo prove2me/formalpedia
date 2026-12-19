@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_2f.Thm_GlobalTheory_HilbertThetaSeries_LiftExp_coef_dual
 -- name    : GlobalTheory.HilbertThetaSeries.LiftExp.coef_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T15:48:35.376182+00:00
 -- url     : https://prove2.me/theorems/602fc993-e2bc-57ce-87e1-e4db7719fd0c

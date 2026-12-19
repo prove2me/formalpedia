@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_24.Thm_GlobalTheory_ramifiedCoefficientChains_prv_twenty_five
 -- name    : GlobalTheory.ramifiedCoefficientChains_prv_twenty_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:34:52.566008+00:00
 -- url     : https://prove2.me/theorems/5124a11f-5d7e-5146-8ce5-4a03926f2c96

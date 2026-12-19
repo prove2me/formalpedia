@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_dc.Thm_RfCs_FrobeniusSplitPrimeDatum_exists_cusp_form_of_K_finite
 -- name    : RfCs.FrobeniusSplitPrimeDatum.exists_cusp_form_of_K_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:54:26.24487+00:00
 -- url     : https://prove2.me/theorems/bcdcd28e-7b68-509e-9742-fb49fa67f8fb

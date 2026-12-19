@@ -18195,42 +18195,42 @@
 {"parent": "SinglePointPricing_Det_Supplement_LPint", "child": "SinglePointPricing_Det_Supplement_Interval", "via": ["statement"]}
 {"parent": "SinglePointPricing_Det_Supplement_LPint", "child": "SinglePointPricing_Det_Supplement_LP", "via": ["statement"]}
 {"parent": "SinglePointPricing_Det_WorstCase", "child": "SinglePointPricing_Det_Setting", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.Supplement.claim_4_9", "child": "SingleSampleCombPI_XOS_Supplement_Continuous", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.Supplement.lemma_3_3", "child": "SingleSampleCombPI_XOS_Online", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.Supplement.lemma_4_10", "child": "SingleSampleCombPI_XOS_Supplement_GreedyDR", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.Supplement.lemma_4_11", "child": "SingleSampleCombPI_XOS_Supplement_GreedyDR", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.Supplement.lemma_4_12", "child": "SingleSampleCombPI_XOS_Supplement_GreedyDR", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.Supplement.lemma_4_8", "child": "SingleSampleCombPI_XOS_Supplement_Continuous", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.Supplement.lemma_5_4", "child": "SingleSampleCombPI_XOS_Supplement_Knapsack", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.Supplement.lemma_5_5", "child": "SingleSampleCombPI_XOS_Supplement_Knapsack", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.Supplement.lemma_5_6", "child": "SingleSampleCombPI_XOS_Supplement_Knapsack", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.Supplement.lemma_5_9", "child": "SingleSampleCombPI_XOS_Supplement_Scalar", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.Supplement.observation_5_3", "child": "SingleSampleCombPI_XOS_Supplement_Knapsack", "via": ["statement"]}
+{"parent": "SingleSampleCombPI.XOS.Supplement.claim_4_9", "child": "SingleSampleCombPI_XOS_Supplement_Continuous", "via": ["solution", "statement"]}
+{"parent": "SingleSampleCombPI.XOS.Supplement.lemma_3_3", "child": "SingleSampleCombPI_XOS_Online", "via": ["solution", "statement"]}
+{"parent": "SingleSampleCombPI.XOS.Supplement.lemma_4_10", "child": "SingleSampleCombPI_XOS_Supplement_GreedyDR", "via": ["solution", "statement"]}
+{"parent": "SingleSampleCombPI.XOS.Supplement.lemma_4_11", "child": "SingleSampleCombPI_XOS_Supplement_GreedyDR", "via": ["solution", "statement"]}
+{"parent": "SingleSampleCombPI.XOS.Supplement.lemma_4_12", "child": "SingleSampleCombPI_XOS_Supplement_GreedyDR", "via": ["solution", "statement"]}
+{"parent": "SingleSampleCombPI.XOS.Supplement.lemma_4_8", "child": "SingleSampleCombPI_XOS_Supplement_Continuous", "via": ["solution", "statement"]}
+{"parent": "SingleSampleCombPI.XOS.Supplement.lemma_5_4", "child": "SingleSampleCombPI_XOS_Supplement_Knapsack", "via": ["solution", "statement"]}
+{"parent": "SingleSampleCombPI.XOS.Supplement.lemma_5_5", "child": "SingleSampleCombPI_XOS_Supplement_Knapsack", "via": ["solution", "statement"]}
+{"parent": "SingleSampleCombPI.XOS.Supplement.lemma_5_6", "child": "SingleSampleCombPI_XOS_Supplement_Knapsack", "via": ["solution", "statement"]}
+{"parent": "SingleSampleCombPI.XOS.Supplement.lemma_5_9", "child": "SingleSampleCombPI_XOS_Supplement_Scalar", "via": ["solution", "statement"]}
+{"parent": "SingleSampleCombPI.XOS.Supplement.observation_5_3", "child": "SingleSampleCombPI_XOS_Supplement_Knapsack", "via": ["solution", "statement"]}
 {"parent": "SingleSampleCombPI.XOS.Supplement.proposition_2_1", "child": "SingleSampleCombPI_XOS_Supplement_Continuous", "via": ["solution", "statement"]}
-{"parent": "SingleSampleCombPI.XOS.Supplement.theorem_3_1", "child": "SingleSampleCombPI_XOS_Online", "via": ["statement"]}
+{"parent": "SingleSampleCombPI.XOS.Supplement.theorem_3_1", "child": "SingleSampleCombPI_XOS_Online", "via": ["solution", "statement"]}
 {"parent": "SingleSampleCombPI.XOS.Supplement.theorem_4_2", "child": "SingleSampleCombPI_XOS_Online", "via": ["statement"]}
 {"parent": "SingleSampleCombPI.XOS.Supplement.theorem_4_6", "child": "SingleSampleCombPI_XOS_Supplement_Oracle", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.Supplement.theorem_4_7", "child": "SingleSampleCombPI_XOS_Supplement_GreedyDR", "via": ["statement"]}
+{"parent": "SingleSampleCombPI.XOS.Supplement.theorem_4_7", "child": "SingleSampleCombPI_XOS_Supplement_GreedyDR", "via": ["solution", "statement"]}
 {"parent": "SingleSampleCombPI.XOS.Supplement.theorem_5_2", "child": "SingleSampleCombPI_XOS_Supplement_Knapsack", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.Supplement.theorem_5_8", "child": "SingleSampleCombPI_XOS_Supplement_Scalar", "via": ["statement"]}
+{"parent": "SingleSampleCombPI.XOS.Supplement.theorem_5_8", "child": "SingleSampleCombPI_XOS_Supplement_Scalar", "via": ["solution", "statement"]}
 {"parent": "SingleSampleCombPI.XOS.Supplement.theorem_6_2", "child": "SingleSampleCombPI_XOS_Supplement_Oracle", "via": ["statement"]}
 {"parent": "SingleSampleCombPI.XOS.Supplement.theorem_6_3", "child": "SingleSampleCombPI_XOS_Supplement_Multi", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.Supplement.theorem_A_2", "child": "SingleSampleCombPI_XOS_Supplement_Transfer", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.lemma_3_2", "child": "SingleSampleCombPI_XOS_Online", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.lemma_3_5", "child": "SingleSampleCombPI_XOS_Online", "via": ["statement"]}
+{"parent": "SingleSampleCombPI.XOS.Supplement.theorem_A_2", "child": "SingleSampleCombPI_XOS_Supplement_Transfer", "via": ["solution", "statement"]}
+{"parent": "SingleSampleCombPI.XOS.lemma_3_2", "child": "SingleSampleCombPI_XOS_Online", "via": ["solution", "statement"]}
+{"parent": "SingleSampleCombPI.XOS.lemma_3_5", "child": "SingleSampleCombPI_XOS_Online", "via": ["solution", "statement"]}
 {"parent": "SingleSampleCombPI.XOS.lemma_4_4", "child": "SingleSampleCombPI_XOS_Algorithms", "via": ["solution", "statement"]}
 {"parent": "SingleSampleCombPI.XOS.lemma_4_4", "child": "SubsamplingSM_Offline_IsSubmodular", "via": ["solution", "statement"]}
 {"parent": "SingleSampleCombPI.XOS.lemma_4_5", "child": "SingleSampleCombPI_XOS_Algorithms", "via": ["solution", "statement"]}
 {"parent": "SingleSampleCombPI.XOS.lemma_D_1", "child": "SingleSampleCombPI_XOS_PartitionGreedy", "via": ["statement"]}
 {"parent": "SingleSampleCombPI.XOS.lemma_D_1", "child": "SubsamplingSM_Offline_IsSubmodular", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.observation_2_3", "child": "SingleSampleCombPI_XOS_Model", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.proposition_2_4", "child": "SingleSampleCombPI_XOS_Model", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.theorem_3_6", "child": "SingleSampleCombPI_XOS_Online", "via": ["statement"]}
+{"parent": "SingleSampleCombPI.XOS.observation_2_3", "child": "SingleSampleCombPI_XOS_Model", "via": ["solution", "statement"]}
+{"parent": "SingleSampleCombPI.XOS.proposition_2_4", "child": "SingleSampleCombPI_XOS_Model", "via": ["solution", "statement"]}
+{"parent": "SingleSampleCombPI.XOS.theorem_3_6", "child": "SingleSampleCombPI_XOS_Online", "via": ["solution", "statement"]}
 {"parent": "SingleSampleCombPI.XOS.theorem_4_1", "child": "SingleSampleCombPI_XOS_Algorithms", "via": ["statement"]}
 {"parent": "SingleSampleCombPI.XOS.theorem_4_3", "child": "SingleSampleCombPI_XOS_PartitionGreedy", "via": ["statement"]}
 {"parent": "SingleSampleCombPI.XOS.theorem_4_3", "child": "SubsamplingSM_Offline_IsSubmodular", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.theorem_5_1", "child": "SingleSampleCombPI_XOS_Algorithms", "via": ["statement"]}
-{"parent": "SingleSampleCombPI.XOS.theorem_6_1", "child": "SingleSampleCombPI_XOS_Algorithms", "via": ["statement"]}
+{"parent": "SingleSampleCombPI.XOS.theorem_5_1", "child": "SingleSampleCombPI_XOS_Algorithms", "via": ["solution", "statement"]}
+{"parent": "SingleSampleCombPI.XOS.theorem_6_1", "child": "SingleSampleCombPI_XOS_Algorithms", "via": ["solution", "statement"]}
 {"parent": "SingleSampleCombPI_XOS_Algorithms", "child": "SingleSampleCombPI_XOS_Online", "via": ["statement"]}
 {"parent": "SingleSampleCombPI_XOS_Model", "child": "ComplementFreeCA_XOSGreedy_Model", "via": ["statement"]}
 {"parent": "SingleSampleCombPI_XOS_Online", "child": "SingleSampleCombPI_XOS_Model", "via": ["statement"]}
@@ -41324,7 +41324,7 @@
 {"parent": "SpeedScaling.AVR.eq_5", "child": "SpeedScaling_AVR_Canonical", "via": ["statement"]}
 {"parent": "SpeedScaling.AVR.eq_7", "child": "SpeedScaling_AVR_Canonical", "via": ["statement"]}
 {"parent": "SpeedScaling.AVR.example_2", "child": "SpeedScaling_AVR_Example2", "via": ["statement"]}
-{"parent": "SpeedScaling.AVR.exists_optimal", "child": "SpeedScaling_AVR_Model", "via": ["statement"]}
+{"parent": "SpeedScaling.AVR.exists_optimal", "child": "SpeedScaling_AVR_Model", "via": ["solution", "statement"]}
 {"parent": "SpeedScaling.AVR.lemma_5_1", "child": "SpeedScaling_AVR_Canonical", "via": ["statement"]}
 {"parent": "SpeedScaling.AVR.lemma_5_2", "child": "SpeedScaling_AVR_Canonical", "via": ["statement"]}
 {"parent": "SpeedScaling.AVR.lemma_5_3", "child": "SpeedScaling_AVR_Canonical", "via": ["statement"]}
@@ -54894,8 +54894,8 @@
 {"parent": "StrictCQ.Scaled.Supplement.theorem_6_5", "child": "StrictCQ_CAKKT_Setting", "via": ["solution", "statement"]}
 {"parent": "StrictCQ.Scaled.activeCone_univ_kkt", "child": "StrictCQ_Scaled_Conditions", "via": ["solution", "statement"]}
 {"parent": "StrictCQ.Scaled.activeCone_univ_kkt", "child": "StrictCQ_Scaled_Setting", "via": ["solution", "statement"]}
-{"parent": "StrictCQ.Scaled.bounded_multipliers_kkt", "child": "StrictCQ_Scaled_Conditions", "via": ["statement"]}
-{"parent": "StrictCQ.Scaled.bounded_multipliers_kkt", "child": "StrictCQ_Scaled_Setting", "via": ["statement"]}
+{"parent": "StrictCQ.Scaled.bounded_multipliers_kkt", "child": "StrictCQ_Scaled_Conditions", "via": ["solution", "statement"]}
+{"parent": "StrictCQ.Scaled.bounded_multipliers_kkt", "child": "StrictCQ_Scaled_Setting", "via": ["solution", "statement"]}
 {"parent": "StrictCQ.Scaled.eq_2_3_weakest", "child": "StrictCQ_Scaled_Conditions", "via": ["solution", "statement"]}
 {"parent": "StrictCQ.Scaled.eq_2_3_weakest", "child": "StrictCQ_Scaled_Setting", "via": ["solution", "statement"]}
 {"parent": "StrictCQ.Scaled.eq_2_4_not_mfcq", "child": "StrictCQ_Scaled_Conditions", "via": ["solution", "statement"]}
@@ -54904,8 +54904,8 @@
 {"parent": "StrictCQ.Scaled.not_mfcq_eq_2_4", "child": "StrictCQ_Scaled_Setting", "via": ["statement"]}
 {"parent": "StrictCQ.Scaled.scaled_akkt_linear", "child": "StrictCQ_Scaled_Conditions", "via": ["solution", "statement"]}
 {"parent": "StrictCQ.Scaled.scaled_akkt_linear", "child": "StrictCQ_Scaled_Setting", "via": ["solution", "statement"]}
-{"parent": "StrictCQ.Scaled.unbounded_multipliers_eq_2_4", "child": "StrictCQ_Scaled_Conditions", "via": ["statement"]}
-{"parent": "StrictCQ.Scaled.unbounded_multipliers_eq_2_4", "child": "StrictCQ_Scaled_Setting", "via": ["statement"]}
+{"parent": "StrictCQ.Scaled.unbounded_multipliers_eq_2_4", "child": "StrictCQ_Scaled_Conditions", "via": ["solution", "statement"]}
+{"parent": "StrictCQ.Scaled.unbounded_multipliers_eq_2_4", "child": "StrictCQ_Scaled_Setting", "via": ["solution", "statement"]}
 {"parent": "StrictCQ_AGP_Conditions", "child": "StrictCQ_AGP_Setting", "via": ["statement"]}
 {"parent": "StrictCQ_AGP_LAGP", "child": "StrictCQ_AGP_Conditions", "via": ["statement"]}
 {"parent": "StrictCQ_CAKKT_Conditions", "child": "StrictCQ_CAKKT_Setting", "via": ["statement"]}
@@ -73096,8 +73096,8 @@
 {"parent": "TIESharp.bsCol_payment_properties", "child": "TIESharp_bsCol", "via": ["solution", "statement"]}
 {"parent": "TIESharp.bsSlotLaw_exists", "child": "TIESharp_IsBSSlotLaw", "via": ["statement"]}
 {"parent": "TIESharp.bsSlotLaw_exists", "child": "TIESharp_Nonneg", "via": ["statement"]}
-{"parent": "TIESharp.bsSlotLaw_scaling", "child": "TIESharp_IsBSSlotLaw", "via": ["statement"]}
-{"parent": "TIESharp.bsSlotLaw_scaling", "child": "TIESharp_opt", "via": ["statement"]}
+{"parent": "TIESharp.bsSlotLaw_scaling", "child": "TIESharp_IsBSSlotLaw", "via": ["solution", "statement"]}
+{"parent": "TIESharp.bsSlotLaw_scaling", "child": "TIESharp_opt", "via": ["solution", "statement"]}
 {"parent": "TIESharp.bsSlotLaw_zero_opt_support", "child": "TIESharp_IsBSSlotLaw", "via": ["solution", "statement"]}
 {"parent": "TIESharp.bsSlotLaw_zero_opt_support", "child": "TIESharp_Nonneg", "via": ["solution", "statement"]}
 {"parent": "TIESharp.bsSlotLaw_zero_opt_support", "child": "TIESharp_opt", "via": ["solution", "statement"]}
@@ -89005,16 +89005,16 @@
 {"parent": "TestableSanitization.Robust.eq_5", "child": "TestableSanitization_Robust_Boundary", "via": ["statement"]}
 {"parent": "TestableSanitization.Robust.eq_5", "child": "TestableSanitization_Robust_Params", "via": ["statement"]}
 {"parent": "TestableSanitization.Robust.eq_8", "child": "TestableSanitization_Robust_Params", "via": ["solution", "statement"]}
-{"parent": "TestableSanitization.Robust.isolation_completeness", "child": "TestableSanitization_Robust_Boundary", "via": ["statement"]}
-{"parent": "TestableSanitization.Robust.isolation_completeness", "child": "TestableSanitization_Robust_Params", "via": ["statement"]}
-{"parent": "TestableSanitization.Robust.isolation_soundness", "child": "TestableSanitization_Robust_Boundary", "via": ["statement"]}
-{"parent": "TestableSanitization.Robust.isolation_soundness", "child": "TestableSanitization_Robust_Params", "via": ["statement"]}
-{"parent": "TestableSanitization.Robust.lemma_10", "child": "TestableSanitization_Robust_Boundary", "via": ["statement"]}
-{"parent": "TestableSanitization.Robust.lemma_10", "child": "TestableSanitization_Robust_Params", "via": ["statement"]}
+{"parent": "TestableSanitization.Robust.isolation_completeness", "child": "TestableSanitization_Robust_Boundary", "via": ["solution", "statement"]}
+{"parent": "TestableSanitization.Robust.isolation_completeness", "child": "TestableSanitization_Robust_Params", "via": ["solution", "statement"]}
+{"parent": "TestableSanitization.Robust.isolation_soundness", "child": "TestableSanitization_Robust_Boundary", "via": ["solution", "statement"]}
+{"parent": "TestableSanitization.Robust.isolation_soundness", "child": "TestableSanitization_Robust_Params", "via": ["solution", "statement"]}
+{"parent": "TestableSanitization.Robust.lemma_10", "child": "TestableSanitization_Robust_Boundary", "via": ["solution", "statement"]}
+{"parent": "TestableSanitization.Robust.lemma_10", "child": "TestableSanitization_Robust_Params", "via": ["solution", "statement"]}
 {"parent": "TestableSanitization.Robust.lemma_12", "child": "TestableSanitization_Robust_Boundary", "via": ["solution", "statement"]}
-{"parent": "TestableSanitization.Robust.lemma_34", "child": "TestableSanitization_Robust_Boundary", "via": ["statement"]}
-{"parent": "TestableSanitization.Robust.lemma_37", "child": "TestableSanitization_Robust_Boundary", "via": ["statement"]}
-{"parent": "TestableSanitization.Robust.lemma_38", "child": "TestableSanitization_Robust_Boundary", "via": ["statement"]}
+{"parent": "TestableSanitization.Robust.lemma_34", "child": "TestableSanitization_Robust_Boundary", "via": ["solution", "statement"]}
+{"parent": "TestableSanitization.Robust.lemma_37", "child": "TestableSanitization_Robust_Boundary", "via": ["solution", "statement"]}
+{"parent": "TestableSanitization.Robust.lemma_38", "child": "TestableSanitization_Robust_Boundary", "via": ["solution", "statement"]}
 {"parent": "TestableSanitization.Robust.theorem_1", "child": "TestableSanitization_Robust_Boundary", "via": ["statement"]}
 {"parent": "TestableSanitization.Robust.theorem_1", "child": "TestableSanitization_Robust_Sanitizer", "via": ["statement"]}
 {"parent": "TestableSanitization.Robust.theorem_1_log2", "child": "TestableSanitization_Robust_Boundary", "via": ["statement"]}

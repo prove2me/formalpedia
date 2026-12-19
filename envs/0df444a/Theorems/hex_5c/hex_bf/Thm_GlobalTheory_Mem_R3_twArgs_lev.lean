@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_bf.Thm_GlobalTheory_Mem_R3_twArgs_lev
 -- name    : GlobalTheory.Mem.R3.twArgs_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:04:38.500086+00:00
 -- url     : https://prove2.me/theorems/5cbf14cc-df29-5ed1-8fdc-4f36d728205b

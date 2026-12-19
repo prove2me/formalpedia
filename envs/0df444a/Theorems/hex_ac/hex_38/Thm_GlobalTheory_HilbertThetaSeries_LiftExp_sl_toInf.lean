@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_38.Thm_GlobalTheory_HilbertThetaSeries_LiftExp_sl_toInf
 -- name    : GlobalTheory.HilbertThetaSeries.LiftExp.sl_toInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T15:16:39.861753+00:00
 -- url     : https://prove2.me/theorems/ac380a38-9a8e-5139-a6e2-72c1ced344b4

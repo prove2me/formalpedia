@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_0f.Thm_GlobalTheory_T_holds_of_multiplicity_equal
 -- name    : GlobalTheory.T.holds_of_multiplicity_equal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T23:57:45.745853+00:00
 -- url     : https://prove2.me/theorems/070f1d3f-f4ba-5037-9420-d76ebfabe6a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_c8.Thm_GlobalTheory_Fam_BundleLev_lev_of_args
 -- name    : GlobalTheory.Fam.BundleLev.lev_of_args
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:01:18.987717+00:00
 -- url     : https://prove2.me/theorems/cec81a7e-652a-5e80-8fa9-045f65edd156

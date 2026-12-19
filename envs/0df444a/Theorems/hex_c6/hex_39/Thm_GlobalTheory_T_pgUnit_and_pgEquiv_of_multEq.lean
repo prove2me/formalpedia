@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_39.Thm_GlobalTheory_T_pgUnit_and_pgEquiv_of_multEq
 -- name    : GlobalTheory.T.pgUnit_and_pgEquiv_of_multEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T02:38:04.631993+00:00
 -- url     : https://prove2.me/theorems/c639f54b-e00d-5d4b-8ea8-6d6d56c2c5ab

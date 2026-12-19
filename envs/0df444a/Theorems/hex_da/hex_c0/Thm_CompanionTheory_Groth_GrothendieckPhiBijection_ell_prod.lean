@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_c0.Thm_CompanionTheory_Groth_GrothendieckPhiBijection_ell_prod
 -- name    : CompanionTheory.Groth.GrothendieckPhiBijection.ell_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:30:41.381641+00:00
 -- url     : https://prove2.me/theorems/dac06542-a87a-5fe9-affa-256d1472c045

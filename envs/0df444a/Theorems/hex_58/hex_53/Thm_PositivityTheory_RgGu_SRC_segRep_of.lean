@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_53.Thm_PositivityTheory_RgGu_SRC_segRep_of
 -- name    : PositivityTheory.RgGu.SRC.segRep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:05:49.541483+00:00
 -- url     : https://prove2.me/theorems/5853f496-33f9-5036-8c42-ede9f2e44087

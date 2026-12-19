@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_01.Thm_PlaceboDiscontinuity_theorem_2_v2
 -- name    : PlaceboDiscontinuity.theorem_2_v2
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T16:29:00.719317+00:00
 -- url     : https://prove2.me/theorems/a90192a7-a3c7-5c0f-a5cb-d5045c913bc8

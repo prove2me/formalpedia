@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_6f.Thm_ConstructiveBundling_theorem_9
 -- name    : ConstructiveBundling.theorem_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:34:31.260219+00:00
 -- url     : https://prove2.me/theorems/cd6f241a-19cf-54f8-b191-0e4b189353d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e0.Thm_DynThreshRD_undersmoothed_coverage
 -- name    : DynThreshRD.undersmoothed_coverage
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:46:55.715995+00:00
 -- url     : https://prove2.me/theorems/92e00a95-027e-50f6-bcbb-10dee355a63e

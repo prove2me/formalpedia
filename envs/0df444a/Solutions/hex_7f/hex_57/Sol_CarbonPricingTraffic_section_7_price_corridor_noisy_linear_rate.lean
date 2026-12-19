@@ -1,0 +1,136 @@
+-- Prove2me | solution 1 for CarbonPricingTraffic.section_7_price_corridor_noisy_linear_rate
+-- status  : ACCEPTED   (prove)
+-- author  : @Shuze Chen
+-- created : 2026-12-19T04:27:57.423462+00:00
+-- url     : https://prove2.me/submissions/87007436-2702-48f8-8cbd-6990fc320420
+
+import Mathlib
+import Definitions.hex_0e.hex_42.Def_CarbonPricingTraffic_Model
+import Theorems.hex_23.hex_57.Thm_CarbonPricingTraffic_section_7_price_corridor_linear_rate
+
+namespace MNoisy
+
+theorem sqrt_sum_add_le {J : Type} [Fintype J] (f h : J → ℝ) :
+    Real.sqrt (∑ j, (f j + h j) ^ 2) ≤ Real.sqrt (∑ j, f j ^ 2) + Real.sqrt (∑ j, h j ^ 2) := by
+  have hF : 0 ≤ ∑ j, f j ^ 2 := Finset.sum_nonneg fun _ _ => sq_nonneg _
+  have hH : 0 ≤ ∑ j, h j ^ 2 := Finset.sum_nonneg fun _ _ => sq_nonneg _
+  have hcs : (∑ j, f j * h j) ^ 2 ≤ (∑ j, f j ^ 2) * (∑ j, h j ^ 2) :=
+    Finset.sum_mul_sq_le_sq_mul_sq _ _ _
+  have hfh : ∑ j, f j * h j ≤ Real.sqrt (∑ j, f j ^ 2) * Real.sqrt (∑ j, h j ^ 2) := by
+    rw [← Real.sqrt_mul hF]
+    exact Real.le_sqrt_of_sq_le hcs
+  have hexp : ∑ j, (f j + h j) ^ 2 = ∑ j, f j ^ 2 + 2 * ∑ j, f j * h j + ∑ j, h j ^ 2 := by
+    simp only [add_sq, Finset.sum_add_distrib, Finset.mul_sum]
+    congr 1; congr 1
+    exact Finset.sum_congr rfl fun j _ => by ring
+  rw [Real.sqrt_le_left (by positivity)]
+  rw [hexp]
+  have h1 := Real.sq_sqrt hF
+  have h2 := Real.sq_sqrt hH
+  nlinarith
+
+end MNoisy
+
+open CarbonPricingTraffic in
+theorem solution (N : Inst) {J : Type} [Fintype J] [DecidableEq J]
+    (τ : N.Flow → N.Flow) (μ : ℝ) (hμ : 0 < μ)
+    (hsm : ∀ x ∈ N.feasible, ∀ y ∈ N.feasible,
+      μ * ∑ ip, (x ip - y ip) ^ 2 ≤ ∑ ip, (τ x ip - τ y ip) * (x ip - y ip))
+    (g : J → N.Path → ℝ) (B : J → ℝ)
+    (xs : (J → ℝ) → N.Flow) (hxs : ∀ l : J → ℝ, (∀ j, 0 ≤ l j) → xs l ∈ N.WE τ (Inst.constExt g) l)
+    (ls : J → ℝ) (xstar : N.Flow)
+    (hxstar : xstar ∈ N.WE τ (Inst.constExt g) ls)
+    (lo hi : J → ℝ) (hlo : ∀ j, 0 ≤ lo j) (hlsb : ∀ j, lo j ≤ ls j ∧ ls j ≤ hi j)
+    (hup : ∀ j, lo j < ls j → B j ≤ Inst.totalExt (Inst.constExt g) j xstar)
+    (hdown : ∀ j, ls j < hi j → Inst.totalExt (Inst.constExt g) j xstar ≤ B j)
+    (κ : ℝ)
+    (hκ : ∀ l : J → ℝ, (∀ j, 0 ≤ l j) →
+      ∑ j, (l j - ls j) * (Inst.totalExt (Inst.constExt g) j (xs l) -
+        Inst.totalExt (Inst.constExt g) j xstar) ≤ -(κ * ∑ j, (l j - ls j) ^ 2))
+    (α : ℝ) (hα : 0 < α) (hακ : α * κ ≤ 1)
+    (hαC : α * (∑ j, ∑ ip, g j ip ^ 2) ^ 2 ≤ κ * μ ^ 2)
+    (lam : ℕ → J → ℝ) (h0 : ∀ j, 0 ≤ lam 0 j) (obs : ℕ → J → ℝ)
+    (hstep : ∀ k j, lam (k + 1) j = min (hi j) (max (lo j) (lam k j + α * (obs k j - B j))))
+    (V : ℝ) (hV : ∀ k,
+      Real.sqrt (∑ j, (obs k j - Inst.totalExt (Inst.constExt g) j (xs (lam k))) ^ 2) ≤ V) :
+    ∀ n, Real.sqrt (∑ j, (lam n j - ls j) ^ 2) ≤
+      Real.sqrt (1 - α * κ) ^ n * Real.sqrt (∑ j, (lam 0 j - ls j) ^ 2) +
+        α * V * ∑ i ∈ Finset.range n, Real.sqrt (1 - α * κ) ^ i := by
+  have hlohi : ∀ j, lo j ≤ hi j := fun j => (hlsb j).1.trans (hlsb j).2
+  have hnn : ∀ k j, 0 ≤ lam k j := by
+    intro k j
+    cases k with
+    | zero => exact h0 j
+    | succ k => rw [hstep k j]; exact (hlo j).trans (le_min (hlohi j) (le_max_left _ _))
+  have hclamp : ∀ j (a b : ℝ), |min (hi j) (max (lo j) a) - min (hi j) (max (lo j) b)| ≤ |a - b| := by
+    intro j a b
+    have h1 := abs_max_sub_max_le_abs a b (lo j)
+    rw [max_comm a, max_comm b] at h1
+    have h2 := abs_min_sub_min_le_max (hi j) (max (lo j) a) (hi j) (max (lo j) b)
+    rw [sub_self, abs_zero] at h2
+    exact h2.trans (max_le (abs_nonneg _) h1)
+  set Gt : J → N.Flow → ℝ := fun j x => Inst.totalExt (Inst.constExt g) j x with hGt
+  set q := Real.sqrt (1 - α * κ) with hq
+  have hq0 : 0 ≤ q := Real.sqrt_nonneg _
+  set s : ℕ → ℝ := fun k => Real.sqrt (∑ j, (lam k j - ls j) ^ 2) with hs
+  set nx : ℕ → J → ℝ := fun k j =>
+    min (hi j) (max (lo j) (lam k j + α * (Gt j (xs (lam k)) - B j))) with hnx
+  have one : ∀ k, s (k + 1) ≤ q * s k + α * V := by
+    intro k
+    -- noiseless contraction
+    let lam' : ℕ → J → ℝ := fun n => Nat.rec (lam k)
+      (fun _ l' j => min (hi j) (max (lo j)
+        (l' j + α * (Inst.totalExt (Inst.constExt g) j (xs l') - B j)))) n
+    have h := section_7_price_corridor_linear_rate N τ μ hμ hsm g B xs hxs ls xstar hxstar lo hi hlo
+      hlsb hup hdown κ hκ α hα hακ hαC lam' (fun j => hnn k j) (fun n j => rfl) 1
+    have hl1 : lam' 1 = nx k := rfl
+    have hl0 : lam' 0 = lam k := rfl
+    rw [hl1, hl0, pow_one] at h
+    have hA : Real.sqrt (∑ j, (nx k j - ls j) ^ 2) ≤ q * s k := by
+      rw [hq, hs, ← Real.sqrt_mul (by linarith)]
+      exact Real.sqrt_le_sqrt h
+    -- noise
+    have hsplit : ∑ j, (lam (k + 1) j - ls j) ^ 2 =
+        ∑ j, ((nx k j - ls j) + (lam (k + 1) j - nx k j)) ^ 2 :=
+      Finset.sum_congr rfl fun j _ => by ring
+    have hterm : ∀ j, (lam (k + 1) j - nx k j) ^ 2 ≤ (α * (obs k j - Gt j (xs (lam k)))) ^ 2 := by
+      intro j
+      rw [hstep k j]
+      have h := hclamp j (lam k j + α * (obs k j - B j))
+        (lam k j + α * (Gt j (xs (lam k)) - B j))
+      have heq : lam k j + α * (obs k j - B j) - (lam k j + α * (Gt j (xs (lam k)) - B j)) =
+          α * (obs k j - Gt j (xs (lam k))) := by ring
+      rw [heq] at h
+      rw [← sq_abs, ← sq_abs (α * _)]
+      exact pow_le_pow_left₀ (abs_nonneg _) h 2
+    have hB2 : Real.sqrt (∑ j, (lam (k + 1) j - nx k j) ^ 2) ≤ α * V := by
+      calc Real.sqrt (∑ j, (lam (k + 1) j - nx k j) ^ 2)
+          ≤ Real.sqrt (∑ j, (α * (obs k j - Gt j (xs (lam k)))) ^ 2) :=
+            Real.sqrt_le_sqrt (Finset.sum_le_sum fun j _ => hterm j)
+        _ = α * Real.sqrt (∑ j, (obs k j - Gt j (xs (lam k))) ^ 2) := by
+            simp only [mul_pow, ← Finset.mul_sum]
+            rw [Real.sqrt_mul (sq_nonneg α), Real.sqrt_sq hα.le]
+        _ ≤ α * V := mul_le_mul_of_nonneg_left (hV k) hα.le
+    have := MNoisy.sqrt_sum_add_le (fun j => nx k j - ls j) (fun j => lam (k + 1) j - nx k j)
+    change s (k + 1) ≤ _
+    simp only [hs]
+    rw [hsplit]
+    linarith
+  intro n
+  induction n with
+  | zero => simp
+  | succ n ih =>
+    have h1 := one n
+    have h2 : q * s n ≤ q * (q ^ n * s 0 + α * V * ∑ i ∈ Finset.range n, q ^ i) :=
+      mul_le_mul_of_nonneg_left ih hq0
+    have e : ∑ i ∈ Finset.range (n + 1), q ^ i = 1 + q * ∑ i ∈ Finset.range n, q ^ i := by
+      rw [Finset.sum_range_succ', Finset.mul_sum]
+      simp only [pow_succ, pow_zero]
+      rw [add_comm]
+      congr 1
+      exact Finset.sum_congr rfl fun i _ => by ring
+    change s (n + 1) ≤ q ^ (n + 1) * s 0 + α * V * ∑ i ∈ Finset.range (n + 1), q ^ i
+    rw [e]
+    have e2 : q * (q ^ n * s 0 + α * V * ∑ i ∈ Finset.range n, q ^ i) + α * V =
+        q ^ (n + 1) * s 0 + α * V * (1 + q * ∑ i ∈ Finset.range n, q ^ i) := by ring
+    linarith

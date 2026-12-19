@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_65.Thm_GroundTheory_PAdicHodge_mem_span_thetaLogSet
 -- name    : GroundTheory.PAdicHodge.mem_span_thetaLogSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:59:48.05843+00:00
 -- url     : https://prove2.me/theorems/c8659cae-d214-54e8-9040-c7a37add8a02

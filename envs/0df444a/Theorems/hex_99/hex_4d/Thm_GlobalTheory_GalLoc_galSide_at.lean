@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_4d.Thm_GlobalTheory_GalLoc_galSide_at
 -- name    : GlobalTheory.GalLoc.galSide_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T15:39:12.614301+00:00
 -- url     : https://prove2.me/theorems/994d5857-a713-5a88-8fb9-ac1f70f3d802

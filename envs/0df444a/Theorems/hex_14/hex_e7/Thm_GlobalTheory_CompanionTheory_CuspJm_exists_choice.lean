@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e7.Thm_GlobalTheory_CompanionTheory_CuspJm_exists_choice
 -- name    : GlobalTheory.CompanionTheory.CuspJm.exists_choice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:16:18.239431+00:00
 -- url     : https://prove2.me/theorems/14e71d92-fed1-56f7-8ccd-7cadafc2affd

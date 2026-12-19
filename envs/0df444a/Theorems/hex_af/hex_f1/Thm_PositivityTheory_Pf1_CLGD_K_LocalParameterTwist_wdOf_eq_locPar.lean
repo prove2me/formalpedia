@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f1.Thm_PositivityTheory_Pf1_CLGD_K_LocalParameterTwist_wdOf_eq_locPar
 -- name    : PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.wdOf_eq_locPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:46:06.299812+00:00
 -- url     : https://prove2.me/theorems/aff159d1-e77d-5bd7-8e97-26a8dc45b9db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_8a.Thm_MixedEFM_proposition_4_9
 -- name    : MixedEFM.proposition_4_9
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:05:00.850421+00:00
 -- url     : https://prove2.me/theorems/118aebec-d6f5-5f07-b066-c1eb936defb8

@@ -1,0 +1,53 @@
+-- Prove2me | Definitions.hex_9a.hex_e1.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_InfinitePlaceGluing_DvMulIff
+-- name    : Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_InfinitePlaceGluing_DvMulIff
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-19T01:32:27.33489+00:00
+-- url     : https://prove2.me/theorems/9ae16987-e876-5428-b61c-e5ca1a7a36a1
+-- title:
+--   Dv Mul Iff
+-- statement:
+--   Definitions and structural lemmas for Dv Mul Iff, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/SplitEigenfunctions/InfinitePlaceGluing/DvMulIff.lean
+
+import Definitions.hex_d6.hex_d3.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_Entire
+import Definitions.hex_ef.hex_6a.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_CharacterNorms_XgDefs
+import Definitions.hex_8d.hex_a7.Def_Development_AutomorphicArithmetic_WhittakerHecke_ExistsWhittakerCoeffNeZeroOfAdmissible
+import Definitions.hex_0e.hex_b0.Def_Development_AutomorphicArithmetic_WhittakerHecke_EventuallyUnramifiedSatakeEigenOfMemCuspRep
+import Definitions.hex_98.hex_69.Def_Development_AutomorphicArithmetic_WhittakerHecke_ExistsPrincipalCongruenceLevelInvariant
+import Definitions.hex_c0.hex_63.Def_Development_AutomorphicArithmetic_WhittakerHecke_BaseChangeGL2CongruenceOfLevel
+import Definitions.hex_32.hex_b5.Def_Development_AutomorphicArithmetic_WhittakerHecke_UnipotentThetaMemCongruenceOfIntegral
+import Definitions.hex_e7.hex_59.Def_Development_AutomorphicArithmetic_WhittakerHecke_UnipotentConjCongruenceOfPowFive
+import Definitions.hex_8e.hex_4e.Def_Development_AutomorphicArithmetic_WhittakerHecke_WhittakerUnipotentTranslateOfInfiniteComponentZe
+import Definitions.hex_54.hex_91.Def_Development_AutomorphicArithmetic_WhittakerHecke_WhittakerSumMulEqSumMulWhittaker
+import Definitions.hex_5c.hex_0c.Def_Development_AutomorphicArithmetic_WhittakerHecke_SumRangeRatAdeleCharIotaMulOneSubEqIte
+import Definitions.hex_af.hex_fc.Def_Development_AutomorphicArithmetic_WhittakerHecke_HasLevelOfUnitIdeleCongruentOne
+import Definitions.hex_bb.hex_e1.Def_Development_AutomorphicArithmetic_WhittakerHecke_FixedAndHeckeEigenOfFinsetLinearCombination
+import Definitions.hex_16.hex_c4.Def_Development_AutomorphicArithmetic_WhittakerHecke_UnipotentNatDivMemMaximalCompactOfNotBadPrime
+import Definitions.hex_c1.hex_51.Def_Development_AutomorphicArithmetic_WhittakerHecke_ExistsNatMulIntegralAtAllFinitePlaces
+import Definitions.hex_aa.hex_db.Def_Development_AutomorphicArithmetic_WhittakerHecke_CongruenceElementCommuteInfEmbedding
+import Definitions.hex_86.hex_db.Def_Development_AutomorphicArithmetic_Foundations_Convolution_RealGroupAnalysis_UnramifiedSplitting_FixTr
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_52.hex_8d.Thm_Formalism_FourierDecayAlt_P_NFx4_NO_B1
+import Theorems.hex_da.hex_a8.Thm_GlobalTheory_Fc_Row0_row
+import Theorems.hex_09.hex_35.Thm_GlobalTheory_Fc_RowE_row
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain MeasureTheory Matrix Topology Filter
+open Neutral.B1 Formalism.L2.Host Formalism.ConjugateSelfDual GlobalTheory.CuspRep GlobalTheory.GalOfCusp UpperTheory.V UpperTheory.V.Af UpperTheory.V.Published GroundTheory.Global GroundTheory.Automorphic.GJMatrix
+open UpperTheory.ConvolutionTheory.R2 UpperTheory.ConvolutionTheory.RankTwoDescent UpperTheory.ConvolutionTheory.RankTwoDescent.Xg
+open scoped Classical
+open UpperTheory.ConvolutionTheory.R2.G (FS2 Rw nE row)
+open UpperTheory.V.Af.Smo (EigAt)
+open scoped ComplexOrder
+
+

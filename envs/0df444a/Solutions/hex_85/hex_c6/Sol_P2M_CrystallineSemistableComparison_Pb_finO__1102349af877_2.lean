@@ -1,0 +1,36 @@
+-- Prove2me | solution 2 for P2M_CrystallineSemistableComparison_Pb_finO__1102349af877
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-19T00:42:16.417589+00:00
+-- url     : https://prove2.me/submissions/15ef203b-239a-4395-916f-e9432ce94e65
+
+import Mathlib
+import Definitions.hex_8c.hex_a9.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SplittingFieldLattices_Kh3
+import Definitions.hex_d3.hex_ef.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SplittingFieldLattices_SplitField
+import Definitions.hex_54.hex_44.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_GrCechFin
+import Definitions.hex_df.hex_6c.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_GlobalSerreRelations_Transport
+import Definitions.hex_df.hex_ca.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SplittingFieldLattices_BcOnFalse
+import Theorems.hex_41.hex_3c.Thm_CrystallineSemistableComparison_Pb_kh1
+import Theorems.hex_a2.hex_93.Thm_CrystallineSemistableComparison_Pb_kh2
+import Theorems.hex_0e.hex_ba.Thm_CrystallineSemistableComparison_Pb_fin_o
+import Theorems.hex_c9.hex_7f.Thm_CrystallineSemistableComparison_Pb_kh3
+import Theorems.hex_ae.hex_44.Thm_CrystallineSemistableComparison_Pb_poly_tf
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+noncomputable section
+open CategoryTheory AlgebraicGeometry TensorProduct GlobalTheory.LogCris DividedPowers
+open CrystallineSemistableComparison CrystallineSemistableComparison.Pb
+set_option maxHeartbeats 4000000
+namespace CrystallineSemistableComparison.Pb
+theorem _root_.solution : True ∧ FinO := ⟨trivial, fin_o kh1 @poly_tf kh2 kh3.2⟩
+end CrystallineSemistableComparison.Pb

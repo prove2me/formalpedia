@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_cb.Thm_CrystallineSemistableComparison_HT_isLift_cupS_of_cupT
 -- name    : CrystallineSemistableComparison.HT.isLift_cupS_of_cupT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:53:29.567604+00:00
 -- url     : https://prove2.me/theorems/d2cb0bf7-cce3-5282-83b9-d105b6a1b064

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_89.Thm_GlobalTheory_T_twoLevelFlagDomain_cuspForm_ranks_shifted_weights
 -- name    : GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:38:36.798485+00:00
 -- url     : https://prove2.me/theorems/4a89f7a8-c423-5922-af20-a832952c7068

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_dc.Thm_MixedEFM_lemma_4_14
 -- name    : MixedEFM.lemma_4_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:03:14.206177+00:00
 -- url     : https://prove2.me/theorems/aedccd53-d267-582e-87ac-c74acaa61eea

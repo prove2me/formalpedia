@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ef.Thm_GlobalTheory_T_multiplicity_one_gives_unit_equiv
 -- name    : GlobalTheory.T.multiplicity_one_gives_unit_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T01:51:28.354883+00:00
 -- url     : https://prove2.me/theorems/70ef1a8e-9b3e-5dc4-912c-9f6578c05bcc

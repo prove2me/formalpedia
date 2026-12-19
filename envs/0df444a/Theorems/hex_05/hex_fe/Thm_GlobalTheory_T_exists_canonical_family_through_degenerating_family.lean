@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_fe.Thm_GlobalTheory_T_exists_canonical_family_through_degenerating_family
 -- name    : GlobalTheory.T.exists_canonical_family_through_degenerating_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T05:14:42.193095+00:00
 -- url     : https://prove2.me/theorems/05fed87f-7ac6-5de8-b034-b70c6230d35f

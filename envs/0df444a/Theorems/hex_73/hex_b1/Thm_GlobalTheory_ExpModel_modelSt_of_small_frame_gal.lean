@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b1.Thm_GlobalTheory_ExpModel_modelSt_of_small_frame_gal
 -- name    : GlobalTheory.ExpModel.modelSt_of_small_frame_gal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:30:24.525424+00:00
 -- url     : https://prove2.me/theorems/73b171a0-3a3d-51cb-9633-948dff50426f

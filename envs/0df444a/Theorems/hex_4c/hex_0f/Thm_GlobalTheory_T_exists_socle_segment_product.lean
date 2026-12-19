@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_0f.Thm_GlobalTheory_T_exists_socle_segment_product
 -- name    : GlobalTheory.T.exists_socle_segment_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:29.891575+00:00
 -- url     : https://prove2.me/theorems/4c0f7a6a-929a-5e36-94db-8108a76bb088

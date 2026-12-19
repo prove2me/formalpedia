@@ -58667,34 +58667,34 @@
 {"parent": "GlobalTheory.EqvFib.mb_ne_bot", "child": "GlobalTheory.Ex.OneGen.ThG.move", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EqvFib.mb_ne_bot", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GrpObjPullG", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EqvFib.mb_ne_bot", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmallTorsionSetForEndomorphismStatement", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LinearOdeValueDeterminedByShiftsStatement", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RapidDecayOfOneParabolicBounds", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspRapidDecaySiegelGL_ef5aadc944433f57", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteGeneralizedEigenspaceCofiniteDecompositionStatement", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LieOneLMemZalg", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreTranslatePreservesCuspSpaceStatement", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_CuspInvariantsFinite_CuspInvFin", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConstantTermFiniteOfSmaller", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_CuspFormsHeight", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreDerivativeLieActionStatement", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalAddOfKill", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsAddHaarMeasureUnipMeasure", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "GroundTheory_AutomorphicForms_AutomorphicFormSpaces_GKStable", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemL2OfBoundedContinuousInvariant", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchLieDerivativeExists", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmMemArchSmooth", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_WeilBound_RepresentationTheoryGL_ConstantTermFiniteness_LieInvariants_InvariantOfLieOneLEqZero", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsLeftInvariantOfIsAutForm", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_DecayUniform", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsOpenLevel", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GenericFiniteByInduction", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdeleModuleDetDiagUnitsPosIdele", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalGeneralizedSpaceSpanClosedStatement", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsGrowthUniform", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmoothAutomorphicOpenInvariant", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDimOfAnnihilatingPolyEigenspacesStatement", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalMemOfLeSup", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_TopEig", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LinearOdeValueDeterminedByShiftsStatement", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RapidDecayOfOneParabolicBounds", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspRapidDecaySiegelGL_ef5aadc944433f57", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteGeneralizedEigenspaceCofiniteDecompositionStatement", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LieOneLMemZalg", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreTranslatePreservesCuspSpaceStatement", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_CuspInvariantsFinite_CuspInvFin", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConstantTermFiniteOfSmaller", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_CuspFormsHeight", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreDerivativeLieActionStatement", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalAddOfKill", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsAddHaarMeasureUnipMeasure", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "GroundTheory_AutomorphicForms_AutomorphicFormSpaces_GKStable", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemL2OfBoundedContinuousInvariant", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchLieDerivativeExists", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmMemArchSmooth", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_WeilBound_RepresentationTheoryGL_ConstantTermFiniteness_LieInvariants_InvariantOfLieOneLEqZero", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsLeftInvariantOfIsAutForm", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_DecayUniform", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsOpenLevel", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GenericFiniteByInduction", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdeleModuleDetDiagUnitsPosIdele", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalGeneralizedSpaceSpanClosedStatement", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsGrowthUniform", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmoothAutomorphicOpenInvariant", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDimOfAnnihilatingPolyEigenspacesStatement", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalMemOfLeSup", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.HF.GL.cuspFin_pos", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_TopEig", "via": ["solution", "statement"]}
 {"parent": "ObliviousUnambiguousHierarchy.slotCount_strict_mono", "child": "ObliviousUnambiguousHierarchy_8TES2E", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0419", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoreDesc.def_of_not_fnAlgClosed", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CovolXOfCovol", "via": ["solution", "statement"]}
@@ -82199,10 +82199,10 @@
 {"parent": "GlobalTheory.BCT.Peel.trOn_hop_peel", "child": "GlobalTheory.ThetaAffineGlue.IsMap.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.Peel.trOn_hop_peel", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUniqueAdmissibleLocalComponentDefiniteUnit", "via": ["solution", "statement"]}
 {"parent": "HypergraphSreChasm.xorSum_zero", "child": "HypergraphSreChasm_8HBTXD", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.lowerRank_cuspForms_detWeight_oneComponent", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LowerRankCuspFormsDetWeightOneComponentStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.lowerRank_cuspForms_detWeight_oneComponent", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsArchOne", "via": ["statement"]}
-{"parent": "GlobalTheory.T.lowerRank_cuspForms_detWeight_oneComponent", "child": "Development_AbelianVarietyTheory_BlockTheory_PoincareCuspForms_SmallUnipotentElements", "via": ["statement"]}
-{"parent": "GlobalTheory.T.lowerRank_cuspForms_detWeight_oneComponent", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LowerRankCuspFormsDetWeightOneComponent", "via": ["statement"]}
+{"parent": "GlobalTheory.T.lowerRank_cuspForms_detWeight_oneComponent", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LowerRankCuspFormsDetWeightOneComponentStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.lowerRank_cuspForms_detWeight_oneComponent", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsArchOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.lowerRank_cuspForms_detWeight_oneComponent", "child": "Development_AbelianVarietyTheory_BlockTheory_PoincareCuspForms_SmallUnipotentElements", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.lowerRank_cuspForms_detWeight_oneComponent", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LowerRankCuspFormsDetWeightOneComponent", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx.Main.native_query_side_packet_step", "child": "DynApproxIdx_Main_NativeReadSideBatchStep", "via": ["solution", "statement"]}
 {"parent": "YMAdjointStringBreaking.g0_cancellation_sun", "child": "StringBreakingCerts_924BYJ", "via": ["solution", "statement"]}
 {"parent": "BinaryTrinomials.T14_two_prime_sieve_half_density", "child": "BinaryTrinomialsCert_8PBBTY", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d5.Thm_GlobalTheory_T_wachRelayLemma_arcCoordinateHypotheses
 -- name    : GlobalTheory.T.wachRelayLemma_arcCoordinateHypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:14:21.114777+00:00
 -- url     : https://prove2.me/theorems/e6d594a2-c78d-5b38-900b-30ec6055c051

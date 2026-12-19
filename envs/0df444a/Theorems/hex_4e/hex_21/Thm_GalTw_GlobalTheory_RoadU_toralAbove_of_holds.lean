@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_21.Thm_GalTw_GlobalTheory_RoadU_toralAbove_of_holds
 -- name    : GalTw.GlobalTheory.RoadU.toralAbove_of_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T16:35:21.673422+00:00
 -- url     : https://prove2.me/theorems/4e21f945-71de-5ecd-9b60-221c9978faec

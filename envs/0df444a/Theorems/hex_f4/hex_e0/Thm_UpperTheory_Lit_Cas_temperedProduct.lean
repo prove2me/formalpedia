@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e0.Thm_UpperTheory_Lit_Cas_temperedProduct
 -- name    : UpperTheory.Lit.Cas.temperedProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:18:39.905134+00:00
 -- url     : https://prove2.me/theorems/f4e07005-5e25-5b51-8b40-e38593819b64

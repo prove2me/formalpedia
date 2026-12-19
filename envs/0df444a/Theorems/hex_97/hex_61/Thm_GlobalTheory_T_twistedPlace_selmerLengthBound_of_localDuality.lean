@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_61.Thm_GlobalTheory_T_twistedPlace_selmerLengthBound_of_localDuality
 -- name    : GlobalTheory.T.twistedPlace_selmerLengthBound_of_localDuality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:26:11.419882+00:00
 -- url     : https://prove2.me/theorems/97610dd6-0b90-5983-82b0-bc2d3ae71f2b

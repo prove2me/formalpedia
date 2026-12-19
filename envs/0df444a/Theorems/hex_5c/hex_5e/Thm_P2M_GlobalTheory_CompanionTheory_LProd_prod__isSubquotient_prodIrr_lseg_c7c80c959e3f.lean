@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_5e.Thm_P2M_GlobalTheory_CompanionTheory_LProd_prod__isSubquotient_prodIrr_lseg_c7c80c959e3f
 -- name    : P2M_GlobalTheory_CompanionTheory_LProd_prod__isSubquotient_prodIrr_lseg_c7c80c959e3f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:42:32.128689+00:00
 -- url     : https://prove2.me/theorems/5c5eda53-d354-5a04-93a2-393250fbed81

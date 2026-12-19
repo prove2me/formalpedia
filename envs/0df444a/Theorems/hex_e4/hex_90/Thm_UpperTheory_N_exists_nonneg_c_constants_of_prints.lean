@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_90.Thm_UpperTheory_N_exists_nonneg_c_constants_of_prints
 -- name    : UpperTheory.N.exists_nonneg_c_constants_of_prints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:31:57.067206+00:00
 -- url     : https://prove2.me/theorems/e4907622-8d12-58e3-89e9-3a8d1b210de6

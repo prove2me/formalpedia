@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_a1.Thm_MultidimBFM_lemma_5_1
 -- name    : MultidimBFM.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:27:07.245912+00:00
 -- url     : https://prove2.me/theorems/2ca113e7-2434-5abc-94b3-729aefc1054a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b2.Thm_GlobalTheory_T_galois_family_place_data
 -- name    : GlobalTheory.T.galois_family_place_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T17:14:53.345572+00:00
 -- url     : https://prove2.me/theorems/9bb22f79-8cd0-5004-9a42-9861a3ab7636

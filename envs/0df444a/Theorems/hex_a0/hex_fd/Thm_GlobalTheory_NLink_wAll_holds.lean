@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_fd.Thm_GlobalTheory_NLink_wAll_holds
 -- name    : GlobalTheory.NLink.wAll_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:01:42.267511+00:00
 -- url     : https://prove2.me/theorems/a0fd7f06-d04c-59a4-a816-9b20a0862c1c

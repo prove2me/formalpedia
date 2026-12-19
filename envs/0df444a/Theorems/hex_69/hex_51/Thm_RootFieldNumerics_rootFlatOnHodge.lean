@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_51.Thm_RootFieldNumerics_rootFlatOnHodge
 -- name    : RootFieldNumerics.rootFlatOnHodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:58.215245+00:00
 -- url     : https://prove2.me/theorems/69517a10-6ac6-5db0-9db6-9cba84dec4aa

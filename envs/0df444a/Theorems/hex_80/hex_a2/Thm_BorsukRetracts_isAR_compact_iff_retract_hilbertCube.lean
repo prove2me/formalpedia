@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a2.Thm_BorsukRetracts_isAR_compact_iff_retract_hilbertCube
 -- name    : BorsukRetracts.isAR_compact_iff_retract_hilbertCube
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-18T13:33:35.490546+00:00
 -- url     : https://prove2.me/theorems/80a2c023-8307-5c0e-ac93-db79de690b5a

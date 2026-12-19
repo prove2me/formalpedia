@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_89.Thm_RobustTechReg_proposition_5
 -- name    : RobustTechReg.proposition_5
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:51:50.909616+00:00
 -- url     : https://prove2.me/theorems/89891120-86f8-5fbb-b520-fd1ddc9b4aff

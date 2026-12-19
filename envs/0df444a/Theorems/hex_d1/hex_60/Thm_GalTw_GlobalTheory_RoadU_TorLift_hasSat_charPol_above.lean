@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_60.Thm_GalTw_GlobalTheory_RoadU_TorLift_hasSat_charPol_above
 -- name    : GalTw.GlobalTheory.RoadU.TorLift.hasSat_charPol_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:05:06.247297+00:00
 -- url     : https://prove2.me/theorems/d160a640-21c5-5caa-b68d-e6fbf9718765

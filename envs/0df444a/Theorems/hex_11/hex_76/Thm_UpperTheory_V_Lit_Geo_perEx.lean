@@ -1,0 +1,42 @@
+-- Prove2me | Theorems.hex_11.hex_76.Thm_UpperTheory_V_Lit_Geo_perEx
+-- name    : UpperTheory.V.Lit.Geo.perEx
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-12-19T00:48:47.002911+00:00
+-- url     : https://prove2.me/theorems/11767c58-f63f-554c-8ec8-cb01dcaa1d01
+-- title:
+--   Geo: per Ex
+-- statement:
+--   The Geo construction uses the per Ex property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/LiteratureResults/LieGeometryGrowth/ZigClosed.lean#L160-L192
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/LiteratureResults/LieGeometryGrowth/ZigClosed.lean#L160-L192
+
+import Definitions.hex_9e.hex_20.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_FNonneg
+import Definitions.hex_2d.hex_5f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_DifferentialTranslates_DeRhamInjOf
+import Definitions.hex_9b.hex_a5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_DifferentialTranslates_DExact
+import Definitions.hex_d4.hex_bf.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_DifferentialTranslates_DEquiv
+import Definitions.hex_b4.hex_1b.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_DifferentialTranslates_InclFacts
+import Definitions.hex_9e.hex_e0.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_DifferentialTranslates_LocSec
+import Definitions.hex_23.hex_9a.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_DifferentialTranslates_ConeConvex
+import Definitions.hex_06.hex_9e.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_DifferentialTranslates_LevelVal
+import Definitions.hex_1e.hex_96.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_DifferentialTranslates_CorrFwd
+import Definitions.hex_97.hex_a7.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_DifferentialTranslates_CorrSmooth
+import Definitions.hex_07.hex_97.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_DifferentialTranslates_CorrUniq
+import Definitions.hex_33.hex_11.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_DifferentialTranslates_CorrInv
+import Definitions.hex_19.hex_47.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_DifferentialTranslates_ExistsCurve
+import Definitions.hex_b1.hex_54.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_ZigClosed
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory.V.Lit.Geo
+open UpperTheory.V.Lit.Dr
+
+theorem UpperTheory.V.Lit.Geo.perEx :
+    PerEx := by sorry

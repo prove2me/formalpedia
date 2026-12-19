@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_64.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_eFinal_holds
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.eFinal_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:56:01.952422+00:00
 -- url     : https://prove2.me/theorems/9f64b80a-5aad-5ca6-8087-a99ee595c428

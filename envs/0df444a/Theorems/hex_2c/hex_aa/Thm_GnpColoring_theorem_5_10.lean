@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_aa.Thm_GnpColoring_theorem_5_10
 -- name    : GnpColoring.theorem_5_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T02:36:47.462114+00:00
 -- url     : https://prove2.me/theorems/2caa93be-fadd-4807-b88f-b6a9ce5cd977

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_4e.Thm_IndependentInfoPricing_Main_main_theorem
 -- name    : IndependentInfoPricing.Main.main_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:34:21.819207+00:00
 -- url     : https://prove2.me/theorems/e64ea07c-e56e-4c1d-8e99-9e9a589ce403

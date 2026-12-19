@@ -1,0 +1,42 @@
+-- Prove2me | Theorems.hex_70.hex_a6.Thm_UpperTheory_V_Cj_partA
+-- name    : UpperTheory.V.Cj.partA
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-19T01:02:46.909655+00:00
+-- url     : https://prove2.me/theorems/70a63378-7f37-52a2-9104-4308bf7805df
+-- title:
+--   Cj: part A
+-- statement:
+--   The Cj construction uses the part A property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ConjugateRepresentations/PartitionSolutions/AbsTrans.lean#L22-L22
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ConjugateRepresentations/PartitionSolutions/AbsTrans.lean#L22-L22
+
+import Definitions.hex_c0.hex_db.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ConjugateRepresentations_PartitionSolutions_AbsTransOf
+import Definitions.hex_fe.hex_7c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ConjugateRepresentations_PartitionSolutions_HdFacts
+import Definitions.hex_90.hex_50.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ConjugateRepresentations_PartitionSolutions_ZigFwd
+import Definitions.hex_6d.hex_9d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ConjugateRepresentations_PartitionSolutions_ZigBwd
+import Definitions.hex_2a.hex_18.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ConjugateRepresentations_PartitionSolutions_BwdLast
+import Definitions.hex_9a.hex_e0.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ConjugateRepresentations_PartitionSolutions_ZigFormal
+import Definitions.hex_ca.hex_5b.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ConjugateRepresentations_PartitionSolutions_PullOp
+import Definitions.hex_5a.hex_7e.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ConjugateRepresentations_PartitionSolutions_PullAct
+import Definitions.hex_bb.hex_72.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ConjugateRepresentations_PartitionSolutions_ZigMap
+import Definitions.hex_c0.hex_50.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ConjugateRepresentations_PartitionSolutions_CoverEx
+import Definitions.hex_1b.hex_ab.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ConjugateRepresentations_PartitionSolutions_SatClosed
+import Definitions.hex_53.hex_9e.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ConjugateRepresentations_PartitionSolutions_SatFacts
+import Definitions.hex_5b.hex_f4.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ConjugateRepresentations_PartitionSolutions_SuppFwd
+import Definitions.hex_07.hex_f8.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ConjugateRepresentations_PartitionSolutions_SuppBwd
+import Definitions.hex_f7.hex_cf.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ConjugateRepresentations_PartitionSolutions_LevCorr
+import Definitions.hex_d4.hex_d2.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ConjugateRepresentations_PartitionSolutions_AbsTrans
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.V UpperTheory.V.Cj
+
+theorem UpperTheory.V.Cj.partA : PartA := by sorry

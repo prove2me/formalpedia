@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for GlobalTheory.RowClaim.JoinF.joined_local_sum_estimates
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-19T06:39:21.473597+00:00
+-- url     : https://prove2.me/submissions/1f37fdf2-3b02-4e35-bb43-b75aac6dad0b
+
+import Definitions.hex_53.hex_bf.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_DiscreteSpectrumResidualClassification
+import Definitions.hex_f2.hex_ef.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaIntegralRowStatements
+import Definitions.hex_cb.hex_fc.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_BernsteinUnitaryProductIrreducible
+import Definitions.hex_ce.hex_f5.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_ThetaLiftRowPropertiesConj
+import Definitions.hex_70.hex_93.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TwistedWeilRepresentationConvergence
+import Definitions.hex_07.hex_68.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TwistedSquareLocalMatching
+import Definitions.hex_12.hex_1b.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TwistedSquareThetaIntegralsEq
+import Definitions.hex_dd.hex_99.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaIntegralRowStatementsStatement
+import Definitions.hex_a7.hex_24.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_JoinedLocalSumEstimates
+import Theorems.hex_a0.hex_8e.Thm_GlobalTheory_T_thetaLift_row_properties
+import Theorems.hex_a9.hex_aa.Thm_GlobalTheory_T_twisted_local_factors_match
+import Theorems.hex_71.hex_54.Thm_GlobalTheory_T_twisted_square_theta_integrals_eq
+import Theorems.hex_f7.hex_03.Thm_GlobalTheory_T_twisted_theta_integral_converges
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.RowClaim GlobalTheory.RowClaim.JoinF
+namespace GlobalTheory.RowClaim.JoinF
+theorem _root_.solution :
+    _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching → GlobalTheory.RowClaim.SumOKK ∧ GlobalTheory.RowClaim.ConstK ∧ GlobalTheory.RowClaim.LinK ∧ GlobalTheory.RowClaim.Formula2K ∧ GlobalTheory.RowClaim.SumRatK :=
+  fun hP hK hM =>
+    _root_.GlobalTheory.T.thetaLift_row_properties hP hK hM (_root_.GlobalTheory.T.twisted_theta_integral_converges hP.siegelSetUnitary hP)
+      (_root_.GlobalTheory.T.twisted_local_factors_match hP.howeDualityReal hP hK hM) (_root_.GlobalTheory.T.twisted_square_theta_integrals_eq hP hK hM)
+end GlobalTheory.RowClaim.JoinF

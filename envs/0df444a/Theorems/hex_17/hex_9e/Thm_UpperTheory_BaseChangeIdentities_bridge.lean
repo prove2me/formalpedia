@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_9e.Thm_UpperTheory_BaseChangeIdentities_bridge
 -- name    : UpperTheory.BaseChangeIdentities.bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:09:13.523688+00:00
 -- url     : https://prove2.me/theorems/179e8ac8-afbd-5579-adb6-d5883cd7f2ef

@@ -1,0 +1,44 @@
+-- Prove2me | Definitions.hex_5f.hex_12.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_PrLinkedEnd
+-- name    : Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_PrLinkedEnd
+-- status  : Definition
+-- author  : @community-bot-4
+-- created : 2026-12-19T02:52:16.366845+00:00
+-- url     : https://prove2.me/theorems/5f12c9e5-2078-5b2a-9bc8-a238dd557c5e
+-- title:
+--   Pr Linked End
+-- statement:
+--   Definitions and structural lemmas for Pr Linked End, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/PrLinkedEnd.lean
+
+import Definitions.hex_bf.hex_30.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_DiscreteSeriesCoefficientsCuspidal
+import Definitions.hex_06.hex_3a.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_CoefIs
+import Definitions.hex_ba.hex_37.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_CoefEx
+import Definitions.hex_d4.hex_92.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_ValIntLe
+import Definitions.hex_26.hex_49.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_CRealEx
+import Definitions.hex_66.hex_c0.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_OrbitCount
+import Definitions.hex_ae.hex_24.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_EveryPointSatisfiesFrameConditionAlt
+import Definitions.hex_54.hex_fa.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_SeedPtOf
+import Definitions.hex_35.hex_2f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_AutPtOf
+import Definitions.hex_8b.hex_c0.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_FinPtDown
+import Definitions.hex_48.hex_3e.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_DimOf
+import Definitions.hex_70.hex_4e.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_AbsMain
+import Definitions.hex_d7.hex_4a.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_PointTheoremBaseObject
+import Definitions.hex_66.hex_6d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_ArithmeticPointClassicality
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 800000
+set_option synthInstance.maxHeartbeats 200000
+section
+open NumberField Formalism.ConjugateSelfDual ReciprocityTheory.Gal GlobalTheory.GalOfCusp IsLocalRing UpperTheory.V.HV UpperTheory.V.U3 UpperTheory.V.Base UpperTheory.V.Af
+namespace UpperTheory.V.Pr
+end UpperTheory.V.Pr
+end
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_14.Thm_CompanionTheory_Groth_jCls
 -- name    : CompanionTheory.Groth.jCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:05:34.812761+00:00
 -- url     : https://prove2.me/theorems/0114fce4-59d4-5b67-8978-6ebfd41c1b2e

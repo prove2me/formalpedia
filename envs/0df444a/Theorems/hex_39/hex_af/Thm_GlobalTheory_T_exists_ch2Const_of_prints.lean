@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_af.Thm_GlobalTheory_T_exists_ch2Const_of_prints
 -- name    : GlobalTheory.T.exists_ch2Const_of_prints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:09:39.900093+00:00
 -- url     : https://prove2.me/theorems/39af92fb-a30a-5617-9c17-090566130b2b

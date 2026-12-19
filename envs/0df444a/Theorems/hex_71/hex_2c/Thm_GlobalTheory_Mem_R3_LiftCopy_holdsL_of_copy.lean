@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_2c.Thm_GlobalTheory_Mem_R3_LiftCopy_holdsL_of_copy
 -- name    : GlobalTheory.Mem.R3.LiftCopy.holdsL_of_copy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T23:51:25.170479+00:00
 -- url     : https://prove2.me/theorems/712c03f3-574c-5c51-a5ce-a7222f6ad02d

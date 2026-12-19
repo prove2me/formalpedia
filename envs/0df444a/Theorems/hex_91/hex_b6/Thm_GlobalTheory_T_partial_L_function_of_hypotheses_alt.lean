@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b6.Thm_GlobalTheory_T_partial_L_function_of_hypotheses_alt
 -- name    : GlobalTheory.T.partial_L_function_of_hypotheses_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:04.031298+00:00
 -- url     : https://prove2.me/theorems/91b67e93-2756-5bd6-8784-0f9926410394

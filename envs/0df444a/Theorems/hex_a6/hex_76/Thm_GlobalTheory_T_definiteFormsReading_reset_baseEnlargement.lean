@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_76.Thm_GlobalTheory_T_definiteFormsReading_reset_baseEnlargement
 -- name    : GlobalTheory.T.definiteFormsReading_reset_baseEnlargement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T13:04:19.672544+00:00
 -- url     : https://prove2.me/theorems/a6765f17-82b4-5561-a006-cf5e7f2c6770

@@ -1,0 +1,70 @@
+-- Prove2me | solution 1 for PositivityTheory.Pf1.LocalLanglands.LDual.lExists_of_cosocle
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-19T08:33:38.443959+00:00
+-- url     : https://prove2.me/submissions/7e9b6df1-652d-4a49-96d1-167e9cf277be
+
+import Definitions.hex_f2.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ImportsSideRest
+import Definitions.hex_cb.hex_c6.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_ExistsClassIsLSeg
+import Definitions.hex_3f.hex_e1.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_ExhaustionOfThree
+import Definitions.hex_b1.hex_df.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_LocalLanglandsExistence_MultiProdCompInvTranspose
+import Definitions.hex_26.hex_86.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_LocalLanglandsExistence_LanglandsDataDualGLOfCosocle
+import Theorems.hex_6c.hex_75.Thm_CrisExtension_Bridge_CrisLoc_CrisExtensionLemmas_main
+import Theorems.hex_76.hex_ae.Thm_Formalism_BranchingDeterminantCap_OrthogonalSumAlt_main
+import Theorems.hex_36.hex_78.Thm_Formalism_DivisionValues_ReductionFirst_main
+import Theorems.hex_07.hex_e0.Thm_GlobalTheory_BZBridge_main
+import Theorems.hex_cb.hex_4e.Thm_GlobalTheory_CompanionTheory_CuspJm_main
+import Theorems.hex_b3.hex_41.Thm_GlobalTheory_CompanionTheory_LangSumSub_main
+import Theorems.hex_fe.hex_fd.Thm_GlobalTheory_CompanionTheory_ProdFL_main
+import Theorems.hex_57.hex_22.Thm_GlobalTheory_CuspSupportExist_main
+import Theorems.hex_6a.hex_31.Thm_GlobalTheory_DoubleCosetIndicatorSum_main
+import Theorems.hex_a2.hex_5f.Thm_GlobalTheory_DualityMap_main
+import Theorems.hex_dd.hex_3e.Thm_GlobalTheory_GLq_HcRing_main
+import Theorems.hex_bf.hex_20.Thm_GlobalTheory_GLq_ResCuspProd_main
+import Theorems.hex_b5.hex_1c.Thm_GlobalTheory_HCComm_main
+import Theorems.hex_02.hex_8f.Thm_GlobalTheory_IntegralMultiples_main
+import Theorems.hex_23.hex_5e.Thm_GlobalTheory_InvTransposeTwist_main
+import Theorems.hex_80.hex_53.Thm_GlobalTheory_IrrQuot_main
+import Theorems.hex_a7.hex_06.Thm_GlobalTheory_IterationConvergence_main
+import Theorems.hex_ea.hex_5e.Thm_GlobalTheory_LatticeBoundedAction_main
+import Theorems.hex_af.hex_c8.Thm_GlobalTheory_LocCompSplit_main
+import Theorems.hex_fc.hex_a7.Thm_GlobalTheory_LocGL_LExist_main
+import Theorems.hex_cf.hex_f9.Thm_GlobalTheory_LocalNormBound_main
+import Theorems.hex_a9.hex_f1.Thm_GlobalTheory_LocalNormNegOne_main
+import Theorems.hex_5f.hex_fd.Thm_GlobalTheory_MiscellaneousLemmas_main
+import Theorems.hex_57.hex_17.Thm_GlobalTheory_NatMulMemUnitaryExistence_main
+import Theorems.hex_dc.hex_b0.Thm_GlobalTheory_OrbitGrowth_main
+import Theorems.hex_4f.hex_d7.Thm_GlobalTheory_PolynomialCoeffEq_main
+import Theorems.hex_6e.hex_fc.Thm_GlobalTheory_PowerTwoNormLowerBound_main
+import Theorems.hex_8a.hex_d7.Thm_GlobalTheory_RootsOfUnityInjectiveInertiaEigenvalues_main
+import Theorems.hex_02.hex_bb.Thm_GlobalTheory_SimilarTranspose_main
+import Theorems.hex_24.hex_34.Thm_GlobalTheory_SmoothForms_SecondKind_main
+import Theorems.hex_6d.hex_df.Thm_GlobalTheory_SpanQuotientTensor_main
+import Theorems.hex_a1.hex_f6.Thm_GlobalTheory_SqIntUnit_main
+import Theorems.hex_25.hex_63.Thm_GlobalTheory_SymmetricSimilarTranspose_main
+import Theorems.hex_b4.hex_94.Thm_GlobalTheory_ThetaLiftGL_main
+import Theorems.hex_e7.hex_cf.Thm_GlobalTheory_UnimodularLatticeLemma_main
+import Theorems.hex_50.hex_8c.Thm_MulPowEq_Bridge_CrisLoc_MulPowEqLemmas_main
+import Theorems.hex_55.hex_a3.Thm_P2M_GlobalTheory_ExistsNatMulIsIntegral__main_38cfb947c5e1
+import Theorems.hex_70.hex_e6.Thm_PositivityTheory_Exh_exists_class_isLSeg
+import Theorems.hex_67.hex_26.Thm_PowMulEqZero_Bridge_CrisLoc_PowMulEqZeroLemmas_main
+import Theorems.hex_26.hex_20.Thm_UpperTheory_Reformulated_B_DYha2_main
+import Theorems.hex_cb.hex_30.Thm_UpperTheory_Reformulated_B_SelectionLemmas_main
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.PRep GlobalTheory.SmGL GlobalTheory.SplitWeil GlobalTheory.LocGL GlobalTheory.LocLanglands
+open PositivityTheory PositivityTheory.Pf1 PositivityTheory.Pf1.LocalLanglands PositivityTheory.Pf1.LocalLanglands.LDual
+namespace PositivityTheory.Pf1.LocalLanglands.LDual
+theorem _root_.solution (hS : GlobalTheory.Published.StandardCosocleGL) :
+    ∀ (k : Type) [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k] [CharZero k],
+      ∀ 𝔪 : Multiset (Segment k), ∃ x : IrrGL k, IsL 𝔪 x.rep :=
+  fun k _ _ _ _ _ => GlobalTheory.LocGL.LExist.main k hS (PositivityTheory.Exh.exists_class_isLSeg k)
+end PositivityTheory.Pf1.LocalLanglands.LDual

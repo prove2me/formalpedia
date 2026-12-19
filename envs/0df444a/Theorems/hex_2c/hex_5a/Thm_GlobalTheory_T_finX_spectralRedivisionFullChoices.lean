@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_5a.Thm_GlobalTheory_T_finX_spectralRedivisionFullChoices
 -- name    : GlobalTheory.T.finX_spectralRedivisionFullChoices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:39.160375+00:00
 -- url     : https://prove2.me/theorems/2c5aa8a4-7a2a-5384-a021-ee1668513dc8

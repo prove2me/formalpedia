@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c2.Thm_GlobalTheory_ParaToral_toral_of_upper
 -- name    : GlobalTheory.ParaToral.toral_of_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T09:12:44.519682+00:00
 -- url     : https://prove2.me/theorems/87c24be9-4998-5731-9873-322dad91eadc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_af.Thm_PositivityTheory_Exh_cuspEmbP_of_refine
 -- name    : PositivityTheory.Exh.cuspEmbP_of_refine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:44:03.363175+00:00
 -- url     : https://prove2.me/theorems/c1af5572-7eb4-5e9d-92db-5bdbfe416097

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a3.Thm_GlobalTheory_Mem_R3_LiftsAt_ev_closes_alt
 -- name    : GlobalTheory.Mem.R3.LiftsAt.ev_closes_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-19T00:00:33.51536+00:00
 -- url     : https://prove2.me/theorems/07a3be04-8d22-5b08-b727-21281c90c58c

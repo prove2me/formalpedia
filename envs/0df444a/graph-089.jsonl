@@ -18181,7 +18181,7 @@
 {"parent": "Kyprianou.Ch06.WorkerC3.commonClockInverseStoppedContactVersionWithoutCompleteness", "child": "Kyprianou.Ch06.WorkerC.continuousInverseRestart", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.WorkerC3.commonClockInverseStoppedContactVersionWithoutCompleteness", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.WorkerC3.commonClockInverseStoppedContactVersionWithoutCompleteness", "child": "AvramDividend.Classical.one_sided_limits_bddAbove_Icc", "via": ["solution", "statement"]}
-{"parent": "Makespan3.history_optimal", "child": "Makespan3", "via": ["statement"]}
+{"parent": "Makespan3.history_optimal", "child": "Makespan3", "via": ["solution", "statement"]}
 {"parent": "HlawkaSchatten.DiagonalCutoff4.activation_light_ratios_wider_head_and_lower_exponent", "child": "HlawkaSchatten_DiagonalConstruction_Cyclic", "via": ["solution", "statement"]}
 {"parent": "HlawkaSchatten.DiagonalCutoff4.activation_light_ratios_wider_head_and_lower_exponent", "child": "HlawkaSchatten_DiagonalConstruction_Basic", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Spherical.coeff_prod_ne_zero", "child": "GroundTheory_AutomorphicForms_MacdonaldAlternant", "via": ["solution", "statement"]}
@@ -55605,7 +55605,7 @@
 {"parent": "Formalism.L2.SG.Closed.ProjRowsR_holds", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_PoincareSeriesMemLp", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Closed.ProjRowsR_holds", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicUnimodularity_ConstructionB", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Closed.ProjRowsR_holds", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicUnimodularity_ConstructionD", "via": ["solution", "statement"]}
-{"parent": "Makespan3.residual_exact", "child": "Makespan3", "via": ["statement"]}
+{"parent": "Makespan3.residual_exact", "child": "Makespan3", "via": ["solution", "statement"]}
 {"parent": "RMT.matrixBernsteinNormEventAESubsetUpperLower_of_sum_isHermitian_ae", "child": "SLT_RMT_MatBern", "via": ["solution", "statement"]}
 {"parent": "RMT.matrixBernsteinNormEventAESubsetUpperLower_of_sum_isHermitian_ae", "child": "SLT_RMT_Lieb", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.tfClRep_fdeg", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_RigidityTheorems_ClosGenStable", "via": ["solution", "statement"]}

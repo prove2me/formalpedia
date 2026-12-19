@@ -31,7 +31,7 @@
 --
 --   Formalization Note. Natural-number subtraction is truncated. Named functions, index embeddings and field projections use their exact imported definitions.
 -- source:
---   New frozen formal source /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/phase_lock/LargeGainBudget.lean, lines 5-26, SHA-256 aec7fd3d09d94c8b7615e4d36dd4023d1b61b2b94c8b0892398811ed12fe05aa. The source manifest pins the author receipts and analytic provenance. This new code is not attributed to the older public checkpoint. Shared canonical history and prefix interfaces. The phase26 and prefix-core19 frozen author manifests supply exact proof receipts and source provenance; no extension or new global U is included.
+--   New frozen formal source submission_sync/new_formal/phase_lock/LargeGainBudget.lean, lines 5-26, SHA-256 aec7fd3d09d94c8b7615e4d36dd4023d1b61b2b94c8b0892398811ed12fe05aa. The source manifest pins the author receipts and analytic provenance. This new code is not attributed to the older public checkpoint. Shared canonical history and prefix interfaces. The phase26 and prefix-core19 frozen author manifests supply exact proof receipts and source provenance; no extension or new global U is included.
 
 import Mathlib
 set_option autoImplicit false

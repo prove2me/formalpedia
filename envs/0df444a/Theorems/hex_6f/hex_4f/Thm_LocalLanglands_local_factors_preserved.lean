@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4f.Thm_LocalLanglands_local_factors_preserved
 -- name    : LocalLanglands.local_factors_preserved
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-14T16:42:08.845591+00:00
 -- url     : https://prove2.me/theorems/6f4fd643-4435-54bc-9f70-0aecdb692bc4

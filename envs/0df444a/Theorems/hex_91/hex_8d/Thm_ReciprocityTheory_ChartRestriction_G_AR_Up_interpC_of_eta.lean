@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_8d.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_interpC_of_eta
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:03:04.277982+00:00
 -- url     : https://prove2.me/theorems/918d8ba7-6199-5e3a-ba1d-7100e0d76698

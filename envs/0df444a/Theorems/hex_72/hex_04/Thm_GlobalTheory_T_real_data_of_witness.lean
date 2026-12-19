@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_04.Thm_GlobalTheory_T_real_data_of_witness
 -- name    : GlobalTheory.T.real_data_of_witness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:17:36.779001+00:00
 -- url     : https://prove2.me/theorems/72040fec-d57c-5154-8fec-b8df98cd8087

@@ -1,0 +1,51 @@
+-- Prove2me | solution 1 for UpperTheory.TNZ.Grp.step_suppProd_alt
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-19T03:23:17.847387+00:00
+-- url     : https://prove2.me/submissions/8a500a89-d7ad-4fea-890e-674151682564
+
+import Definitions.hex_bf.hex_30.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_DiscreteSeriesCoefficientsCuspidal
+import Definitions.hex_6d.hex_f9.Def_PositivityTheory_AutomorphicForms_PublishedInputs_NonzeroTypes_SupportProduct
+import Definitions.hex_6b.hex_98.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_TypesNZeroCJDefs
+import Definitions.hex_56.hex_ef.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_TypesNZeroPSpTop
+import Definitions.hex_fd.hex_10.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_TypesNZeroPSpCount
+import Definitions.hex_6b.hex_17.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_TypesNZeroPSpOrd
+import Definitions.hex_4d.hex_7b.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_TypesNZeroPSpPiSub
+import Definitions.hex_61.hex_93.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_TypesNZeroPSpSupp
+import Definitions.hex_c7.hex_fc.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_TypesNZeroPCuspSupp
+import Definitions.hex_2e.hex_5c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_TypesNZeroPProdIrr
+import Definitions.hex_34.hex_e1.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_TypesNZeroPSuppProd
+import Theorems.hex_8d.hex_b9.Thm_UpperTheory_TNZ_Grp_step_spCount_alt
+import Theorems.hex_77.hex_b6.Thm_UpperTheory_TNZ_Grp_step_spLift
+import Theorems.hex_8a.hex_b0.Thm_UpperTheory_TNZ_Grp_step_spOrd_alt
+import Theorems.hex_8d.hex_fe.Thm_UpperTheory_TNZ_Grp_step_spPiEta
+import Theorems.hex_bf.hex_f7.Thm_UpperTheory_TNZ_Grp_step_spPiSub_alt
+import Theorems.hex_92.hex_2c.Thm_UpperTheory_TNZ_Grp_step_spRes
+import Theorems.hex_92.hex_e0.Thm_UpperTheory_TNZ_Grp_step_spSupp_alt
+import Theorems.hex_79.hex_4d.Thm_UpperTheory_TNZ_Grp_step_spTop_alt
+import Theorems.hex_64.hex_50.Thm_UpperTheory_TNZ_Grp_step_spTwBasic
+import Theorems.hex_3d.hex_0c.Thm_UpperTheory_TNZ_Grp_step_spUniq
+import Theorems.hex_11.hex_cb.Thm_UpperTheory_TNZ_step_cuspSupp_alt
+import Theorems.hex_18.hex_58.Thm_UpperTheory_TNZ_step_prodIrr_alt
+import Theorems.hex_e8.hex_34.Thm_UpperTheory_TNZ_step_spLat
+import Theorems.hex_52.hex_5b.Thm_UpperTheory_TNZ_step_tensorVec
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 800000
+set_option synthInstance.maxHeartbeats 200000
+open UpperTheory UpperTheory.TNZ UpperTheory.TNZ.Grp
+namespace UpperTheory.TNZ.Grp
+theorem _root_.solution {k : Type} [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k]
+    {n : ℕ} (G : Grp k n) : G.Step_suppProd_alt :=
+  _root_.UpperTheory.TNZ.Grp.step_spTop_alt G UpperTheory.TNZ.step_spLat (step_spUniq G) (_root_.UpperTheory.TNZ.Grp.step_spCount_alt G) (step_spLift G) (step_spTwBasic G) (step_spRes G)
+    (step_spPiEta G) _root_.UpperTheory.TNZ.Grp.step_spOrd_alt (_root_.UpperTheory.TNZ.Grp.step_spPiSub_alt G) (_root_.UpperTheory.TNZ.Grp.step_spSupp_alt G) _root_.UpperTheory.TNZ.step_cuspSupp_alt _root_.UpperTheory.TNZ.step_prodIrr_alt
+    UpperTheory.TNZ.step_tensorVec
+end UpperTheory.TNZ.Grp

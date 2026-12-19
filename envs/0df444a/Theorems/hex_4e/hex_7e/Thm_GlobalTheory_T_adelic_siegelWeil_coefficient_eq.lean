@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_7e.Thm_GlobalTheory_T_adelic_siegelWeil_coefficient_eq
 -- name    : GlobalTheory.T.adelic_siegelWeil_coefficient_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:40:30.610538+00:00
 -- url     : https://prove2.me/theorems/4e7eeeb6-4b0e-557c-b0e3-ee8a4f9b252c

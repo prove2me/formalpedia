@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_16.Thm_GlobalTheory_T_model_statement_of_frame_galois
 -- name    : GlobalTheory.T.model_statement_of_frame_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:57:08.847412+00:00
 -- url     : https://prove2.me/theorems/3c16cc20-b002-5295-9c68-25f56b44e6b8

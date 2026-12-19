@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_4e.Thm_SchrijverSFM_Alg_greedy_moved_compare
 -- name    : SchrijverSFM.Alg.greedy_moved_compare
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:07:07.437286+00:00
 -- url     : https://prove2.me/theorems/ff4ecd87-8dd9-4518-b11f-28116f32b3ff

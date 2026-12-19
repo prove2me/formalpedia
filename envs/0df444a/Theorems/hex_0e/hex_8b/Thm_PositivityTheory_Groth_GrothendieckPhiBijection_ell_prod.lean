@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_8b.Thm_PositivityTheory_Groth_GrothendieckPhiBijection_ell_prod
 -- name    : PositivityTheory.Groth.GrothendieckPhiBijection.ell_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:32:35.954216+00:00
 -- url     : https://prove2.me/theorems/0e8b3375-cc71-5d57-b208-37d0a64895b0

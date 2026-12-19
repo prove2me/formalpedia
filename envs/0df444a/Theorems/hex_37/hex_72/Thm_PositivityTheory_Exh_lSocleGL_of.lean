@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_72.Thm_PositivityTheory_Exh_lSocleGL_of
 -- name    : PositivityTheory.Exh.lSocleGL_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:57:57.674598+00:00
 -- url     : https://prove2.me/theorems/377288dc-1a4d-5d23-bdd8-6646e2282cc0

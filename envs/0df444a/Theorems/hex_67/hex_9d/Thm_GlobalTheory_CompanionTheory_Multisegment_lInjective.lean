@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_9d.Thm_GlobalTheory_CompanionTheory_Multisegment_lInjective
 -- name    : GlobalTheory.CompanionTheory.Multisegment.lInjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:56:54.834111+00:00
 -- url     : https://prove2.me/theorems/679d3ba6-2ea1-5bdb-8468-a53c3f478548

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e0.Thm_GlobalTheory_SharesDefinite_lower_bound_definite
 -- name    : GlobalTheory.SharesDefinite.lower_bound_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:06:29.279551+00:00
 -- url     : https://prove2.me/theorems/f7e0e631-0a8d-5f24-bf37-88f976af63dd

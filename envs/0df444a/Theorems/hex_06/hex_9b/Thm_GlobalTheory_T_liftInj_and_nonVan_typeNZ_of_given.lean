@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_9b.Thm_GlobalTheory_T_liftInj_and_nonVan_typeNZ_of_given
 -- name    : GlobalTheory.T.liftInj_and_nonVan_typeNZ_of_given
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:09:54.164225+00:00
 -- url     : https://prove2.me/theorems/069b431a-6087-5738-bcd1-035ca92ea482

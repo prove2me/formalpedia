@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_a0.Thm_PosNegVotes_proposition_10_base_ejr_claim
 -- name    : PosNegVotes.proposition_10_base_ejr_claim
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:30:35.464303+00:00
 -- url     : https://prove2.me/theorems/a6a0af6b-0afd-5c85-9a48-2100cf5998d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a0.Thm_P2M_GlobalTheory_Fam_PtRowsAt_realPins_of_bWit__4e8060d41745
 -- name    : P2M_GlobalTheory_Fam_PtRowsAt_realPins_of_bWit__4e8060d41745
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:47:23.895662+00:00
 -- url     : https://prove2.me/theorems/4ca0a5cc-e47e-5541-8bb9-7a94688f7de0

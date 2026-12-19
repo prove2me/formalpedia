@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b5.Thm_PositivityTheory_Groth_prodList
 -- name    : PositivityTheory.Groth.prodList
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:40:31.884892+00:00
 -- url     : https://prove2.me/theorems/0bb57a97-7496-55e3-b2a7-e8c9000a1bb3

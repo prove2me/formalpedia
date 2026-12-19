@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_61.Thm_GalTw_GlobalTheory_RoadU_Window_exponents_of_genericUnitary
 -- name    : GalTw.GlobalTheory.RoadU.Window.exponents_of_genericUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:48:31.221453+00:00
 -- url     : https://prove2.me/theorems/de612616-f3f8-5bd0-bb80-b34e4cb0e074

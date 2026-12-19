@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c6.Thm_GlobalTheory_DegreeRootData_degData
 -- name    : GlobalTheory.DegreeRootData.degData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T01:46:32.476374+00:00
 -- url     : https://prove2.me/theorems/85c65679-2535-5726-bd8b-470eada44566

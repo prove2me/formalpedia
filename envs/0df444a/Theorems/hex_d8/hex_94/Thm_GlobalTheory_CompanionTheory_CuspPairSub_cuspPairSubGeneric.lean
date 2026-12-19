@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_94.Thm_GlobalTheory_CompanionTheory_CuspPairSub_cuspPairSubGeneric
 -- name    : GlobalTheory.CompanionTheory.CuspPairSub.cuspPairSubGeneric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:26:05.070086+00:00
 -- url     : https://prove2.me/theorems/d8941d05-5bd3-51e2-9783-4d4a41a55a49

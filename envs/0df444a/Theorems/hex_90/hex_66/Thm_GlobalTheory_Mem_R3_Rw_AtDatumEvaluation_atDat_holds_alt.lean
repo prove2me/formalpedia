@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_66.Thm_GlobalTheory_Mem_R3_Rw_AtDatumEvaluation_atDat_holds_alt
 -- name    : GlobalTheory.Mem.R3.Rw.AtDatumEvaluation.atDat_holds_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T23:59:08.769216+00:00
 -- url     : https://prove2.me/theorems/90665a37-aae2-51cc-9eba-af7493ed6c43

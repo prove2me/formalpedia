@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_55.Thm_GlobalTheory_T_exists_threshold_run_holds
 -- name    : GlobalTheory.T.exists_threshold_run_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:36:28.475922+00:00
 -- url     : https://prove2.me/theorems/9155780c-ca71-5023-afe2-f63ad7c96ef0

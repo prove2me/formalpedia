@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_84.Thm_DynThreshRD_static_rd_marginal_policy_effect_v2
 -- name    : DynThreshRD.static_rd_marginal_policy_effect_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T16:49:39.039703+00:00
 -- url     : https://prove2.me/theorems/5d844946-8d6f-5293-bc8d-626df2c15f78

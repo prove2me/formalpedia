@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_32.Thm_PositivityTheory_RgUd_Exp_Move2_pair_irr
 -- name    : PositivityTheory.RgUd.Exp.Move2.pair_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:48:39.814739+00:00
 -- url     : https://prove2.me/theorems/bc3221c1-f119-548f-bc8c-e3bff53ed4bc

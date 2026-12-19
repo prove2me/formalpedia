@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ef.Thm_GlobalTheory_ExpTie_Lift_wts_ok_alt
 -- name    : GlobalTheory.ExpTie.Lift.wts_ok_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:22:38.821726+00:00
 -- url     : https://prove2.me/theorems/0aef02da-95c7-5e27-94fe-7909206fc570

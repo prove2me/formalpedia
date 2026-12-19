@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_75.Thm_DiscreteGroups_T1_G_thetaFixOf
 -- name    : DiscreteGroups.T1.G.thetaFixOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:27:10.797485+00:00
 -- url     : https://prove2.me/theorems/c97599c6-15f7-58a1-a16c-7245799dcc7a

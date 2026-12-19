@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_4c.Thm_PositivityTheory_Groth_phiL_main
 -- name    : PositivityTheory.Groth.phiL_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T11:00:20.036336+00:00
 -- url     : https://prove2.me/theorems/544cd43e-800a-5953-b644-cc6849e634f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_18.Thm_CompanionTheory_RgGu_SRC_StageC_classMain
 -- name    : CompanionTheory.RgGu.SRC.StageC.classMain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:25:29.768873+00:00
 -- url     : https://prove2.me/theorems/03187ae0-5c8e-544a-8da4-5adbac4b238d

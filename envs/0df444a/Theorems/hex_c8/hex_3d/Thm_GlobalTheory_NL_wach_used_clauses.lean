@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_3d.Thm_GlobalTheory_NL_wach_used_clauses
 -- name    : GlobalTheory.NL.wach_used_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:21:18.177909+00:00
 -- url     : https://prove2.me/theorems/c83dc962-8ba6-541c-b61d-d344919fa023

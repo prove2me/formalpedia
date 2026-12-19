@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_2c.Thm_GlobalTheory_T_exists_analyticData_enlargedBase_tupleFree
 -- name    : GlobalTheory.T.exists_analyticData_enlargedBase_tupleFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T14:21:00.563395+00:00
 -- url     : https://prove2.me/theorems/cd2c6c2e-ffed-5c07-a69b-b41a134f33de

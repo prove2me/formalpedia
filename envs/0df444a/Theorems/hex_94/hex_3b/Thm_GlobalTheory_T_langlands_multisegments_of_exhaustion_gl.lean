@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_3b.Thm_GlobalTheory_T_langlands_multisegments_of_exhaustion_gl
 -- name    : GlobalTheory.T.langlands_multisegments_of_exhaustion_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T11:02:19.70038+00:00
 -- url     : https://prove2.me/theorems/943b4203-2638-54bb-afd0-a92a4481bbdb

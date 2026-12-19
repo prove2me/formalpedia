@@ -93814,7 +93814,7 @@
 {"parent": "GlobalTheory.ThK.UnipIntSo.cont_inv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaBasicPropertiesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.UnipIntSo.cont_inv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousLeftInvariantDual", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.UnipIntSo.cont_inv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AutomorphicFunctionBoundedOnUnipotent", "via": ["solution", "statement"]}
-{"parent": "QuantumMoment.mixed_state_wigner_positivity", "child": "QuantumMoment_Framework", "via": ["statement"]}
+{"parent": "QuantumMoment.mixed_state_wigner_positivity", "child": "QuantumMoment_Framework", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwU.siteAdm_setDiv", "child": "GlobalTheory.Mem.Chr.HChar.HasInf.div", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwU.siteAdm_setDiv", "child": "Formalism.ELL.VeluCoordinateMaps.mem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwU.siteAdm_setDiv", "child": "GlobalTheory.Mem.Chr.HChar.HasInfQ.div", "via": ["solution", "statement"]}

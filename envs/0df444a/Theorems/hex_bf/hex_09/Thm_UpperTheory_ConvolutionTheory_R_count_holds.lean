@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_09.Thm_UpperTheory_ConvolutionTheory_R_count_holds
 -- name    : UpperTheory.ConvolutionTheory.R.count_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T19:30:58.104483+00:00
 -- url     : https://prove2.me/theorems/bf098628-dd52-5aaa-8385-116a8be7a677

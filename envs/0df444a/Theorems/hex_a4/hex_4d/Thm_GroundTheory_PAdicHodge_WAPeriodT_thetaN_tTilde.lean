@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_4d.Thm_GroundTheory_PAdicHodge_WAPeriodT_thetaN_tTilde
 -- name    : GroundTheory.PAdicHodge.WAPeriodT.thetaN_tTilde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-19T00:02:50.466057+00:00
 -- url     : https://prove2.me/theorems/a44ded4c-fd26-519c-9521-d1c1259705fe

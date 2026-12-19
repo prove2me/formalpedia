@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_dd.Thm_BorsukRetracts_isAR_of_isANR_contractible
 -- name    : BorsukRetracts.isAR_of_isANR_contractible
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-18T14:04:10.170482+00:00
 -- url     : https://prove2.me/theorems/a1dd3b3a-02a7-547e-b106-2d2ae95c40dc

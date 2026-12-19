@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_13.Thm_GlobalTheory_NLink_linkN_at
 -- name    : GlobalTheory.NLink.linkN_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T01:53:23.411976+00:00
 -- url     : https://prove2.me/theorems/0a1333ef-f2ea-5622-bdda-a111db73df28

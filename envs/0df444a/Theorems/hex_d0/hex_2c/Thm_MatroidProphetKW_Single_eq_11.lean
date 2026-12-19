@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_2c.Thm_MatroidProphetKW_Single_eq_11
 -- name    : MatroidProphetKW.Single.eq_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T12:23:45.790824+00:00
 -- url     : https://prove2.me/theorems/d02c5197-8c70-408e-9fe7-6c0ff1bc0431

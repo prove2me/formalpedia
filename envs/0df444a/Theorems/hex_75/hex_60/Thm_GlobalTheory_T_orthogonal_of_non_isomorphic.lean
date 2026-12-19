@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_60.Thm_GlobalTheory_T_orthogonal_of_non_isomorphic
 -- name    : GlobalTheory.T.orthogonal_of_non_isomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:37:25.455453+00:00
 -- url     : https://prove2.me/theorems/756045c3-c35c-59b8-a257-17e5a6714bc4

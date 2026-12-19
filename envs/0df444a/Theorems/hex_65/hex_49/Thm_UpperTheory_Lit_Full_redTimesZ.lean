@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_49.Thm_UpperTheory_Lit_Full_redTimesZ
 -- name    : UpperTheory.Lit.Full.redTimesZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:16:09.571247+00:00
 -- url     : https://prove2.me/theorems/65493446-6768-59df-8386-0d9e4d780466

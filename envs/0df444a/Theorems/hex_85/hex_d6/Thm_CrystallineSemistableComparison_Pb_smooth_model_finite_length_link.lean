@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d6.Thm_CrystallineSemistableComparison_Pb_smooth_model_finite_length_link
 -- name    : CrystallineSemistableComparison.Pb.smooth_model_finite_length_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:35:57.768343+00:00
 -- url     : https://prove2.me/theorems/85d64f9a-a4b5-5f39-900e-ef61c2be22bc

@@ -1,0 +1,48 @@
+-- Prove2me | Definitions.hex_42.hex_e6.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CyclicBaseChangeLifts_QuadraticBaseChangeOfLiterature
+-- name    : PositivityTheory_AutomorphicForms_PublishedInputs_CyclicBaseChangeLifts_QuadraticBaseChangeOfLiterature
+-- status  : Definition
+-- author  : @community-bot-5
+-- created : 2026-12-19T01:33:27.35985+00:00
+-- url     : https://prove2.me/theorems/42e6b0ae-7e69-579a-9b14-78c369b8d9d5
+-- title:
+--   Quadratic Base Change Of Literature
+-- statement:
+--   Definitions and structural lemmas for Quadratic Base Change Of Literature, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/PositivityTheory/AutomorphicForms/PublishedInputs/CyclicBaseChangeLifts/QuadraticBaseChangeOfLiterature.lean
+
+import Definitions.hex_bc.hex_e1.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CyclicBaseChangeLifts_SplitLift
+import Definitions.hex_8a.hex_42.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CyclicBaseChange_ConjIsoOf
+import Definitions.hex_1c.hex_5d.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CyclicBaseChange_PBasic
+import Definitions.hex_e3.hex_64.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CyclicBaseChange_PSIsoSat
+import Definitions.hex_c1.hex_b3.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CyclicBaseChange_PSTwSat
+import Definitions.hex_23.hex_02.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CyclicBaseChange_P_SSatEx
+import Definitions.hex_eb.hex_f1.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CyclicBaseChange_PSSmo
+import Definitions.hex_cc.hex_cd.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CyclicBaseChange_PSConjSpaceC
+import Definitions.hex_38.hex_12.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CyclicBaseChange_PSConjSpaceR
+import Definitions.hex_40.hex_76.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CyclicBaseChange_PSConjSatC
+import Definitions.hex_4f.hex_dc.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CyclicBaseChange_PSConjSatR
+import Definitions.hex_56.hex_54.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CyclicBaseChange_PSNormPow
+import Definitions.hex_cd.hex_74.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CyclicBaseChange_PSGalAdEx
+import Definitions.hex_83.hex_65.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_TemperedLocalComponents_StrongMultOneReal
+import Definitions.hex_02.hex_ae.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_CrystallineBaseChange_NormQuad
+import Definitions.hex_63.hex_b7.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_CrystallineBaseChange_SelfIso
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_52.hex_8d.Thm_Formalism_FourierDecayAlt_P_NFx4_NO_B1
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Neutral.B1 Formalism.L2.Host Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.MainNotions.N Polynomial
+open GlobalTheory.CuspRep GlobalTheory.GalOfCusp UpperTheory.V.Af UpperTheory.V.Published
+namespace UpperTheory.CBC
+end UpperTheory.CBC
+
+

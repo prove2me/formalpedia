@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a5.Thm_GlobalTheory_T_real_data_weight_vector_family_alt
 -- name    : GlobalTheory.T.real_data_weight_vector_family_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T03:49:58.530214+00:00
 -- url     : https://prove2.me/theorems/4da5a309-2148-5c13-8b21-3d2484521c08

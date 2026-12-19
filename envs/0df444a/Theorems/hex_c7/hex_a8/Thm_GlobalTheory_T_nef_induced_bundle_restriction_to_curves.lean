@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_a8.Thm_GlobalTheory_T_nef_induced_bundle_restriction_to_curves
 -- name    : GlobalTheory.T.nef_induced_bundle_restriction_to_curves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T07:32:33.658548+00:00
 -- url     : https://prove2.me/theorems/c7a8ac82-4a97-5f15-b1b7-8a85a7de8b62

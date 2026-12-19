@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e7.Thm_GlobalTheory_ParaToral_toral_of_levelPara
 -- name    : GlobalTheory.ParaToral.toral_of_levelPara
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T09:14:48.214225+00:00
 -- url     : https://prove2.me/theorems/bbe7ec0d-bbce-5957-9b85-0951d0b4051a

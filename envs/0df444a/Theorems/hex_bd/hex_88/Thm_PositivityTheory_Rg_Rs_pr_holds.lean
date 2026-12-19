@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_88.Thm_PositivityTheory_Rg_Rs_pr_holds
 -- name    : PositivityTheory.Rg.Rs.pr_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:11:28.671737+00:00
 -- url     : https://prove2.me/theorems/bd887268-6ed7-529d-a6dd-9de5a97572c9

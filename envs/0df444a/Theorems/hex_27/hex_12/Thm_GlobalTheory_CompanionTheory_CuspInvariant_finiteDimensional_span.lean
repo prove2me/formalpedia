@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_12.Thm_GlobalTheory_CompanionTheory_CuspInvariant_finiteDimensional_span
 -- name    : GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T00:22:27.174385+00:00
 -- url     : https://prove2.me/theorems/27128c42-6634-5397-8c06-db5e5ab27c9e

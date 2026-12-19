@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_2a.Thm_UpperTheory_finiteDimensional_of_bdd_cuspidal
 -- name    : UpperTheory.finiteDimensional_of_bdd_cuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:36:50.207612+00:00
 -- url     : https://prove2.me/theorems/1e2a0b59-c0a4-5bcc-b0c8-8cafca1c5cbb

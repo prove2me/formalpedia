@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_94.Thm_GlobalTheory_Mem_R3_Rw_WeilExt_exists_pins_rSide
 -- name    : GlobalTheory.Mem.R3.Rw.WeilExt.exists_pins_rSide
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T23:50:46.836861+00:00
 -- url     : https://prove2.me/theorems/0c945831-8a44-56ce-b0f7-cb9f332999c9

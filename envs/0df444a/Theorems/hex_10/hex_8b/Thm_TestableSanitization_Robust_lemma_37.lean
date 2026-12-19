@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_8b.Thm_TestableSanitization_Robust_lemma_37
 -- name    : TestableSanitization.Robust.lemma_37
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:52:39.20198+00:00
 -- url     : https://prove2.me/theorems/108b8e6e-017b-46fb-ae6b-d592b50b0a46

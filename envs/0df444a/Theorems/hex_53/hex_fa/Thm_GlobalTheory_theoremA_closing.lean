@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_fa.Thm_GlobalTheory_theoremA_closing
 -- name    : GlobalTheory.theoremA_closing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T13:39:18.472487+00:00
 -- url     : https://prove2.me/theorems/53fa38cf-cf91-5988-b103-8b6760ca949d

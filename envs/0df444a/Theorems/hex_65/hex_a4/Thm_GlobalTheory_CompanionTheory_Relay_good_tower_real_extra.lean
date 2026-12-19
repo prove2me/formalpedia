@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_a4.Thm_GlobalTheory_CompanionTheory_Relay_good_tower_real_extra
 -- name    : GlobalTheory.CompanionTheory.Relay.good_tower_real_extra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:05:11.648228+00:00
 -- url     : https://prove2.me/theorems/65a4eb43-6736-54ae-bc50-f31ae6125f50

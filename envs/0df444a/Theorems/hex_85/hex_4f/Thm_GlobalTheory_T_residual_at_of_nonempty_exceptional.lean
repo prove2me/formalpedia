@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_4f.Thm_GlobalTheory_T_residual_at_of_nonempty_exceptional
 -- name    : GlobalTheory.T.residual_at_of_nonempty_exceptional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T17:02:56.028555+00:00
 -- url     : https://prove2.me/theorems/854fec6f-8f83-5b95-9bcc-16d8e6515c34

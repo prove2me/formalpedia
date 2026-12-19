@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_bc.Thm_PositivityTheory_Groth_GrothendieckSingleMultiplication_jhMult_rev_le_one
 -- name    : PositivityTheory.Groth.GrothendieckSingleMultiplication.jhMult_rev_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:31:12.181659+00:00
 -- url     : https://prove2.me/theorems/9fbcbe00-231e-5af5-b823-51db7f94a68b

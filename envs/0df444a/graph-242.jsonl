@@ -7510,16 +7510,16 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsBasisOfIntFrame", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsBasisOfIntFrame", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsBasisOfIntFrame", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsThresholdRunHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_NormComparisonConstants", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsPageRunRecordSubFour", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsConstantsIndexBoundHypothesesLiftWeights", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_FieldSmallIffOpo", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepthTie", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
-{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_NoCommonZeroSt", "via": ["statement"]}
+{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsThresholdRunHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_NormComparisonConstants", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsPageRunRecordSubFour", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsConstantsIndexBoundHypothesesLiftWeights", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_FieldSmallIffOpo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepthTie", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinalJoin2.hyp_concl_at_run", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_NoCommonZeroSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GalLift.BaseDatum.isConjForms_base_five", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GalLift.BaseDatum.isConjForms_base_five", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateLiftUniqueAndBaseDatum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GalLift.BaseDatum.isConjForms_base_five", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LiftEquivarianceWeilModel", "via": ["solution", "statement"]}
@@ -10747,9 +10747,9 @@
 {"parent": "GlobalTheory.CompanionTheory.SigL.measurableSet_box", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_HermitianCellMeasures_EmDefs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SigL.measurableSet_box", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_TensorIdeleAbsDetUnitaryAdelicEqOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SigL.measurableSet_box", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MeasurableSetBox", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.finite_constant_all_holds", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FinConstFor", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finite_constant_all_holds", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_FiniteConstantAllHoldsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finite_constant_all_holds", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_FiniteConstantAllHolds", "via": ["statement"]}
+{"parent": "GlobalTheory.T.finite_constant_all_holds", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FinConstFor", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finite_constant_all_holds", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_FiniteConstantAllHoldsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finite_constant_all_holds", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_FiniteConstantAllHolds", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx.Main.native_fifo_scheduled_initialization", "child": "DynApproxIdx_Main_PhaseSlicing", "via": ["statement"]}
 {"parent": "DynApproxIdx.Main.native_fifo_scheduled_initialization", "child": "DynApproxIdx_Main_NativeInitDispatch", "via": ["statement"]}
 {"parent": "GlobalTheory.FinPl.SetCut.GfC_inf_grpOff", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnitaryIdempotentCutMemFourierJacobiBesselGroupStatement", "via": ["solution", "statement"]}

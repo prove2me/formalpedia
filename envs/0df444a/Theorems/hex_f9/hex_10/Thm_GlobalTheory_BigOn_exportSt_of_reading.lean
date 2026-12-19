@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_10.Thm_GlobalTheory_BigOn_exportSt_of_reading
 -- name    : GlobalTheory.BigOn.exportSt_of_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:23:47.734148+00:00
 -- url     : https://prove2.me/theorems/f9106027-969b-547a-b131-f7bbfd388cad

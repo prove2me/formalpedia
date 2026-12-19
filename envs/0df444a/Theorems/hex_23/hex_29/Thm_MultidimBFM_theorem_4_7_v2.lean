@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_29.Thm_MultidimBFM_theorem_4_7_v2
 -- name    : MultidimBFM.theorem_4_7_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T17:41:56.105147+00:00
 -- url     : https://prove2.me/theorems/23290f47-1bed-54bf-aaa9-06f5a6922cd1

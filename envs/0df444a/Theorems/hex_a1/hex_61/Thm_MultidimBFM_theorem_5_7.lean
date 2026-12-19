@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_61.Thm_MultidimBFM_theorem_5_7
 -- name    : MultidimBFM.theorem_5_7
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:42:16.398589+00:00
 -- url     : https://prove2.me/theorems/a1615f35-0c10-53b8-9cb1-f9be4be26f1f

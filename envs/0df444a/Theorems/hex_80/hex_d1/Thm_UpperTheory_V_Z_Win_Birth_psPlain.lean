@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_d1.Thm_UpperTheory_V_Z_Win_Birth_psPlain
 -- name    : UpperTheory.V.Z.Win.Birth.psPlain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T16:11:22.030831+00:00
 -- url     : https://prove2.me/theorems/80d1fa26-ca9d-5fc3-953a-4dd54d6e4d2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_8b.Thm_GlobalTheory_T_theta_slash_eighth_root_of_square_det
 -- name    : GlobalTheory.T.theta_slash_eighth_root_of_square_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T17:37:24.437969+00:00
 -- url     : https://prove2.me/theorems/4a8b8e2c-1861-5321-9920-5ca35ebd81b8

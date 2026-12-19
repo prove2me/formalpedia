@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_50.Thm_GlobalTheory_Mem_R3_RsA_reset_side
 -- name    : GlobalTheory.Mem.R3.RsA.reset_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:45:20.535506+00:00
 -- url     : https://prove2.me/theorems/4750facf-8ffa-5b70-9cef-1d1c381b2603

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ff.Thm_LocalLanglands_local_langlands_correspondence
 -- name    : LocalLanglands.local_langlands_correspondence
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-14T16:42:30.887488+00:00
 -- url     : https://prove2.me/theorems/d1ff7993-7ab8-5c43-8869-44ee825c5c6c

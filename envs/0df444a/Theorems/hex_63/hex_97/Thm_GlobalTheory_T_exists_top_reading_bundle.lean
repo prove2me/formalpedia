@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_97.Thm_GlobalTheory_T_exists_top_reading_bundle
 -- name    : GlobalTheory.T.exists_top_reading_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:48:42.977906+00:00
 -- url     : https://prove2.me/theorems/6397add3-7614-5e5c-bbcf-8d054af46436

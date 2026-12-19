@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_4c.Thm_SingleSampleCombPI_XOS_lemma_3_5
 -- name    : SingleSampleCombPI.XOS.lemma_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T09:09:17.16333+00:00
 -- url     : https://prove2.me/theorems/ad4cd790-e1c1-459c-8962-55994ef90500

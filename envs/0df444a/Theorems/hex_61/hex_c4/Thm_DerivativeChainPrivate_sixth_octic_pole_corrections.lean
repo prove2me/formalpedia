@@ -9,7 +9,7 @@
 -- statement:
 --   For a correction $E$ at $z$ with positive coordinates, put $A=\Re E/\Re z$, $B=\Im E/\Im z$, $C=(3A-B)/2$. If $\Re z,\Im z>0$, $(\Re z)^2\ge4$, $U=|z|^2$ and $E=(1071/9680)z/(z^2-17/33)$, then $(3/40)/U\le A\le(13/100)/U$ and $-(17/100)/U\le B\le-(9/100)/U$.
 -- source:
---   Preserved formal source snapshot /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/sixth_power/join78/SixthOcticPoleBounds.lean, lines 6-57, SHA-256 6784fc668e08fcc77751584f42f2697df8d3bfb4b20babb7a9802c831ce22b3e.
+--   Preserved formal source snapshot submission_sync/new_formal/sixth_power/join78/SixthOcticPoleBounds.lean, lines 6-57, SHA-256 6784fc668e08fcc77751584f42f2697df8d3bfb4b20babb7a9802c831ce22b3e.
 
 import Mathlib
 import Definitions.hex_68.hex_b9.Def_DerivativeChainPrivate_foundations

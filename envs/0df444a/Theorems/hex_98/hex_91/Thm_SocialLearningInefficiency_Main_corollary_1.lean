@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_91.Thm_SocialLearningInefficiency_Main_corollary_1
 -- name    : SocialLearningInefficiency.Main.corollary_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T16:50:25.504862+00:00
 -- url     : https://prove2.me/theorems/98913cfa-aa25-51f5-8cb2-cf2889199c2c

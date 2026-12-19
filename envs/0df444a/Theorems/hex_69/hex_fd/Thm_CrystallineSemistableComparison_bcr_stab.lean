@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_fd.Thm_CrystallineSemistableComparison_bcr_stab
 -- name    : CrystallineSemistableComparison.bcr_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:11:17.748708+00:00
 -- url     : https://prove2.me/theorems/69fdd2db-25ae-5614-91fb-6cb2722cfff7

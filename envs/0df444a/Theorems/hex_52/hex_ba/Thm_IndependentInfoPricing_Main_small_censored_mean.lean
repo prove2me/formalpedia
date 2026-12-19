@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ba.Thm_IndependentInfoPricing_Main_small_censored_mean
 -- name    : IndependentInfoPricing.Main.small_censored_mean
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:34:33.962294+00:00
 -- url     : https://prove2.me/theorems/52ba88c0-814a-4855-98b6-325c26bd1987

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_8f.Thm_PlaceboDiscontinuity_proposition_3
 -- name    : PlaceboDiscontinuity.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:59:13.671841+00:00
 -- url     : https://prove2.me/theorems/cf8fb930-042c-5a9b-9eab-32b0995d0284

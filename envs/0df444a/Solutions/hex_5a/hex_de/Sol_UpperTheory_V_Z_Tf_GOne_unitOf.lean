@@ -1,0 +1,50 @@
+-- Prove2me | solution 1 for UpperTheory.V.Z.Tf.GOne.unitOf
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-19T04:06:42.091333+00:00
+-- url     : https://prove2.me/submissions/edebb657-76c7-4302-baf4-201cb2e2197f
+
+import Definitions.hex_ff.hex_ec.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GL1SpectralBounds_SecondFromFirstStatement
+import Definitions.hex_2f.hex_ef.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ConjOpInvolutive
+import Definitions.hex_f8.hex_29.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SpehShapeIffOfDiscreteSpectrum
+import Definitions.hex_49.hex_00.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SpehDataUnique
+import Definitions.hex_45.hex_2c.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_MultiplicityOneRigidity_GelfandKazhdanDualOfRigidity
+import Definitions.hex_45.hex_69.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_JacquetShalikaRigidity
+import Definitions.hex_82.hex_9c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_TemperedLocalComponents_FormsFiniteGL
+import Definitions.hex_bf.hex_71.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspRapidDecaySiegelGL
+import Definitions.hex_e3.hex_79.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GL1SpectralBounds_UnitOf
+import Theorems.hex_16.hex_ac.Thm_CuspFormAutomorphicBounds_cuspFormsBoundedGL
+import Theorems.hex_24.hex_92.Thm_GlobalTheory_BcSpehCompare_isNormalised_of_isCsd
+import Theorems.hex_eb.hex_16.Thm_GlobalTheory_CompanionTheory_CuspFinGL_Split_cuspFormsBoundedGL
+import Theorems.hex_72.hex_54.Thm_GlobalTheory_CompanionTheory_CuspFinGL_cuspFormsBoundedGL
+import Theorems.hex_18.hex_32.Thm_GlobalTheory_CsdBack_isCsd_of_paired
+import Theorems.hex_dd.hex_8e.Thm_GlobalTheory_DiscSpec_Model_isUnitary_of_isNormalised
+import Theorems.hex_eb.hex_87.Thm_GlobalTheory_Fc_Built_intro
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_80.hex_4e.Thm_GlobalTheory_SpehPair_isUnitary_of_isNormalised
+import Theorems.hex_10.hex_d7.Thm_GlobalTheory_Svd_StdTie_intro
+import Theorems.hex_73.hex_f2.Thm_PositivityTheory_AdelicQuotientData_jacquetShalikaRigidity
+import Theorems.hex_bb.hex_f9.Thm_PositivityTheory_JMult1_gelfandKazhdanDual_of_rigidity
+import Theorems.hex_b4.hex_b3.Thm_UpperTheory_V_Af_formsFiniteGL
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain
+open GlobalTheory.CuspRep GlobalTheory.UnitaryBC GlobalTheory.DiscSpec PositivityTheory.Rg.Rs PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.F UpperTheory.V.Z.Tf.GOne
+namespace UpperTheory.V.Z.Tf.GOne
+theorem _root_.solution :
+    UnitOf := by
+  intro E _ _ _ n _ π h
+  have hc : π.IsCsd := GlobalTheory.CsdBack.isCsd_of_paired UpperTheory.V.Af.formsFiniteGL E n π
+    (PositivityTheory.JMult1.gelfandKazhdanDual_of_rigidity PositivityTheory.AdelicQuotientData.jacquetShalikaRigidity
+      GlobalTheory.CompanionTheory.CuspFinGL.cuspFormsBoundedGL E n π) h
+  exact (CG.isUnitary_mk π).2
+    (GlobalTheory.SpehPair.isUnitary_of_isNormalised (GlobalTheory.BcSpehCompare.isNormalised_of_isCsd hc))
+end UpperTheory.V.Z.Tf.GOne

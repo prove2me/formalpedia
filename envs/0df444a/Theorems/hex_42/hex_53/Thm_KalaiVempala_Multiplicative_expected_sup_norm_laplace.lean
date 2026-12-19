@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_53.Thm_KalaiVempala_Multiplicative_expected_sup_norm_laplace
 -- name    : KalaiVempala.Multiplicative.expected_sup_norm_laplace
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T07:52:47.018146+00:00
 -- url     : https://prove2.me/theorems/42530ac8-445d-43b0-8fe2-6dfb5c44db32

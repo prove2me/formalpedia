@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_18.Thm_GlobalTheory_Mem_LiteralAutomorphy_rowGeo_at_gridA
 -- name    : GlobalTheory.Mem.LiteralAutomorphy.rowGeo_at_gridA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-19T00:03:58.345243+00:00
 -- url     : https://prove2.me/theorems/a318148f-fa7d-5336-9d0d-b1cddb5c6c5c

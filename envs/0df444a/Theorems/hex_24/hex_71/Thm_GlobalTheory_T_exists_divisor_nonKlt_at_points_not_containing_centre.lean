@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_71.Thm_GlobalTheory_T_exists_divisor_nonKlt_at_points_not_containing_centre
 -- name    : GlobalTheory.T.exists_divisor_nonKlt_at_points_not_containing_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T01:13:17.95219+00:00
 -- url     : https://prove2.me/theorems/2471e1a8-0f1b-563e-9c98-1ec7cd5ab2eb

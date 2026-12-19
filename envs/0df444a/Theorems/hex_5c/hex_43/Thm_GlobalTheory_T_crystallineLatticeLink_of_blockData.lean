@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_43.Thm_GlobalTheory_T_crystallineLatticeLink_of_blockData
 -- name    : GlobalTheory.T.crystallineLatticeLink_of_blockData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:43:14.247608+00:00
 -- url     : https://prove2.me/theorems/5c43f3ab-42fb-584a-8cd9-35820c13856b

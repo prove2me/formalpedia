@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_4a.Thm_GlobalTheory_T_bound_of_twisting_eigen_series_facts
 -- name    : GlobalTheory.T.bound_of_twisting_eigen_series_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:30:06.81501+00:00
 -- url     : https://prove2.me/theorems/294a94df-8156-5ba5-827e-d3489a41edc6

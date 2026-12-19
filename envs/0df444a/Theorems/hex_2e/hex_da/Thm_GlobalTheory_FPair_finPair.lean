@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_da.Thm_GlobalTheory_FPair_finPair
 -- name    : GlobalTheory.FPair.finPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:32:07.568697+00:00
 -- url     : https://prove2.me/theorems/2eda144b-8bde-59c6-84e3-fda50369e755

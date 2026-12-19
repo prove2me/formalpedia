@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_89.Thm_CompanionTheory_PfEss_Zc2_swap_adj
 -- name    : CompanionTheory.PfEss.Zc2.swap_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:16:53.369972+00:00
 -- url     : https://prove2.me/theorems/f989df5a-99cb-5610-b97f-77b759ad37ef

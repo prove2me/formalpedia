@@ -82801,10 +82801,10 @@
 {"parent": "FoundationsRL.Structured.dec_linear_bandits_bound", "child": "FoundationsRL_Structured_DEC", "via": ["statement"]}
 {"parent": "FoundationsRL.Structured.igw_minimizes_dec_v2", "child": "FoundationsRL_Contextual_IsIGW", "via": ["solution", "statement"]}
 {"parent": "FoundationsRL.Structured.igw_minimizes_dec_v2", "child": "FoundationsRL_Structured_DEC", "via": ["solution", "statement"]}
-{"parent": "FoundationsRL.TabularRL.lemma16_optimism", "child": "FoundationsRL_RLBasics_Core", "via": ["statement"]}
-{"parent": "FoundationsRL.TabularRL.lemma16_optimism", "child": "FoundationsRL_TabularRL_optQ", "via": ["statement"]}
-{"parent": "FoundationsRL.TabularRL.lemma17_bellman_residual", "child": "FoundationsRL_RLBasics_Core", "via": ["statement"]}
-{"parent": "FoundationsRL.TabularRL.lemma17_bellman_residual", "child": "FoundationsRL_TabularRL_optQ", "via": ["statement"]}
+{"parent": "FoundationsRL.TabularRL.lemma16_optimism", "child": "FoundationsRL_RLBasics_Core", "via": ["solution", "statement"]}
+{"parent": "FoundationsRL.TabularRL.lemma16_optimism", "child": "FoundationsRL_TabularRL_optQ", "via": ["solution", "statement"]}
+{"parent": "FoundationsRL.TabularRL.lemma17_bellman_residual", "child": "FoundationsRL_RLBasics_Core", "via": ["solution", "statement"]}
+{"parent": "FoundationsRL.TabularRL.lemma17_bellman_residual", "child": "FoundationsRL_TabularRL_optQ", "via": ["solution", "statement"]}
 {"parent": "FoundationsRL.TabularRL.lemma18_bonus_validity", "child": "FoundationsRL_RLBasics_Core", "via": ["statement"]}
 {"parent": "FoundationsRL.TabularRL.lemma18_bonus_validity", "child": "FoundationsRL_RLBasics_UCBVI_v2", "via": ["statement"]}
 {"parent": "FoundationsRL.TabularRL.ucbvi_regret_bound", "child": "FoundationsRL_RLBasics_Core", "via": ["solution", "statement"]}

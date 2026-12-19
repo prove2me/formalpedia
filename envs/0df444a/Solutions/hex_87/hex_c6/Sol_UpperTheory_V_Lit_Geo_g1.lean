@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for UpperTheory.V.Lit.Geo.g1
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-19T03:02:12.740256+00:00
+-- url     : https://prove2.me/submissions/f72efc25-8960-40bc-80bb-0ddf3e7e1063
+
+import Definitions.hex_9e.hex_20.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_FNonneg
+import Definitions.hex_04.hex_cf.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_DegreeHermitianFormula
+import Definitions.hex_fe.hex_60.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_PairFacts
+import Definitions.hex_43.hex_46.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_QhtFacts
+import Definitions.hex_32.hex_af.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_PullLevD
+import Definitions.hex_b5.hex_83.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_BdGrowth
+import Definitions.hex_b7.hex_e4.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_ExpBound
+import Definitions.hex_62.hex_31.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_FormBd
+import Definitions.hex_12.hex_48.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsFiniteMeasureQuotMeasure
+import Definitions.hex_7c.hex_63.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_G1
+import Theorems.hex_12.hex_9e.Thm_GlobalTheory_CovolGL_finvol
+import Theorems.hex_49.hex_4f.Thm_GlobalTheory_MemLoc_PhiImage_approx
+import Theorems.hex_89.hex_e4.Thm_GlobalTheory_UnipApproxGL_approx
+import Theorems.hex_2d.hex_5e.Thm_PIW_ClassFinD_Icf_approx
+import Theorems.hex_79.hex_78.Thm_UpperTheory_V_Lit_Geo_approx
+import Theorems.hex_8e.hex_70.Thm_UpperTheory_V_Lit_Geo_bdGrowth
+import Theorems.hex_0d.hex_2f.Thm_UpperTheory_V_Lit_Geo_firstGeometricCondition_of_properties
+import Theorems.hex_91.hex_5b.Thm_UpperTheory_V_Lit_Geo_levD
+import Theorems.hex_f9.hex_26.Thm_UpperTheory_V_Lit_Geo_pairFacts
+import Theorems.hex_c3.hex_b0.Thm_UpperTheory_V_Lit_Geo_ptBd
+import Theorems.hex_ca.hex_87.Thm_UpperTheory_V_Lit_Geo_qhtFacts
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory.V.Lit.Geo
+namespace UpperTheory.V.Lit.Geo
+theorem _root_.solution :
+    G1 :=
+  firstGeometricCondition_of_properties pairFacts qhtFacts levD bdGrowth approx ptBd fun E _ _ _ a μ _ => (GlobalTheory.CovolGL.finvol E a μ).1
+end UpperTheory.V.Lit.Geo

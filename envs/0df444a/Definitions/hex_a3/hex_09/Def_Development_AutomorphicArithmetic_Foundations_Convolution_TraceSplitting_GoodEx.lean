@@ -1,0 +1,25 @@
+-- Prove2me | Definitions.hex_a3.hex_09.Def_Development_AutomorphicArithmetic_Foundations_Convolution_TraceSplitting_GoodEx
+-- name    : Development_AutomorphicArithmetic_Foundations_Convolution_TraceSplitting_GoodEx
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-12-19T02:19:18.915478+00:00
+-- url     : https://prove2.me/theorems/a3090b08-ae19-5ed1-a34f-f601a05b3409
+-- title:
+--   Good Ex
+-- statement:
+--   Definitions and structural lemmas for Good Ex, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/TraceSplitting/GoodEx.lean
+
+import Mathlib
+import Definitions.hex_94.hex_c6.Def_Development_AutomorphicArithmetic_Foundations_Convolution_TraceSplitting_NormCharSplit
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+

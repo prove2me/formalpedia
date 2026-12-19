@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_8e.Thm_ATGBook_asymptotic_wire_bound
 -- name    : ATGBook.asymptotic_wire_bound
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-17T19:29:02.334192+00:00
 -- url     : https://prove2.me/theorems/1a8e70c6-b662-5447-a8be-62b4d37edae5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_34.Thm_PositivityTheory_FormalThickening_formalAlgebraisation
 -- name    : PositivityTheory.FormalThickening.formalAlgebraisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:30:38.159845+00:00
 -- url     : https://prove2.me/theorems/65342b24-059f-59f8-82c7-8885493735a0

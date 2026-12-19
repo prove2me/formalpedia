@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_88.Thm_GlobalTheory_CompanionTheory_BZSeg_NuPairIrr_isGeneric_of_isSubquotient
 -- name    : GlobalTheory.CompanionTheory.BZSeg.NuPairIrr.isGeneric_of_isSubquotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:55:23.84717+00:00
 -- url     : https://prove2.me/theorems/0c8866db-d2c6-5e08-b5cc-c7cddee1762e

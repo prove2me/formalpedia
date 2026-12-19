@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_6c.Thm_GlobalTheory_Mem_R3_Rw_datExt_of_hypotheses
 -- name    : GlobalTheory.Mem.R3.Rw.datExt_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-19T00:10:19.286539+00:00
 -- url     : https://prove2.me/theorems/ed6c0559-e625-5d5a-bca0-856d0ef72f3f

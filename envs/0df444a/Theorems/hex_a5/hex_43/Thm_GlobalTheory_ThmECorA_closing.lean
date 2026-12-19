@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_43.Thm_GlobalTheory_ThmECorA_closing
 -- name    : GlobalTheory.ThmECorA.closing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:39:17.029525+00:00
 -- url     : https://prove2.me/theorems/a54395f1-29ca-556d-8212-a89482b4a645

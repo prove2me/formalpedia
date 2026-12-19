@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_bf.Thm_GlobalTheory_BigOn_exportSt_of_reading_alt
 -- name    : GlobalTheory.BigOn.exportSt_of_reading_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T13:24:24.100651+00:00
 -- url     : https://prove2.me/theorems/d1bf1a0c-b8a0-5383-9557-7b1ad25ca7df

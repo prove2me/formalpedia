@@ -1,0 +1,93 @@
+-- Prove2me | Definitions.hex_64.hex_c8.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_Hypotheses4Z
+-- name    : Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_Hypotheses4Z
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-12-19T03:10:17.78773+00:00
+-- url     : https://prove2.me/theorems/64c89655-2cab-5970-a918-a6d01ceaf3c0
+-- title:
+--   Hypotheses4 Z
+-- statement:
+--   Definitions and structural lemmas for Hypotheses4 Z, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/Hypotheses4Z.lean
+
+import Definitions.hex_bf.hex_30.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_DiscreteSeriesCoefficientsCuspidal
+import Definitions.hex_34.hex_14.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_BaseChangeUnits_BaseChangeNorms_Hypotheses4Z
+import Definitions.hex_95.hex_53.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_AfDesc
+import Theorems.hex_a0.hex_26.Thm_Formalism_BasicNotions_DGamDef_one
+import Theorems.hex_51.hex_a5.Thm_Formalism_FourierDecayAlt_P_MAx1_WeylSymmetry_Ent_one
+import Theorems.hex_a0.hex_c6.Thm_Formalism_FourierDecayAlt_P_Mx8_Ent_one
+import Theorems.hex_dc.hex_c5.Thm_Formalism_FourierDecayAlt_P_Wd6_EC_one
+import Theorems.hex_7f.hex_38.Thm_Formalism_GM_M_SSD_Good_one
+import Theorems.hex_4b.hex_cf.Thm_Formalism_GM_gammaIntegralityLemmas_AllMono_one
+import Theorems.hex_52.hex_35.Thm_Formalism_GM_gammaIntegralityLemmas_IsIntP_one
+import Theorems.hex_ef.hex_5e.Thm_Formalism_GradedWeylDivisibility_CoeffHom_one
+import Theorems.hex_a8.hex_6f.Thm_Formalism_HermitianLattices_Ext_L3_HU_Ent_one
+import Theorems.hex_ff.hex_19.Thm_Formalism_HermitianLattices_Ext_L3_WCA_InI_one
+import Theorems.hex_45.hex_6b.Thm_Formalism_L2_FormalSeriesBounds_VF_Ge_one
+import Theorems.hex_68.hex_0d.Thm_Formalism_L2_Ker_IntOff_one
+import Theorems.hex_af.hex_9e.Thm_Formalism_LT_CoeffP_Bd_one
+import Theorems.hex_68.hex_ce.Thm_Formalism_MainNotions_BridgeLemma_LocGen_one
+import Theorems.hex_b5.hex_b9.Thm_Formalism_MainNotions_ColumnSystems_Pf_Col_HomG_one
+import Theorems.hex_dd.hex_b2.Thm_Formalism_MainNotions_ColumnSystems_Pf_HomW_one
+import Theorems.hex_8c.hex_6b.Thm_Formalism_MainNotions_ColumnSystems_Pf_IsFac_one
+import Theorems.hex_8b.hex_d7.Thm_Formalism_MainNotions_ColumnSystems_Pf_IsMono_one
+import Theorems.hex_3e.hex_7b.Thm_Formalism_MainNotions_ColumnSystems_Pf_TCls_one
+import Theorems.hex_74.hex_38.Thm_Formalism_MainNotions_FormalGroupSystem_Pf_Rep_one
+import Theorems.hex_d9.hex_46.Thm_Formalism_MainNotions_InterlacingSignCuts_PSDK_one
+import Theorems.hex_0b.hex_b9.Thm_Formalism_MainNotions_LemmaBAlt_HomD_one
+import Theorems.hex_62.hex_08.Thm_Formalism_MainNotions_LevelRaisingOperators_CommF_one
+import Theorems.hex_f9.hex_a7.Thm_Formalism_MainNotions_N_KillingConditions_WildPf_IsWild_one
+import Theorems.hex_d5.hex_77.Thm_Formalism_MainNotions_PlaneGram_Slope_one
+import Theorems.hex_ac.hex_7e.Thm_Formalism_MainNotions_Proposition5Numerics_CoefGe_one
+import Theorems.hex_b2.hex_9c.Thm_Formalism_MainNotions_TwGoodAll_one
+import Theorems.hex_ce.hex_b3.Thm_Formalism_MainNotions_flipOneThree_Pf_QB_CoefHom_one
+import Theorems.hex_b3.hex_40.Thm_Formalism_NormUnitaryCountingLemmas_ShearCoefficients_CoeffHom_one
+import Theorems.hex_d8.hex_95.Thm_Formalism_PairingDivisionLocalBalance_GeV_one
+import Theorems.hex_53.hex_37.Thm_GlobalTheory_AffineThickening_Lifts_one
+import Theorems.hex_a1.hex_12.Thm_GlobalTheory_EndCalc_Rep_one
+import Theorems.hex_c2.hex_b8.Thm_GlobalTheory_FlagBundle_Par_one
+import Theorems.hex_e1.hex_7d.Thm_GlobalTheory_FrameCmp_Rel_one
+import Theorems.hex_26.hex_6d.Thm_GlobalTheory_GenericIso_GenericRel_one
+import Theorems.hex_6e.hex_e7.Thm_GlobalTheory_GroupGlue_MulCompat_one
+import Theorems.hex_63.hex_ca.Thm_GlobalTheory_HasUnitLeadingExpansion_one
+import Theorems.hex_a4.hex_f6.Thm_GlobalTheory_HeightCounting_Blocks_FrobFam_one
+import Theorems.hex_2c.hex_25.Thm_GlobalTheory_HermFrame_IsHermFrame_one
+import Theorems.hex_f2.hex_99.Thm_GlobalTheory_InertParity_Ev_one
+import Theorems.hex_a3.hex_ef.Thm_GlobalTheory_IsBicharacter_one
+import Theorems.hex_80.hex_1c.Thm_GlobalTheory_LamTie_TeichTriv_one
+import Theorems.hex_bb.hex_cb.Thm_GlobalTheory_LiftsToDetOne_one
+import Theorems.hex_be.hex_29.Thm_GlobalTheory_PairingLevels_Rep_one
+import Theorems.hex_63.hex_88.Thm_GlobalTheory_RelExp_HolAt_one
+import Theorems.hex_33.hex_8d.Thm_GlobalTheory_RowPar_FrobFam_one
+import Theorems.hex_05.hex_56.Thm_GlobalTheory_SecRingIso_FnCorresp_one
+import Theorems.hex_06.hex_70.Thm_GlobalTheory_Specialise_Specializes_one
+import Theorems.hex_c5.hex_10.Thm_GlobalTheory_UT_CoefField_HE_one
+import Theorems.hex_77.hex_af.Thm_GlobalTheory_UT_CoefVal_HV_one
+import Theorems.hex_26.hex_a9.Thm_GlobalTheory_UT_PhiOrder_Rep_one
+import Theorems.hex_2f.hex_b8.Thm_GlobalTheory_VecInv_Stab_one
+import Theorems.hex_5e.hex_97.Thm_GroundTheory_Automorphic_HarishChandra_TopClose_one
+import Theorems.hex_61.hex_68.Thm_GroundTheory_Automorphic_Parabolic_HasCentralChar_one
+import Theorems.hex_55.hex_32.Thm_P2M_Formalism_BasicNotions_Examples__NZ_IsZPow_one_cee0c40bd8b2
+import Theorems.hex_7e.hex_08.Thm_P2M_Formalism_MainNotions_BridgeLemma__frPos_one_6713af968f81
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 800000
+set_option synthInstance.maxHeartbeats 200000
+section
+namespace UpperTheory.V.Z.Bc
+structure Hypotheses4Z' : Prop where
+  h : _root_.UpperTheory.V.Af.HypothesesH'
+  eis : Published.HilbertEisOne
+  one : Lit.OneUse
+end UpperTheory.V.Z.Bc
+end
+
+

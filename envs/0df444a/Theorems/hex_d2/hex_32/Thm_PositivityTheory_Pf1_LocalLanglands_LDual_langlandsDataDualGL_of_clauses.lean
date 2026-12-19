@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_32.Thm_PositivityTheory_Pf1_LocalLanglands_LDual_langlandsDataDualGL_of_clauses
 -- name    : PositivityTheory.Pf1.LocalLanglands.LDual.langlandsDataDualGL_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T13:13:41.978779+00:00
 -- url     : https://prove2.me/theorems/d2321a76-b6c8-5538-aff9-466c92d7aa84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_20.Thm_SingleSampleCombPI_XOS_Supplement_observation_5_3
 -- name    : SingleSampleCombPI.XOS.Supplement.observation_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T17:47:30.34294+00:00
 -- url     : https://prove2.me/theorems/20206d79-eb21-40dd-a24f-29eedc906f1e

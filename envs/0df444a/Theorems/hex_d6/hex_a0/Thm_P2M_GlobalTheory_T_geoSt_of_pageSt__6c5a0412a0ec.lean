@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_a0.Thm_P2M_GlobalTheory_T_geoSt_of_pageSt__6c5a0412a0ec
 -- name    : P2M_GlobalTheory_T_geoSt_of_pageSt__6c5a0412a0ec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:22.074167+00:00
 -- url     : https://prove2.me/theorems/d6a079bc-7253-5a6c-ad6f-816040f27761

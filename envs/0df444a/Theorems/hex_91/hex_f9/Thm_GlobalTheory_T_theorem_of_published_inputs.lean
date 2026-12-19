@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f9.Thm_GlobalTheory_T_theorem_of_published_inputs
 -- name    : GlobalTheory.T.theorem_of_published_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:58:33.217924+00:00
 -- url     : https://prove2.me/theorems/91f94772-118a-55d5-9fa5-1c9ba0dfbf35

@@ -1,0 +1,43 @@
+-- Prove2me | Definitions.hex_73.hex_47.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_FieldNumbersSemilocalResidueLength
+-- name    : GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_FieldNumbersSemilocalResidueLength
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-19T01:57:02.888721+00:00
+-- url     : https://prove2.me/theorems/73473d9c-94df-5920-b10f-aedc8748851d
+-- title:
+--   Field Numbers Semilocal Residue Length
+-- statement:
+--   Definitions and structural lemmas for Field Numbers Semilocal Residue Length, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/LocalFiniteness/FieldNumbersSemilocalResidueLength.lean
+
+import Definitions.hex_67.hex_9c.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_HilbertSamuelGrowthOffHypersurfacePolynomial
+import Definitions.hex_29.hex_0c.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_NumbersDVRC3ResidualContractionComponent
+import Definitions.hex_a4.hex_7b.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_FieldNumbersLocalIntegralClosureFinite
+import Definitions.hex_0b.hex_fc.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_HilbertSamuelIrreducibleBasicOpenConnected
+import Definitions.hex_51.hex_65.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PStokesOnChart
+import Definitions.hex_67.hex_71.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PDegZeroLocLocalize
+import Definitions.hex_43.hex_79.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PDegZeroLocResidue
+import Definitions.hex_91.hex_05.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PFibreNonempty
+import Definitions.hex_82.hex_36.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PSemilocalResidueLength
+import Definitions.hex_e5.hex_b4.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase
+import Definitions.hex_c8.hex_f9.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PIrreducibleConnected
+import Definitions.hex_0c.hex_42.Def_GroundTheory_HeightsAndTheta_Heights_IntegralModels_Assembly
+import Definitions.hex_f9.hex_c5.Def_GroundTheory_HeightsAndTheta_Heights_IntegralModels_PDescendHom
+import Definitions.hex_1d.hex_00.Def_GroundTheory_HeightsAndTheta_Heights_IntegralModels_PFreeSheafBasis
+import Definitions.hex_67.hex_c4.Def_GroundTheory_HeightsAndTheta_Heights_IntegralModels_PSpreadBundleNbhd
+import Theorems.hex_52.hex_65.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_FibreNonempty_proof_5257e5f5ea1f
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+theorem GroundTheory.Heights₂.Heights.AutoClose.FieldNumbers_FibreNonempty.{u} : GroundTheory.Heights₂.Heights.FieldNumbers.FibreNonempty.Statement.{u} :=
+  @GroundTheory.Heights₂.Heights.FieldNumbers.FibreNonempty.proof.{u} GroundTheory.Heights₂.Heights.AutoClose.FieldNumbers_SemilocalFiniteRank GroundTheory.Heights₂.Heights.AutoClose.FieldNumbers_DegZeroLocalRing
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_95.Thm_UpperTheory_Lit_Mix_nolow
 -- name    : UpperTheory.Lit.Mix.nolow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:14:10.858477+00:00
 -- url     : https://prove2.me/theorems/a0957f65-e353-5d98-a5b9-396923f589bb

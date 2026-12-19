@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_5c.Thm_IndependentInfoPricing_Main_unbounded_separation
 -- name    : IndependentInfoPricing.Main.unbounded_separation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:33:50.414636+00:00
 -- url     : https://prove2.me/theorems/7b5c7dd4-4459-4a99-a097-7e14e6d438c4

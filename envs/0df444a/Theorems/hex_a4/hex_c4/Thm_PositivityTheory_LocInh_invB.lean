@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c4.Thm_PositivityTheory_LocInh_invB
 -- name    : PositivityTheory.LocInh.invB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:37:05.255488+00:00
 -- url     : https://prove2.me/theorems/a4c44f72-7066-52d6-8085-5b5844e0b71c

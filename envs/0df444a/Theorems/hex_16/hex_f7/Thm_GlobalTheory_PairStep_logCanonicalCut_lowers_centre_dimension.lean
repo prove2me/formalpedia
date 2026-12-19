@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f7.Thm_GlobalTheory_PairStep_logCanonicalCut_lowers_centre_dimension
 -- name    : GlobalTheory.PairStep.logCanonicalCut_lowers_centre_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T02:13:24.369743+00:00
 -- url     : https://prove2.me/theorems/16f72c24-e100-578d-8734-0ebe8b8721bb

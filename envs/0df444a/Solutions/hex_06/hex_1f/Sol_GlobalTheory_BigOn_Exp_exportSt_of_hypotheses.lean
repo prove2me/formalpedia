@@ -1,0 +1,78 @@
+-- Prove2me | solution 1 for GlobalTheory.BigOn.Exp.exportSt_of_hypotheses
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-19T00:16:14.281069+00:00
+-- url     : https://prove2.me/submissions/9ef89e18-a22b-44e9-9d22-3b8bdc234959
+
+import Mathlib
+import Definitions.hex_b0.hex_44.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b
+import Definitions.hex_62.hex_a6.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam
+import Definitions.hex_16.hex_e1.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_SeriesRatSOf
+import Definitions.hex_c9.hex_11.Def_Development_AbelianVarietyTheory_Definitions_Divisors_LevelOfOfSameBut
+import Definitions.hex_fd.hex_0e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsUniqueHcharOfFiniteOrder_ea3c3b0616a9bf04
+import Definitions.hex_d7.hex_51.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63
+import Definitions.hex_eb.hex_9b.Def_Development_AbelianVarietyTheory_PublishedTheorems_PublishedFoundations_NonemptyAlgHomOfIsRayOfDvd
+import Definitions.hex_57.hex_2c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CanonicalExistenceStatement
+import Definitions.hex_39.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CanonicalProjectionStatement
+import Definitions.hex_93.hex_7d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PsiAtCompStatement
+import Definitions.hex_e5.hex_a5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LowWeightStatementStatement
+import Definitions.hex_76.hex_59.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RowStatementOfLowWeightStatement
+import Definitions.hex_d7.hex_2b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalityOfTwistRowStatement
+import Definitions.hex_10.hex_aa.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReciprocitySideOfTwistStatement
+import Definitions.hex_3c.hex_78.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdaptedExistenceStatement
+import Definitions.hex_b3.hex_51.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateBaseOfReciprocityStatement
+import Definitions.hex_32.hex_3a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateTwistOfDiscreteSeriesStatement
+import Definitions.hex_8c.hex_28.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistCharacterOfArtinStatement
+import Definitions.hex_5f.hex_1b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BaseUpperBoundStatement
+import Definitions.hex_70.hex_d1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BaseLowerBoundStatement
+import Definitions.hex_34.hex_c1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistUpperBoundStatement
+import Definitions.hex_78.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistLowerBoundStatement
+import Definitions.hex_cb.hex_c1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExportStatementOfDiscreteSeries
+import Theorems.hex_bd.hex_93.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_FBIdAd_hA
+import Theorems.hex_c6.hex_14.Thm_GlobalTheory_BigOn_Exp_Steps_exportSt
+import Theorems.hex_6d.hex_04.Thm_GlobalTheory_BigOn_ExportSt0_exportSt
+import Theorems.hex_da.hex_a8.Thm_GlobalTheory_Fc_Row0_row
+import Theorems.hex_09.hex_35.Thm_GlobalTheory_Fc_RowE_row
+import Theorems.hex_24.hex_06.Thm_GlobalTheory_FrameBiextId_hA
+import Theorems.hex_c8.hex_9b.Thm_GlobalTheory_IndefiniteRowSideFullHecke_RationalHeckeScalars_RationalHeckeAt_row
+import Theorems.hex_04.hex_4c.Thm_GlobalTheory_RepsObj_row
+import Theorems.hex_dc.hex_cd.Thm_GlobalTheory_T_adapted_existence
+import Theorems.hex_5b.hex_2b.Thm_GlobalTheory_T_base_lower_bound
+import Theorems.hex_4d.hex_fe.Thm_GlobalTheory_T_base_upper_bound
+import Theorems.hex_1e.hex_6d.Thm_GlobalTheory_T_canonical_existence
+import Theorems.hex_5e.hex_f6.Thm_GlobalTheory_T_canonical_projection
+import Theorems.hex_d1.hex_91.Thm_GlobalTheory_T_conjugate_base_of_reciprocity
+import Theorems.hex_98.hex_a6.Thm_GlobalTheory_T_conjugate_twist_of_discrete_series
+import Theorems.hex_bd.hex_6c.Thm_GlobalTheory_T_low_weight_statement
+import Theorems.hex_3b.hex_9c.Thm_GlobalTheory_T_rationality_of_twist_row
+import Theorems.hex_41.hex_85.Thm_GlobalTheory_T_reciprocity_side_of_twist
+import Theorems.hex_0c.hex_46.Thm_GlobalTheory_T_row_statement_of_low_weight
+import Theorems.hex_5c.hex_f5.Thm_GlobalTheory_T_twGe_of_print_twAdm_twChr
+import Theorems.hex_bd.hex_f9.Thm_GlobalTheory_T_twist_character_of_artin
+import Theorems.hex_2b.hex_b3.Thm_GlobalTheory_T_twist_upper_bound
+import Theorems.hex_88.hex_21.Thm_P2M_GlobalTheory_T_twAdm__1ed29cd5b7e0
+import Theorems.hex_63.hex_6c.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_hA
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+open GlobalTheory.BigTop GlobalTheory.BigOn GlobalTheory.BigOn.Exp
+open GlobalTheory GlobalTheory.BigOn GlobalTheory.BigOn.Exp
+namespace GlobalTheory.BigOn.Exp
+theorem _root_.solution (hC : GlobalTheory.Published.CuspRapidDecay) (hA : GlobalTheory.Published.GlobalArtinReciprocity)
+    (hR : GlobalTheory.Published.RayClassFieldSt) (hD : GlobalTheory.Published.DiscreteSeriesCover) (hW : GlobalTheory.Published.CasselmanWallach)
+    (hS : GlobalTheory.SerStd.SeriesRatS) : ExportSt :=
+  have tA := GlobalTheory.T.twAdm'
+  have tC := GlobalTheory.T.twist_character_of_artin hA tA
+  have row := GlobalTheory.T.row_statement_of_low_weight hC hA hR hS GlobalTheory.T.low_weight_statement tA
+  Steps.exportSt ⟨GlobalTheory.T.canonical_existence, GlobalTheory.T.canonical_projection, tA, row, GlobalTheory.T.rationality_of_twist_row tA row, GlobalTheory.T.reciprocity_side_of_twist tA, GlobalTheory.T.adapted_existence,
+    GlobalTheory.T.conjugate_base_of_reciprocity hC hA hR hS, GlobalTheory.T.conjugate_twist_of_discrete_series hC hA hR hD hW hS tA tC, GlobalTheory.T.base_upper_bound hC hA hR, GlobalTheory.T.base_lower_bound hC hA hR hS,
+    GlobalTheory.T.twist_upper_bound hC hA hR tA tC, GlobalTheory.T.twGe_of_print_twAdm_twChr hC hA hR hS tA tC⟩
+end GlobalTheory.BigOn.Exp

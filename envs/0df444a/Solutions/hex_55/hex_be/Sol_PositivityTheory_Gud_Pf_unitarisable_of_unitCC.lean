@@ -1,0 +1,96 @@
+-- Prove2me | solution 1 for PositivityTheory.Gud.Pf.unitarisable_of_unitCC
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-19T08:30:02.891871+00:00
+-- url     : https://prove2.me/submissions/510dd2a2-a849-41e3-ab3e-0783422c6d3b
+
+import Mathlib
+import Definitions.hex_58.hex_2a.Def_Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_GenericIrreducibility_GenUnitCCOf
+import Definitions.hex_38.hex_65.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_SquareIntegrableTempered_CentredSegments_Development
+import Definitions.hex_0b.hex_71.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_BernsteinZelevinskyGL_TopStd
+import Definitions.hex_a7.hex_e6.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_ConjDual
+import Definitions.hex_8c.hex_5f.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_SegmentJacquetSubquotients_SegmentRepresentation
+import Definitions.hex_4a.hex_6a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SquareIntegrableUnitarizableStatement
+import Definitions.hex_88.hex_da.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SegmentJacquetAllStatement
+import Definitions.hex_d8.hex_57.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitaryDualGL_GenericUnitaryDual_PUnit
+import Theorems.hex_6c.hex_75.Thm_CrisExtension_Bridge_CrisLoc_CrisExtensionLemmas_main
+import Theorems.hex_76.hex_ae.Thm_Formalism_BranchingDeterminantCap_OrthogonalSumAlt_main
+import Theorems.hex_36.hex_78.Thm_Formalism_DivisionValues_ReductionFirst_main
+import Theorems.hex_66.hex_23.Thm_Formalism_L2_Host_ActsAs_snd
+import Theorems.hex_0b.hex_49.Thm_GlobalTheory_BI_nontrivial_of_isIrreducible
+import Theorems.hex_07.hex_e0.Thm_GlobalTheory_BZBridge_main
+import Theorems.hex_cb.hex_4e.Thm_GlobalTheory_CompanionTheory_CuspJm_main
+import Theorems.hex_61.hex_2b.Thm_GlobalTheory_CompanionTheory_MirPair_ShearLat_main
+import Theorems.hex_fe.hex_fd.Thm_GlobalTheory_CompanionTheory_ProdFL_main
+import Theorems.hex_c1.hex_02.Thm_GlobalTheory_CompanionTheory_SegCoarse_lSegJacquet
+import Theorems.hex_39.hex_df.Thm_GlobalTheory_CompanionTheory_SegLink_centredSegSqInt
+import Theorems.hex_57.hex_22.Thm_GlobalTheory_CuspSupportExist_main
+import Theorems.hex_be.hex_55.Thm_GlobalTheory_Dec_IsZEigen_smooth
+import Theorems.hex_6b.hex_39.Thm_GlobalTheory_Dec_IsZFinite_smooth
+import Theorems.hex_6a.hex_31.Thm_GlobalTheory_DoubleCosetIndicatorSum_main
+import Theorems.hex_a7.hex_4f.Thm_GlobalTheory_ExactIrr_main
+import Theorems.hex_d5.hex_4c.Thm_GlobalTheory_GLp_Supp_InInd_irr
+import Theorems.hex_dd.hex_3e.Thm_GlobalTheory_GLq_HcRing_main
+import Theorems.hex_bf.hex_20.Thm_GlobalTheory_GLq_ResCuspProd_main
+import Theorems.hex_b5.hex_1c.Thm_GlobalTheory_HCComm_main
+import Theorems.hex_02.hex_8f.Thm_GlobalTheory_IntegralMultiples_main
+import Theorems.hex_80.hex_53.Thm_GlobalTheory_IrrQuot_main
+import Theorems.hex_a7.hex_06.Thm_GlobalTheory_IterationConvergence_main
+import Theorems.hex_12.hex_3d.Thm_GlobalTheory_JacFactor_nontrivial_of_isIrreducible
+import Theorems.hex_ea.hex_5e.Thm_GlobalTheory_LatticeBoundedAction_main
+import Theorems.hex_af.hex_c8.Thm_GlobalTheory_LocCompSplit_main
+import Theorems.hex_cf.hex_f9.Thm_GlobalTheory_LocalNormBound_main
+import Theorems.hex_a9.hex_f1.Thm_GlobalTheory_LocalNormNegOne_main
+import Theorems.hex_18.hex_aa.Thm_GlobalTheory_MatrixEntryBound_main
+import Theorems.hex_5f.hex_fd.Thm_GlobalTheory_MiscellaneousLemmas_main
+import Theorems.hex_57.hex_17.Thm_GlobalTheory_NatMulMemUnitaryExistence_main
+import Theorems.hex_dc.hex_b0.Thm_GlobalTheory_OrbitGrowth_main
+import Theorems.hex_4f.hex_d7.Thm_GlobalTheory_PolynomialCoeffEq_main
+import Theorems.hex_6e.hex_fc.Thm_GlobalTheory_PowerTwoNormLowerBound_main
+import Theorems.hex_8a.hex_d7.Thm_GlobalTheory_RootsOfUnityInjectiveInertiaEigenvalues_main
+import Theorems.hex_02.hex_bb.Thm_GlobalTheory_SimilarTranspose_main
+import Theorems.hex_23.hex_3a.Thm_GlobalTheory_SmGL_Model_nontrivial_of_isIrreducible
+import Theorems.hex_24.hex_34.Thm_GlobalTheory_SmoothForms_SecondKind_main
+import Theorems.hex_6d.hex_df.Thm_GlobalTheory_SpanQuotientTensor_main
+import Theorems.hex_a1.hex_f6.Thm_GlobalTheory_SqIntUnit_main
+import Theorems.hex_25.hex_63.Thm_GlobalTheory_SymmetricSimilarTranspose_main
+import Theorems.hex_b4.hex_94.Thm_GlobalTheory_ThetaLiftGL_main
+import Theorems.hex_e7.hex_cf.Thm_GlobalTheory_UnimodularLatticeLemma_main
+import Theorems.hex_50.hex_8c.Thm_MulPowEq_Bridge_CrisLoc_MulPowEqLemmas_main
+import Theorems.hex_55.hex_a3.Thm_P2M_GlobalTheory_ExistsNatMulIsIntegral__main_38cfb947c5e1
+import Theorems.hex_99.hex_44.Thm_PositivityTheory_RgGu_NR_NuP_nontrivial_of_isIrreducible
+import Theorems.hex_b5.hex_7d.Thm_PositivityTheory_RgGu_segmentRepresentation
+import Theorems.hex_48.hex_a3.Thm_PositivityTheory_RgUd_UOrder_norm_eq_one_of_unitCC
+import Theorems.hex_58.hex_db.Thm_PositivityTheory_Tls2_BZGL_irreducibleAdmissibleGL_top
+import Theorems.hex_3c.hex_6a.Thm_PositivityTheory_Tls2_BZGL_standardFunctorsFiniteLength_top
+import Theorems.hex_67.hex_26.Thm_PowMulEqZero_Bridge_CrisLoc_PowMulEqZeroLemmas_main
+import Theorems.hex_0b.hex_ba.Thm_ReciprocityTheory_L2DbarEstimates_Holo_smooth
+import Theorems.hex_26.hex_20.Thm_UpperTheory_Reformulated_B_DYha2_main
+import Theorems.hex_b1.hex_a1.Thm_UpperTheory_Reformulated_B_DYhc8_main
+import Theorems.hex_cb.hex_30.Thm_UpperTheory_Reformulated_B_SelectionLemmas_main
+import Theorems.hex_12.hex_bd.Thm_UpperTheory_Reformulated_B_SesquilinearFlipConj_main
+import Theorems.hex_23.hex_83.Thm_Zls_FreeSingleHomotopyEquivDiscreteChains_centredSegSqInt
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory.PRep GlobalTheory.SmGL GlobalTheory.SplitWeil GlobalTheory.LocGL ValuativeRel
+open PositivityTheory PositivityTheory.Gud PositivityTheory.Gud.Pf
+variable {k : Type} [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k]
+namespace PositivityTheory.Gud.Pf
+theorem _root_.solution [CharZero k] {Δ : Segment k} {δ : IrrGL k} (hL : IsLSeg Δ δ.rep)
+    (hU : PositivityTheory.RgUd.UOrder.UnitCC δ.rep) : IsUnitarisable δ.rep := by
+  have hA : GlobalTheory.Published.IrreducibleAdmissibleGL := PositivityTheory.Tls2.BZGL.irreducibleAdmissibleGL_top
+  have sq := Zls.FreeSingleHomotopyEquivDiscreteChains.centredSegSqInt k hA PositivityTheory.Tls2.BZGL.standardFunctorsFiniteLength_top
+    (GlobalTheory.CompanionTheory.SegCoarse.lSegJacquet hA PositivityTheory.RgGu.segmentRepresentation)
+  haveI : Nontrivial δ.snd.rep.V := GlobalTheory.SmGL.Model.nontrivial_of_isIrreducible δ.snd.rep.irr
+  have hsq : IsSqIntCoeff δ.rep := sq Δ δ hL (fun t c hc => PositivityTheory.RgUd.UOrder.norm_eq_one_of_unitCC hU hc)
+  exact GlobalTheory.SqIntUnit.main k _ _ δ.rep δ.snd.rep.smooth δ.snd.rep.irr hsq
+end PositivityTheory.Gud.Pf

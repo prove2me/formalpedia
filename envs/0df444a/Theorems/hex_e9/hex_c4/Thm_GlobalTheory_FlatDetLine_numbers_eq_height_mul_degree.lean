@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_c4.Thm_GlobalTheory_FlatDetLine_numbers_eq_height_mul_degree
 -- name    : GlobalTheory.FlatDetLine.numbers_eq_height_mul_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T07:44:15.362807+00:00
 -- url     : https://prove2.me/theorems/e9c4c911-5d03-5dcc-be84-ed235bd25eab

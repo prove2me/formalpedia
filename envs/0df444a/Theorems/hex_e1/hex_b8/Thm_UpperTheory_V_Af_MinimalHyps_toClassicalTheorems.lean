@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_b8.Thm_UpperTheory_V_Af_MinimalHyps_toClassicalTheorems
 -- name    : UpperTheory.V.Af.MinimalHyps.toClassicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T19:03:54.068732+00:00
 -- url     : https://prove2.me/theorems/e1b85928-ef75-5afc-b8b3-657d49c29d4f

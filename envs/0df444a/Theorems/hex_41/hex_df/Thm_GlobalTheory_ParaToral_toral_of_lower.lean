@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_df.Thm_GlobalTheory_ParaToral_toral_of_lower
 -- name    : GlobalTheory.ParaToral.toral_of_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T09:12:36.15476+00:00
 -- url     : https://prove2.me/theorems/41df5926-b8d9-51eb-99c8-05af4541aedb

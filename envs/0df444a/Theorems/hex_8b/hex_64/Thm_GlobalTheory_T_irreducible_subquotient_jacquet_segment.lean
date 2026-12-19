@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_64.Thm_GlobalTheory_T_irreducible_subquotient_jacquet_segment
 -- name    : GlobalTheory.T.irreducible_subquotient_jacquet_segment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:15:04.43055+00:00
 -- url     : https://prove2.me/theorems/8b64c578-9b09-5e75-895f-d8c719b9bff1

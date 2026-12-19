@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_92.Thm_MMSDelta2_proposition_5_3
 -- name    : MMSDelta2.proposition_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T16:57:40.193378+00:00
 -- url     : https://prove2.me/theorems/e0926675-a05c-4515-866a-c406314c6cb3

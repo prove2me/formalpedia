@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d8.Thm_GlobalTheory_T_row_parameter_of_local_langlands
 -- name    : GlobalTheory.T.row_parameter_of_local_langlands
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T13:27:21.431155+00:00
 -- url     : https://prove2.me/theorems/a3d86919-82bf-5b80-9634-d771f1734790

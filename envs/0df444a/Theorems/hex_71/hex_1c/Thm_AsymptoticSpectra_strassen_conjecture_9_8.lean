@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_1c.Thm_AsymptoticSpectra_strassen_conjecture_9_8
 -- name    : AsymptoticSpectra.strassen_conjecture_9_8
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-17T18:41:07.6908+00:00
 -- url     : https://prove2.me/theorems/711cf351-6664-521d-ba23-34b0453e7705

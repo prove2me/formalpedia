@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_59.Thm_MixedEFM_observation_3
 -- name    : MixedEFM.observation_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:03:09.782791+00:00
 -- url     : https://prove2.me/theorems/aa59bbd0-fcb7-5f50-a666-73fe6391a087

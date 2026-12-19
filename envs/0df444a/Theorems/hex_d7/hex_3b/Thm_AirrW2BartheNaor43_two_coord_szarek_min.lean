@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_3b.Thm_AirrW2BartheNaor43_two_coord_szarek_min
 -- name    : AirrW2BartheNaor43.two_coord_szarek_min
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-18T18:43:36.969996+00:00
 -- url     : https://prove2.me/theorems/d73b2012-cb89-5ea5-90c6-0a0e512a338c

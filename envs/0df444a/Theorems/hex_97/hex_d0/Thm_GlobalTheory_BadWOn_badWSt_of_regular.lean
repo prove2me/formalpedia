@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d0.Thm_GlobalTheory_BadWOn_badWSt_of_regular
 -- name    : GlobalTheory.BadWOn.badWSt_of_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:45:56.387407+00:00
 -- url     : https://prove2.me/theorems/97d0766d-3873-52ec-91c5-438310f18c6b

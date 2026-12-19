@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_90.Thm_PositivityTheory_Rg_BcB_F_BC_block_candidates_of_inputs
 -- name    : PositivityTheory.Rg.BcB.F.BC.block_candidates_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T02:01:33.446486+00:00
 -- url     : https://prove2.me/theorems/4d903729-743d-5a2f-b2ef-43602cb50e8c

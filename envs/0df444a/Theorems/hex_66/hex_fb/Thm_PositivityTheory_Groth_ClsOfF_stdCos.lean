@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_fb.Thm_PositivityTheory_Groth_ClsOfF_stdCos
 -- name    : PositivityTheory.Groth.ClsOfF.stdCos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:55:12.609793+00:00
 -- url     : https://prove2.me/theorems/66fbc917-be22-5829-9b4a-8f226e692d74

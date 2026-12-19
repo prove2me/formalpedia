@@ -1,0 +1,73 @@
+-- Prove2me | solution 1 for GlobalTheory.RowTestAssembly.test_vector_at_datum_of_join
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-19T08:07:02.868585+00:00
+-- url     : https://prove2.me/submissions/0a4bfd29-2c08-4d84-86a4-3e1665512ccd
+
+import Definitions.hex_53.hex_bf.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_DiscreteSpectrumResidualClassification
+import Definitions.hex_88.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalityOfThetaHypotheses
+import Definitions.hex_cb.hex_fc.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_BernsteinUnitaryProductIrreducible
+import Definitions.hex_70.hex_93.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TwistedWeilRepresentationConvergence
+import Definitions.hex_07.hex_68.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TwistedSquareLocalMatching
+import Definitions.hex_12.hex_1b.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TwistedSquareThetaIntegralsEq
+import Definitions.hex_ce.hex_f5.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_ThetaLiftRowPropertiesConj
+import Definitions.hex_54.hex_70.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TwistedLinearBound
+import Definitions.hex_8e.hex_0c.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_ThetaPairLiftCuspidalOfHypotheses
+import Definitions.hex_32.hex_4e.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TwistedLocalFactorRatioHolds
+import Definitions.hex_f3.hex_08.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TripleExistenceOfTheta
+import Definitions.hex_07.hex_52.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TowerOfThetaMatching
+import Definitions.hex_26.hex_38.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_ThetaLiftExtensionFieldExists
+import Definitions.hex_96.hex_f5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalityOfThetaHypothesesStatement
+import Definitions.hex_fa.hex_32.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TestVectorAtDatumOfJoin
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_f2.hex_56.Thm_Formalism_LFunctionChainParameters_ThickSetMeanBounds_SZ_T3
+import Theorems.hex_ed.hex_d6.Thm_GlobalTheory_FiltrationEquivalenceRelation_IsPr_hw
+import Theorems.hex_de.hex_3c.Thm_GlobalTheory_HeckeStrip_completedLBoundedInStrips
+import Theorems.hex_a4.hex_ac.Thm_GlobalTheory_PairLift_thetaPairLift_cuspidal_of_hypotheses
+import Theorems.hex_ca.hex_63.Thm_GlobalTheory_Published_HeckeTateFunctionalEquation_abs
+import Theorems.hex_bd.hex_45.Thm_GlobalTheory_RowClaim_Join_thetaLift_row_properties_conj
+import Theorems.hex_0e.hex_b1.Thm_GlobalTheory_RowClaim_twisted_local_factor_ratio_holds
+import Theorems.hex_46.hex_27.Thm_GlobalTheory_RowEx_injK_of_separates_linB
+import Theorems.hex_4f.hex_e1.Thm_GlobalTheory_RowEx_twisted_linear_bound
+import Theorems.hex_e6.hex_61.Thm_GlobalTheory_SW_KernSum_Tame_abs
+import Theorems.hex_d5.hex_58.Thm_GlobalTheory_SqTop_fieldDat
+import Theorems.hex_47.hex_78.Thm_GlobalTheory_SqTop_lNe_of_functionalEquation
+import Theorems.hex_9a.hex_37.Thm_GlobalTheory_SqTop_triEx_holds_alt
+import Theorems.hex_2c.hex_3e.Thm_GlobalTheory_SqTower_tower_alt_bis
+import Theorems.hex_dc.hex_b7.Thm_GlobalTheory_SquareAgree_twisted_theta_integrals_agree
+import Theorems.hex_32.hex_e0.Thm_GlobalTheory_SquareLM_twisted_square_local_matching
+import Theorems.hex_0b.hex_e0.Thm_GlobalTheory_T_theta_lift_extension_field_exists
+import Theorems.hex_06.hex_fa.Thm_GlobalTheory_Twist_atDat_rowTest_of_exField
+import Theorems.hex_37.hex_5a.Thm_GlobalTheory_TypeSum_CasBasis_KOrth_s2
+import Theorems.hex_bf.hex_e2.Thm_GlobalTheory_WeilConv_twisted_weil_representation_convergence
+import Theorems.hex_69.hex_ca.Thm_PI_BlockRatReal_UnitaryGroupMassFormula_s1
+import Theorems.hex_59.hex_bd.Thm_PI_BlockRatReal_UnitaryGroupMassFormula_s2
+import Theorems.hex_98.hex_41.Thm_UpperTheory_Reformulated_B_Gr23_abs
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions Formalism.BasicNotions.TH NumberField IsDedekindDomain Formalism.L2.Theta Formalism.L2.DIV Formalism.L2.Indef Formalism.IndefR Formalism.IndefR.Links
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.Mem GlobalTheory.Mem.Top GlobalTheory.Mem.Top.Bl GlobalTheory.Mem.Col2 GlobalTheory.Mem.R3
+namespace GlobalTheory.RowTestAssembly
+theorem _root_.solution : GlobalTheory.Published.SiegelSetUnitary → GlobalTheory.Published.HoweDualityReal → GlobalTheory.Published.GreenCuspidal → _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.Mem.LiteralAutomorphy.JoinOut → GlobalTheory.Published.HeckeTateFunctionalEquation → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching → GlobalTheory.IndefiniteRowSideFullHecke.LevelPlusSubgroup.FunctionalsSeparate → AtDat fun _ _ _ _ _ _ _ _ z => Formalism.IndefR.Rat.RowTest (z.R.toCx3 z.F) :=
+  fun sg hw g P hJ a12 K LM T3 =>
+    have s1 := _root_.GlobalTheory.WeilConv.twisted_weil_representation_convergence sg P
+    have s2 := _root_.GlobalTheory.SquareLM.twisted_square_local_matching hw P K LM
+    have s3 := _root_.GlobalTheory.SquareAgree.twisted_theta_integrals_agree P K LM
+    have j := _root_.GlobalTheory.RowClaim.Join.thetaLift_row_properties_conj P K LM s1 s2 s3
+    have l := GlobalTheory.SqTop.lNe_of_functionalEquation a12.abs GlobalTheory.HeckeStrip.completedLBoundedInStrips GlobalTheory.SqTop.fieldDat
+    GlobalTheory.Twist.atDat_rowTest_of_exField g P.cuspRapidDecay j.2.2.1
+      (GlobalTheory.RowEx.injK_of_separates_linB T3 (_root_.GlobalTheory.RowEx.twisted_linear_bound P (_root_.GlobalTheory.PairLift.thetaPairLift_cuspidal_of_hypotheses P)))
+      j.2.1 j.1 j.2.2.2.1 j.2.2.2.2
+      (_root_.GlobalTheory.RowClaim.twisted_local_factor_ratio_holds P K LM j.2.1 l (_root_.GlobalTheory.SqTop.triEx_holds_alt hw P K LM l) (_root_.GlobalTheory.SqTower.tower_alt_bis P K LM l))
+      (_root_.GlobalTheory.T.theta_lift_extension_field_exists hw LM P hJ a12 K s1 s2 s3 T3)
+end GlobalTheory.RowTestAssembly

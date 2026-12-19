@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e7.Thm_PositivityTheory_Rg_BcB_F_Rig_RealThetaConjugation_part_flip
 -- name    : PositivityTheory.Rg.BcB.F.Rig.RealThetaConjugation.part_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:24:05.273895+00:00
 -- url     : https://prove2.me/theorems/bde772cf-b87e-5f6a-842f-fb7a42c78c30

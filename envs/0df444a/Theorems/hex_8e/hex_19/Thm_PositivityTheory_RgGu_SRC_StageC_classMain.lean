@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_19.Thm_PositivityTheory_RgGu_SRC_StageC_classMain
 -- name    : PositivityTheory.RgGu.SRC.StageC.classMain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:24:43.673408+00:00
 -- url     : https://prove2.me/theorems/8e19129b-bfe3-5a8b-83a3-94a2138cefdb

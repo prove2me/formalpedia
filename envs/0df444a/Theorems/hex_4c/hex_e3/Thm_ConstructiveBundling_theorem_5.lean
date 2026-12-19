@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e3.Thm_ConstructiveBundling_theorem_5
 -- name    : ConstructiveBundling.theorem_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:34:07.542508+00:00
 -- url     : https://prove2.me/theorems/4ce32179-556e-55b8-a495-c90c572bd496

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_f3.Thm_P2M_CrystallineSemistableComparison_HT__A_zA_7b699f976cdb
 -- name    : P2M_CrystallineSemistableComparison_HT__A_zA_7b699f976cdb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:27:09.759079+00:00
 -- url     : https://prove2.me/theorems/8cf36829-334f-56db-9944-ed43541ef3b3

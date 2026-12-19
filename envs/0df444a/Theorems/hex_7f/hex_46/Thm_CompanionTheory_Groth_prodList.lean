@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_46.Thm_CompanionTheory_Groth_prodList
 -- name    : CompanionTheory.Groth.prodList
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:32:07.490993+00:00
 -- url     : https://prove2.me/theorems/7f46550d-8336-5723-a6e2-73a77af90a6a

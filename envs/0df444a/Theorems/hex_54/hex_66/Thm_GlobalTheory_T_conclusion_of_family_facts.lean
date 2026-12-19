@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_66.Thm_GlobalTheory_T_conclusion_of_family_facts
 -- name    : GlobalTheory.T.conclusion_of_family_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:39:53.738131+00:00
 -- url     : https://prove2.me/theorems/5466848f-7e8d-555c-a1dc-4e0b58fd13d3

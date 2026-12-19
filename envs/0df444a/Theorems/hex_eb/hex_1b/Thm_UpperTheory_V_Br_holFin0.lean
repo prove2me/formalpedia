@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_1b.Thm_UpperTheory_V_Br_holFin0
 -- name    : UpperTheory.V.Br.holFin0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T16:28:19.99794+00:00
 -- url     : https://prove2.me/theorems/eb1b07d7-6a15-55d0-aa9d-d146fd323259

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e6.Thm_GlobalTheory_ExpTie_rows_big
 -- name    : GlobalTheory.ExpTie.rows_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:09:07.846339+00:00
 -- url     : https://prove2.me/theorems/01e6a829-f852-55cc-b425-dfe1f39641f7

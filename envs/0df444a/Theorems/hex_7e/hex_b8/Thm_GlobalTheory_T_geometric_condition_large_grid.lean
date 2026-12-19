@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b8.Thm_GlobalTheory_T_geometric_condition_large_grid
 -- name    : GlobalTheory.T.geometric_condition_large_grid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-19T00:05:39.069882+00:00
 -- url     : https://prove2.me/theorems/7eb8f954-87e6-5f08-8f0f-078a54ec72da

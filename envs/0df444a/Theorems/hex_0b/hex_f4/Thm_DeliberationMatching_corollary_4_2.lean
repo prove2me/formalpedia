@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_f4.Thm_DeliberationMatching_corollary_4_2
 -- name    : DeliberationMatching.corollary_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T18:02:01.461816+00:00
 -- url     : https://prove2.me/theorems/0bf4dcf9-2eca-5e20-8437-0e67d073dcf4

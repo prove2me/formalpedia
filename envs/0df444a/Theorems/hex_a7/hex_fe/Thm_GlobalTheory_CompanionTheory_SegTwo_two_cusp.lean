@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_fe.Thm_GlobalTheory_CompanionTheory_SegTwo_two_cusp
 -- name    : GlobalTheory.CompanionTheory.SegTwo.two_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:17:35.049583+00:00
 -- url     : https://prove2.me/theorems/a7fedb20-4c43-5602-892e-14f71991a45a

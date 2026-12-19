@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_73.Thm_UpperTheory_Lit_Full_multOne
 -- name    : UpperTheory.Lit.Full.multOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:40:10.814825+00:00
 -- url     : https://prove2.me/theorems/157363ac-2087-53ec-af4c-8abdd1558097

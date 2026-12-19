@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_71.Thm_EuclideanPrices_euclidean_prices
 -- name    : EuclideanPrices.euclidean_prices
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-15T18:47:10.283282+00:00
 -- url     : https://prove2.me/theorems/f4710908-955b-5e17-8fa3-4ccfdb37b93e

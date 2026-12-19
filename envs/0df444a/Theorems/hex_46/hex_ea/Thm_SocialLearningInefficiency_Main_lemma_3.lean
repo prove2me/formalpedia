@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ea.Thm_SocialLearningInefficiency_Main_lemma_3
 -- name    : SocialLearningInefficiency.Main.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:01:17.046253+00:00
 -- url     : https://prove2.me/theorems/46ea4987-9c9f-5518-a4ac-699c898fba72

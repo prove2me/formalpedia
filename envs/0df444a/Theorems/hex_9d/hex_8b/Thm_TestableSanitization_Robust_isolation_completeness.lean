@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_8b.Thm_TestableSanitization_Robust_isolation_completeness
 -- name    : TestableSanitization.Robust.isolation_completeness
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:53:34.871686+00:00
 -- url     : https://prove2.me/theorems/9d8b93fd-aa18-459d-854a-cf1b88221e3f

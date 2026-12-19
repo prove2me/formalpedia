@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f9.Thm_GlobalTheory_LiftsOnly_holdsL_of_ties_alt
 -- name    : GlobalTheory.LiftsOnly.holdsL_of_ties_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T14:56:21.689794+00:00
 -- url     : https://prove2.me/theorems/6bf9aff0-6c0d-5af8-aacc-d5e3db5049d4

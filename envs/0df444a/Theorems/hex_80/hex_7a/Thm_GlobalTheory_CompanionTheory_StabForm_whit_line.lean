@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_7a.Thm_GlobalTheory_CompanionTheory_StabForm_whit_line
 -- name    : GlobalTheory.CompanionTheory.StabForm.whit_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:37:28.287485+00:00
 -- url     : https://prove2.me/theorems/807a3ae2-8478-5d42-a279-e3614c6557ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_9b.Thm_ConstructiveBundling_theorem_7
 -- name    : ConstructiveBundling.theorem_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:34:01.472804+00:00
 -- url     : https://prove2.me/theorems/b39be83e-a2bf-5a79-957a-5f84dea89fa2

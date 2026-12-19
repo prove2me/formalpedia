@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d7.Thm_PositivityTheory_Exh_embL_block
 -- name    : PositivityTheory.Exh.embL_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:51:23.322078+00:00
 -- url     : https://prove2.me/theorems/7fd74e9f-b132-5d58-a298-4b9317593398

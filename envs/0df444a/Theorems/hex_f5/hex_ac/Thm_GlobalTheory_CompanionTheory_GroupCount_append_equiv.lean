@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ac.Thm_GlobalTheory_CompanionTheory_GroupCount_append_equiv
 -- name    : GlobalTheory.CompanionTheory.GroupCount.append_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:47.866588+00:00
 -- url     : https://prove2.me/theorems/f5ac3080-b3c1-5dd0-9efe-86acc17ede8e

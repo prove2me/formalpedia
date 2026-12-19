@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_08.Thm_GlobalTheory_T_H1f_class_wach_pair_filtration_jumps
 -- name    : GlobalTheory.T.H1f_class_wach_pair_filtration_jumps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:15:26.952231+00:00
 -- url     : https://prove2.me/theorems/d908ee09-2fdc-5744-8349-d665ca650822

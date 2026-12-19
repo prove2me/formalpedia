@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b5.Thm_GlobalTheory_T_expansion_of_numerics_model
 -- name    : GlobalTheory.T.expansion_of_numerics_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:47:29.276842+00:00
 -- url     : https://prove2.me/theorems/a4b50bd3-9df3-56e0-b66a-ca27b99af879

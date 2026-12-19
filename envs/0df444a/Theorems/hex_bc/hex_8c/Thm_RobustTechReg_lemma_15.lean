@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_8c.Thm_RobustTechReg_lemma_15
 -- name    : RobustTechReg.lemma_15
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:51:52.931666+00:00
 -- url     : https://prove2.me/theorems/bc8ce85d-ec1d-5486-a8b0-1415005da653

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_fe.Thm_GroundTheory_PAdicHodge_WAPeriodT_iota_extFrob_tTildeExt
 -- name    : GroundTheory.PAdicHodge.WAPeriodT.iota_extFrob_tTildeExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-19T00:02:40.987275+00:00
 -- url     : https://prove2.me/theorems/c4fe4127-07b9-5448-93de-55a675a5d7c4

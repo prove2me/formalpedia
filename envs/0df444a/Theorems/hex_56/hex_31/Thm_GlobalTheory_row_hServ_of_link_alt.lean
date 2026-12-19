@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_31.Thm_GlobalTheory_row_hServ_of_link_alt
 -- name    : GlobalTheory.row_hServ_of_link_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T19:05:43.654583+00:00
 -- url     : https://prove2.me/theorems/5631190e-6512-58f1-bbeb-3af7bdc898e9

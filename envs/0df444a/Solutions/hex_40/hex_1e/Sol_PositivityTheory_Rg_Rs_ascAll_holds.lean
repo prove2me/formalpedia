@@ -1,0 +1,51 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.Rs.ascAll_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-19T04:09:15.698027+00:00
+-- url     : https://prove2.me/submissions/4f4b6a7c-764f-4d26-8466-878979321d2c
+
+import Definitions.hex_7e.hex_d5.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_AscAllOfRest
+import Definitions.hex_85.hex_dd.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PSlice
+import Definitions.hex_91.hex_07.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PrHolds
+import Definitions.hex_b0.hex_b8.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PIndMap
+import Definitions.hex_89.hex_ee.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PStringStep
+import Definitions.hex_39.hex_d9.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_IsOpenStabTw
+import Definitions.hex_0c.hex_71.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PSatAsc
+import Definitions.hex_b9.hex_62.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PSatHerm
+import Definitions.hex_5f.hex_76.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PLocDual
+import Definitions.hex_b0.hex_70.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_IwasawaCompletion_CharZeroCompletion
+import Definitions.hex_45.hex_69.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_JacquetShalikaRigidity
+import Definitions.hex_32.hex_db.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_AscSeedOfLocSub
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_e9.hex_8f.Thm_PositivityTheory_AdelicQuotientData_jacquetShalika
+import Theorems.hex_73.hex_f2.Thm_PositivityTheory_AdelicQuotientData_jacquetShalikaRigidity
+import Theorems.hex_69.hex_a3.Thm_PositivityTheory_Rg_Rs_ascAll_of_rest
+import Theorems.hex_69.hex_c6.Thm_PositivityTheory_Rg_Rs_dict_holds
+import Theorems.hex_26.hex_a1.Thm_PositivityTheory_Rg_Rs_finTr_holds
+import Theorems.hex_34.hex_cf.Thm_PositivityTheory_Rg_Rs_gap_holds
+import Theorems.hex_3b.hex_2d.Thm_PositivityTheory_Rg_Rs_indMap_holds
+import Theorems.hex_56.hex_1d.Thm_PositivityTheory_Rg_Rs_infAsc_holds
+import Theorems.hex_a4.hex_87.Thm_PositivityTheory_Rg_Rs_infInd2_holds
+import Theorems.hex_bd.hex_88.Thm_PositivityTheory_Rg_Rs_pr_holds
+import Theorems.hex_29.hex_c2.Thm_PositivityTheory_Rg_Rs_satAsc_holds
+import Theorems.hex_0a.hex_79.Thm_PositivityTheory_Rg_Rs_satHerm_holds
+import Theorems.hex_a6.hex_9f.Thm_PositivityTheory_Rg_Rs_satInd2_holds
+import Theorems.hex_49.hex_1f.Thm_PositivityTheory_Rg_Rs_slice_of
+import Theorems.hex_44.hex_59.Thm_PositivityTheory_Rg_Rs_stringStep_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Rs
+namespace PositivityTheory.Rg.Rs
+theorem _root_.solution : AscAll := by
+  exact ascAll_of_rest (slice_of dict_holds finTr_holds) pr_holds indMap_holds
+    (stringStep_of PositivityTheory.AdelicQuotientData.jacquetShalikaRigidity PositivityTheory.AdelicQuotientData.jacquetShalika.2 infInd2_holds infAsc_holds
+      satInd2_holds satAsc_holds satHerm_holds gap_holds)
+end PositivityTheory.Rg.Rs

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_45.Thm_ProperEqExtensive_T57_fixpa_reduction
 -- name    : ProperEqExtensive.T57.fixpa_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T07:24:57.419293+00:00
 -- url     : https://prove2.me/theorems/4045b70b-0e66-5e61-9b8b-44ab270fd523

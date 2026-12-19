@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_83.Thm_GlobalTheory_T_mem_level_iff_twisted_class
 -- name    : GlobalTheory.T.mem_level_iff_twisted_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:10:01.475981+00:00
 -- url     : https://prove2.me/theorems/ce8380c7-e44d-5885-86ed-00de69a680e8

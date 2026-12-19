@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_27.Thm_PositivityTheory_Exh_standardCosocleGL_of_seg
 -- name    : PositivityTheory.Exh.standardCosocleGL_of_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:30:59.465486+00:00
 -- url     : https://prove2.me/theorems/ff270be8-07f3-5076-a52e-60c8e461bc37

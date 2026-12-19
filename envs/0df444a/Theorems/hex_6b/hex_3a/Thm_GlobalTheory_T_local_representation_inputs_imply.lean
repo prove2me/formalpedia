@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_3a.Thm_GlobalTheory_T_local_representation_inputs_imply
 -- name    : GlobalTheory.T.local_representation_inputs_imply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-19T00:00:11.433738+00:00
 -- url     : https://prove2.me/theorems/6b3affec-a7af-582e-92e9-94e7861e1f3e

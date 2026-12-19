@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_74.Thm_BorsukRetracts_isAR_union
 -- name    : BorsukRetracts.isAR_union
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-18T13:24:25.064615+00:00
 -- url     : https://prove2.me/theorems/587478ac-ba73-5ba7-bac9-d85e556648b2

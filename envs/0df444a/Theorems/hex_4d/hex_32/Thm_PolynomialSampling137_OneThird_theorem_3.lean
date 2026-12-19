@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_32.Thm_PolynomialSampling137_OneThird_theorem_3
 -- name    : PolynomialSampling137.OneThird.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T10:27:23.715239+00:00
 -- url     : https://prove2.me/theorems/4d32a3d2-f8fb-4671-b658-54410db47007

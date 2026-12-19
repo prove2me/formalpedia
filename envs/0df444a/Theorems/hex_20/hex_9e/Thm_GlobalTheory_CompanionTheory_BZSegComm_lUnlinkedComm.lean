@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_9e.Thm_GlobalTheory_CompanionTheory_BZSegComm_lUnlinkedComm
 -- name    : GlobalTheory.CompanionTheory.BZSegComm.lUnlinkedComm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:06:46.090543+00:00
 -- url     : https://prove2.me/theorems/209eb3ed-ff5c-59fe-bc4c-8f2450ea17ac

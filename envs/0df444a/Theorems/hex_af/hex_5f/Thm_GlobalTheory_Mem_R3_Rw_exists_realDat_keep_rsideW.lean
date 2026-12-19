@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_5f.Thm_GlobalTheory_Mem_R3_Rw_exists_realDat_keep_rsideW
 -- name    : GlobalTheory.Mem.R3.Rw.exists_realDat_keep_rsideW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T14:19:18.080546+00:00
 -- url     : https://prove2.me/theorems/af5f7d9d-d52d-5362-9187-15c649733d52

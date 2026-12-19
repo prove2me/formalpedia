@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_62.Thm_GlobalTheory_T_chainComparison_transfer_otherLaterStages
 -- name    : GlobalTheory.T.chainComparison_transfer_otherLaterStages
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:47:10.635917+00:00
 -- url     : https://prove2.me/theorems/fa6203b8-96ee-50a2-bbfd-9e6cf44efe4d

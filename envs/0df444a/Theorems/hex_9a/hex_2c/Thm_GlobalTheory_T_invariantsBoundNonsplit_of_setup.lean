@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_2c.Thm_GlobalTheory_T_invariantsBoundNonsplit_of_setup
 -- name    : GlobalTheory.T.invariantsBoundNonsplit_of_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:29:26.7497+00:00
 -- url     : https://prove2.me/theorems/9a2caa25-f7f7-5a34-ada0-29575db6a53f

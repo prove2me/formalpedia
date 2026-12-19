@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_94.Thm_P2M_CompanionTheory_Pf1_SegRepC_PiLocalization__exists_irred_le_1c4bc9ceb5c3
 -- name    : P2M_CompanionTheory_Pf1_SegRepC_PiLocalization__exists_irred_le_1c4bc9ceb5c3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:42:21.173322+00:00
 -- url     : https://prove2.me/theorems/8c940c9c-e52f-5826-b008-7cc2c634b85f

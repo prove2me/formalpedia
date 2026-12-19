@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_b8.Thm_GlobalTheory_ExpTie_Asm_expSt_of_alt
 -- name    : GlobalTheory.ExpTie.Asm.expSt_of_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:21:08.230678+00:00
 -- url     : https://prove2.me/theorems/81b82bca-ee15-5612-89b9-bd8bf5d4d9eb

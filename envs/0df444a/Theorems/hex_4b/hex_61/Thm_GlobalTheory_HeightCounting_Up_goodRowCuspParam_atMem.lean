@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_61.Thm_GlobalTheory_HeightCounting_Up_goodRowCuspParam_atMem
 -- name    : GlobalTheory.HeightCounting.Up.goodRowCuspParam_atMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:57:18.954503+00:00
 -- url     : https://prove2.me/theorems/4b6119f2-34b2-5347-a4c3-9ff9db60c3fb

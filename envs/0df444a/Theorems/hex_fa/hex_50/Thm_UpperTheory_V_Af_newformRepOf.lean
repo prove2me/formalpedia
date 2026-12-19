@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_50.Thm_UpperTheory_V_Af_newformRepOf
 -- name    : UpperTheory.V.Af.newformRepOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T18:52:40.063482+00:00
 -- url     : https://prove2.me/theorems/fa50b847-27b2-5eda-8174-e218dea99bf2

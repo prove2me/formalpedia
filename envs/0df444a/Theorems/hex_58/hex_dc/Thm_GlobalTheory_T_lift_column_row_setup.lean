@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_dc.Thm_GlobalTheory_T_lift_column_row_setup
 -- name    : GlobalTheory.T.lift_column_row_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:50:13.709616+00:00
 -- url     : https://prove2.me/theorems/58dcf176-5bbd-56d2-ad27-5d345b86aff3

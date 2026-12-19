@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_7d.Thm_ConstructiveBundling_proposition_11
 -- name    : ConstructiveBundling.proposition_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:31:24.628758+00:00
 -- url     : https://prove2.me/theorems/6d7d41cb-ecf7-551c-a40a-fe75b54e51bc

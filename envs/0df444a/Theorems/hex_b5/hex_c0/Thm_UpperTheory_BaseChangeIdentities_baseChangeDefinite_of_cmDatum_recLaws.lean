@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_c0.Thm_UpperTheory_BaseChangeIdentities_baseChangeDefinite_of_cmDatum_recLaws
 -- name    : UpperTheory.BaseChangeIdentities.baseChangeDefinite_of_cmDatum_recLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:13:23.064876+00:00
 -- url     : https://prove2.me/theorems/b5c022a2-678e-54c3-80a6-85bb36b4f94d

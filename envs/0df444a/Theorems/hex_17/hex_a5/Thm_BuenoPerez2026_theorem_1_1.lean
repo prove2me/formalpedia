@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_a5.Thm_BuenoPerez2026_theorem_1_1
 -- name    : BuenoPerez2026.theorem_1_1
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:23:51.084487+00:00
 -- url     : https://prove2.me/theorems/17a51252-b8e0-57b1-8a74-801899a31a82

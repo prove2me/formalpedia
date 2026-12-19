@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_0b.Thm_SingleSampleCombPI_XOS_Supplement_lemma_5_9
 -- name    : SingleSampleCombPI.XOS.Supplement.lemma_5_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T17:50:34.440458+00:00
 -- url     : https://prove2.me/theorems/940b42c4-05f1-4f5b-99c4-ccee366d10d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_20.Thm_UpperTheory_V_Af_Gk_hermEx_of
 -- name    : UpperTheory.V.Af.Gk.hermEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:11:23.840836+00:00
 -- url     : https://prove2.me/theorems/4e20ad8d-0a49-53fd-8265-e8b5b12e41dc

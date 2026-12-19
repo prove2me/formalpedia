@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_58.Thm_GlobalTheory_pointSeparationPair_of_vanishing
 -- name    : GlobalTheory.pointSeparationPair_of_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T04:15:18.753916+00:00
 -- url     : https://prove2.me/theorems/b058e3c6-cc42-5035-a8b8-4c2a7844bc41

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_8e.Thm_PositivityTheory_PfEss_Zc2_cs_reorderord
 -- name    : PositivityTheory.PfEss.Zc2.cs_reorderord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:51:33.099028+00:00
 -- url     : https://prove2.me/theorems/c48e4990-026a-5058-b746-e5bcac5cde50

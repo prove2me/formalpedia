@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d8.Thm_GroundTheory_PAdicHodge_ACris_phiB_algebraMap_maxUnramified
 -- name    : GroundTheory.PAdicHodge.ACris.phiB_algebraMap_maxUnramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T23:57:03.802019+00:00
 -- url     : https://prove2.me/theorems/bdd89efa-df3b-5325-8adf-e6815dd8ab63

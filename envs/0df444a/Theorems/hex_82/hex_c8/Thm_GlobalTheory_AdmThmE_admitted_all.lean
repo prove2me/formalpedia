@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_c8.Thm_GlobalTheory_AdmThmE_admitted_all
 -- name    : GlobalTheory.AdmThmE.admitted_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:57:15.740117+00:00
 -- url     : https://prove2.me/theorems/82c86e90-e633-5c64-9997-4f696dcc951e

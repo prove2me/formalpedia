@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_06.Thm_GlobalTheory_Ord2_Test_es_one
 -- name    : GlobalTheory.Ord2.Test.es_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T11:01:27.322289+00:00
 -- url     : https://prove2.me/theorems/0206352e-bd52-5bb5-b642-69f92dd571d0

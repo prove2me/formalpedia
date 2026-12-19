@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for GlobalTheory.RgGu.Holds.genericUnlinkedGL_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-19T08:47:21.22362+00:00
+-- url     : https://prove2.me/submissions/16dde0fb-caab-406e-b217-4d2c92f1ee31
+
+import Mathlib
+import Definitions.hex_82.hex_ec.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_GenericUnlinkedGL_GenericUnlinkedGLOfSegRep2
+import Definitions.hex_1d.hex_0e.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_UnlinkedIrreducibility_LUnlinkedCommPole
+import Definitions.hex_48.hex_3c.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__SquareIntegrableSegment_bbefeb6d10c2f3c2
+import Definitions.hex_4d.hex_aa.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SpehLanglandsQuotient
+import Definitions.hex_b8.hex_b5.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SegmentLinkedShift
+import Definitions.hex_99.hex_60.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_GenericUnlinkedGLOfExhaustion
+import Definitions.hex_8c.hex_5f.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_SegmentJacquetSubquotients_SegmentRepresentation
+import Definitions.hex_55.hex_5d.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_GenericUnitaryDualGLOfTwo
+import Theorems.hex_70.hex_e5.Thm_GlobalTheory_RgGu_genericUnlinkedGL_of_segRep2
+import Theorems.hex_b5.hex_7d.Thm_PositivityTheory_RgGu_segmentRepresentation
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.RgGu GlobalTheory.RgGu.Holds
+namespace GlobalTheory.RgGu.Holds
+theorem _root_.solution : GlobalTheory.Published.GenericUnlinkedGL :=
+  GlobalTheory.RgGu.genericUnlinkedGL_of_segRep2 PositivityTheory.RgGu.segmentRepresentation
+end GlobalTheory.RgGu.Holds

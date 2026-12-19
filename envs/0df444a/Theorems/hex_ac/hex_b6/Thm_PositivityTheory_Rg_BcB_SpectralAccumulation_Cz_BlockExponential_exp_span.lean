@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b6.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockExponential_exp_span
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:51:34.034803+00:00
 -- url     : https://prove2.me/theorems/acb625fe-4404-5172-a0f8-5e77ad66ae04

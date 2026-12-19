@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_bf.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_admissible_discrete_spaces
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.admissible_discrete_spaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:38:59.11355+00:00
 -- url     : https://prove2.me/theorems/f0bfd1cf-f683-508e-9d51-f4963a9ebc8a

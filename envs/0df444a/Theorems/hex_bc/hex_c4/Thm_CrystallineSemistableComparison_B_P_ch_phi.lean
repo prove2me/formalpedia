@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c4.Thm_CrystallineSemistableComparison_B_P_ch_phi
 -- name    : CrystallineSemistableComparison.B.P.ch_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T17:50:08.868481+00:00
 -- url     : https://prove2.me/theorems/bcc4e633-96bc-5120-872b-b5be1dd03815

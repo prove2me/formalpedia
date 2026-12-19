@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_c1.Thm_PositivityTheory_RgGu_SRC_jhMult_jac_multiProd
 -- name    : PositivityTheory.RgGu.SRC.jhMult_jac_multiProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:13:06.539479+00:00
 -- url     : https://prove2.me/theorems/72c148ef-b946-5d26-9689-0795de23e468

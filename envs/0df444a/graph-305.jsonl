@@ -2597,7 +2597,7 @@
 {"parent": "GlobalTheory.BdryUnit.ReadDet.val_bor", "child": "GlobalTheory.ZH.PowSec.Reg.val", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BdryUnit.ReadDet.val_bor", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BdryUnit.ReadDet.val_bor", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FramePointCombinationMatrix", "via": ["solution", "statement"]}
-{"parent": "RelativityIntegration.boosts_preserve_quadratic_form", "child": "RelativityIntegration_Framework", "via": ["statement"]}
+{"parent": "RelativityIntegration.boosts_preserve_quadratic_form", "child": "RelativityIntegration_Framework", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp18_k0357", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaFibMaxG.core", "child": "GlobalTheory.ThetaFibMax.core", "via": ["statement"]}
 {"parent": "GlobalTheory.ThetaFibMaxG.core", "child": "Formalism.L2.Col.Fields.Ok.core", "via": ["statement"]}
@@ -31909,7 +31909,7 @@
 {"parent": "GlobalTheory.ThKTorusBound.adelic_char_denom", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TransportDenom", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp21_k1708", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp01_k1671", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "QuantumMoment.hudson_theorem", "child": "QuantumMoment_Framework", "via": ["statement"]}
+{"parent": "QuantumMoment.hudson_theorem", "child": "QuantumMoment_Framework", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StepHoldsLocalTangentFrames", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StepHoldsLocalTangentFrames", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StepHoldsLocalTangentFrames", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["statement"]}
@@ -39051,7 +39051,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NsmulEqZeroOfRadical", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsCrystalPairing_2ad229ba9dec169c", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp17_k0008", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp16_s74", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "DomainRelationships.independent_traceable", "child": "DomainRelationships_Defs", "via": ["statement"]}
+{"parent": "DomainRelationships.independent_traceable", "child": "DomainRelationships_Defs", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteGroupRepresentationTwist", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenRatios", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteGroupRepresentationTwist", "child": "GlobalTheory.TorsionLift.Im.pull", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteGroupRepresentationTwist", "child": "GlobalTheory.Weight.IsConj.pull", "via": ["statement"]}
@@ -64657,7 +64657,7 @@
 {"parent": "GlobalTheory.TopFlip.StdLoc.cpt_prodId_notMem", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TopFlip.StdLoc.cpt_prodId_notMem", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_RamificationIdxEqOneOfIsSquare", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PreModelChartGluing", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsFrameCover", "via": ["statement"]}
-{"parent": "RelativityIntegration.relativity_from_integration", "child": "RelativityIntegration_Framework", "via": ["statement"]}
+{"parent": "RelativityIntegration.relativity_from_integration", "child": "RelativityIntegration_Framework", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaPullChart.gs_piece", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaPullChart.gs_piece", "child": "GlobalTheory.TorsionLift.Im.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaPullChart.gs_piece", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
@@ -67197,7 +67197,7 @@
 {"parent": "GlobalTheory.ShFam.AsmCheck.embedding_compat_heq", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_EmbeddingCompatHeq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShFam.AsmCheck.embedding_compat_heq", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsKeySectionUnifStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShFam.AsmCheck.embedding_compat_heq", "child": "Formalism_LocalToGlobal_LatticeGeometry_Inhabited", "via": ["solution", "statement"]}
-{"parent": "QuantumMoment.gaussian_moments_match", "child": "QuantumMoment_Framework", "via": ["statement"]}
+{"parent": "QuantumMoment.gaussian_moments_match", "child": "QuantumMoment_Framework", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_CroftonFormulaFibreSum", "child": "Development_WeilBound_CoreStatements_CommonZeroEvaluation_CroftonFormulaFibreSum", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_CroftonFormulaFibreSum", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_MeasurableFibreCountOverStatement", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_CroftonFormulaFibreSum", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_RandomSetSumExpectationStatement", "via": ["statement"]}
@@ -68254,7 +68254,7 @@
 {"parent": "RPLib_FX_FibB_007", "child": "RPLib_FX_FibB_004", "via": ["statement"]}
 {"parent": "RPLib_FX_FibB_007", "child": "RPLib_FX_FibB_006", "via": ["statement"]}
 {"parent": "RPLib_FX_FibB_007", "child": "RPLib_FX_FibB_005", "via": ["statement"]}
-{"parent": "RelativityIntegration.velocity_addition_relativistic", "child": "RelativityIntegration_Framework", "via": ["statement"]}
+{"parent": "RelativityIntegration.velocity_addition_relativistic", "child": "RelativityIntegration_Framework", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DetLine.FromGeneric.exists_lift", "child": "GlobalTheory.PointDescent.exists_lift", "via": ["statement"]}
 {"parent": "GlobalTheory.DetLine.FromGeneric.exists_lift", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DetLine.FromGeneric.exists_lift", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}

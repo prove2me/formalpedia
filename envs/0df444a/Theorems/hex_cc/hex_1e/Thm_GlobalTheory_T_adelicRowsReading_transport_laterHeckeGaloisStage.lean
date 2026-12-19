@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_1e.Thm_GlobalTheory_T_adelicRowsReading_transport_laterHeckeGaloisStage
 -- name    : GlobalTheory.T.adelicRowsReading_transport_laterHeckeGaloisStage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T14:16:27.944828+00:00
 -- url     : https://prove2.me/theorems/cc1ef0ae-b217-5347-97c2-6bd1f0151382

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_3c.Thm_RandOrderKnapGAP_Integral_sec_B_10_2
 -- name    : RandOrderKnapGAP.Integral.sec_B_10_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T04:26:43.126558+00:00
 -- url     : https://prove2.me/theorems/c63cb812-9c3a-4336-89c3-98a75b3d0a40

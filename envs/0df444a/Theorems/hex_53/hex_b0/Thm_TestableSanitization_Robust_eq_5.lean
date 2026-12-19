@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_b0.Thm_TestableSanitization_Robust_eq_5
 -- name    : TestableSanitization.Robust.eq_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:53:41.729871+00:00
 -- url     : https://prove2.me/theorems/53b0a04f-4ae8-439a-b7e1-76c37bee6402

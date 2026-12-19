@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_4e.Thm_GlobalTheory_PosScalBase_pos_scal_base
 -- name    : GlobalTheory.PosScalBase.pos_scal_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-17T23:43:09.307984+00:00
 -- url     : https://prove2.me/theorems/c14e450b-d4dd-5142-a201-9df5be21a35d

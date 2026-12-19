@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_73.Thm_GlobalTheory_RgGu_Unl_lUnlinkedComm_of_irr
 -- name    : GlobalTheory.RgGu.Unl.lUnlinkedComm_of_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:04:31.287089+00:00
 -- url     : https://prove2.me/theorems/be73b483-5a97-5c6e-9ff1-bb75c8059792

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_8b.Thm_GlobalTheory_Mem_R3_ScalarComponentUnique_scal_rows_alt
 -- name    : GlobalTheory.Mem.R3.ScalarComponentUnique.scal_rows_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T10:22:22.829033+00:00
 -- url     : https://prove2.me/theorems/da8b55a1-83fb-5c2b-bd80-b416cdd4498f

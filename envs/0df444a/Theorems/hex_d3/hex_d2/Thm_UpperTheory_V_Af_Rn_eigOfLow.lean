@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_d2.Thm_UpperTheory_V_Af_Rn_eigOfLow
 -- name    : UpperTheory.V.Af.Rn.eigOfLow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T19:28:38.932201+00:00
 -- url     : https://prove2.me/theorems/d3d2c112-2949-55b9-9d68-de66e88c6ec6

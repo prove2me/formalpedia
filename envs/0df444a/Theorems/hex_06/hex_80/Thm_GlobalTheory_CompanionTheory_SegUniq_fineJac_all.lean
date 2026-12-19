@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_80.Thm_GlobalTheory_CompanionTheory_SegUniq_fineJac_all
 -- name    : GlobalTheory.CompanionTheory.SegUniq.fineJac_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T08:37:39.275055+00:00
 -- url     : https://prove2.me/theorems/068015d1-6b2f-5828-af50-6581499e7431

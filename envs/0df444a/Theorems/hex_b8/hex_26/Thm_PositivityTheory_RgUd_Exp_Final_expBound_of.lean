@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_26.Thm_PositivityTheory_RgUd_Exp_Final_expBound_of
 -- name    : PositivityTheory.RgUd.Exp.Final.expBound_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:18:00.237532+00:00
 -- url     : https://prove2.me/theorems/b826d279-d909-5d0b-8c9e-0c895abe3e11

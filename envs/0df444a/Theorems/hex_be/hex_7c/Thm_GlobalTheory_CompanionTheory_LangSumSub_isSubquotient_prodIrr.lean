@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_7c.Thm_GlobalTheory_CompanionTheory_LangSumSub_isSubquotient_prodIrr
 -- name    : GlobalTheory.CompanionTheory.LangSumSub.isSubquotient_prodIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:36:40.132219+00:00
 -- url     : https://prove2.me/theorems/be7c9d00-ee55-5ec0-9eba-1f0630db978d

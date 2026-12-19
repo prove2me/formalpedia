@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_1c.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockCapelli_LS_le_iSup
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockCapelli.LS_le_iSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:30:23.015258+00:00
 -- url     : https://prove2.me/theorems/381cb9a5-9a0e-52c1-a4ac-40959a5f9a7e

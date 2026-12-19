@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_1f.Thm_NadelVanishingSeparation_NSI_isolatedNonKltDivisor
 -- name    : NadelVanishingSeparation.NSI.isolatedNonKltDivisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T03:35:33.03766+00:00
 -- url     : https://prove2.me/theorems/6a1f8afc-04a5-554c-b79a-6d5856435f87

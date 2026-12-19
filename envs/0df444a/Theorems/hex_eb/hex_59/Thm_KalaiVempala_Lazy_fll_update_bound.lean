@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_59.Thm_KalaiVempala_Lazy_fll_update_bound
 -- name    : KalaiVempala.Lazy.fll_update_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T08:44:26.264191+00:00
 -- url     : https://prove2.me/theorems/eb59cc4d-559e-49c4-aa0c-bb59bd8c7a22

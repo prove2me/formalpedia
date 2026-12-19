@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_55.Thm_LogUtilityMarketMaker_theorem_3_4
 -- name    : LogUtilityMarketMaker.theorem_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:30:58.912702+00:00
 -- url     : https://prove2.me/theorems/7f55115c-d0cb-5381-a30e-383483928635

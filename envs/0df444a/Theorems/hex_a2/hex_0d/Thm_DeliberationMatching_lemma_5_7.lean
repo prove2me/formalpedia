@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_0d.Thm_DeliberationMatching_lemma_5_7
 -- name    : DeliberationMatching.lemma_5_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:33:03.203846+00:00
 -- url     : https://prove2.me/theorems/a20d119b-448a-5f4e-8a76-4a32c0fdf1cd

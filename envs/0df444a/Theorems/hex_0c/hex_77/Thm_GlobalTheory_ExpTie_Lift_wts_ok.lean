@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_77.Thm_GlobalTheory_ExpTie_Lift_wts_ok
 -- name    : GlobalTheory.ExpTie.Lift.wts_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:22:43.147114+00:00
 -- url     : https://prove2.me/theorems/0c7735a3-a157-5c22-9588-75a9929f1841

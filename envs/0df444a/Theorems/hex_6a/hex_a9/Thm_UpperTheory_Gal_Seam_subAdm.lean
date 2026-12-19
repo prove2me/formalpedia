@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a9.Thm_UpperTheory_Gal_Seam_subAdm
 -- name    : UpperTheory.Gal.Seam.subAdm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:53:19.623437+00:00
 -- url     : https://prove2.me/theorems/6aa9fb06-fc8a-5495-af12-844736ead235

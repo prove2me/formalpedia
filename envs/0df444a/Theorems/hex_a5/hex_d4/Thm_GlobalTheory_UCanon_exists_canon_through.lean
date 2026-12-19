@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d4.Thm_GlobalTheory_UCanon_exists_canon_through
 -- name    : GlobalTheory.UCanon.exists_canon_through
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T05:12:32.983563+00:00
 -- url     : https://prove2.me/theorems/a5d442ef-76bb-55a7-8158-79380782cb02

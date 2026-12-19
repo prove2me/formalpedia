@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_25.Thm_CompanionTheory_RgGu_NR_CuspPair_key
 -- name    : CompanionTheory.RgGu.NR.CuspPair.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:44:39.42457+00:00
 -- url     : https://prove2.me/theorems/97255bc2-3ac9-57d9-b125-f3bc500f8b70

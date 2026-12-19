@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_75.Thm_MixedEFM_theorem_4_1
 -- name    : MixedEFM.theorem_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T16:25:27.872264+00:00
 -- url     : https://prove2.me/theorems/6575b71d-9629-52d7-93ae-967388d4c5b6

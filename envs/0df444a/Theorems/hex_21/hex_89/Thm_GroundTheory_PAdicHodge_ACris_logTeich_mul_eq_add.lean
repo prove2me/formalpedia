@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_89.Thm_GroundTheory_PAdicHodge_ACris_logTeich_mul_eq_add
 -- name    : GroundTheory.PAdicHodge.ACris.logTeich_mul_eq_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:21:54.981806+00:00
 -- url     : https://prove2.me/theorems/2189e5d6-3991-5b92-8569-60624724ed03

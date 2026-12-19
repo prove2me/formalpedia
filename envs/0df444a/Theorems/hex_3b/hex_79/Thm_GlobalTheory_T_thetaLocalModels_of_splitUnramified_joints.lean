@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_79.Thm_GlobalTheory_T_thetaLocalModels_of_splitUnramified_joints
 -- name    : GlobalTheory.T.thetaLocalModels_of_splitUnramified_joints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T13:13:09.131176+00:00
 -- url     : https://prove2.me/theorems/3b79f9a2-5d77-52ea-aaa4-434a8bf86245

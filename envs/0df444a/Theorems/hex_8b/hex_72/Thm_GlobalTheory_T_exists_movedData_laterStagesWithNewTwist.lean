@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_72.Thm_GlobalTheory_T_exists_movedData_laterStagesWithNewTwist
 -- name    : GlobalTheory.T.exists_movedData_laterStagesWithNewTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T23:56:17.555502+00:00
 -- url     : https://prove2.me/theorems/8b72d2da-3600-5a03-9561-5c943483fdfc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d9.Thm_UpperTheory_Lit_Full_prodStart
 -- name    : UpperTheory.Lit.Full.prodStart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:16.33+00:00
 -- url     : https://prove2.me/theorems/e2d94a64-24f8-5406-adcf-d968b5874a9c

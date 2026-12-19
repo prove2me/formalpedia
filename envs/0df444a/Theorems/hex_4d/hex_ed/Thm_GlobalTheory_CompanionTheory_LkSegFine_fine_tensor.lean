@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ed.Thm_GlobalTheory_CompanionTheory_LkSegFine_fine_tensor
 -- name    : GlobalTheory.CompanionTheory.LkSegFine.fine_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:16:43.969709+00:00
 -- url     : https://prove2.me/theorems/4dedc336-41c9-5173-b682-73d7d37b5ffb

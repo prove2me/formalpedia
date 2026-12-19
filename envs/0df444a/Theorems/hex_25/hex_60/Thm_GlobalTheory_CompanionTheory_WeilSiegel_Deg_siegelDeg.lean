@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_60.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Deg_siegelDeg
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Deg.siegelDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:15:59.152595+00:00
 -- url     : https://prove2.me/theorems/2560cc17-8bad-5e62-ae9c-6a9eb38fb27b

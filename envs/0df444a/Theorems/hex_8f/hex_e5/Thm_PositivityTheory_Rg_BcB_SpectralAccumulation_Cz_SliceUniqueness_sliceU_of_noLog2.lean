@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e5.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_SliceUniqueness_sliceU_of_noLog2
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.SliceUniqueness.sliceU_of_noLog2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:36:11.796642+00:00
 -- url     : https://prove2.me/theorems/8fe5ed14-3b04-5077-b81a-9692f839e025

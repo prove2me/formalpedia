@@ -9,7 +9,7 @@
 -- statement:
 --   For natural $n,k$ and real $a>0$, put $F_n=X^{n+2}-1$ and $P=\operatorname{scaleRoots}(F_n,a)F_n^{k-1}$. Every occurrence $x\in R_P$ satisfies $$|x|=a\quad\text{or}\quad |x|=1.$$ There is no lower bound on k in this declaration; k-1 uses natural subtraction.
 -- source:
---   New formal source /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/gini/DivisorRootTransport.lean, lines 62-82, SHA-256 a89578b569d7880522341af1db3f795dacf9eb5b54dd27008909bb5cbbe53319. This new Lean code is not present in commit 21d2a2ac5cd4b4e6263cbc715dd5f925427fc976. Mathematical source: private analytic checkpoint d69f598e254dee1915468fa93b3e33b8e1b5b7d6, /Users/amal/.codex/worktrees/q1-q2-unified-20261025/derivative-chain-prize/research-results/unified-20261025/proofs/TRANSPORT_NO_GO.md, Sections 1-5, SHA-256 65bd4415daa590832808ea570d591ae862689459fcd4ec90f9b1b278fa8104e2.
+--   New formal source submission_sync/new_formal/gini/DivisorRootTransport.lean, lines 62-82, SHA-256 a89578b569d7880522341af1db3f795dacf9eb5b54dd27008909bb5cbbe53319. This new Lean code is not present in commit 21d2a2ac5cd4b4e6263cbc715dd5f925427fc976. Mathematical source: private analytic checkpoint d69f598e254dee1915468fa93b3e33b8e1b5b7d6, research-results/unified-20261025/proofs/TRANSPORT_NO_GO.md, Sections 1-5, SHA-256 65bd4415daa590832808ea570d591ae862689459fcd4ec90f9b1b278fa8104e2.
 
 import Mathlib
 import Definitions.hex_38.hex_c6.Def_DerivativeChainGini_DivisorActualFamily

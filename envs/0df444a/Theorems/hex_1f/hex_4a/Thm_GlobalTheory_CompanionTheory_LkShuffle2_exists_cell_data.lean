@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_4a.Thm_GlobalTheory_CompanionTheory_LkShuffle2_exists_cell_data
 -- name    : GlobalTheory.CompanionTheory.LkShuffle2.exists_cell_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:23:34.267233+00:00
 -- url     : https://prove2.me/theorems/1f4ae548-8a33-59d3-8792-111dcc9b433b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_9e.Thm_PositivityTheory_Groth_groth_of_three
 -- name    : PositivityTheory.Groth.groth_of_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:15:42.682686+00:00
 -- url     : https://prove2.me/theorems/149eceaf-e1ec-57c9-be95-b3bc075fdea2

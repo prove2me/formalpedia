@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_90.Thm_GlobalTheory_ExpTie_Asm_expSt_of
 -- name    : GlobalTheory.ExpTie.Asm.expSt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:32:28.754781+00:00
 -- url     : https://prove2.me/theorems/ef903468-45c8-5155-b10d-e43ee3e66af9

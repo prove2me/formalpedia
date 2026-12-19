@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_20.Thm_UpperTheory_V_Z_J_countKU
 -- name    : UpperTheory.V.Z.J.countKU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T18:38:02.735168+00:00
 -- url     : https://prove2.me/theorems/56207d10-7486-5a31-b05d-8ffd854d47c5

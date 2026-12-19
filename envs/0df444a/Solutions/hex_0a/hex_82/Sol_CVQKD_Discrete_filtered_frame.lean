@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for CVQKD.Discrete.filtered_frame
+-- status  : ACCEPTED   (prove)
+-- author  : @Anthony Leverrier
+-- created : 2026-12-19T09:25:51.922486+00:00
+-- url     : https://prove2.me/submissions/f13fdbb1-a1ff-40ff-bdb0-95bf5b1fc7fc
+
+import Definitions.hex_b8.hex_11.Def_CVQKD_Components_Definitions
+import Definitions.hex_3e.hex_c9.Def_CVQKD_Discrete_Gaussian_Input
+import Definitions.hex_1a.hex_21.Def_CVQKD_Discrete_InverseCompression
+import Definitions.hex_40.hex_69.Def_CVQKD_Discrete_Protocol_Block
+import Definitions.hex_0d.hex_4b.Def_CVQKD_Fock_Occupation
+import Definitions.hex_7e.hex_81.Def_CVQKD_Fock_Spectrum
+import Definitions.hex_a2.hex_f8.Def_CVQKD_Purification_ABAction
+import Definitions.hex_e3.hex_33.Def_CVQKD_TraceClass_Hermitian
+import Definitions.hex_4f.hex_44.Def_CVQKD_VirtualSymmetry_Definitions
+import Definitions.hex_1e.hex_54.Def_CVQKD_VirtualSymmetry_Geometry
+import Theorems.hex_24.hex_97.Thm_CVQKD_Discrete_bobFilter_domination
+import Theorems.hex_0f.hex_03.Thm_CVQKD_Discrete_rankSum_le
+import Theorems.hex_61.hex_b2.Thm_CVQKD_Discrete_rotated_frame
+
+noncomputable section
+
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+set_option maxHeartbeats 650000
+open scoped BigOperators ComplexConjugate ComplexOrder InnerProductSpace ENNReal Classical
+open MeasureTheory Filter TopologicalSpace InnerProductSpace ContinuousLinearMap
+open CVQKD.Heterodyne CVQKD.Fock CVQKD.Purification CVQKD.VirtualSymmetry CVQKD.Components CVQKD.TraceClass CVQKD.TraceClass.HermitianTC CVQKD.Operator CVQKD.Resolution
+open CVQKD
+open CVQKD.Discrete
+variable {m n : ℕ} {M H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H]
+variable {I : Type*} [Fintype I]
+
+theorem solution {Λ : ParameterMatrix} (hΛ : (1 - Λ * Λ.conjTranspose).PosDef)
+    (hn : 0 < n) {R : ℝ} (hR : 0 < R)
+    (L : Levels m →L[ℂ] Levels m) (U : Space (Fin n) ≃ₗᵢ[ℂ] Space (Fin n))
+    (y : Outcome n) :
+    let f := fun r => bobFilter hn hΛ hR y (star (U (aliceSample L r)))
+    (∑ r : Words n m, rankOne ℂ (f r) (f r)) ≤
+      ((‖L‖^2)^n * (R/4)) • operator (eveMarginal n Λ) := by
+  rw [← smul_smul]
+  exact (rankSum_le _ _ _ (rotated_frame L U (bobFilter hn hΛ hR y))).trans
+    (smul_le_smul_of_nonneg_left (bobFilter_domination hΛ hn hR y) (by positivity))

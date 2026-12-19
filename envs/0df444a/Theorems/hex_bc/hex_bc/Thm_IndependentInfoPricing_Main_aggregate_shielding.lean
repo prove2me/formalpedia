@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_bc.Thm_IndependentInfoPricing_Main_aggregate_shielding
 -- name    : IndependentInfoPricing.Main.aggregate_shielding
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:33:15.979193+00:00
 -- url     : https://prove2.me/theorems/bcbcdfed-f607-4245-825d-dbde340ae2f8

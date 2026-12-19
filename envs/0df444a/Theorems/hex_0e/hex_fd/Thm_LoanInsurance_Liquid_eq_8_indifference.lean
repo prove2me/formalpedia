@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fd.Thm_LoanInsurance_Liquid_eq_8_indifference
 -- name    : LoanInsurance.Liquid.eq_8_indifference
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:33:15.20054+00:00
 -- url     : https://prove2.me/theorems/0efd8d60-0ce7-49a4-a3e8-d76c95c6114f

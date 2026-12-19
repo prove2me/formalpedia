@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_29.Thm_GlobalTheory_CompanionTheory_SocleRev_exists_isSocle_prodIrr_of_isRevOrdered
 -- name    : GlobalTheory.CompanionTheory.SocleRev.exists_isSocle_prodIrr_of_isRevOrdered
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:15:19.802261+00:00
 -- url     : https://prove2.me/theorems/a22905fc-aa29-5dc2-8668-98d7c0baa525

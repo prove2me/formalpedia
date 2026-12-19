@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_01.Thm_GlobalTheory_Fam_realAt_cols_alt
 -- name    : GlobalTheory.Fam.realAt_cols_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:03:18.988111+00:00
 -- url     : https://prove2.me/theorems/5401fed7-e5e1-56e2-81e3-7475cfb630dc

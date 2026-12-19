@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_8d.Thm_IndependentInfoPricing_Main_Supplement_hazard_odds_envelope
 -- name    : IndependentInfoPricing.Main.Supplement.hazard_odds_envelope
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T09:50:40.752728+00:00
 -- url     : https://prove2.me/theorems/5a8d13c3-c66c-4d3a-aaf0-fb798dd79bbf

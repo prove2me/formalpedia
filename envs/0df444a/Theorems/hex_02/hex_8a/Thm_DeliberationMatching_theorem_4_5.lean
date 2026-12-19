@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_8a.Thm_DeliberationMatching_theorem_4_5
 -- name    : DeliberationMatching.theorem_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:31:51.860403+00:00
 -- url     : https://prove2.me/theorems/028a5ddc-ed88-585e-b819-1531326d653a

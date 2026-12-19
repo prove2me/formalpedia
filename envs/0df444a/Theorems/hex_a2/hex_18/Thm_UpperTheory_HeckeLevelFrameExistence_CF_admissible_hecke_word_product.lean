@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_18.Thm_UpperTheory_HeckeLevelFrameExistence_CF_admissible_hecke_word_product
 -- name    : UpperTheory.HeckeLevelFrameExistence.CF.admissible_hecke_word_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T01:05:48.046811+00:00
 -- url     : https://prove2.me/theorems/a2187784-a9d9-595f-ad9b-c82e4f75e1c0

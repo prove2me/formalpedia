@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_09.Thm_GlobalTheory_CompanionTheory_SubEmb_subEmbedding
 -- name    : GlobalTheory.CompanionTheory.SubEmb.subEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:35:30.493978+00:00
 -- url     : https://prove2.me/theorems/240999d3-3093-5bed-ab59-ca032b232190

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_dd.Thm_GlobalTheory_T_facts_at_membership
 -- name    : GlobalTheory.T.facts_at_membership
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T18:16:25.920487+00:00
 -- url     : https://prove2.me/theorems/f5dd8c2e-c612-5148-83a4-31ba4fa0188c

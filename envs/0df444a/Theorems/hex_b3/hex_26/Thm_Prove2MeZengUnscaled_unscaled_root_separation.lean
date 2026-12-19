@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_26.Thm_Prove2MeZengUnscaled_unscaled_root_separation
 -- name    : Prove2MeZengUnscaled.unscaled_root_separation
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:22:47.313043+00:00
 -- url     : https://prove2.me/theorems/b326641b-2ff0-5c3e-bf82-44e3b912249b

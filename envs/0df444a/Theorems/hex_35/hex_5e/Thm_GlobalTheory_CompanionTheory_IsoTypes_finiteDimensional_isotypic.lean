@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_5e.Thm_GlobalTheory_CompanionTheory_IsoTypes_finiteDimensional_isotypic
 -- name    : GlobalTheory.CompanionTheory.IsoTypes.finiteDimensional_isotypic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:23:28.219593+00:00
 -- url     : https://prove2.me/theorems/355e3438-04bf-5ab3-835d-2b8cff73edf5

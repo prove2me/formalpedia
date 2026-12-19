@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ba.Thm_PositivityTheory_Pf1_CLGD_K_weak_lift_galois_restriction
 -- name    : PositivityTheory.Pf1.CLGD.K.weak_lift_galois_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:32.18262+00:00
 -- url     : https://prove2.me/theorems/5dbabeb8-930b-50e1-a069-a8a66e1471d9

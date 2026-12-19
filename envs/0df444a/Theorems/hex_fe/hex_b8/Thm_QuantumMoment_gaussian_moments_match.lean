@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b8.Thm_QuantumMoment_gaussian_moments_match
 -- name    : QuantumMoment.gaussian_moments_match
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-16T18:06:44.678667+00:00
 -- url     : https://prove2.me/theorems/feb81f29-24bb-5fcb-8feb-40eef1f23b55

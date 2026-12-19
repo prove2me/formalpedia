@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f3.Thm_GlobalTheory_RgGu_unlinkedRealize_of
 -- name    : GlobalTheory.RgGu.unlinkedRealize_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:26:26.82415+00:00
 -- url     : https://prove2.me/theorems/c3f339d1-5df4-5d34-b87c-591ad347c5ae

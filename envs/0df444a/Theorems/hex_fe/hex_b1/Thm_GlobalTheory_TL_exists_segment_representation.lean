@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b1.Thm_GlobalTheory_TL_exists_segment_representation
 -- name    : GlobalTheory.TL.exists_segment_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:15:21.744972+00:00
 -- url     : https://prove2.me/theorems/feb1c48a-e4ba-566c-828d-3a5fef107c4b

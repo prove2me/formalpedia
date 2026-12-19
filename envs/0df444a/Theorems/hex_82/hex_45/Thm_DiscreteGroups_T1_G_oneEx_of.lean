@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_45.Thm_DiscreteGroups_T1_G_oneEx_of
 -- name    : DiscreteGroups.T1.G.oneEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:58:14.571366+00:00
 -- url     : https://prove2.me/theorems/82452987-a88d-5e5a-ac94-81fb0c50d8e2

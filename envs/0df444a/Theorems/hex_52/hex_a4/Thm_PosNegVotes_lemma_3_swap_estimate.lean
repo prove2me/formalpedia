@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a4.Thm_PosNegVotes_lemma_3_swap_estimate
 -- name    : PosNegVotes.lemma_3_swap_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:34:52.643886+00:00
 -- url     : https://prove2.me/theorems/52a41459-fd53-5d7f-8960-3a5afc0b5484

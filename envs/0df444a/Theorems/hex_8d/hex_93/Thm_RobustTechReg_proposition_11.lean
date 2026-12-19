@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_93.Thm_RobustTechReg_proposition_11
 -- name    : RobustTechReg.proposition_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:52:26.704208+00:00
 -- url     : https://prove2.me/theorems/8d9331a0-c5fe-55e8-ae26-115a972fb478

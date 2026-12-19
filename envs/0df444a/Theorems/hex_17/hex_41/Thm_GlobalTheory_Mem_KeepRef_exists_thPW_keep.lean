@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_41.Thm_GlobalTheory_Mem_KeepRef_exists_thPW_keep
 -- name    : GlobalTheory.Mem.KeepRef.exists_thPW_keep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T07:06:50.669126+00:00
 -- url     : https://prove2.me/theorems/1741c734-cde3-5f61-ba98-308010cd1587

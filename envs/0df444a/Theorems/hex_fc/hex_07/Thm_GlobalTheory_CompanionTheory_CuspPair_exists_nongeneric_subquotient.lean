@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_07.Thm_GlobalTheory_CompanionTheory_CuspPair_exists_nongeneric_subquotient
 -- name    : GlobalTheory.CompanionTheory.CuspPair.exists_nongeneric_subquotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:01:47.050338+00:00
 -- url     : https://prove2.me/theorems/fc0796fd-3a95-532e-a25d-2088f323dc12

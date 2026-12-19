@@ -1,0 +1,52 @@
+-- Prove2me | solution 1 for GlobalTheory.HeightCounting.Up.weightOne_saturated_of_hypotheses
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-19T09:25:57.468122+00:00
+-- url     : https://prove2.me/submissions/fbba4e83-f40e-4e43-9515-7f4d233d0d63
+
+import Definitions.hex_53.hex_bf.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_DiscreteSpectrumResidualClassification
+import Definitions.hex_68.hex_1d.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_WeightSetSaturatedOfHyps
+import Definitions.hex_c2.hex_1b.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_HypA
+import Definitions.hex_91.hex_1a.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_MultiplicityCoverHypotheses
+import Definitions.hex_60.hex_6a.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_ExistsBareFormOfSaturation
+import Definitions.hex_32.hex_12.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_WeightSetSaturatedOfHypsStatement
+import Definitions.hex_a1.hex_3b.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_CompatibleSystemWeightOneSaturated
+import Theorems.hex_62.hex_d9.Thm_CompanionTheory_PlacePermOperatorBicommutantSpan_cover
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_bd.hex_93.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_FBIdAd_hA
+import Theorems.hex_4b.hex_bd.Thm_GlobalTheory_CompanionTheory_SW_LGPrim_cover
+import Theorems.hex_24.hex_06.Thm_GlobalTheory_FrameBiextId_hA
+import Theorems.hex_9d.hex_eb.Thm_GlobalTheory_IrredSB_cover
+import Theorems.hex_87.hex_fc.Thm_GlobalTheory_LocDerExt_cover
+import Theorems.hex_4d.hex_eb.Thm_GlobalTheory_SkewAdCover_cover
+import Theorems.hex_63.hex_ab.Thm_GlobalTheory_T_adelicData_extend_largerFields_of_hypotheses
+import Theorems.hex_24.hex_ca.Thm_GlobalTheory_T_exists_bare_form_of_saturation
+import Theorems.hex_91.hex_18.Thm_GlobalTheory_WeightOrderLemmas_cover
+import Theorems.hex_97.hex_da.Thm_GlobalTheory_ZV_CoordEmbed_cover
+import Theorems.hex_b5.hex_ec.Thm_GlobalTheory_ZV_SegreSquare_cover
+import Theorems.hex_2f.hex_94.Thm_PI_VolStabS_DiscreteGroups_cover
+import Theorems.hex_02.hex_9d.Thm_PI_VolStabW_DiscreteGroups_cover
+import Theorems.hex_15.hex_08.Thm_ReciprocityTheory_AnForm_R_WData_cover
+import Theorems.hex_21.hex_2e.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_KU_cover
+import Theorems.hex_ac.hex_10.Thm_ReciprocityTheory_ChartRestriction_G_FD_BabaiCovering_cover
+import Theorems.hex_63.hex_6c.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_hA
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.Inhab Formalism.L2.Host GlobalTheory.EX GlobalTheory.EX.OB GlobalTheory.Mem GlobalTheory.Mem.Col2 GlobalTheory.Mem.Top GlobalTheory.Mem.Top.GroupRetwisting GlobalTheory.Mem.Top.Bl NumberField IsDedekindDomain
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.HeightCounting.Up GlobalTheory.Mem.SRe GlobalTheory.Mem.R3.Rw
+noncomputable section
+open GlobalTheory GlobalTheory.HeightCounting GlobalTheory.HeightCounting.Up
+namespace GlobalTheory.HeightCounting.Up
+theorem _root_.solution : _root_.GlobalTheory.Mem.Top.Bl.HypAAlt → _root_.GlobalTheory.Mem.Top.Bl.MultiplicityCoverHypotheses → ExistsUnlocalizedSaturatedState := fun hA hH =>
+  _root_.GlobalTheory.T.exists_bare_form_of_saturation hA hH (GlobalTheory.T.adelicData_extend_largerFields_of_hypotheses hH.cover hA.a5 hA.a6 hA.a7 hA.a8 hA.a9 hA.a10)
+end GlobalTheory.HeightCounting.Up

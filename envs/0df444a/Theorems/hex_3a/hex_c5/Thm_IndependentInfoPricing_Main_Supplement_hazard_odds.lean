@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_c5.Thm_IndependentInfoPricing_Main_Supplement_hazard_odds
 -- name    : IndependentInfoPricing.Main.Supplement.hazard_odds
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T09:50:15.965842+00:00
 -- url     : https://prove2.me/theorems/3ac59db2-1d60-442f-99ca-51fca0376ec0

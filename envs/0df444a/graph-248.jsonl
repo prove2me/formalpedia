@@ -73415,15 +73415,15 @@
 {"parent": "GlobalTheory.PDForm.smul_mem_closure", "child": "ReciprocityTheory.L2DbarEstimates.C.ext", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PDForm.smul_mem_closure", "child": "GlobalTheory.HeckeTate.IsUnimod.ext", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PDForm.smul_mem_closure", "child": "GlobalTheory.ThetaAffineGlue.IsMap.id", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ExpTie.lIncl_of_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrimePowerLatticeInclusionOfLocalModels", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.lIncl_of_models", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.lIncl_of_models", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_CorollaryOfParamsSevenLinkageAlt", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.lIncl_of_models", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_WeightBounds", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.lIncl_of_models", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SumExpSt", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.lIncl_of_models", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.lIncl_of_models", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.lIncl_of_models", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.lIncl_of_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExpoFrobIndep", "via": ["statement"]}
+{"parent": "GlobalTheory.ExpTie.lIncl_of_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrimePowerLatticeInclusionOfLocalModels", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.lIncl_of_models", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.lIncl_of_models", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_CorollaryOfParamsSevenLinkageAlt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.lIncl_of_models", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_WeightBounds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.lIncl_of_models", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SumExpSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.lIncl_of_models", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.lIncl_of_models", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.lIncl_of_models", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.lIncl_of_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExpoFrobIndep", "via": ["solution", "statement"]}
 {"parent": "Formalism_SharpRestriction_GrowthBounds_PlaneCoefficients_XXgZeroP", "child": "Formalism_SharpRestriction_GrowthBounds_PlaneCoefficients_TouchCOfMem", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ParameterLargeAllPoints", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_LargeParameterEstimates", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ParameterLargeAllPoints", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
@@ -76837,11 +76837,11 @@
 {"parent": "GlobalTheory.PsCo.Plug.ellipticT", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EllipticPartStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PsCo.Plug.ellipticT", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ParabolicAndConstantTermStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PsCo.Plug.ellipticT", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_TestFnConstTermVanishX", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ExpTie.rows_big", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.rows_big", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_LargeParameterEstimates", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.rows_big", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.rows_big", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ParameterLargeAllPoints", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.rows_big", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AtPtsImp", "via": ["statement"]}
+{"parent": "GlobalTheory.ExpTie.rows_big", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.rows_big", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_LargeParameterEstimates", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.rows_big", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.rows_big", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ParameterLargeAllPoints", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.rows_big", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AtPtsImp", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeIPOfFibreLatVec", "child": "GlobalTheory.FrameCmp.Cmp.symm", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeIPOfFibreLatVec", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsPeriodAtRestrict", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeIPOfFibreLatVec", "child": "GlobalTheory.SS.ArcInf.Rel.symm", "via": ["statement"]}
@@ -96591,18 +96591,18 @@
 {"parent": "GlobalTheory.T.finiteSetsInAffineOpen_finite_coproduct", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteSetsInAffineOpenFiniteCoproductStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.finiteSetsInAffineOpen_finite_coproduct", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux1__46bcffb5dcdc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.finiteSetsInAffineOpen_finite_coproduct", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "GlobalTheory.WachPlace.GalMats.Chain.res", "via": ["statement"]}
-{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "GlobalTheory.AffineThickening.Lifts.res", "via": ["statement"]}
-{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeCrystallineLattices_f7c19956c6994ea9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SumExpSt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CrystallineLatticeLinkOfBlockDataStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "UpperTheory.MUQ.mu", "via": ["statement"]}
-{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CrystallineLatticeLinkOfBlockData", "via": ["statement"]}
-{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HasBlockOfOccurs", "via": ["statement"]}
+{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "GlobalTheory.WachPlace.GalMats.Chain.res", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "GlobalTheory.AffineThickening.Lifts.res", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeCrystallineLattices_f7c19956c6994ea9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SumExpSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CrystallineLatticeLinkOfBlockDataStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CrystallineLatticeLinkOfBlockData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.crystallineLatticeLink_of_blockData", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HasBlockOfOccurs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CechDR.exists_extend_hodgeFiltration_functional_split", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CechDR.exists_extend_hodgeFiltration_functional_split", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_laurent_T_neg_one_mul_T_one__cb89f582ff5e", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CechDR.exists_extend_hodgeFiltration_functional_split", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__BijectiveCechDeRhamComparisonDegreeOne_e66aab1df6bb4c3a", "via": ["solution", "statement"]}
@@ -99072,13 +99072,13 @@
 {"parent": "GlobalTheory.LiftSpanClauses.liftsSpan_all_clauses", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftSpanClauses.liftsSpan_all_clauses", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_TupPrimeEmpty", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftSpanClauses.liftsSpan_all_clauses", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LiftsSpanOfClassSumsSpan", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.primePowerLatticeInclusion_of_localModels", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrimePowerLatticeInclusionOfLocalModels", "via": ["statement"]}
-{"parent": "GlobalTheory.T.primePowerLatticeInclusion_of_localModels", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.primePowerLatticeInclusion_of_localModels", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SumExpSt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.primePowerLatticeInclusion_of_localModels", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrimePowerLatticeInclusionOfLocalModelsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.primePowerLatticeInclusion_of_localModels", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.primePowerLatticeInclusion_of_localModels", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.primePowerLatticeInclusion_of_localModels", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}
+{"parent": "GlobalTheory.T.primePowerLatticeInclusion_of_localModels", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrimePowerLatticeInclusionOfLocalModels", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.primePowerLatticeInclusion_of_localModels", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.primePowerLatticeInclusion_of_localModels", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SumExpSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.primePowerLatticeInclusion_of_localModels", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrimePowerLatticeInclusionOfLocalModelsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.primePowerLatticeInclusion_of_localModels", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.primePowerLatticeInclusion_of_localModels", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.primePowerLatticeInclusion_of_localModels", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k3727", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ChartPshPhMu", "child": "GlobalTheory.FrameCmp.Cmp.symm", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ChartPshPhMu", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsPeriodAtRestrict", "via": ["statement"]}

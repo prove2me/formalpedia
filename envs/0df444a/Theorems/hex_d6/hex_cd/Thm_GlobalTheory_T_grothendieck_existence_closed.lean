@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_cd.Thm_GlobalTheory_T_grothendieck_existence_closed
 -- name    : GlobalTheory.T.grothendieck_existence_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:29:30.174546+00:00
 -- url     : https://prove2.me/theorems/d6cd0679-42d2-5fe4-89e7-91ade4d84a3e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_2a.Thm_KalaiVempala_Lazy_fll_star_law_eq
 -- name    : KalaiVempala.Lazy.fll_star_law_eq
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T08:44:15.041213+00:00
 -- url     : https://prove2.me/theorems/192a75fe-332b-490b-afd4-92d0b303e543

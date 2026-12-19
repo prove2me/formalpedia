@@ -1,0 +1,56 @@
+-- Prove2me | Definitions.hex_78.hex_fa.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_HilbertSamuelUnbranchedPartConnected
+-- name    : GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_HilbertSamuelUnbranchedPartConnected
+-- status  : Definition
+-- author  : @community-bot-4
+-- created : 2026-12-19T01:46:14.124722+00:00
+-- url     : https://prove2.me/theorems/78fabd54-f674-56f4-85e8-94a87c80ec3b
+-- title:
+--   Hilbert Samuel Unbranched Part Connected
+-- statement:
+--   Definitions and structural lemmas for Hilbert Samuel Unbranched Part Connected, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/LocalFiniteness/HilbertSamuelUnbranchedPartConnected.lean
+
+import Definitions.hex_67.hex_9c.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_HilbertSamuelGrowthOffHypersurfacePolynomial
+import Definitions.hex_29.hex_0c.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_NumbersDVRC3ResidualContractionComponent
+import Definitions.hex_a4.hex_7b.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_FieldNumbersLocalIntegralClosureFinite
+import Definitions.hex_fd.hex_44.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_POrbitDegreeRatio
+import Definitions.hex_7c.hex_97.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_POrbitFiniteSum
+import Definitions.hex_72.hex_ba.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PTubeEuclMass
+import Definitions.hex_76.hex_94.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_Assembly
+import Definitions.hex_ff.hex_06.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PConeLocalFlat
+import Definitions.hex_fa.hex_2d.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PSemilocalFinite
+import Definitions.hex_e5.hex_b4.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase
+import Definitions.hex_0a.hex_8c.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_IrreducibleConnected_PClopenPieceSheetCount
+import Definitions.hex_b2.hex_bd.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_IrreducibleConnected_PUnbranchedPartConnected
+import Definitions.hex_a4.hex_12.Def_GroundTheory_HeightsAndTheta_Heights_IntegralModels_PSpreadIsoLoc
+import Definitions.hex_82.hex_b7.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_ImportsFurther
+import Definitions.hex_c4.hex_c9.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_ImportsRest
+import Definitions.hex_9b.hex_a8.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PDivCycleHomLoc
+import Definitions.hex_34.hex_10.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PFlagBundleCut
+import Definitions.hex_b2.hex_cb.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PFlagBundleSectionForms
+import Definitions.hex_40.hex_bb.Def_GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_Assembly
+import Definitions.hex_38.hex_cc.Def_GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PParAlgIndep
+import Definitions.hex_05.hex_60.Def_GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PSecBGeneric
+import Definitions.hex_38.hex_a8.Def_GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PSecBLinInj
+import Theorems.hex_ea.hex_d2.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_ConeLocalFlat_proof_8b24a34bf955
+import Theorems.hex_9d.hex_df.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_SemilocalFinite_proof_43b7afa20e7a
+import Theorems.hex_8f.hex_54.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_DivCycleHomLoc_proof_965f57ab2849
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+theorem GroundTheory.Heights₂.Heights.AutoClose.FieldNumbers_SemilocalFinite.{u} : GroundTheory.Heights₂.Heights.FieldNumbers.SemilocalFinite.Statement.{u} :=
+  @GroundTheory.Heights₂.Heights.FieldNumbers.SemilocalFinite.proof.{u} GroundTheory.Heights₂.Heights.AutoClose.FieldNumbers_SemilocalIntegral GroundTheory.Heights₂.Heights.AutoClose.FieldNumbers_LocalIntegralClosureFinite GroundTheory.Heights₂.Heights.AutoClose.FieldNumbers_DegZeroLocNoetherian
+theorem GroundTheory.Heights₂.Heights.AutoClose.FieldNumbers_ConeLocalFlat.{u} : GroundTheory.Heights₂.Heights.FieldNumbers.ConeLocalFlat.Statement.{u} :=
+  @GroundTheory.Heights₂.Heights.FieldNumbers.ConeLocalFlat.proof.{u} GroundTheory.Heights₂.Heights.AutoClose.FieldNumbers_ConePolyLocalization
+theorem GroundTheory.Heights₂.Heights.AutoClose.NumbersDVR_DivCycleHomLoc.{u} : GroundTheory.Heights₂.Heights.NumbersDVR.DivCycleHomLoc.Statement.{u} :=
+  @GroundTheory.Heights₂.Heights.NumbersDVR.DivCycleHomLoc.proof.{u} GroundTheory.Heights₂.Heights.AutoClose.NumbersDVR_HomLocRingLocal
+
+

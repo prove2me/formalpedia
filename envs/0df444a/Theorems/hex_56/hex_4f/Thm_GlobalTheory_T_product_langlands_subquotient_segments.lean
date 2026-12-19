@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_4f.Thm_GlobalTheory_T_product_langlands_subquotient_segments
 -- name    : GlobalTheory.T.product_langlands_subquotient_segments
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:44:28.664508+00:00
 -- url     : https://prove2.me/theorems/564f0006-2bb6-5ebf-8fc9-595cc01decb0

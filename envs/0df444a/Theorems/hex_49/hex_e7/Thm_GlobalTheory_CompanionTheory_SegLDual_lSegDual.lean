@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e7.Thm_GlobalTheory_CompanionTheory_SegLDual_lSegDual
 -- name    : GlobalTheory.CompanionTheory.SegLDual.lSegDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:43:15.421795+00:00
 -- url     : https://prove2.me/theorems/49e7085f-b378-5acb-a0e2-20b6d579b5fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_64.Thm_CompanionTheory_Groth_phiL_main
 -- name    : CompanionTheory.Groth.phiL_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T11:00:55.773985+00:00
 -- url     : https://prove2.me/theorems/ad644e22-0fc5-5ae6-9770-200f1cb25a1e

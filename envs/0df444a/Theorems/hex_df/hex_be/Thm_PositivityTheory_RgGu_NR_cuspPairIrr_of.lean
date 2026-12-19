@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_be.Thm_PositivityTheory_RgGu_NR_cuspPairIrr_of
 -- name    : PositivityTheory.RgGu.NR.cuspPairIrr_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:39:27.723746+00:00
 -- url     : https://prove2.me/theorems/dfbe2fbf-2679-524b-8097-d3bac1d6e8b8

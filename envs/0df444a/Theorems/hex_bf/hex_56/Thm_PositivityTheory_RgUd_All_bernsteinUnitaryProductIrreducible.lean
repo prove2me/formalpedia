@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_56.Thm_PositivityTheory_RgUd_All_bernsteinUnitaryProductIrreducible
 -- name    : PositivityTheory.RgUd.All.bernsteinUnitaryProductIrreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:56:56.220795+00:00
 -- url     : https://prove2.me/theorems/bf56c2a7-422e-56d3-8651-48ddc73f514f

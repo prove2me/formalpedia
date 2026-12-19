@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_c2.Thm_GlobalTheory_ScalAll_scal_matchUp_upInj
 -- name    : GlobalTheory.ScalAll.scal_matchUp_upInj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-17T22:58:22.078524+00:00
 -- url     : https://prove2.me/theorems/7bc23e2e-1444-5bb3-a009-8cc78591f5b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_42.Thm_GlobalTheory_T_unramified_places_declared
 -- name    : GlobalTheory.T.unramified_places_declared
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:08:52.79611+00:00
 -- url     : https://prove2.me/theorems/a742d043-b929-5046-b50d-bdce10c78d31

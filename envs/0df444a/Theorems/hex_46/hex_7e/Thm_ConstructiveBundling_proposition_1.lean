@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_7e.Thm_ConstructiveBundling_proposition_1
 -- name    : ConstructiveBundling.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:32:58.275183+00:00
 -- url     : https://prove2.me/theorems/467ec7cc-9c46-5d5d-818a-a7390b21f597

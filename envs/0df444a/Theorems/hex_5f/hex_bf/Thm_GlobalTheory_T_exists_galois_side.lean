@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_bf.Thm_GlobalTheory_T_exists_galois_side
 -- name    : GlobalTheory.T.exists_galois_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T16:20:16.0383+00:00
 -- url     : https://prove2.me/theorems/5fbf0f30-4cf0-5d68-8edd-69cc5e22d4b4

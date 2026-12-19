@@ -9,7 +9,7 @@
 -- statement:
 --   For a correction $E$ at $z$ with positive coordinates, put $A=\Re E/\Re z$, $B=\Im E/\Im z$, $C=(3A-B)/2$. For $\Re z,\Im z>0$, $(\Re z)^2\ge4$ and $E=E_7(z)$, $C\le3/100$.
 -- source:
---   Preserved formal source snapshot /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/sixth_power/join78/SixthSepticSharpCorrections.lean, lines 9-67, SHA-256 50e21cbcc364ebc7496113162c3c8707099d4bdec0ab4ccb1c6348f9789a0b86.
+--   Preserved formal source snapshot submission_sync/new_formal/sixth_power/join78/SixthSepticSharpCorrections.lean, lines 9-67, SHA-256 50e21cbcc364ebc7496113162c3c8707099d4bdec0ab4ccb1c6348f9789a0b86.
 
 import Mathlib
 import Definitions.hex_19.hex_94.Def_DerivativeChainPrivate_SixthSepticInverse

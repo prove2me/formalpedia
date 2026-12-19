@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_cd.Thm_RobustTechReg_fact_static
 -- name    : RobustTechReg.fact_static
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:52:09.644552+00:00
 -- url     : https://prove2.me/theorems/5bcdee45-800e-520e-90fb-bda73f11f39c

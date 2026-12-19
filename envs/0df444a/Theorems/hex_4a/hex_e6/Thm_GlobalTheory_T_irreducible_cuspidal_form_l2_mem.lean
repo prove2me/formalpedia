@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_e6.Thm_GlobalTheory_T_irreducible_cuspidal_form_l2_mem
 -- name    : GlobalTheory.T.irreducible_cuspidal_form_l2_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:50:06.213806+00:00
 -- url     : https://prove2.me/theorems/4ae62a33-2339-541a-9b27-77ff613d1a78

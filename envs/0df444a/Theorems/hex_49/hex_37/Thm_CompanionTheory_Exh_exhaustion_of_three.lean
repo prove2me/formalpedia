@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_37.Thm_CompanionTheory_Exh_exhaustion_of_three
 -- name    : CompanionTheory.Exh.exhaustion_of_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:55:57.830855+00:00
 -- url     : https://prove2.me/theorems/4937489b-6a56-5876-9a54-f22698ab29d7

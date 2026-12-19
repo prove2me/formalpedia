@@ -1,0 +1,65 @@
+-- Prove2me | Definitions.hex_be.hex_7d.Def_Development_AutomorphicArithmetic_Foundations_Convolution_PowerSumTraces_TermEV
+-- name    : Development_AutomorphicArithmetic_Foundations_Convolution_PowerSumTraces_TermEV
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-19T02:50:35.643897+00:00
+-- url     : https://prove2.me/theorems/be7dbf2d-e2e1-5c90-8286-7de412b8ac29
+-- title:
+--   Term EV
+-- statement:
+--   Definitions and structural lemmas for Term EV, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/PowerSumTraces/TermEV.lean
+
+import Definitions.hex_e9.hex_9a.Def_Development_AutomorphicArithmetic_Foundations_Convolution_PowerSumTraces_TvDefs
+import Definitions.hex_4c.hex_93.Def_Development_AutomorphicArithmetic_Foundations_Convolution_PowerSumTraces_TwistFactorAlt
+import Definitions.hex_8f.hex_f3.Def_Development_AutomorphicArithmetic_Foundations_Convolution_PowerSumTraces_LocGalEx
+import Definitions.hex_5b.hex_41.Def_Development_AutomorphicArithmetic_Foundations_Convolution_PowerSumTraces_OlocEx
+import Definitions.hex_1f.hex_9b.Def_Development_AutomorphicArithmetic_Foundations_Convolution_PowerSumTraces_OccursBasics
+import Definitions.hex_fb.hex_96.Def_Development_AutomorphicArithmetic_Foundations_Convolution_IntegrableConvolution_TwistY
+import Definitions.hex_74.hex_7a.Def_Development_AutomorphicArithmetic_Foundations_Convolution_IntegrableConvolution_EigBasic
+import Definitions.hex_ec.hex_e2.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_KernelTransforms_CommPrj
+import Definitions.hex_c7.hex_2c.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_KernelTransforms_LocEmb
+import Definitions.hex_31.hex_d4.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_KernelTransforms_NormIntLe
+import Definitions.hex_f6.hex_ea.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_KernelTransforms_InnerOps
+import Definitions.hex_ca.hex_d4.Def_Development_AutomorphicArithmetic_TwistedTraces_ExistsBoundDimSimultaneousLocalEigenspaceOfOpenC
+import Definitions.hex_7e.hex_cf.Def_Development_AutomorphicArithmetic_TwistedTraces_ExistsPosConstEigenspaceBoundOfSplitCMDatum
+import Definitions.hex_3e.hex_c8.Def_Development_AutomorphicArithmetic_TwistedTraces_EigenspaceFactorizationOverNonsplitPlacesCMDatum
+import Definitions.hex_1d.hex_5f.Def_Development_AutomorphicArithmetic_TwistedTraces_TraceEigenspaceOfSelfAdjointInvariantSubspaces
+import Definitions.hex_7c.hex_02.Def_Development_AutomorphicArithmetic_TwistedTraces_HeckeOperatorSummandWeightCMDatum
+import Definitions.hex_f7.hex_a3.Def_Development_AutomorphicArithmetic_TwistedTraces_ProdLocalOperatorsMemFixedAndOffNCMDatum
+import Definitions.hex_3b.hex_3c.Def_Development_AutomorphicArithmetic_TwistedTraces_FiniteDimensionalEigenspaceInfFixedOffNCMDatum
+import Definitions.hex_e0.hex_05.Def_Development_AutomorphicArithmetic_TwistedTraces_GaloisTwistCommuteArchOperatorAndOffProjection
+import Definitions.hex_6d.hex_dd.Def_Development_AutomorphicArithmetic_TwistedTraces_ExistsUniqueEigenlineOfRankOneOccurs
+import Definitions.hex_77.hex_94.Def_Development_AutomorphicArithmetic_TwistedTraces_IntegralOpEigenlineScalarOfTwist
+import Definitions.hex_ab.hex_8c.Def_Development_AutomorphicArithmetic_TwistedTraces_TrOnProdEigenProjectionsEqTrOnJointEigenspace
+import Definitions.hex_c8.hex_67.Def_Development_AutomorphicArithmetic_TwistedTraces_ArchimedeanBaseChangeTraceComparison
+import Theorems.hex_5e.hex_6f.Thm_Formalism_FourierDecayAlt_P_LEx1_L1
+import Theorems.hex_ff.hex_81.Thm_Formalism_FourierDecayAlt_P_LEx2_L1
+import Theorems.hex_cf.hex_ee.Thm_Formalism_MainNotions_Proposition5Numerics_IsMH_C
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory NumberField IsDedekindDomain Filter GroundTheory.Automorphic GroundTheory.Automorphic.Reduction GroundTheory.Automorphic.RightCosetSpace GroundTheory.Automorphic.AutomorphicForm
+open GroundTheory.Automorphic.CuspidalSpectrum GlobalTheory.IndefiniteRowSideFullHecke.IwahoriDoubleCosets GlobalTheory.PRep Formalism.BasicNotions GlobalTheory.CuspRep GlobalTheory.SmGL PositivityTheory.Rg.Tf.Core PositivityTheory.Rg.Tf.Geo GroundTheory.Global GroundTheory.Global.SemiLocal UpperTheory.ConvolutionTheory UpperTheory.ConvolutionTheory.L1 UpperTheory.ConvolutionTheory.C
+open scoped ComplexConjugate Classical InnerProductSpace
+namespace UpperTheory.ConvolutionTheory.C.TraceVanishing
+section Hil
+variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+end Hil
+section Ops
+variable {K : Type} [Field K] [NumberField K] {n : ℕ} (μ : Measure (normOneGL K n)) [μ.IsHaarMeasure]
+end Ops
+section Loc
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E] {n : ℕ}
+variable {σ : E ≃ₐ[F] E} {q : Pl F} {w₀ : PlacesOver E q}
+end Loc
+end UpperTheory.ConvolutionTheory.C.TraceVanishing
+
+

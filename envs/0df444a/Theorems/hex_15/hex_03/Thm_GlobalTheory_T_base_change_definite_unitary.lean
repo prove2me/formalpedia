@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_03.Thm_GlobalTheory_T_base_change_definite_unitary
 -- name    : GlobalTheory.T.base_change_definite_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T09:13:26.427566+00:00
 -- url     : https://prove2.me/theorems/15032983-f7c4-5606-b186-fd427559ff41

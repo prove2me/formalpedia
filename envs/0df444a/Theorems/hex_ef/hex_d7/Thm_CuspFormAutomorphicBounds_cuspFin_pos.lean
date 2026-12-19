@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_d7.Thm_CuspFormAutomorphicBounds_cuspFin_pos
 -- name    : CuspFormAutomorphicBounds.cuspFin_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T00:59:53.934895+00:00
 -- url     : https://prove2.me/theorems/efd79f4c-4428-5765-b758-c96c0cdc9614

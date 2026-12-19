@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_18.Thm_PositivityTheory_RgGu_SRC_StageC_emb_left
 -- name    : PositivityTheory.RgGu.SRC.StageC.emb_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:23:10.345524+00:00
 -- url     : https://prove2.me/theorems/6218c388-ec17-5ef6-b5d5-c21608c96150

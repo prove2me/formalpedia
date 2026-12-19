@@ -1,0 +1,65 @@
+-- Prove2me | solution 1 for GlobalTheory.BigOn.expSt_of_hypotheses
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-19T07:37:43.800814+00:00
+-- url     : https://prove2.me/submissions/aa85e199-62c5-4ec7-9158-b28b215f63ce
+
+import Mathlib
+import Definitions.hex_36.hex_f0.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__LocalLanglandsGL_80fadadd04823059
+import Definitions.hex_f0.hex_a9.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_SingleIndexPlacesAreTwisted
+import Definitions.hex_02.hex_fe.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__IsTemperedGLOfIsUnitaryLSeg_b0b08df836882280
+import Definitions.hex_e2.hex_f4.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__ClozelCohomologicalModel_7476d6a11afa0380
+import Definitions.hex_fd.hex_0e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsUniqueHcharOfFiniteOrder_ea3c3b0616a9bf04
+import Definitions.hex_43.hex_2e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__ChebotarevDegreeOneIffCheb_897d6ff5a2cb8115
+import Definitions.hex_57.hex_1e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__IsNormalisedOfIsDiscrete_4716b443fa233e01
+import Definitions.hex_16.hex_68.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__GaloisRepOfPolarizedCuspidal_01f9d9e3e6759a94
+import Definitions.hex_e1.hex_51.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BaseChangeDefiniteUnitary_20665dd4fcc731d3
+import Definitions.hex_41.hex_1d.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeCrystallineLattices_f7c19956c6994ea9
+import Definitions.hex_93.hex_16.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__HeckeLAdicCharacterAboveIff_a748025deecfa075
+import Definitions.hex_a1.hex_fe.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExpansionOfNumericsModelStatement
+import Definitions.hex_c1.hex_2b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrameStatementStatement
+import Definitions.hex_0d.hex_a8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GaloisStatementOfSmallStatement
+import Definitions.hex_8c.hex_54.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModelStatementOfFrameGaloisStatement
+import Definitions.hex_de.hex_85.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NumSt
+import Definitions.hex_a0.hex_e4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SumExpansionStatementStatement
+import Definitions.hex_6a.hex_67.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmallStatementStatement
+import Definitions.hex_35.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeylLatticeExactExponentBlockCutStatement
+import Definitions.hex_1b.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExponentEstimateFromLanglands
+import Theorems.hex_19.hex_a7.Thm_GlobalTheory_ExpTie_numSt
+import Theorems.hex_78.hex_26.Thm_GlobalTheory_T_FrameStatement
+import Theorems.hex_a1.hex_0d.Thm_GlobalTheory_T_SmallStatement
+import Theorems.hex_a4.hex_b5.Thm_GlobalTheory_T_expansion_of_numerics_model
+import Theorems.hex_8f.hex_59.Thm_GlobalTheory_T_galois_statement_of_small
+import Theorems.hex_3c.hex_16.Thm_GlobalTheory_T_model_statement_of_frame_galois
+import Theorems.hex_7e.hex_69.Thm_GlobalTheory_T_sum_expansion_statement
+import Theorems.hex_97.hex_73.Thm_GlobalTheory_T_weylLattice_exact_exponent_block_cut
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.BigOn
+namespace GlobalTheory.BigOn
+theorem _root_.solution :
+    GlobalTheory.Published.ClozelCohomological →
+      GlobalTheory.Published.CohomologicalCsdTempered →
+      GlobalTheory.Published.HeckeLAdicCharacter →
+      GlobalTheory.Published.ChebotarevDegreeOne →
+      GlobalTheory.Published.DiscreteSpectrumGL →
+      GlobalTheory.Published.GaloisRepOfPolarizedCuspidal →
+      GlobalTheory.Published.BaseChangeDefiniteUnitary →
+      GlobalTheory.Published.BhattScholzeCrystallineLattices →
+      GlobalTheory.Published.HeckeLAdicCharacterAbove →
+      GlobalTheory.Published.LocalLanglandsGL →
+      GlobalTheory.BigOn.ExpSt :=
+  fun hCoh hTemp hHecke hCheb hDisc hGal hBC hBS hAbove hLL =>
+    GlobalTheory.T.expansion_of_numerics_model GlobalTheory.T.weylLattice_exact_exponent_block_cut GlobalTheory.ExpTie.numSt GlobalTheory.T.sum_expansion_statement
+      (GlobalTheory.T.model_statement_of_frame_galois hBS hCheb GlobalTheory.T.SmallStatement (GlobalTheory.T.FrameStatement GlobalTheory.T.SmallStatement)
+        (GlobalTheory.T.galois_statement_of_small hCoh hTemp hHecke hCheb hDisc hGal hBC hBS hAbove hLL GlobalTheory.T.SmallStatement))
+end GlobalTheory.BigOn

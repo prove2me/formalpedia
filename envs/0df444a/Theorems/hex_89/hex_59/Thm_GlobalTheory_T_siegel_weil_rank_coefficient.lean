@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_59.Thm_GlobalTheory_T_siegel_weil_rank_coefficient
 -- name    : GlobalTheory.T.siegel_weil_rank_coefficient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:27:05.864192+00:00
 -- url     : https://prove2.me/theorems/895998d9-95fa-54e8-9614-8427671c1f4e

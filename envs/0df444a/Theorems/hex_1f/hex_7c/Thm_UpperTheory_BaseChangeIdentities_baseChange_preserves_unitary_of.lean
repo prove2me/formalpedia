@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_7c.Thm_UpperTheory_BaseChangeIdentities_baseChange_preserves_unitary_of
 -- name    : UpperTheory.BaseChangeIdentities.baseChange_preserves_unitary_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:41.452236+00:00
 -- url     : https://prove2.me/theorems/1f7cca31-50b8-5720-8b99-c9a8b1d5301b

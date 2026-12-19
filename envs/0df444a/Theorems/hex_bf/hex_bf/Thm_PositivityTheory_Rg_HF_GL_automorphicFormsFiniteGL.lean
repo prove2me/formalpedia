@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_bf.Thm_PositivityTheory_Rg_HF_GL_automorphicFormsFiniteGL
 -- name    : PositivityTheory.Rg.HF.GL.automorphicFormsFiniteGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:38:27.211482+00:00
 -- url     : https://prove2.me/theorems/bfbf0aca-b56e-547f-86e1-679825e9dcee

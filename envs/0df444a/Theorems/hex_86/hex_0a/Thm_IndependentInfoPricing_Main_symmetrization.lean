@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_0a.Thm_IndependentInfoPricing_Main_symmetrization
 -- name    : IndependentInfoPricing.Main.symmetrization
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:32:11.159706+00:00
 -- url     : https://prove2.me/theorems/860a9031-ac6b-4df1-a82a-f0f5126e3d9b

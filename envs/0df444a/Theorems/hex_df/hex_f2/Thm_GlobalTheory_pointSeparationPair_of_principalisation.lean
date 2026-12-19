@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f2.Thm_GlobalTheory_pointSeparationPair_of_principalisation
 -- name    : GlobalTheory.pointSeparationPair_of_principalisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T04:30:26.863594+00:00
 -- url     : https://prove2.me/theorems/dff23a50-a321-5e48-aa2e-a62215e2c9a0

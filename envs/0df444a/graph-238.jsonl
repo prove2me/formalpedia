@@ -77608,7 +77608,7 @@
 {"parent": "SutterCapApprox.lemma_3_10", "child": "SutterCapApprox_Basic", "via": ["statement"]}
 {"parent": "SutterCapApprox.lemma_3_10", "child": "SutterCapApprox_Algorithms", "via": ["statement"]}
 {"parent": "SutterCapApprox.lemma_3_10", "child": "SuperaddPerm_QuantumBasics", "via": ["statement"]}
-{"parent": "SutterCapApprox.lemma_3_10", "child": "SutterCapApprox_Continuous", "via": ["statement"]}
+{"parent": "SutterCapApprox.lemma_3_10", "child": "SutterCapApprox_Continuous", "via": ["solution", "statement"]}
 {"parent": "SutterCapApprox.lemma_3_10", "child": "SutterCapApprox_Discrete", "via": ["statement"]}
 {"parent": "CollectivityEntanglement.proposition_12", "child": "CollectivityEntanglement_Induction", "via": ["statement"]}
 {"parent": "BHPRindler.qp_eq_ea_complement", "child": "BHPRindler_Capacities", "via": ["statement"]}
@@ -78978,8 +78978,8 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4072", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "WitnessExpansion.lemma_2", "child": "WitnessExpansion_Framework", "via": ["solution", "statement"]}
 {"parent": "MayersUSQC.proposition_4", "child": "MayersUSQC_Protocol", "via": ["solution", "statement"]}
-{"parent": "InteractionPictureSim.lemma_5", "child": "InteractionPictureSim_Dyson", "via": ["statement"]}
-{"parent": "InteractionPictureSim.lemma_5", "child": "InteractionPictureSim_RiemannSum", "via": ["statement"]}
+{"parent": "InteractionPictureSim.lemma_5", "child": "InteractionPictureSim_Dyson", "via": ["solution", "statement"]}
+{"parent": "InteractionPictureSim.lemma_5", "child": "InteractionPictureSim_RiemannSum", "via": ["solution", "statement"]}
 {"parent": "SymBreakQGT.lemma_A_1", "child": "SymBreakQGT_Basic", "via": ["statement"]}
 {"parent": "SymBreakQGT.lemma_A_1", "child": "SymBreakQGT_MetricQGT", "via": ["solution", "statement"]}
 {"parent": "ShafarevichVarieties_ProjectiveVarieties_GeneralTypeCase_Isomorphic", "child": "ShafarevichVarieties_ProjectiveVarieties_BirationalCase_IsFunctionField", "via": ["statement"]}
@@ -79188,7 +79188,7 @@
 {"parent": "MeloNoisyFermion.program1_bose", "child": "FermiCap_Gaussian_Majorana", "via": ["statement"]}
 {"parent": "MeloNoisyFermion.program1_bose", "child": "MeloNoisyFermion_Extension", "via": ["statement"]}
 {"parent": "SutterCapApprox.claim_F_3", "child": "ShadowTomography_QuantumLB_vnEntropy", "via": ["statement"]}
-{"parent": "SutterCapApprox.claim_F_3", "child": "SutterCapApprox_Basic", "via": ["statement"]}
+{"parent": "SutterCapApprox.claim_F_3", "child": "SutterCapApprox_Basic", "via": ["solution", "statement"]}
 {"parent": "SutterCapApprox.claim_F_3", "child": "SutterCapApprox_Algorithms", "via": ["statement"]}
 {"parent": "SutterCapApprox.claim_F_3", "child": "SuperaddPerm_QuantumBasics", "via": ["statement"]}
 {"parent": "SutterCapApprox.claim_F_3", "child": "SutterCapApprox_Continuous", "via": ["statement"]}
@@ -80356,7 +80356,7 @@
 {"parent": "CovariantLearning.theorem_15", "child": "CovariantLearning_SchurWeyl", "via": ["statement"]}
 {"parent": "SutterCapApprox.claim_G_1", "child": "ShadowTomography_QuantumLB_vnEntropy", "via": ["statement"]}
 {"parent": "SutterCapApprox.claim_G_1", "child": "SutterCapApprox_Basic", "via": ["statement"]}
-{"parent": "SutterCapApprox.claim_G_1", "child": "SutterCapApprox_HolevoEncoder", "via": ["statement"]}
+{"parent": "SutterCapApprox.claim_G_1", "child": "SutterCapApprox_HolevoEncoder", "via": ["solution", "statement"]}
 {"parent": "SutterCapApprox.claim_G_1", "child": "SuperaddPerm_QuantumBasics", "via": ["statement"]}
 {"parent": "SutterCapApprox.claim_G_1", "child": "WildeQIT_EntBreaking_IsQuantumChannel", "via": ["statement"]}
 {"parent": "SutterCapApprox.claim_G_1", "child": "SutterCapApprox_Continuous", "via": ["statement"]}
@@ -83532,7 +83532,7 @@
 {"parent": "SutterCapApprox.claim_F_2", "child": "ShadowTomography_QuantumLB_vnEntropy", "via": ["statement"]}
 {"parent": "SutterCapApprox.claim_F_2", "child": "SutterCapApprox_Basic", "via": ["statement"]}
 {"parent": "SutterCapApprox.claim_F_2", "child": "SutterCapApprox_HolevoEncoder", "via": ["statement"]}
-{"parent": "SutterCapApprox.claim_F_2", "child": "SuperaddPerm_QuantumBasics", "via": ["statement"]}
+{"parent": "SutterCapApprox.claim_F_2", "child": "SuperaddPerm_QuantumBasics", "via": ["solution", "statement"]}
 {"parent": "SutterCapApprox.claim_F_2", "child": "WildeQIT_EntBreaking_IsQuantumChannel", "via": ["statement"]}
 {"parent": "SutterCapApprox.claim_F_2", "child": "SutterCapApprox_Continuous", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4123", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -89877,16 +89877,16 @@
 {"parent": "GlobalTheory.Mem.Col2.TopPtModel.prV_of_adAt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TwistPrimesAwayLevelAndTypePrimes", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TopPtModel.prV_of_adAt", "child": "Formalism.L2.Pj.OverLa.bc", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PowMemArithmeticSubgroupOfStabilizer", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OneAddSmulVecMulVecMulVec", "via": ["statement"]}
-{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeil_ArchimedeanSiegelWeil_PlaceIntegrals_BlockCoefficientLocalGlobalFactorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeil_ArchimedeanSiegelWeil_PlaceIntegrals_BlockCoefficientLocalGlobalFactor", "via": ["statement"]}
-{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TrMMemFramesEIff", "via": ["statement"]}
-{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "GlobalTheory.CompanionTheory.WeilSiegel.Frame.hermE_symm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "GlobalTheory.Published.HeckeTateFunctionalEquation.cm", "via": ["statement"]}
+{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeil_ArchimedeanSiegelWeil_PlaceIntegrals_BlockCoefficientLocalGlobalFactorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeil_ArchimedeanSiegelWeil_PlaceIntegrals_BlockCoefficientLocalGlobalFactor", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TrMMemFramesEIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "GlobalTheory.CompanionTheory.WeilSiegel.Frame.hermE_symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.block_coefficient_local_global_factor", "child": "GlobalTheory.Published.HeckeTateFunctionalEquation.cm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShFam.KeyRel.evR_sameLie", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MonoSpMapRingOfIntegersAlt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShFam.KeyRel.evR_sameLie", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ExistsUnitGramFrameBorelChange", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShFam.KeyRel.evR_sameLie", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SectionInvariantFrameFunction", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_8e.Thm_GlobalTheory_row_hServ_of_link
 -- name    : GlobalTheory.row_hServ_of_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T18:53:32.533078+00:00
 -- url     : https://prove2.me/theorems/b68ec65d-66bf-56c7-a38e-b8442cc8246b

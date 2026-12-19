@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_34.Thm_UpperTheory_V_Hi_Up_main
 -- name    : UpperTheory.V.Hi.Up.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T17:37:23.327189+00:00
 -- url     : https://prove2.me/theorems/45348a00-0e92-55cf-9fa6-ce5124395c2a

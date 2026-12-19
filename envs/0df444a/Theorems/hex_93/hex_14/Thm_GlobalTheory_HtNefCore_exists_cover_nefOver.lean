@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_14.Thm_GlobalTheory_HtNefCore_exists_cover_nefOver
 -- name    : GlobalTheory.HtNefCore.exists_cover_nefOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T07:10:14.481302+00:00
 -- url     : https://prove2.me/theorems/93141e8b-b8d7-57f4-b48d-9e65fabe3cec

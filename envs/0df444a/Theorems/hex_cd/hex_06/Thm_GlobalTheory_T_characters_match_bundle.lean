@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_06.Thm_GlobalTheory_T_characters_match_bundle
 -- name    : GlobalTheory.T.characters_match_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:00:12.138695+00:00
 -- url     : https://prove2.me/theorems/cd06f1e4-01f9-57e2-bff9-98e697015884

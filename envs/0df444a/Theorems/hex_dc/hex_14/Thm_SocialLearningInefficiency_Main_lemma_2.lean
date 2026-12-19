@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_14.Thm_SocialLearningInefficiency_Main_lemma_2
 -- name    : SocialLearningInefficiency.Main.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T18:06:17.458668+00:00
 -- url     : https://prove2.me/theorems/dc14a39c-cc1d-546e-bd75-92d6765e049e

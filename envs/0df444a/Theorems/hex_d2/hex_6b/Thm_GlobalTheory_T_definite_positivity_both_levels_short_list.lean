@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_6b.Thm_GlobalTheory_T_definite_positivity_both_levels_short_list
 -- name    : GlobalTheory.T.definite_positivity_both_levels_short_list
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-17T23:19:56.462473+00:00
 -- url     : https://prove2.me/theorems/d26b5267-5362-5de7-9698-548e9f68c257

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_7e.Thm_GlobalTheory_Closing3_primRows3_typesSep3
 -- name    : GlobalTheory.Closing3.primRows3_typesSep3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T03:37:46.546271+00:00
 -- url     : https://prove2.me/theorems/ee7ebb1e-3297-5dbf-acdb-0f443b6e551d

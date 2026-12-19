@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_aa.Thm_GroundTheory_PAdicHodge_ACris_not_forall_galB_sub_eq_neg_kummerC
 -- name    : GroundTheory.PAdicHodge.ACris.not_forall_galB_sub_eq_neg_kummerC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:07:34.543096+00:00
 -- url     : https://prove2.me/theorems/c5aadc48-f303-5570-a0c0-087525d86e51

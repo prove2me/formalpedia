@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c9.Thm_GlobalTheory_InterpCheck_model
 -- name    : GlobalTheory.InterpCheck.model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:14:50.574405+00:00
 -- url     : https://prove2.me/theorems/66c9d6d6-6477-5628-881e-92bac799616c

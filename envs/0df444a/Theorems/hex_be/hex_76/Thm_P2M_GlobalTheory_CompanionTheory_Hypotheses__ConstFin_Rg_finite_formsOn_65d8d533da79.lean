@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_76.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__ConstFin_Rg_finite_formsOn_65d8d533da79
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__ConstFin_Rg_finite_formsOn_65d8d533da79
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:14:12.217014+00:00
 -- url     : https://prove2.me/theorems/be762900-f5c2-51f6-b140-6c28f8512e99

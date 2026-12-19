@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_27.Thm_UpperTheory_Esk_holWC_of
 -- name    : UpperTheory.Esk.holWC_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T19:28:21.042046+00:00
 -- url     : https://prove2.me/theorems/c927e389-2df3-589f-a77a-12916eee0d87

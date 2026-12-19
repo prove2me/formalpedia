@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_72.Thm_GlobalTheory_T_exists_standardFormComparison_symmetricLevel_members
 -- name    : GlobalTheory.T.exists_standardFormComparison_symmetricLevel_members
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:36:48.317592+00:00
 -- url     : https://prove2.me/theorems/a1729d50-bd87-5039-9c51-13167afe954f

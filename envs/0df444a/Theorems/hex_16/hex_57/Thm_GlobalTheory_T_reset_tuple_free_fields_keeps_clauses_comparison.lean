@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_57.Thm_GlobalTheory_T_reset_tuple_free_fields_keeps_clauses_comparison
 -- name    : GlobalTheory.T.reset_tuple_free_fields_keeps_clauses_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T13:40:18.523296+00:00
 -- url     : https://prove2.me/theorems/16571025-ea83-5f52-a903-3a5e8654bdc3

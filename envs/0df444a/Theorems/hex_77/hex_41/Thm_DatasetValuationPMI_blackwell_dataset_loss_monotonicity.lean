@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_41.Thm_DatasetValuationPMI_blackwell_dataset_loss_monotonicity
 -- name    : DatasetValuationPMI.blackwell_dataset_loss_monotonicity
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-18T16:25:48.115162+00:00
 -- url     : https://prove2.me/theorems/77412412-0eaa-5067-9382-f3a1c57bd4ef

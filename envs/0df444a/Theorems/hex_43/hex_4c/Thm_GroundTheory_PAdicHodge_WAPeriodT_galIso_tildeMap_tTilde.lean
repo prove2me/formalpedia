@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_4c.Thm_GroundTheory_PAdicHodge_WAPeriodT_galIso_tildeMap_tTilde
 -- name    : GroundTheory.PAdicHodge.WAPeriodT.galIso_tildeMap_tTilde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-19T00:02:39.638552+00:00
 -- url     : https://prove2.me/theorems/434c0867-ffce-5876-9334-e6b8032fff08

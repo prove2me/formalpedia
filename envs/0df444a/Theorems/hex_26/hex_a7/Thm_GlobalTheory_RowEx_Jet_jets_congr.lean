@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a7.Thm_GlobalTheory_RowEx_Jet_jets_congr
 -- name    : GlobalTheory.RowEx.Jet.jets_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:49:29.43009+00:00
 -- url     : https://prove2.me/theorems/26a7e951-ce6b-5ea7-8dc2-daf724b9fa0b

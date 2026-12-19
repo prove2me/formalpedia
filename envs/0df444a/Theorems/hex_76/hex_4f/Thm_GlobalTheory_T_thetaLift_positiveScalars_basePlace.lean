@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_4f.Thm_GlobalTheory_T_thetaLift_positiveScalars_basePlace
 -- name    : GlobalTheory.T.thetaLift_positiveScalars_basePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T00:22:11.163644+00:00
 -- url     : https://prove2.me/theorems/764f1411-b99d-55b6-8344-2de00bef698c

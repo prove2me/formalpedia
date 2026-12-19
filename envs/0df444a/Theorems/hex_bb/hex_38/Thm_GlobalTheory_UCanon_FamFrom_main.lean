@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_38.Thm_GlobalTheory_UCanon_FamFrom_main
 -- name    : GlobalTheory.UCanon.FamFrom.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T04:59:36.405997+00:00
 -- url     : https://prove2.me/theorems/bb38cec6-54b5-5d83-bc3f-d73222eda715

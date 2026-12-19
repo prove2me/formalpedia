@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b2.Thm_GroundTheory_PAdicHodge_ACris_gal_smul_logTeich_eq
 -- name    : GroundTheory.PAdicHodge.ACris.gal_smul_logTeich_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:20:46.25332+00:00
 -- url     : https://prove2.me/theorems/62b2f0f8-b2ef-5a98-8042-36686da43d33

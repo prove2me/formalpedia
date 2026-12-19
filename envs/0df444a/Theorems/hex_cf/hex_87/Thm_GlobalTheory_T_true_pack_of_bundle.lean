@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_87.Thm_GlobalTheory_T_true_pack_of_bundle
 -- name    : GlobalTheory.T.true_pack_of_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:38:50.059019+00:00
 -- url     : https://prove2.me/theorems/cf87e2d4-c2ba-5007-95ba-d8f8b65ed058

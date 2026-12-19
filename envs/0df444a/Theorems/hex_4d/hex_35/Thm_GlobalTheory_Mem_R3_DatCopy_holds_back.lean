@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_35.Thm_GlobalTheory_Mem_R3_DatCopy_holds_back
 -- name    : GlobalTheory.Mem.R3.DatCopy.holds_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T23:47:14.062301+00:00
 -- url     : https://prove2.me/theorems/4d3599c1-a30f-5a93-a182-c0dcb91dbb50

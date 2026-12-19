@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_16.Thm_GlobalTheory_PairStep_logCanonicalCut_two_points
 -- name    : GlobalTheory.PairStep.logCanonicalCut_two_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T01:55:37.608711+00:00
 -- url     : https://prove2.me/theorems/cf1694d4-fd78-5260-a97b-99ce87730e67

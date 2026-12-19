@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_13.Thm_UniformKIV_gaussian_norm_lower_asymptotic
 -- name    : UniformKIV.gaussian_norm_lower_asymptotic
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T23:53:22.696927+00:00
 -- url     : https://prove2.me/theorems/511377ef-da8a-5c72-b434-c9c2cf86a345

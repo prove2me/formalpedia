@@ -25,7 +25,7 @@
 --
 --   Formalization Note. Natural-number subtraction is truncated. Named functions, index embeddings and field projections use their exact imported definitions.
 -- source:
---   New frozen formal source /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/phase_lock/BirkhoffCostSelection.lean, lines 11-41, SHA-256 a2f6359892d5400364cd29a8958d0d74baaf3997b29ce18a08afbb424f2f813a. The source manifest pins the author receipts and analytic provenance. This new code is not attributed to the older public checkpoint. Shared canonical history and prefix interfaces. The phase26 and prefix-core19 frozen author manifests supply exact proof receipts and source provenance; no extension or new global U is included.
+--   New frozen formal source submission_sync/new_formal/phase_lock/BirkhoffCostSelection.lean, lines 11-41, SHA-256 a2f6359892d5400364cd29a8958d0d74baaf3997b29ce18a08afbb424f2f813a. The source manifest pins the author receipts and analytic provenance. This new code is not attributed to the older public checkpoint. Shared canonical history and prefix interfaces. The phase26 and prefix-core19 frozen author manifests supply exact proof receipts and source provenance; no extension or new global U is included.
 
 import Mathlib
 set_option autoImplicit false

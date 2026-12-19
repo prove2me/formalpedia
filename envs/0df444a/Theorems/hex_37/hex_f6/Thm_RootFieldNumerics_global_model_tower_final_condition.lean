@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f6.Thm_RootFieldNumerics_global_model_tower_final_condition
 -- name    : RootFieldNumerics.global_model_tower_final_condition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:38.957907+00:00
 -- url     : https://prove2.me/theorems/37f66310-766c-5926-bf3d-3acfab1d3a14

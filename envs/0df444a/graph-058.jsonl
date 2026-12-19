@@ -97458,7 +97458,7 @@
 {"parent": "GlobalTheory.T.cocycle_eq_log_cyclotomic_smul_add_coboundary", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_HTBasis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.cocycle_eq_log_cyclotomic_smul_add_coboundary", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_H1BallCocycleLogCyclotomic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.cocycle_eq_log_cyclotomic_smul_add_coboundary", "child": "Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.cocycle_eq_log_cyclotomic_smul_add_coboundary", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.T.cocycle_eq_log_cyclotomic_smul_add_coboundary", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.cocycle_eq_log_cyclotomic_smul_add_coboundary", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ExpStar", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.cocycle_eq_log_cyclotomic_smul_add_coboundary", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_H1BallCocycleLogCyclotomicStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnderMap.act_of_generators", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FormallyUnramifiedMulInvertibleInteger", "via": ["solution", "statement"]}

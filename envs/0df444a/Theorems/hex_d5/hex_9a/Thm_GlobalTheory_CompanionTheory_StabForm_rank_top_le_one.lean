@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_9a.Thm_GlobalTheory_CompanionTheory_StabForm_rank_top_le_one
 -- name    : GlobalTheory.CompanionTheory.StabForm.rank_top_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:38:10.840105+00:00
 -- url     : https://prove2.me/theorems/d59a4990-0400-51a0-93af-be897113bfc9

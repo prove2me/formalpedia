@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_ab.Thm_QAlgorithms_Papers_Independent_Intakethird100_P09_threshold_protocol_aborts
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P09.threshold_protocol_aborts
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T04:45:20.238042+00:00
 -- url     : https://prove2.me/theorems/27abace6-8bc0-40ae-879c-2fd0d627a879

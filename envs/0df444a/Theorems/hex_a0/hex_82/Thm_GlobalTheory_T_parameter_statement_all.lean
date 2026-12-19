@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_82.Thm_GlobalTheory_T_parameter_statement_all
 -- name    : GlobalTheory.T.parameter_statement_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:54:28.688333+00:00
 -- url     : https://prove2.me/theorems/a08283c3-d87b-5735-bcbe-cfc204055672

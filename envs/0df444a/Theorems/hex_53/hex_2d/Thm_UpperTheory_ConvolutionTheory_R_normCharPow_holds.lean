@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_2d.Thm_UpperTheory_ConvolutionTheory_R_normCharPow_holds
 -- name    : UpperTheory.ConvolutionTheory.R.normCharPow_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T19:32:42.143376+00:00
 -- url     : https://prove2.me/theorems/532d8f07-d1dd-57c9-9662-cab7a52e9e91

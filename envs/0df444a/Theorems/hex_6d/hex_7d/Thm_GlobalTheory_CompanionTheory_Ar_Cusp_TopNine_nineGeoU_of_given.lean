@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_7d.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_TopNine_nineGeoU_of_given
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.TopNine.nineGeoU_of_given
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:51:19.990317+00:00
 -- url     : https://prove2.me/theorems/6d7d786a-38f4-5f9e-a4ef-0033e6e83a93

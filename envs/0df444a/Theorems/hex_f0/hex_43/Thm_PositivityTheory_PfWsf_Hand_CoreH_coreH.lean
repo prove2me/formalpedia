@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_43.Thm_PositivityTheory_PfWsf_Hand_CoreH_coreH
 -- name    : PositivityTheory.PfWsf.Hand.CoreH.coreH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:31:09.523737+00:00
 -- url     : https://prove2.me/theorems/f0430cdd-7cac-5be6-9ea5-aec6b0167831

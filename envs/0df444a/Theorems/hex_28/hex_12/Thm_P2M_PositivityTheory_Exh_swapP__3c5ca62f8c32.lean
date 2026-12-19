@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_12.Thm_P2M_PositivityTheory_Exh_swapP__3c5ca62f8c32
 -- name    : P2M_PositivityTheory_Exh_swapP__3c5ca62f8c32
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:52:11.944731+00:00
 -- url     : https://prove2.me/theorems/2812f24b-9ff4-53f4-a4b1-4ce9cd118c5a

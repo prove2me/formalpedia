@@ -1,0 +1,108 @@
+-- Prove2me | solution 1 for GlobalTheory.BigTop.Fun.Close.lcLeOfCloud
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-19T07:11:59.970485+00:00
+-- url     : https://prove2.me/submissions/3c00c780-8b63-42cf-9c1a-77339e708680
+
+import Mathlib
+import Definitions.hex_3b.hex_4f.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_SizeAt
+import Definitions.hex_a8.hex_8b.Def_Development_AbelianVarietyTheory_Definitions_Divisors_TieTest
+import Definitions.hex_82.hex_5c.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_NormSmall
+import Definitions.hex_ea.hex_c6.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_ToricSymbols
+import Definitions.hex_cf.hex_00.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique
+import Definitions.hex_07.hex_2d.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_InfClassAt
+import Definitions.hex_f1.hex_51.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_DictAt
+import Definitions.hex_bc.hex_e7.Def_Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm
+import Definitions.hex_85.hex_c5.Def_Development_AbelianVarietyTheory_Statements_HeckeThetaIntegrals_StepUnfold
+import Definitions.hex_69.hex_84.Def_Development_AbelianVarietyTheory_Statements_HeckeThetaIntegrals_ThetaIntegralsAgree
+import Definitions.hex_05.hex_20.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels
+import Definitions.hex_ef.hex_77.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_CuspAlongSmoothRows
+import Definitions.hex_a2.hex_13.Def_Development_AbelianVarietyTheory_Definitions_Divisors_MatchingOfParts
+import Definitions.hex_53.hex_69.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_VpBounds
+import Definitions.hex_6a.hex_9c.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_LatticeNormTransport
+import Definitions.hex_a4.hex_a4.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_ZetaValueIdeals
+import Definitions.hex_aa.hex_3c.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HeckeFunctionalEquationAbs_56207734e1ed91e8
+import Definitions.hex_d3.hex_31.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_LevelPlusSubgroup
+import Definitions.hex_7a.hex_f3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedTransport
+import Definitions.hex_b7.hex_9c.Def_Development_AbelianVarietyTheory_Definitions_Divisors_TwistedPlaceChoiceLiesOverPair
+import Definitions.hex_7a.hex_f3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedTransport
+import Definitions.hex_23.hex_71.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ThetaJetClassSumArchimedeanBoundOfCmTheta
+import Definitions.hex_f4.hex_5d.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_CmThetaNormBoundHypothesesSatisfiedStatement
+import Definitions.hex_46.hex_65.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ClassSumDenominatorBoundOfCmThetaHypothesesStatement
+import Definitions.hex_e8.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_InjKOfSeparates
+import Definitions.hex_d0.hex_10.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LogDerivLOneBoundFamilyStatement
+import Definitions.hex_de.hex_6e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToricRatioConjugatesOfTransport
+import Definitions.hex_d9.hex_59.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToricRatioFamilyEstimateStatement
+import Definitions.hex_7d.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArchimedeanFittedIdentityStatement
+import Definitions.hex_92.hex_21.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BundleOfRows
+import Definitions.hex_3e.hex_ae.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DenominatorFittedIdentityStatement
+import Definitions.hex_45.hex_25.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RamifiedSumsFifthEstimateStatement
+import Definitions.hex_fc.hex_be.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RamifiedSumsSeventhEstimateStatement
+import Definitions.hex_31.hex_bb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolynomialDescentEstimateStatement
+import Definitions.hex_61.hex_9c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FieldDataExistenceOfSumsStatement
+import Definitions.hex_d9.hex_ec.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteAndAwayFormulaStatement
+import Definitions.hex_31.hex_9e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralityFittedIdentityStatement
+import Definitions.hex_a2.hex_a0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_InfinitePartIdentityStatement
+import Definitions.hex_f9.hex_4a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LambdaLowGivesFirstIdentityStatement
+import Definitions.hex_cb.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_KernelAtFittedPointsStatement
+import Definitions.hex_cd.hex_ad.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MultiplicityAtFittedPointsStatement
+import Definitions.hex_c7.hex_71.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapAtFittedPointsStatement
+import Definitions.hex_0f.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneSquareFittedIdentityStatement
+import Definitions.hex_15.hex_c6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ScalingFunctionBoundStatement
+import Definitions.hex_bc.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaBoundFittedIdentityStatement
+import Definitions.hex_31.hex_af.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeightOfSizeBoundStatement
+import Definitions.hex_16.hex_7c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SquareTopStatementsOfInputsStatement
+import Definitions.hex_f0.hex_ec.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SumSizeFiniteAwayInfiniteStatement
+import Definitions.hex_dd.hex_99.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaIntegralRowStatementsStatement
+import Definitions.hex_40.hex_ef.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SquareRatioInEmbeddingRangeStatement
+import Definitions.hex_74.hex_59.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SetAtOfSizeAtStatement
+import Definitions.hex_b2.hex_73.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SizeAtHoldsStatement
+import Definitions.hex_5c.hex_de.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_LiftsCuspidalOfFunctorialityStatement
+import Definitions.hex_95.hex_99.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ConvKWithRealAll
+import Definitions.hex_d4.hex_c6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ZetaDenominatorsFitFunction
+import Theorems.hex_2f.hex_bb.Thm_Formalism_CohomologicalDescent_Down_hL
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_08.hex_46.Thm_Formalism_FourierDecayAlt_P_Qx2_PolyFam_at
+import Theorems.hex_bc.hex_d4.Thm_Formalism_L2_Th1_D_b0
+import Theorems.hex_5d.hex_3c.Thm_Formalism_LFunctionChainParameters_PrimeWindowSizeBounds_Facts_b0
+import Theorems.hex_d8.hex_ff.Thm_GlobalTheory_AbLaw_SecKernel_Computes_refine
+import Theorems.hex_85.hex_1c.Thm_GlobalTheory_IndefiniteRowSideFullHecke_UnusedSlot36_NoCommonZero_at
+import Theorems.hex_ba.hex_76.Thm_GlobalTheory_IndefiniteRowSideFullHecke_WordMatrixSeminorms_ThetaGrowth_at
+import Theorems.hex_56.hex_58.Thm_GlobalTheory_ThetaUnfold_unfold
+import Theorems.hex_5f.hex_a0.Thm_GlobalTheory_UnfoldRat_unfold
+import Theorems.hex_29.hex_3e.Thm_GlobalTheory_ZH_TwSec_Cob_refine
+import Theorems.hex_e6.hex_00.Thm_GlobalTheory_ZJ_Core_Test_cl
+import Theorems.hex_95.hex_80.Thm_ReciprocityTheory_PGsh_a0
+import Theorems.hex_06.hex_18.Thm_ReciprocityTheory_PGsh_a1
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions NumberField Formalism.L2.Indef Formalism.L2.Indef.Tree GlobalTheory.BigTop GlobalTheory.BigTop.Fun
+noncomputable section
+open GlobalTheory GlobalTheory.BigTop GlobalTheory.BigTop.Fun GlobalTheory.BigTop.Fun.Close
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+namespace GlobalTheory.BigTop.Fun.Close
+theorem _root_.solution {K : Type} [Field K] [NumberField K] [StarRing K] {Bs : DefBase K} {Df : DefSide Bs}
+    (O : FunData K Df) (S : ℝ) (h0 : 0 ≤ S) (hcl : ∀ τ i, 0 ≤ O.cl τ i ∧ (O.cl τ i : ℝ) ≤ S) :
+    (O.Lc : ℝ) ≤ S := by
+  have hL : O.Lc ≤ ⌊S⌋₊ := by
+    unfold FunData.Lc
+    refine Finset.sup_le fun τ _ => ?_
+    rw [Nat.le_floor_iff h0]
+    obtain ⟨a0, a1⟩ := hcl τ 2
+    obtain ⟨b0, -⟩ := hcl τ O.k
+    have h : ((O.cl τ 2 - O.cl τ O.k).toNat : ℤ) ≤ O.cl τ 2 := by omega
+    have h' : (((O.cl τ 2 - O.cl τ O.k).toNat : ℤ) : ℝ) ≤ ((O.cl τ 2 : ℤ) : ℝ) := by exact_mod_cast h
+    push_cast at h'
+    linarith
+  calc (O.Lc : ℝ) ≤ (⌊S⌋₊ : ℝ) := by exact_mod_cast hL
+    _ ≤ S := Nat.floor_le h0
+end GlobalTheory.BigTop.Fun.Close

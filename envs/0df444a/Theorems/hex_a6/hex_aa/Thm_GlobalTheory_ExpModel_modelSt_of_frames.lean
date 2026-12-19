@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_aa.Thm_GlobalTheory_ExpModel_modelSt_of_frames
 -- name    : GlobalTheory.ExpModel.modelSt_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:11:04.505704+00:00
 -- url     : https://prove2.me/theorems/a6aa61d0-2ed1-5625-b475-2942119cebca

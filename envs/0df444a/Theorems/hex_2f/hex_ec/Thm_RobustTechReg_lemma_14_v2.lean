@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ec.Thm_RobustTechReg_lemma_14_v2
 -- name    : RobustTechReg.lemma_14_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T19:08:33.007741+00:00
 -- url     : https://prove2.me/theorems/2fec9ee6-f452-5cf4-8940-f7a6b44eadb5

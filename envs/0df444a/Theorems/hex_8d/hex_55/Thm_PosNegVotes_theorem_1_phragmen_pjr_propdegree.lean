@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_55.Thm_PosNegVotes_theorem_1_phragmen_pjr_propdegree
 -- name    : PosNegVotes.theorem_1_phragmen_pjr_propdegree
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:34:51.1797+00:00
 -- url     : https://prove2.me/theorems/8d55d7c1-b2f8-5d0c-b5f3-71fd6534a947

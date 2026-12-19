@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_1a.Thm_GlobalTheory_DefiniteBCGood_good_of_isSpehQuot
 -- name    : GlobalTheory.DefiniteBCGood.good_of_isSpehQuot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:04:31.551519+00:00
 -- url     : https://prove2.me/theorems/da1a1a69-4106-55c2-b85f-8929a39aa50d

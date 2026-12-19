@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_aa.Thm_GlobalTheory_Mem_KeepRef_exists_weak_keep
 -- name    : GlobalTheory.Mem.KeepRef.exists_weak_keep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T07:06:54.682941+00:00
 -- url     : https://prove2.me/theorems/74aa97e9-1d6d-5bbd-b58b-498b75a0b368

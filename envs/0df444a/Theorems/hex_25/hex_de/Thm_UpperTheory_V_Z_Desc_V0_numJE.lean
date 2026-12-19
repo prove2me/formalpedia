@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_de.Thm_UpperTheory_V_Z_Desc_V0_numJE
 -- name    : UpperTheory.V.Z.Desc.V0.numJE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T17:33:56.822855+00:00
 -- url     : https://prove2.me/theorems/25de216c-6ff1-5840-965b-1ff9d03a2bad

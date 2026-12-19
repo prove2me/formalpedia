@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_85.Thm_GroundTheory_Automorphic_CuspidalSpectrum_exists_cuspForm_of_isZKFinite
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspForm_of_isZKFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:22:19.664806+00:00
 -- url     : https://prove2.me/theorems/a885d2aa-7b6e-5395-8b35-fbbe511affc9

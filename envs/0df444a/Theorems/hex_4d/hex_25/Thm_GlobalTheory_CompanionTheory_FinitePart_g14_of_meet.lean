@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_25.Thm_GlobalTheory_CompanionTheory_FinitePart_g14_of_meet
 -- name    : GlobalTheory.CompanionTheory.FinitePart.g14_of_meet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:25:18.400115+00:00
 -- url     : https://prove2.me/theorems/4d253494-8cd6-5e49-91c3-747f4f303ce7

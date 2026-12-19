@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f5.Thm_GlobalTheory_CovHt_Link_approx_semipos_nefFib
 -- name    : GlobalTheory.CovHt.Link.approx_semipos_nefFib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T07:39:03.22274+00:00
 -- url     : https://prove2.me/theorems/97f5b72a-55ea-56b1-9cf3-01ab2934c090

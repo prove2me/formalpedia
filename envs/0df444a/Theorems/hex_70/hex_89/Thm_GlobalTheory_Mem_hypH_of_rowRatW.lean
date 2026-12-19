@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_89.Thm_GlobalTheory_Mem_hypH_of_rowRatW
 -- name    : GlobalTheory.Mem.hypH_of_rowRatW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T23:58:50.430012+00:00
 -- url     : https://prove2.me/theorems/708926a4-bac5-5fd2-aa39-7c98a9661563

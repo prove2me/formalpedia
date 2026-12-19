@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_3f.Thm_CuspFormAutomorphicBounds_automorphicFormsFiniteGL
 -- name    : CuspFormAutomorphicBounds.automorphicFormsFiniteGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:12:58.413732+00:00
 -- url     : https://prove2.me/theorems/353f9a84-087b-5a9e-a61e-3488b954700d

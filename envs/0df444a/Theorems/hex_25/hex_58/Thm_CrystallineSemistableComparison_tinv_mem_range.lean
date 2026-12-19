@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_58.Thm_CrystallineSemistableComparison_tinv_mem_range
 -- name    : CrystallineSemistableComparison.tinv_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:10:44.375501+00:00
 -- url     : https://prove2.me/theorems/2558a97e-90fc-5e64-8564-c7865d661648

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b2.Thm_GlobalTheory_TopVal_TwSet_levS_iff_cls
 -- name    : GlobalTheory.TopVal.TwSet.levS_iff_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:01:41.767364+00:00
 -- url     : https://prove2.me/theorems/6cb2b957-5469-54e1-9321-c0d1d7c6f791

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_6f.Thm_GlobalTheory_TwistedPlaceBound_closing
 -- name    : GlobalTheory.TwistedPlaceBound.closing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:23:12.366995+00:00
 -- url     : https://prove2.me/theorems/b96fa55e-dd12-537f-80cc-83fa4c02dec6

@@ -152,30 +152,30 @@
 {"parent": "MMSDelta2.Supplement.theorem_6_6", "child": "MMSDelta2_Supplement_numTypes", "via": ["statement"]}
 {"parent": "MMSDelta2.krentel_lexmaxsat", "child": "MMSDelta2_Delta2P", "via": ["statement"]}
 {"parent": "MMSDelta2.krentel_lexmaxsat", "child": "MMSDelta2_LexMaxSAT", "via": ["statement"]}
-{"parent": "MMSDelta2.lemma_5_1", "child": "MMSDelta2_KPW", "via": ["statement"]}
-{"parent": "MMSDelta2.lemma_5_2", "child": "MMSDelta2_KPW", "via": ["statement"]}
+{"parent": "MMSDelta2.lemma_5_1", "child": "MMSDelta2_KPW", "via": ["solution", "statement"]}
+{"parent": "MMSDelta2.lemma_5_2", "child": "MMSDelta2_KPW", "via": ["solution", "statement"]}
 {"parent": "MMSDelta2.lemma_7_1", "child": "MMSDelta2_Delta2P", "via": ["statement"]}
 {"parent": "MMSDelta2.lemma_7_1", "child": "MMSDelta2_FourPartition", "via": ["statement"]}
-{"parent": "MMSDelta2.lemma_7_10", "child": "MMSDelta2_HasMMSAllocation", "via": ["statement"]}
-{"parent": "MMSDelta2.lemma_7_10", "child": "MMSDelta2_buildInstance", "via": ["statement"]}
-{"parent": "MMSDelta2.lemma_7_11", "child": "MMSDelta2_HasMMSAllocation", "via": ["statement"]}
-{"parent": "MMSDelta2.lemma_7_11", "child": "MMSDelta2_buildInstance", "via": ["statement"]}
-{"parent": "MMSDelta2.lemma_7_12", "child": "MMSDelta2_HasMMSAllocation", "via": ["statement"]}
-{"parent": "MMSDelta2.lemma_7_12", "child": "MMSDelta2_buildInstance", "via": ["statement"]}
-{"parent": "MMSDelta2.lemma_7_13", "child": "MMSDelta2_HasMMSAllocation", "via": ["statement"]}
-{"parent": "MMSDelta2.lemma_7_13", "child": "MMSDelta2_buildInstance", "via": ["statement"]}
+{"parent": "MMSDelta2.lemma_7_10", "child": "MMSDelta2_HasMMSAllocation", "via": ["solution", "statement"]}
+{"parent": "MMSDelta2.lemma_7_10", "child": "MMSDelta2_buildInstance", "via": ["solution", "statement"]}
+{"parent": "MMSDelta2.lemma_7_11", "child": "MMSDelta2_HasMMSAllocation", "via": ["solution", "statement"]}
+{"parent": "MMSDelta2.lemma_7_11", "child": "MMSDelta2_buildInstance", "via": ["solution", "statement"]}
+{"parent": "MMSDelta2.lemma_7_12", "child": "MMSDelta2_HasMMSAllocation", "via": ["solution", "statement"]}
+{"parent": "MMSDelta2.lemma_7_12", "child": "MMSDelta2_buildInstance", "via": ["solution", "statement"]}
+{"parent": "MMSDelta2.lemma_7_13", "child": "MMSDelta2_HasMMSAllocation", "via": ["solution", "statement"]}
+{"parent": "MMSDelta2.lemma_7_13", "child": "MMSDelta2_buildInstance", "via": ["solution", "statement"]}
 {"parent": "MMSDelta2.lemma_7_14", "child": "CookPvsNP_defs", "via": ["statement"]}
 {"parent": "MMSDelta2.lemma_7_14", "child": "MMSDelta2_reduction", "via": ["statement"]}
-{"parent": "MMSDelta2.lemma_7_2", "child": "MMSDelta2_Parameters", "via": ["statement"]}
-{"parent": "MMSDelta2.lemma_7_9", "child": "MMSDelta2_HasMMSAllocation", "via": ["statement"]}
-{"parent": "MMSDelta2.lemma_7_9", "child": "MMSDelta2_buildInstance", "via": ["statement"]}
+{"parent": "MMSDelta2.lemma_7_2", "child": "MMSDelta2_Parameters", "via": ["solution", "statement"]}
+{"parent": "MMSDelta2.lemma_7_9", "child": "MMSDelta2_HasMMSAllocation", "via": ["solution", "statement"]}
+{"parent": "MMSDelta2.lemma_7_9", "child": "MMSDelta2_buildInstance", "via": ["solution", "statement"]}
 {"parent": "MMSDelta2.lemma_A_1", "child": "MMSDelta2_Delta2P", "via": ["statement"]}
 {"parent": "MMSDelta2.lemma_A_1", "child": "MMSDelta2_LexMaxSAT", "via": ["statement"]}
 {"parent": "MMSDelta2.lemma_A_2", "child": "MMSDelta2_Delta2P", "via": ["statement"]}
 {"parent": "MMSDelta2.lemma_A_2", "child": "MMSDelta2_LexMaxSAT", "via": ["statement"]}
 {"parent": "MMSDelta2.proposition_4_1", "child": "MMSDelta2_CircuitMMSLang", "via": ["statement"]}
 {"parent": "MMSDelta2.proposition_4_1", "child": "MMSDelta2_Delta2P", "via": ["statement"]}
-{"parent": "MMSDelta2.proposition_5_3", "child": "MMSDelta2_KPW", "via": ["statement"]}
+{"parent": "MMSDelta2.proposition_5_3", "child": "MMSDelta2_KPW", "via": ["solution", "statement"]}
 {"parent": "MMSDelta2.theorem_1_1", "child": "MMSDelta2_Delta2P", "via": ["statement"]}
 {"parent": "MMSDelta2.theorem_1_1", "child": "MMSDelta2_MMSLang", "via": ["statement"]}
 {"parent": "MMSDelta2_CircuitMMSLang", "child": "KarpLiptonOM_Circuit_eval", "via": ["statement"]}
@@ -27412,9 +27412,9 @@
 {"parent": "MatroidProphetKW.RankOne.tail_bound", "child": "MatroidProphetKW_RankOne_Setting", "via": ["solution", "statement"]}
 {"parent": "MatroidProphetKW.RankOne.tail_bound_max", "child": "MatroidProphetKW_RankOne_Setting", "via": ["solution", "statement"]}
 {"parent": "MatroidProphetKW.RankOne.upper_tail", "child": "MatroidProphetKW_RankOne_Setting", "via": ["solution", "statement"]}
-{"parent": "MatroidProphetKW.Single.eq_11", "child": "MatroidProphetKW_Single_Online", "via": ["statement"]}
-{"parent": "MatroidProphetKW.Single.eq_11", "child": "MatroidProphetKW_Single_Setting", "via": ["statement"]}
-{"parent": "MatroidProphetKW.Single.eq_12", "child": "MatroidProphetKW_Single_Setting", "via": ["statement"]}
+{"parent": "MatroidProphetKW.Single.eq_11", "child": "MatroidProphetKW_Single_Online", "via": ["solution", "statement"]}
+{"parent": "MatroidProphetKW.Single.eq_11", "child": "MatroidProphetKW_Single_Setting", "via": ["solution", "statement"]}
+{"parent": "MatroidProphetKW.Single.eq_12", "child": "MatroidProphetKW_Single_Setting", "via": ["solution", "statement"]}
 {"parent": "MatroidProphetKW.Single.identity_9_10", "child": "MatroidProphetKW_Single_Setting", "via": ["solution", "statement"]}
 {"parent": "MatroidProphetKW.Single.lemma_1_2", "child": "MatroidProphetKW_Single_Setting", "via": ["solution", "statement"]}
 {"parent": "MatroidProphetKW.Single.lemma_2", "child": "MatroidProphetKW_Single_Setting", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_cf.Thm_GlobalTheory_Mem_Top_Bl_MultQClose_multQ_prmR
 -- name    : GlobalTheory.Mem.Top.Bl.MultQClose.multQ_prmR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T23:57:22.910651+00:00
 -- url     : https://prove2.me/theorems/87cfcede-ac21-5808-adf7-98dc837b3e09

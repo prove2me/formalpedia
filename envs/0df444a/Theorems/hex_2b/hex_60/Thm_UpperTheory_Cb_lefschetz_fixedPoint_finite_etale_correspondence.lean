@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_60.Thm_UpperTheory_Cb_lefschetz_fixedPoint_finite_etale_correspondence
 -- name    : UpperTheory.Cb.lefschetz_fixedPoint_finite_etale_correspondence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T03:31:55.007622+00:00
 -- url     : https://prove2.me/theorems/2b604136-367e-50ef-a50e-34312a4c9678

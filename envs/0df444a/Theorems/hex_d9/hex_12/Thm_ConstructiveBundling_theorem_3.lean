@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_12.Thm_ConstructiveBundling_theorem_3
 -- name    : ConstructiveBundling.theorem_3
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:33:44.880487+00:00
 -- url     : https://prove2.me/theorems/d91291df-7dc9-5a7f-8841-31514353c1dc

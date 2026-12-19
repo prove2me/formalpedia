@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_31.Thm_CompanionTheory_Groth_GrothendieckPhiBijection_msupp_eq_of_isL
 -- name    : CompanionTheory.Groth.GrothendieckPhiBijection.msupp_eq_of_isL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:32:56.63572+00:00
 -- url     : https://prove2.me/theorems/653116ad-f1b0-5ddf-b829-56eb798ffbad

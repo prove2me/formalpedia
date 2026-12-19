@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_7d.Thm_IndependentInfoPricing_Main_Supplement_single_bound
 -- name    : IndependentInfoPricing.Main.Supplement.single_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T09:51:43.47157+00:00
 -- url     : https://prove2.me/theorems/e67de72e-2763-4934-9772-cab306377f60

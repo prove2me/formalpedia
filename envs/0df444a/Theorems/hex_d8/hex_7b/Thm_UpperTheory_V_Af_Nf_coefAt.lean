@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_7b.Thm_UpperTheory_V_Af_Nf_coefAt
 -- name    : UpperTheory.V.Af.Nf.coefAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T17:01:46.392813+00:00
 -- url     : https://prove2.me/theorems/d87b122f-fd00-541d-84f2-d0a2a6e6b41f

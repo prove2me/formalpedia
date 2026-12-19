@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d4.Thm_UpperTheory_V_Af_Rn_centChar
 -- name    : UpperTheory.V.Af.Rn.centChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T16:30:13.27793+00:00
 -- url     : https://prove2.me/theorems/cdd4fd21-797b-50cd-9093-aab56561443f

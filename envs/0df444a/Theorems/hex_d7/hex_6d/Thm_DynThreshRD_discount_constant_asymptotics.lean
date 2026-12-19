@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_6d.Thm_DynThreshRD_discount_constant_asymptotics
 -- name    : DynThreshRD.discount_constant_asymptotics
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:44:39.132046+00:00
 -- url     : https://prove2.me/theorems/d76d7639-3c62-5f2a-b283-017a1321cc9d

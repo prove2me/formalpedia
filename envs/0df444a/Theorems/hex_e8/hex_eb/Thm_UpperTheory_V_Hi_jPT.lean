@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_eb.Thm_UpperTheory_V_Hi_jPT
 -- name    : UpperTheory.V.Hi.jPT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T18:42:52.990487+00:00
 -- url     : https://prove2.me/theorems/e8eb3bd9-c8ae-5504-9a0a-163e44dc7f51

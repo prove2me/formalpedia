@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_78.Thm_PositivityTheory_Rg_BcB_F_Tail_PSc_sub_of_pow
 -- name    : PositivityTheory.Rg.BcB.F.Tail.PSc.sub_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:29:57.07788+00:00
 -- url     : https://prove2.me/theorems/ca78bfdf-61c1-5518-a7c6-bd0cfa472045

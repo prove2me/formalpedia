@@ -1,0 +1,48 @@
+-- Prove2me | Definitions.hex_59.hex_b9.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_ChernClassOnFlagPair
+-- name    : Development_AutomorphicSpectrum_Proofs_AlgebraProofs_ChernClassOnFlagPair
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-12-19T03:56:54.047261+00:00
+-- url     : https://prove2.me/theorems/59b9d8ab-5347-587c-aa3d-8ddb2b5e5879
+-- title:
+--   Chern Class On Flag Pair
+-- statement:
+--   Definitions and structural lemmas for Chern Class On Flag Pair, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/AlgebraProofs/ChernClassOnFlagPair.lean
+
+import Mathlib
+import Definitions.hex_0c.hex_2a.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinCkOnFlagPair
+import Definitions.hex_8a.hex_1e.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinPlainPolyPairNum
+import Definitions.hex_df.hex_b6.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinDivDiffExpansion
+import Definitions.hex_54.hex_64.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PPairNumberExpansionIndependence
+import Definitions.hex_aa.hex_2f.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinJoinPointNumbers
+import Definitions.hex_b0.hex_34.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinJoinPointFlagModel
+import Definitions.hex_4e.hex_66.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PJoinPointIdeal
+import Definitions.hex_7b.hex_e5.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PJoinDivCycle
+import Definitions.hex_76.hex_09.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PJoinVariety
+import Definitions.hex_02.hex_b3.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PJoinIntNum
+import Definitions.hex_61.hex_e3.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinPairNumJoinLeft
+import Definitions.hex_fc.hex_c0.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinFlagPairIff
+import Definitions.hex_06.hex_ea.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinJoinPointModel
+import Definitions.hex_4d.hex_2d.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinJoinPointVertDiv
+import Definitions.hex_be.hex_be.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_VerticalDivisorsCommuteStatement
+import Definitions.hex_45.hex_7e.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FlagModelValueIndependentStatement
+import Definitions.hex_7e.hex_b6.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FlagModelRootIndependentStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+noncomputable section
+namespace GlobalTheory.CompanionTheory.ChernFlagPairRootPolynomial
+open GroundTheory.Heights₂.Heights
+open GroundTheory.Heights₂.Heights.NumbersDVR
+open MvPolynomial
+end GlobalTheory.CompanionTheory.ChernFlagPairRootPolynomial
+
+

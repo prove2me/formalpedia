@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_4d.Thm_CrystallineSemistableComparison_HT_exists_isLift_of_etP
 -- name    : CrystallineSemistableComparison.HT.exists_isLift_of_etP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:41:14.500051+00:00
 -- url     : https://prove2.me/theorems/2a4d77d2-b0a4-57df-ad18-c7958789b450

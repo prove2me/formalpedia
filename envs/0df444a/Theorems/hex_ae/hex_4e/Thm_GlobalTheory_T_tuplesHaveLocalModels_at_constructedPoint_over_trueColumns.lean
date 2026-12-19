@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_4e.Thm_GlobalTheory_T_tuplesHaveLocalModels_at_constructedPoint_over_trueColumns
 -- name    : GlobalTheory.T.tuplesHaveLocalModels_at_constructedPoint_over_trueColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T15:14:04.30647+00:00
 -- url     : https://prove2.me/theorems/ae4e2045-ac92-5c63-80af-0e1331702d30

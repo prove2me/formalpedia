@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ef.Thm_GlobalTheory_T_exists_hub_data_family
 -- name    : GlobalTheory.T.exists_hub_data_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:48:27.117831+00:00
 -- url     : https://prove2.me/theorems/e8ef5e70-cdcc-5ad0-8936-755f74280be3

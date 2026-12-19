@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_f4.Thm_GlobalTheory_T_segment_rep_split_intertwiner
 -- name    : GlobalTheory.T.segment_rep_split_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:44:31.064732+00:00
 -- url     : https://prove2.me/theorems/94f482e0-b813-569c-9f02-c62b308ebeae

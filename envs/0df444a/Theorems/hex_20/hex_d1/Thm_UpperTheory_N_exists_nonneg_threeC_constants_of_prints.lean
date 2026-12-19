@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_d1.Thm_UpperTheory_N_exists_nonneg_threeC_constants_of_prints
 -- name    : UpperTheory.N.exists_nonneg_threeC_constants_of_prints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:34:37.6253+00:00
 -- url     : https://prove2.me/theorems/20d1930d-f561-5c18-9f92-8aedab8a5138

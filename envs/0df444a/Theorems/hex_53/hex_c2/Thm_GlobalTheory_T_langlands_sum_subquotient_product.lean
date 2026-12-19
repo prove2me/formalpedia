@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_c2.Thm_GlobalTheory_T_langlands_sum_subquotient_product
 -- name    : GlobalTheory.T.langlands_sum_subquotient_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:38:42.023408+00:00
 -- url     : https://prove2.me/theorems/53c22b62-3df1-52b5-8ccd-3e32704b892c

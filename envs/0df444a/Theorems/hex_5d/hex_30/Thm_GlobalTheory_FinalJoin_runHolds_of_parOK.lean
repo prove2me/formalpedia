@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_30.Thm_GlobalTheory_FinalJoin_runHolds_of_parOK
 -- name    : GlobalTheory.FinalJoin.runHolds_of_parOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T17:45:16.440768+00:00
 -- url     : https://prove2.me/theorems/5d30664f-1a38-54c8-80b8-6f282a1dfe8b

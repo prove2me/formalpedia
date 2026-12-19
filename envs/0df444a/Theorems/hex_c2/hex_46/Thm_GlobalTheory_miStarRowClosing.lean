@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_46.Thm_GlobalTheory_miStarRowClosing
 -- name    : GlobalTheory.miStarRowClosing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T09:34:26.335953+00:00
 -- url     : https://prove2.me/theorems/c246002a-f160-5476-aa01-3ce41ffbbdac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_0d.Thm_GlobalTheory_T_SmallStatement
 -- name    : GlobalTheory.T.SmallStatement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:58:32.183081+00:00
 -- url     : https://prove2.me/theorems/a10d69bb-7304-594b-a53b-8e59224e9d86

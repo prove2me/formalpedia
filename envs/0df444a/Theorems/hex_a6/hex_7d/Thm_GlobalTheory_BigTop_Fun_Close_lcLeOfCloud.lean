@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_7d.Thm_GlobalTheory_BigTop_Fun_Close_lcLeOfCloud
 -- name    : GlobalTheory.BigTop.Fun.Close.lcLeOfCloud
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T05:13:54.210818+00:00
 -- url     : https://prove2.me/theorems/a67d4b6c-7bde-581f-aeb8-5f58ab57fe06

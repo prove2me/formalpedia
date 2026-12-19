@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_96.Thm_UpperTheory_ConvolutionTheory_R_fibre_holds
 -- name    : UpperTheory.ConvolutionTheory.R.fibre_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T19:30:50.889952+00:00
 -- url     : https://prove2.me/theorems/df96f26f-9060-59fa-b3d4-50b51ca3b767

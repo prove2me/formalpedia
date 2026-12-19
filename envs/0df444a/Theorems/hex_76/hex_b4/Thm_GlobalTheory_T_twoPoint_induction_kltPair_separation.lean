@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_b4.Thm_GlobalTheory_T_twoPoint_induction_kltPair_separation
 -- name    : GlobalTheory.T.twoPoint_induction_kltPair_separation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T03:15:22.813754+00:00
 -- url     : https://prove2.me/theorems/76b4dc0e-58c3-5325-a2d6-5dfc84113501

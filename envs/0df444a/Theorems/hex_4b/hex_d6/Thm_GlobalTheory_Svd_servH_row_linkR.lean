@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_d6.Thm_GlobalTheory_Svd_servH_row_linkR
 -- name    : GlobalTheory.Svd.servH_row_linkR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T18:00:04.533054+00:00
 -- url     : https://prove2.me/theorems/4bd6bba2-0636-5576-9702-1c132e097fed

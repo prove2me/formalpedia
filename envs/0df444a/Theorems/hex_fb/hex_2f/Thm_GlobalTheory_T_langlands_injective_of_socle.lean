@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_2f.Thm_GlobalTheory_T_langlands_injective_of_socle
 -- name    : GlobalTheory.T.langlands_injective_of_socle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T10:58:43.099737+00:00
 -- url     : https://prove2.me/theorems/fb2f6694-5faf-50e6-be48-f9886fafa863

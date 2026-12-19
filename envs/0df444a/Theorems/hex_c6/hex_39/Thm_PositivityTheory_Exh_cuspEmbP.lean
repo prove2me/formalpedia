@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_39.Thm_PositivityTheory_Exh_cuspEmbP
 -- name    : PositivityTheory.Exh.cuspEmbP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:34:53.7762+00:00
 -- url     : https://prove2.me/theorems/c639f36d-8c27-5a63-9f4e-cecd3655787a

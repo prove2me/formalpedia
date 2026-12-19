@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_9d.Thm_GlobalTheory_ExpTie_lIncl_of_models
 -- name    : GlobalTheory.ExpTie.lIncl_of_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:48:28.48059+00:00
 -- url     : https://prove2.me/theorems/209dea59-ef5c-5740-8b45-e8d10f552808

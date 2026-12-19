@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_18.Thm_GlobalTheory_T_extra_bound_of_twisting_eigen_facts
 -- name    : GlobalTheory.T.extra_bound_of_twisting_eigen_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:34:49.198663+00:00
 -- url     : https://prove2.me/theorems/11188133-456f-577e-8d07-8019017bc0d0

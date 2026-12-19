@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_04.Thm_GalTw_GlobalTheory_RoadU_window
 -- name    : GalTw.GlobalTheory.RoadU.window
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:42:44.017087+00:00
 -- url     : https://prove2.me/theorems/79042a8d-d27d-5c96-b767-982adf5ffbbd

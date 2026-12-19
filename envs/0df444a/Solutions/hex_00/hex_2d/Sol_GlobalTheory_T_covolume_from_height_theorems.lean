@@ -1,0 +1,41 @@
+-- Prove2me | solution 1 for GlobalTheory.T.covolume_from_height_theorems
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-19T09:13:48.923068+00:00
+-- url     : https://prove2.me/submissions/9f4ceba2-782d-4eb3-a9da-3cc2646cfb8d
+
+import Mathlib
+import Definitions.hex_15.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CovolumeFromHeightTheorems
+import Definitions.hex_44.hex_5a.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsX
+import Definitions.hex_1d.hex_49.Def_Development_AbelianVarietyTheory_Definitions_Divisors_HypothesesX
+import Definitions.hex_a8.hex_33.Def_Development_AbelianVarietyTheory_Definitions_Divisors_HypothesesY
+import Definitions.hex_da.hex_d8.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__GreenCuspidalIff_7e75138a724f7143
+import Definitions.hex_12.hex_d1.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ToroidalCompactificationBis_b38c45fba9756034
+import Definitions.hex_67.hex_ce.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__InterNumDetNonposSplitTorus_5d88468f172fc0c3
+import Definitions.hex_52.hex_e7.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ScholzeWeinsteinB_b46feb887be11d09
+import Definitions.hex_f7.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf
+import Definitions.hex_8c.hex_f3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CovolXOfCovol
+import Definitions.hex_3a.hex_76.Def_Development_AbelianVarietyTheory_Definitions_Divisors_Hypotheses3
+import Definitions.hex_00.hex_8e.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SemiposAtOfPositive
+import Definitions.hex_59.hex_d7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CovolumeFromHeightTheoremsStatement
+import Theorems.hex_9e.hex_2c.Thm_Formalism_FourierDecayAlt_P_Qx6_HatData_Rep_apply
+import Theorems.hex_aa.hex_cf.Thm_Formalism_L2_Th1_A_Q1_first
+import Theorems.hex_f6.hex_83.Thm_GlobalTheory_AutMult_IsTensorMap_apply
+import Theorems.hex_e1.hex_02.Thm_GlobalTheory_CovTop_AllSteps_covolX_of_scholzeWeinstein
+import Theorems.hex_fe.hex_90.Thm_GlobalTheory_CuspRep_CuspSub_HasCentral_apply
+import Theorems.hex_37.hex_f3.Thm_GlobalTheory_DimPartsCompare_DimPartsAny_first
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.CovTop GlobalTheory.BigTop
+namespace _root_.GlobalTheory.T
+theorem _root_.solution : HypothesesXH → GlobalTheory.Published.ScholzeWeinsteinB → Hypotheses3 → GlobalTheory.CovHt.HypothesesH → GlobalTheory.CovHt.Known₂ → CovolX := by
+  first | exact @GlobalTheory.CovTop.AllSteps.covolX_of_scholzeWeinstein | exact GlobalTheory.CovTop.AllSteps.covolX_of_scholzeWeinstein | (intros; apply GlobalTheory.CovTop.AllSteps.covolX_of_scholzeWeinstein <;> assumption)
+end _root_.GlobalTheory.T

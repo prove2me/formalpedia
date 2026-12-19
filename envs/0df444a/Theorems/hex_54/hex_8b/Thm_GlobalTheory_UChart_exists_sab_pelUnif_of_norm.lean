@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_8b.Thm_GlobalTheory_UChart_exists_sab_pelUnif_of_norm
 -- name    : GlobalTheory.UChart.exists_sab_pelUnif_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T04:54:38.356627+00:00
 -- url     : https://prove2.me/theorems/548b9060-13f9-5b27-9f5f-d3c0a5e86b35

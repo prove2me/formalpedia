@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c3.Thm_GroundTheory_Arith_SchemeCoh_exists_formalK_le
 -- name    : GroundTheory.Arith.SchemeCoh.exists_formalK_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:20:35.535482+00:00
 -- url     : https://prove2.me/theorems/36c3e5e7-3317-5846-bba3-743589565c2d

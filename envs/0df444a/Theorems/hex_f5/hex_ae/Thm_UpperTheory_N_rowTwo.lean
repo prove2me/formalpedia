@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ae.Thm_UpperTheory_N_rowTwo
 -- name    : UpperTheory.N.rowTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:18:49.261812+00:00
 -- url     : https://prove2.me/theorems/f5ae598d-625f-5265-8d7c-332f0178959e

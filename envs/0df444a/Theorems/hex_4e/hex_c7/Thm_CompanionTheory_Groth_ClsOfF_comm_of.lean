@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c7.Thm_CompanionTheory_Groth_ClsOfF_comm_of
 -- name    : CompanionTheory.Groth.ClsOfF.comm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:55:47.517024+00:00
 -- url     : https://prove2.me/theorems/4ec7dff0-ecfb-5fa3-8fa7-e53f3df5515e

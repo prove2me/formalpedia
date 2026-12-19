@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_30.Thm_GlobalTheory_T_blockTypeVector_irreducible_splits_as_product
 -- name    : GlobalTheory.T.blockTypeVector_irreducible_splits_as_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:07:13.247525+00:00
 -- url     : https://prove2.me/theorems/5d30ff1f-c0fa-5ad0-8cc6-94ac5a8edc10

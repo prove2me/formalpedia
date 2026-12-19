@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_9b.Thm_DiscreteGroups_T1_G_oneEx_of_asc
 -- name    : DiscreteGroups.T1.G.oneEx_of_asc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T12:38:31.396871+00:00
 -- url     : https://prove2.me/theorems/959be392-9669-511e-bb5a-f7dc4790f13b

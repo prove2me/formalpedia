@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_a6.Thm_KalaiVempala_Lazy_grid_point_uniform
 -- name    : KalaiVempala.Lazy.grid_point_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T08:46:20.916694+00:00
 -- url     : https://prove2.me/theorems/79a6eb6d-6c74-416d-b616-f61bbd71ad64

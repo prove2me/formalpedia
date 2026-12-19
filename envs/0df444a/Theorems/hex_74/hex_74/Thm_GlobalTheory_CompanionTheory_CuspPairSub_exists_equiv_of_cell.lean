@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_74.Thm_GlobalTheory_CompanionTheory_CuspPairSub_exists_equiv_of_cell
 -- name    : GlobalTheory.CompanionTheory.CuspPairSub.exists_equiv_of_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:23:46.728136+00:00
 -- url     : https://prove2.me/theorems/74746a1e-f8cf-540a-aafd-7f0d3090db96

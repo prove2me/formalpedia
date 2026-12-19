@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_15.Thm_GalTw_GlobalTheory_SphUnr_hasSat_of_unlinked_unr
 -- name    : GalTw.GlobalTheory.SphUnr.hasSat_of_unlinked_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:59:38.329042+00:00
 -- url     : https://prove2.me/theorems/d5157215-ae1b-5f87-ae30-cb0b9b190cb6

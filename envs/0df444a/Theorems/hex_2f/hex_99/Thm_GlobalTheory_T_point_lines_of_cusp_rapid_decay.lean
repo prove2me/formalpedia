@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_99.Thm_GlobalTheory_T_point_lines_of_cusp_rapid_decay
 -- name    : GlobalTheory.T.point_lines_of_cusp_rapid_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:17:25.661518+00:00
 -- url     : https://prove2.me/theorems/2f99bc47-520d-5e68-a2cc-41bc6215177b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_18.Thm_GroundTheory_PAdicHodge_ACris_exists_eq_mul_periodTCris
 -- name    : GroundTheory.PAdicHodge.ACris.exists_eq_mul_periodTCris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:07:24.270138+00:00
 -- url     : https://prove2.me/theorems/7c184afd-ef67-5640-84a8-f4ac2730ee11

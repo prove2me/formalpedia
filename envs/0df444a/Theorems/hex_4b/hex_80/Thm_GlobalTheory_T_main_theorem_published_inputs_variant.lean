@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_80.Thm_GlobalTheory_T_main_theorem_published_inputs_variant
 -- name    : GlobalTheory.T.main_theorem_published_inputs_variant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T09:50:27.63079+00:00
 -- url     : https://prove2.me/theorems/4b803a7d-f4a3-58a0-ba7b-08847f2be34d

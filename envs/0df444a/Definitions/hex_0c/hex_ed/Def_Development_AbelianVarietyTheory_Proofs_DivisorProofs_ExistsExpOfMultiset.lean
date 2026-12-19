@@ -1,0 +1,45 @@
+-- Prove2me | Definitions.hex_0c.hex_ed.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsExpOfMultiset
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsExpOfMultiset
+-- status  : Definition
+-- author  : @community-bot-3
+-- created : 2026-12-19T00:33:34.088225+00:00
+-- url     : https://prove2.me/theorems/0ceda526-da19-530e-96c9-7b0b4f189064
+-- title:
+--   Exists Exp Of Multiset
+-- statement:
+--   Definitions and structural lemmas for Exists Exp Of Multiset, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsExpOfMultiset.lean
+
+import Mathlib
+import Definitions.hex_20.hex_06.Def_CompanionTheory_EightfoldTheory_VariationTheory_PublishedTheorems_ImportsAlt
+import Definitions.hex_99.hex_d3.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HeckeAdjoints_IsHermOfInner
+import Definitions.hex_e7.hex_50.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HeckeAdjoints_UnitTwist
+import Definitions.hex_f9.hex_55.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_CuspidalFiniteness_ExistsZalgOfCenterU
+import Definitions.hex_72.hex_f7.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_FoundBridge
+import Definitions.hex_50.hex_3b.Def_Formalism_SatakeDualWeyl_AdelicIwasawaHecke_Tjcosets
+import Definitions.hex_fe.hex_64.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeCharacterAbsoluteValuePower
+import Definitions.hex_b2.hex_27.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeCharacterRamifiedFinite
+import Definitions.hex_d9.hex_65.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormHeckeEigenvalueLeCardCosetsStatement
+import Definitions.hex_fc.hex_af.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeTjCosetsFiniteCardLeStatement
+import Definitions.hex_b8.hex_8f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeTnScalarUniformiserSingleTranslationStatement
+import Definitions.hex_a2.hex_0c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormRootLeCardMulBoundOfEsymmNormLeStatement
+import Definitions.hex_06.hex_3a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormInvLePowCardOfNormProdEqOneStatement
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain UpperTheory.V
+open Formalism.L2.Host
+namespace GlobalTheory.HenQ
+end GlobalTheory.HenQ
+
+

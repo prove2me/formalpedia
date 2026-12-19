@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_37.Thm_GroundTheory_PAdicHodge_ACris_eq_sum_kummerCocycle_of_sub_sum_eq
 -- name    : GroundTheory.PAdicHodge.ACris.eq_sum_kummerCocycle_of_sub_sum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:07:35.989139+00:00
 -- url     : https://prove2.me/theorems/863710ac-edb4-5b86-be21-1037faa6bcb3

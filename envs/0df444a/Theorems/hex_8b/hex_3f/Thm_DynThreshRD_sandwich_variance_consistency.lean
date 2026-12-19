@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_3f.Thm_DynThreshRD_sandwich_variance_consistency
 -- name    : DynThreshRD.sandwich_variance_consistency
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:46:25.69449+00:00
 -- url     : https://prove2.me/theorems/8b3f9143-d21b-5a38-9477-57f7f205d01f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_69.Thm_PolynomialPSM_cds_communication_328791035
 -- name    : PolynomialPSM.cds_communication_328791035
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-18T17:22:07.513327+00:00
 -- url     : https://prove2.me/theorems/3c690444-e2b6-5100-9844-c992fbecaf3b

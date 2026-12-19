@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_66.Thm_GlobalTheory_CompanionTheory_AdmDiscFin_admissible_discrete_spaces
 -- name    : GlobalTheory.CompanionTheory.AdmDiscFin.admissible_discrete_spaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:17:50.525149+00:00
 -- url     : https://prove2.me/theorems/01667546-e3a2-505b-b9e6-3840f5132eb1

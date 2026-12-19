@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_cf.Thm_CompanionTheory_RgGu_NR_rhoNuRhoReducibleC
 -- name    : CompanionTheory.RgGu.NR.rhoNuRhoReducibleC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:20:58.319923+00:00
 -- url     : https://prove2.me/theorems/95cfdf01-0d98-5451-9763-db7428b712fb

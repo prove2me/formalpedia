@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for PositivityTheory.AdelicQuotientData.jacquetShalikaRigidity
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-19T04:01:55.167307+00:00
+-- url     : https://prove2.me/submissions/6fcd3fc5-e799-4641-89ee-b870c386bddb
+
+import Definitions.hex_1a.hex_7d.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_RsPoleOfInputs
+import Definitions.hex_cd.hex_f7.Def_Development_WeilBound_CoreStatements_PublishedTheorems_SmoothVectorEstimates_ConvergenceEntriesGeneralLinearHolds
+import Definitions.hex_c4.hex_cc.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaBound_JacquetShalikaBound
+import Definitions.hex_4e.hex_cd.Def_Development_WeilBound_RepresentationTheoryGL_JacquetShalikaBounds_AbsoluteRigidity_CauchyAll
+import Definitions.hex_45.hex_69.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_JacquetShalikaRigidity
+import Theorems.hex_7c.hex_99.Thm_PositivityTheory_AdelicQuotientData_rsPole
+import Theorems.hex_af.hex_cc.Thm_Formalism_IndefR_Arith_NormTie_rigid
+import Theorems.hex_f6.hex_6f.Thm_GlobalTheory_MatchRigid_rigid
+import Theorems.hex_d7.hex_ce.Thm_GlobalTheory_PairingLevels_Rep_rigid
+import Theorems.hex_bb.hex_63.Thm_PositivityTheory_JacquetShalikaLocal_jacquetShalikaBound
+import Theorems.hex_27.hex_2a.Thm_PositivityTheory_RgJS_rigid
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.AdelicQuotientData
+open PositivityTheory.RgJS
+namespace PositivityTheory.AdelicQuotientData
+theorem _root_.solution : GlobalTheory.Published.JacquetShalikaRigidity := rigid rsPole JacquetShalikaLocal.jacquetShalikaBound
+end PositivityTheory.AdelicQuotientData

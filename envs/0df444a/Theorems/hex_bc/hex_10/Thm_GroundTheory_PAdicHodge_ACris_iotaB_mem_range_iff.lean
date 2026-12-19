@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_10.Thm_GroundTheory_PAdicHodge_ACris_iotaB_mem_range_iff
 -- name    : GroundTheory.PAdicHodge.ACris.iotaB_mem_range_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:13:59.521553+00:00
 -- url     : https://prove2.me/theorems/bc102d03-18ec-528e-94f8-56dc09f65276

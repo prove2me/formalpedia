@@ -1,0 +1,83 @@
+-- Prove2me | Definitions.hex_92.hex_43.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_JacobianTraceQuotients_CoreId
+-- name    : Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_JacobianTraceQuotients_CoreId
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-19T03:47:52.407372+00:00
+-- url     : https://prove2.me/theorems/92437905-31e0-5df8-89d3-161b5890b3a3
+-- title:
+--   Core Id
+-- statement:
+--   Definitions and structural lemmas for Core Id, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/JacobianTraceQuotients/CoreId.lean
+
+import Definitions.hex_91.hex_47.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_JacobianTraceQuotients_TraceQuot
+import Definitions.hex_1c.hex_ee.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_JacobianTraceQuotients_CasTrace
+import Definitions.hex_bb.hex_4a.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_JacobianTraceQuotients_DcosVol
+import Definitions.hex_7d.hex_a4.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_JacobianTraceQuotients_NormDom
+import Definitions.hex_76.hex_82.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_PowerMatchingTraces_CmpIso
+import Definitions.hex_12.hex_76.Def_Development_AutomorphicArithmetic_Foundations_Convolution_TraceSplitting_Places
+import Definitions.hex_6d.hex_f3.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_IrreducibleAdmissibleGL
+import Theorems.hex_fa.hex_92.Thm_CompanionTheory_LimBd_URep_UnitaryRep_IsEquivalent_refl
+import Theorems.hex_e6.hex_c3.Thm_Formalism_FourierDecayAlt_P_Mx6_PC_IsPolyS_id
+import Theorems.hex_2c.hex_d8.Thm_Formalism_L2_Col_SameAt_refl
+import Theorems.hex_96.hex_c9.Thm_Formalism_L2_NG_AlgWt_Iso_refl
+import Theorems.hex_75.hex_82.Thm_Formalism_L2_NG_IsoRep_refl
+import Theorems.hex_10.hex_ec.Thm_Formalism_L2_Th1_E_AnaSys_Rd_id
+import Theorems.hex_3d.hex_1c.Thm_Formalism_L2_Th1_F_TaylorWp_T_id
+import Theorems.hex_34.hex_d5.Thm_Formalism_MainNotions_PlaneGram_TwistData_SameBlockAlt_refl
+import Theorems.hex_cf.hex_ee.Thm_Formalism_MainNotions_Proposition5Numerics_IsMH_C
+import Theorems.hex_2e.hex_9a.Thm_GlobalTheory_AboveL_Near_refl
+import Theorems.hex_91.hex_c3.Thm_GlobalTheory_ArcQ_ThMul_refl
+import Theorems.hex_65.hex_48.Thm_GlobalTheory_AutMult_IsIsotypicAlg_refl
+import Theorems.hex_12.hex_e2.Thm_GlobalTheory_ChartCmp_JEq_refl
+import Theorems.hex_16.hex_c7.Thm_GlobalTheory_CompanionTheory_FinHeis_Implements_refl
+import Theorems.hex_54.hex_6c.Thm_GlobalTheory_CuspMult_IsFinIso_refl
+import Theorems.hex_32.hex_1a.Thm_GlobalTheory_EX_Pt_Same_refl
+import Theorems.hex_df.hex_e6.Thm_GlobalTheory_FrameGen_Rel_refl
+import Theorems.hex_d1.hex_18.Thm_GlobalTheory_FramedBaseChange_refl
+import Theorems.hex_7a.hex_5a.Thm_GlobalTheory_GaugeEx_HermMod_Scales_id
+import Theorems.hex_9c.hex_3a.Thm_GlobalTheory_GeoGraft_Keeps_refl
+import Theorems.hex_dd.hex_74.Thm_GlobalTheory_GradedPieces_Diag_refl
+import Theorems.hex_7a.hex_d4.Thm_GlobalTheory_HermLB_Isometric_refl
+import Theorems.hex_5b.hex_cf.Thm_GlobalTheory_IsGradedMap_id
+import Theorems.hex_80.hex_28.Thm_GlobalTheory_JetSer_Related_refl
+import Theorems.hex_13.hex_26.Thm_GlobalTheory_LocLanglands_PlaceIso_refl
+import Theorems.hex_92.hex_61.Thm_GlobalTheory_LocalQuad_HermClass_Congr_refl
+import Theorems.hex_7e.hex_6b.Thm_GlobalTheory_LvT_Shared_refl
+import Theorems.hex_e5.hex_27.Thm_GlobalTheory_Mem_SRe_SameCar_refl
+import Theorems.hex_1e.hex_71.Thm_GlobalTheory_OneFunctional_Iso_refl
+import Theorems.hex_b6.hex_e3.Thm_GlobalTheory_PairLift_ModelTr_refl
+import Theorems.hex_ba.hex_90.Thm_GlobalTheory_PolFibre_refl
+import Theorems.hex_ad.hex_8d.Thm_GlobalTheory_RowPar_Spec_Sub_refl
+import Theorems.hex_48.hex_2f.Thm_GlobalTheory_SS_FrobLB_Fix_id
+import Theorems.hex_0b.hex_a9.Thm_GlobalTheory_Serre_IsLinearPullback_id
+import Theorems.hex_51.hex_79.Thm_GlobalTheory_SmGL_IsSubquotient_refl
+import Theorems.hex_4c.hex_4a.Thm_GlobalTheory_ThetaAffineGlue_IsMap_id
+import Theorems.hex_e5.hex_65.Thm_GlobalTheory_TwistChoice_SameExport_refl
+import Theorems.hex_f3.hex_bb.Thm_GlobalTheory_TwistChoice_SameField_refl
+import Theorems.hex_61.hex_cb.Thm_GlobalTheory_UU_PullB_refl
+import Theorems.hex_7d.hex_23.Thm_GlobalTheory_Vert_VertDiv_IsIsom_refl
+import Theorems.hex_30.hex_56.Thm_GlobalTheory_ZM_TMap_refl
+import Theorems.hex_84.hex_48.Thm_GroundTheory_Automorphic_Parabolic_Refines_refl
+import Theorems.hex_b9.hex_f0.Thm_GroundTheory_Automorphic_Sobolev_IsLocal_id
+import Theorems.hex_20.hex_87.Thm_GroundTheory_Automorphic_Spherical_DomLE_refl
+import Theorems.hex_3d.hex_41.Thm_GroundTheory_Automorphic_UnitaryRep_IsEquivalent_refl
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory NumberField IsDedekindDomain Filter ValuativeRel
+open GroundTheory.Global GroundTheory.Global.SemiLocal
+open UpperTheory.ConvolutionTheory UpperTheory.ConvolutionTheory.C UpperTheory.ConvolutionTheory.Loc GlobalTheory.PRep GlobalTheory.CuspRep GlobalTheory.SmGL GlobalTheory.IndefiniteRowSideFullHecke.IwahoriDoubleCosets
+open UpperTheory.Gal.LocD UpperTheory.Gal.InertialTypesAlt.G UpperTheory.Gal.Join
+open scoped Classical
+theorem semi_refl {k V : Type} [Field k] {n : ℕ} [AddCommGroup V] [Module ℂ V] (π : Representation ℂ (GL (Fin n) k) V) :
+    Semi (RingEquiv.refl k) π LinearMap.id := fun _ _ => rfl
+
+

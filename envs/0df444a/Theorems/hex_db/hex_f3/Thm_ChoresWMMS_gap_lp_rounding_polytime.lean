@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f3.Thm_ChoresWMMS_gap_lp_rounding_polytime
 -- name    : ChoresWMMS.gap_lp_rounding_polytime
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T00:10:21.000522+00:00
 -- url     : https://prove2.me/theorems/dbf30aab-5266-5a3b-a6ae-df363558d193

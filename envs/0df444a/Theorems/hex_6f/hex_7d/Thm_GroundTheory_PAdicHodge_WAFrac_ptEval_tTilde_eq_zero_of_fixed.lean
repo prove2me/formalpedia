@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_7d.Thm_GroundTheory_PAdicHodge_WAFrac_ptEval_tTilde_eq_zero_of_fixed
 -- name    : GroundTheory.PAdicHodge.WAFrac.ptEval_tTilde_eq_zero_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-19T00:08:16.888551+00:00
 -- url     : https://prove2.me/theorems/6f7db479-7c95-5725-a348-579250344aac

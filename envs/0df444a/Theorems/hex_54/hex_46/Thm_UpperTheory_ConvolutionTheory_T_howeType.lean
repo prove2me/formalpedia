@@ -1,0 +1,51 @@
+-- Prove2me | Theorems.hex_54.hex_46.Thm_UpperTheory_ConvolutionTheory_T_howeType
+-- name    : UpperTheory.ConvolutionTheory.T.howeType
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-12-19T02:52:56.62477+00:00
+-- url     : https://prove2.me/theorems/5446953c-c0ec-5d21-a936-ebf6a6b7e8d4
+-- title:
+--   T: howe Type
+-- statement:
+--   The T construction uses the howe Type property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/TraceSplitting/HoweType.lean#L78-L120
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/TraceSplitting/HoweType.lean#L78-L120
+
+import Mathlib
+import Definitions.hex_94.hex_c6.Def_Development_AutomorphicArithmetic_Foundations_Convolution_TraceSplitting_NormCharSplit
+import Definitions.hex_86.hex_6b.Def_Development_AutomorphicArithmetic_Foundations_Convolution_IntegrableConvolution_LineRank
+import Definitions.hex_1f.hex_9b.Def_Development_AutomorphicArithmetic_Foundations_Convolution_PowerSumTraces_OccursBasics
+import Definitions.hex_78.hex_04.Def_Development_AutomorphicArithmetic_Foundations_Convolution_CentreSplitting_ExCusp
+import Definitions.hex_46.hex_81.Def_Development_AutomorphicArithmetic_Foundations_Convolution_CentreSplitting_LocIff
+import Definitions.hex_f8.hex_e0.Def_Development_AutomorphicArithmetic_Foundations_Convolution_PowerSumTraces_OccursIff
+import Definitions.hex_04.hex_85.Def_Development_AutomorphicArithmetic_Foundations_Convolution_TwistedLocalOrbits_HoweLine
+import Definitions.hex_30.hex_8a.Def_Development_AutomorphicArithmetic_Foundations_Convolution_TwistedLocalOrbits_BallSub
+import Definitions.hex_28.hex_0d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GL4HoweTheory_PsiInv
+import Definitions.hex_98.hex_bc.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GL4HoweTheory_GalIsom
+import Definitions.hex_e1.hex_7f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GL4HoweTheory_HoweGroup
+import Definitions.hex_12.hex_51.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GL4HoweTheory_HoweChar
+import Definitions.hex_a4.hex_8f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GL4HoweTheory_HoweBall
+import Definitions.hex_ea.hex_1c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_OrbitalIntegrals_TwistedOrbitalIntegrals_PlaceData
+import Definitions.hex_4c.hex_ee.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_OrbitalIntegrals_TwistedOrbitalIntegrals_HeckeRepresentationSatake
+import Definitions.hex_7c.hex_74.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsGenericOfIsLocComp
+import Definitions.hex_04.hex_2e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBoxSubsetOfMemNhdsZero
+import Definitions.hex_04.hex_69.Def_Development_AutomorphicArithmetic_Foundations_Convolution_TraceSplitting_HoweType
+import Theorems.hex_5e.hex_6f.Thm_Formalism_FourierDecayAlt_P_LEx1_L1
+import Theorems.hex_ff.hex_81.Thm_Formalism_FourierDecayAlt_P_LEx2_L1
+import Theorems.hex_cf.hex_ee.Thm_Formalism_MainNotions_Proposition5Numerics_IsMH_C
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory NumberField IsDedekindDomain ValuativeRel GroundTheory.Global GroundTheory.Global.SemiLocal
+open GlobalTheory.PRep GlobalTheory.SmGL GlobalTheory.SplitWeil UpperTheory.ConvolutionTheory.C UpperTheory.ConvolutionTheory.L1 UpperTheory.ConvolutionTheory.Loc UpperTheory.V.Z.Tf.L4
+
+theorem UpperTheory.ConvolutionTheory.T.howeType :
+    UpperTheory.ConvolutionTheory.T.HoweType := by sorry

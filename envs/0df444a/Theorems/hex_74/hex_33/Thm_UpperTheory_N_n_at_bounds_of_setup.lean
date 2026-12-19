@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_33.Thm_UpperTheory_N_n_at_bounds_of_setup
 -- name    : UpperTheory.N.n_at_bounds_of_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:31:42.326139+00:00
 -- url     : https://prove2.me/theorems/74335c7e-1d00-5d76-9825-efafcc276bf2

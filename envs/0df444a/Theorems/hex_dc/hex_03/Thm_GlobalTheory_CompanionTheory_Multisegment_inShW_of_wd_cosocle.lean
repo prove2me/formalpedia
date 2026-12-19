@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_03.Thm_GlobalTheory_CompanionTheory_Multisegment_inShW_of_wd_cosocle
 -- name    : GlobalTheory.CompanionTheory.Multisegment.inShW_of_wd_cosocle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:57:28.110973+00:00
 -- url     : https://prove2.me/theorems/dc03efaf-854a-5020-96fb-6821b57ad778

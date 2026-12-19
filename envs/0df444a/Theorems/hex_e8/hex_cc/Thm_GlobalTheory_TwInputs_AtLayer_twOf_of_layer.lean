@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_cc.Thm_GlobalTheory_TwInputs_AtLayer_twOf_of_layer
 -- name    : GlobalTheory.TwInputs.AtLayer.twOf_of_layer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T16:11:29.054+00:00
 -- url     : https://prove2.me/theorems/e8ccd3b8-9398-56f7-a567-787bfc9ee9e9

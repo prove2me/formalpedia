@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_32.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_fgSl_holds
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.fgSl_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:31.461487+00:00
 -- url     : https://prove2.me/theorems/6e329ee8-1a7b-5ae5-990e-1cb91bd68146

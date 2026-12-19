@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ff.Thm_GlobalTheory_Fc_RL_linkedAt_prmR_df_of_cuspRapidDecay
 -- name    : GlobalTheory.Fc.RL.linkedAt_prmR_df_of_cuspRapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T01:10:17.620763+00:00
 -- url     : https://prove2.me/theorems/b1ff8114-9398-5f02-895d-71842d380c7e

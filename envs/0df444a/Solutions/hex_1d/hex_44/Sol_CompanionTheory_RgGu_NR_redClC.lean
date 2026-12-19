@@ -1,0 +1,47 @@
+-- Prove2me | solution 1 for CompanionTheory.RgGu.NR.redClC
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-19T01:37:42.363383+00:00
+-- url     : https://prove2.me/submissions/239bd195-26f3-464a-b739-f49266d39757
+
+import Definitions.hex_df.hex_c9.Def_CompanionTheory_RealGroups_GeneralUnitaryRepresentations_ArchimedeanJacquetSegments_CuspPairIrr
+import Definitions.hex_2a.hex_3f.Def_CompanionTheory_RealGroups_GeneralUnitaryRepresentations_ArchimedeanJacquetSegments_PosMkIff
+import Definitions.hex_ff.hex_ad.Def_CompanionTheory_RealGroups_GeneralUnitaryRepresentations_ArchimedeanJacquetSegments_ComplementaryOf
+import Definitions.hex_a2.hex_20.Def_CompanionTheory_RealGroups_GeneralUnitaryRepresentations_ArchimedeanJacquetSegments_Compact
+import Definitions.hex_b5.hex_d0.Def_CompanionTheory_RealGroups_GeneralUnitaryRepresentations_ArchimedeanJacquetSegments_BoundB
+import Definitions.hex_2e.hex_1f.Def_CompanionTheory_RealGroups_GeneralUnitaryRepresentations_ArchimedeanJacquetSegments_ConjProd
+import Definitions.hex_9a.hex_49.Def_CompanionTheory_RealGroups_GeneralUnitaryRepresentations_ArchimedeanJacquetSegments_ConjDual
+import Definitions.hex_69.hex_c6.Def_CompanionTheory_RealGroups_GeneralUnitaryRepresentations_ArchimedeanJacquetSegments_ThetaContra
+import Definitions.hex_68.hex_d4.Def_CompanionTheory_RealGroups_GeneralUnitaryRepresentations_ArchimedeanJacquetSegments_PiTensorTwist
+import Definitions.hex_e7.hex_44.Def_CompanionTheory_RealGroups_GeneralUnitaryRepresentations_ArchimedeanJacquetSegments_SomeRed
+import Definitions.hex_dc.hex_79.Def_CompanionTheory_RealGroups_GeneralUnitaryRepresentations_ArchimedeanJacquetSegments_SegmentSubquotients_RhoNuRhoOfC
+import Definitions.hex_12.hex_f8.Def_CompanionTheory_RealGroups_GeneralUnitaryRepresentations_ArchimedeanJacquetSegments_SegmentSubquotients_RhoNuRhoReducibleC
+import Theorems.hex_02.hex_9e.Thm_CompanionTheory_RgGu_NR_boundB
+import Theorems.hex_7b.hex_5b.Thm_CompanionTheory_RgGu_NR_compact
+import Theorems.hex_b6.hex_8c.Thm_CompanionTheory_RgGu_NR_complementary_of
+import Theorems.hex_f7.hex_fd.Thm_CompanionTheory_RgGu_NR_conjDual
+import Theorems.hex_59.hex_24.Thm_CompanionTheory_RgGu_NR_conjProd
+import Theorems.hex_76.hex_08.Thm_CompanionTheory_RgGu_NR_cuspPairIrr
+import Theorems.hex_74.hex_7f.Thm_CompanionTheory_RgGu_NR_cuspUnit
+import Theorems.hex_29.hex_86.Thm_CompanionTheory_RgGu_NR_herm_ofB
+import Theorems.hex_90.hex_91.Thm_CompanionTheory_RgGu_NR_prodModel
+import Theorems.hex_53.hex_29.Thm_CompanionTheory_RgGu_NR_redCl_ofC
+import Theorems.hex_00.hex_5b.Thm_CompanionTheory_RgGu_NR_signature
+import Theorems.hex_5b.hex_4f.Thm_CompanionTheory_RgGu_NR_someRed_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CompanionTheory CompanionTheory.RgGu CompanionTheory.RgGu.NR
+variable (k : Type) [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k]
+namespace CompanionTheory.RgGu.NR
+theorem _root_.solution : RedCl k :=
+  redCl_ofC k (someRed_of k (complementary_of signature) (compact k) (boundB k) (herm_ofB k (conjProd k) (conjDual k))
+    (prodModel k)) (cuspUnit k) (cuspPairIrr k)
+end CompanionTheory.RgGu.NR

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_66.Thm_UpperTheory_V_Af_Gk_satAE
 -- name    : UpperTheory.V.Af.Gk.satAE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:11:12.478434+00:00
 -- url     : https://prove2.me/theorems/d56696e0-e0fc-564a-9312-a1d4ad8e3e01

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_56.Thm_GlobalTheory_T_rows_of_published_representation_theory
 -- name    : GlobalTheory.T.rows_of_published_representation_theory
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:49:03.252475+00:00
 -- url     : https://prove2.me/theorems/c85685a1-6640-54ae-ada7-f51619ca6a80

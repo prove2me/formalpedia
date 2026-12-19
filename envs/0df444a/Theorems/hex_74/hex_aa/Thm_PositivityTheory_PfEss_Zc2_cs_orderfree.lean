@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_aa.Thm_PositivityTheory_PfEss_Zc2_cs_orderfree
 -- name    : PositivityTheory.PfEss.Zc2.cs_orderfree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:20:29.825012+00:00
 -- url     : https://prove2.me/theorems/74aab08b-3295-5831-b08a-d725890df535

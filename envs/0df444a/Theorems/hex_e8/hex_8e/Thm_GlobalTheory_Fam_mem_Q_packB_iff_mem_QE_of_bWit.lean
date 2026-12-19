@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8e.Thm_GlobalTheory_Fam_mem_Q_packB_iff_mem_QE_of_bWit
 -- name    : GlobalTheory.Fam.mem_Q_packB_iff_mem_QE_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:51:30.005536+00:00
 -- url     : https://prove2.me/theorems/e88e0206-156e-54ae-aff2-f88063082825

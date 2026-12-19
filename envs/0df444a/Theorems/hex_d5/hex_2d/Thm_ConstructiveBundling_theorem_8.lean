@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_2d.Thm_ConstructiveBundling_theorem_8
 -- name    : ConstructiveBundling.theorem_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:35:30.57577+00:00
 -- url     : https://prove2.me/theorems/d52daa27-7a5d-5239-bf35-bff4ea59c9c9

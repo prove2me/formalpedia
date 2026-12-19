@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_b3.Thm_PosNegVotes_proposition_7_cvd_imvd_greedy
 -- name    : PosNegVotes.proposition_7_cvd_imvd_greedy
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:30:51.288876+00:00
 -- url     : https://prove2.me/theorems/5bb35c7a-9de7-56a5-bcd6-cdf85734e94e

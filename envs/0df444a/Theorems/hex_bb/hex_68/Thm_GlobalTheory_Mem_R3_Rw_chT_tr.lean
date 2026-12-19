@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_68.Thm_GlobalTheory_Mem_R3_Rw_chT_tr
 -- name    : GlobalTheory.Mem.R3.Rw.chT_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T13:11:01.698106+00:00
 -- url     : https://prove2.me/theorems/bb68b7c7-6cbf-5ed9-b897-57b51db34839

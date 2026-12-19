@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d7.Thm_GlobalTheory_isolatedNonKltDivisor_of_principalisation
 -- name    : GlobalTheory.isolatedNonKltDivisor_of_principalisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T03:27:56.658153+00:00
 -- url     : https://prove2.me/theorems/53d74cf4-ba15-5ea4-bb67-4bfbb3d777f7

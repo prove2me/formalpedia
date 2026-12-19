@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_3a.Thm_GlobalTheory_CompanionTheory_HullExp_hullNonPos
 -- name    : GlobalTheory.CompanionTheory.HullExp.hullNonPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:29:52.331615+00:00
 -- url     : https://prove2.me/theorems/703af47a-c545-532e-903e-49552a760d79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_01.Thm_InventoryExperimentBias_proposition_3
 -- name    : InventoryExperimentBias.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T18:13:10.376053+00:00
 -- url     : https://prove2.me/theorems/06017a94-7414-572d-af74-ce685c4625ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_d8.Thm_UpperTheory_ConvolutionTheory_R_fibreCG_holds
 -- name    : UpperTheory.ConvolutionTheory.R.fibreCG_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T19:31:32.132482+00:00
 -- url     : https://prove2.me/theorems/edd8a0bb-09bc-5e7c-8f67-b7dfcf8bea29

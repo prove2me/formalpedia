@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_b7.Thm_GlobalTheory_PrimBase_base_of_ties_alt
 -- name    : GlobalTheory.PrimBase.base_of_ties_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T01:13:07.277276+00:00
 -- url     : https://prove2.me/theorems/89b707e3-61ac-5e76-9fab-2e96814c48ec

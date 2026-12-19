@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_4a.Thm_GlobalTheory_T_parameter_of_discrete_series_ray
 -- name    : GlobalTheory.T.parameter_of_discrete_series_ray
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T09:42:12.755685+00:00
 -- url     : https://prove2.me/theorems/d24a8b08-ff1f-58eb-b144-68394285ce4f

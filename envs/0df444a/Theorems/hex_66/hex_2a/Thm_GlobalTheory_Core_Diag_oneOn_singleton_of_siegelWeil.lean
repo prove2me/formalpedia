@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_2a.Thm_GlobalTheory_Core_Diag_oneOn_singleton_of_siegelWeil
 -- name    : GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-19T00:05:55.133817+00:00
 -- url     : https://prove2.me/theorems/662a5d19-e81d-5390-9801-9020d3743fbe

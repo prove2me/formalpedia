@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_89.Thm_GlobalTheory_CompanionTheory_SegZRep_subtwo
 -- name    : GlobalTheory.CompanionTheory.SegZRep.subtwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:34:10.329086+00:00
 -- url     : https://prove2.me/theorems/ab89fee6-c5b5-578b-bf5b-bf967b68004e

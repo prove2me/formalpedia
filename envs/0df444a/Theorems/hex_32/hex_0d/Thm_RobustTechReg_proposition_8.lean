@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_0d.Thm_RobustTechReg_proposition_8
 -- name    : RobustTechReg.proposition_8
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:51:30.204127+00:00
 -- url     : https://prove2.me/theorems/320d5bc9-0169-5a16-b9e0-b8c82d871360

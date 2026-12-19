@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f2.Thm_GlobalTheory_T_level_true_of_witness
 -- name    : GlobalTheory.T.level_true_of_witness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:13:03.138861+00:00
 -- url     : https://prove2.me/theorems/74f23d89-b745-55a7-a73d-7e1a776ff154

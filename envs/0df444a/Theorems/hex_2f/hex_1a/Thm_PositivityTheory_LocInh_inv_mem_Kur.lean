@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_1a.Thm_PositivityTheory_LocInh_inv_mem_Kur
 -- name    : PositivityTheory.LocInh.inv_mem_Kur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:36:34.703069+00:00
 -- url     : https://prove2.me/theorems/2f1a1779-fdee-504d-bb53-7b8006b7d1f8

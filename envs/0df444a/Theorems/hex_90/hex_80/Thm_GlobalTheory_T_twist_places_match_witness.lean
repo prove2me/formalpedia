@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_80.Thm_GlobalTheory_T_twist_places_match_witness
 -- name    : GlobalTheory.T.twist_places_match_witness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:01.383485+00:00
 -- url     : https://prove2.me/theorems/9080a874-ab06-509e-abfa-5644c455fc50

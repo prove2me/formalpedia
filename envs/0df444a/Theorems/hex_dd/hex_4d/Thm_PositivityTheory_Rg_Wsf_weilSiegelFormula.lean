@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_4d.Thm_PositivityTheory_Rg_Wsf_weilSiegelFormula
 -- name    : PositivityTheory.Rg.Wsf.weilSiegelFormula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:01:40.87332+00:00
 -- url     : https://prove2.me/theorems/dd4de7f7-db19-5561-a78c-83c846e59b29

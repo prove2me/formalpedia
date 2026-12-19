@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_12.Thm_KalaiVempala_Multiplicative_expected_max_exponential
 -- name    : KalaiVempala.Multiplicative.expected_max_exponential
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T07:52:37.088596+00:00
 -- url     : https://prove2.me/theorems/02122ccc-7326-4b10-b308-3df83109fcf0

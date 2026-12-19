@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_4e.Thm_GlobalTheory_NL_CrystallineDescent_descend
 -- name    : GlobalTheory.NL.CrystallineDescent.descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:02:35.568536+00:00
 -- url     : https://prove2.me/theorems/f64e7061-5ff0-543d-8471-7f3019834053

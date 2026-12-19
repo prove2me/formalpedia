@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_7b.Thm_GlobalTheory_Mem_Col2_TC_colsTiedSym_std
 -- name    : GlobalTheory.Mem.Col2.TC.colsTiedSym_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:52:46.920157+00:00
 -- url     : https://prove2.me/theorems/be7b27ca-89f8-560c-9cc1-524e24cb97c6

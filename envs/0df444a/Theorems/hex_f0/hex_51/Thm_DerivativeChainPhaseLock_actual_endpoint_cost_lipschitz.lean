@@ -17,7 +17,7 @@
 --
 --   Formalization Note. Natural-number subtraction is truncated. Named functions, index embeddings and field projections use their exact imported definitions.
 -- source:
---   New frozen formal source /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/phase_lock/ActualEndpointLipschitz.lean, lines 22-61, SHA-256 93b96ab06f07a3c3534e1b5421e4c09dc38cc439ca911a34fa9b70d464715c4a. The source manifest pins the author receipts and analytic provenance. This new code is not attributed to the older public checkpoint. Shared canonical history and prefix interfaces. The phase26 and prefix-core19 frozen author manifests supply exact proof receipts and source provenance; no extension or new global U is included.
+--   New frozen formal source submission_sync/new_formal/phase_lock/ActualEndpointLipschitz.lean, lines 22-61, SHA-256 93b96ab06f07a3c3534e1b5421e4c09dc38cc439ca911a34fa9b70d464715c4a. The source manifest pins the author receipts and analytic provenance. This new code is not attributed to the older public checkpoint. Shared canonical history and prefix interfaces. The phase26 and prefix-core19 frozen author manifests supply exact proof receipts and source provenance; no extension or new global U is included.
 
 import Mathlib
 import Definitions.hex_0f.hex_97.Def_DerivativeChainContinuation_CollinearTransport

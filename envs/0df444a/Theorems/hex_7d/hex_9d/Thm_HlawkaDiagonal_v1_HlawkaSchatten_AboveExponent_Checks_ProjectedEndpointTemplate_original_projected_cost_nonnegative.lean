@@ -1,0 +1,253 @@
+-- Prove2me | Theorems.hex_7d.hex_9d.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedEndpointTemplate_original_projected_cost_nonnegative
+-- name    : HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.ProjectedEndpointTemplate.original_projected_cost_nonnegative
+-- status  : Proved
+-- author  : @savarin
+-- created : 2026-12-17T23:55:22.383484+00:00
+-- url     : https://prove2.me/theorems/7d9df25f-9abb-565d-b691-184afaf3a3a0
+-- title:
+--   original_projected_cost_nonnegative
+-- statement:
+--   The unchanged pinned theorem HlawkaSchatten.AboveExponent.Checks.ProjectedEndpointTemplate.original_projected_cost_nonnegative. Unexported helpers remain inside this solution.
+-- source:
+--   Ezzeri Esa; source commit a44077beaa7eaa4529303f6802523f7c8b4b4755; source path HlawkaSchatten/AboveExponent/Checks/ProjectedComparison.lean; Git blob 7ce5e1317b3189b1c8d461b911ae79240ac7f9d0; source SHA-256 437ab908802989cc67a0b4700f3d5a461e6aa419425bd7ebc461bbdf68a312ea; target Lean 4.33.1 / Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. Exact original declarations with audited helpers private; mechanical namespace/import/public-data qualification only.
+
+import Definitions.hex_23.hex_6d.Def_HlawkaDiagonal_v1_Bounds
+import Definitions.hex_ef.hex_e5.Def_HlawkaDiagonal_v1_ChordMoments
+import Definitions.hex_0e.hex_e2.Def_HlawkaDiagonal_v1_Data_AboveExponent_Calculus_PowerRemainder
+import Definitions.hex_9f.hex_bb.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_ArithmeticGraph
+import Definitions.hex_6a.hex_3d.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_EndpointFinal_EndpointGuards
+import Definitions.hex_d0.hex_83.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_EndpointNormalizedValues541
+import Definitions.hex_53.hex_21.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_GraphWitnessErasure
+import Definitions.hex_b1.hex_75.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_Intervals
+import Definitions.hex_a6.hex_67.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_NormalizedModelFrameV2_BoundsAt
+import Definitions.hex_d0.hex_10.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_Powers
+import Definitions.hex_8e.hex_38.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_ProjectedCoefficientFrameV2
+import Definitions.hex_ff.hex_86.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_ProjectedCoefficientMathematics
+import Definitions.hex_e8.hex_c8.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_ProjectedCoefficientTemplate
+import Definitions.hex_6d.hex_cf.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_ProjectedEndpointFrame
+import Definitions.hex_4c.hex_28.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_ProjectedEndpointMathematicsV3
+import Definitions.hex_04.hex_43.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_ProjectedEndpointPaymentsV2
+import Definitions.hex_29.hex_06.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_ProjectedEndpointTemplate
+import Definitions.hex_41.hex_ce.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_SourceEncodingEquality
+import Definitions.hex_a3.hex_a7.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_SourceTemplateDefinitions
+import Definitions.hex_ad.hex_d4.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_VaryingPowerTrace
+import Definitions.hex_33.hex_51.Def_HlawkaDiagonal_v1_Data_AboveExponent_Comparison_Costs
+import Definitions.hex_e4.hex_80.Def_HlawkaDiagonal_v1_Data_AboveExponent_Comparison_CyclicCoordinates
+import Definitions.hex_1c.hex_f7.Def_HlawkaDiagonal_v1_Data_AboveExponent_Comparison_LargePairBase
+import Definitions.hex_80.hex_74.Def_HlawkaDiagonal_v1_Data_AboveExponent_Comparison_LargePairChart
+import Definitions.hex_55.hex_83.Def_HlawkaDiagonal_v1_Data_AboveExponent_Comparison_LargePairKernelFunction
+import Definitions.hex_41.hex_2f.Def_HlawkaDiagonal_v1_Data_AboveExponent_Comparison_LargePairResponse
+import Definitions.hex_eb.hex_37.Def_HlawkaDiagonal_v1_Data_AboveExponent_Comparison_LargePairVectors
+import Definitions.hex_7d.hex_3c.Def_HlawkaDiagonal_v1_Data_AboveExponent_Comparison_PairChart
+import Definitions.hex_ac.hex_54.Def_HlawkaDiagonal_v1_Data_AboveExponent_Comparison_ReferencePairBinding
+import Definitions.hex_c4.hex_ec.Def_HlawkaDiagonal_v1_Data_AboveExponent_Comparison_ReferenceUnit
+import Definitions.hex_e8.hex_d7.Def_HlawkaDiagonal_v1_Data_AboveExponent_Comparison_Reflection
+import Definitions.hex_73.hex_e6.Def_HlawkaDiagonal_v1_Data_AboveExponent_Comparison_SkewSupport
+import Definitions.hex_8a.hex_4a.Def_HlawkaDiagonal_v1_Data_AboveExponent_Comparison_SmallPairUnitPhysical
+import Definitions.hex_89.hex_6e.Def_HlawkaDiagonal_v1_Data_AboveExponent_Cyclic_ReferenceData
+import Definitions.hex_7f.hex_b3.Def_HlawkaDiagonal_v1_Data_AboveExponent_Geometry_Projection
+import Definitions.hex_bf.hex_2f.Def_HlawkaDiagonal_v1_Data_AboveExponent_Geometry_Stationarity
+import Definitions.hex_08.hex_33.Def_HlawkaDiagonal_v1_Data_AboveExponent_Reduction_SharpData
+import Definitions.hex_01.hex_0a.Def_HlawkaDiagonal_v1_IntervalPredicates
+import Definitions.hex_f1.hex_24.Def_HlawkaSchatten_DiagonalConstruction_Basic
+import Definitions.hex_da.hex_a2.Def_HlawkaSchatten_DiagonalConstruction_NormHessian
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+import Mathlib.Analysis.Calculus.ContDiff.Deriv
+import Mathlib.Analysis.Calculus.Deriv.Add
+import Mathlib.Analysis.Calculus.Deriv.Inv
+import Mathlib.Analysis.Calculus.Deriv.MeanValue
+import Mathlib.Analysis.Calculus.Deriv.Mul
+import Mathlib.Analysis.Calculus.Deriv.Pow
+import Mathlib.Analysis.Calculus.Deriv.Slope
+import Mathlib.Analysis.Calculus.DerivativeTest
+import Mathlib.Analysis.Calculus.LocalExtr.Basic
+import Mathlib.Analysis.Calculus.MeanValue
+import Mathlib.Analysis.Complex.ExponentialBounds
+import Mathlib.Analysis.Convex.Combination
+import Mathlib.Analysis.Convex.Deriv
+import Mathlib.Analysis.Convex.Function
+import Mathlib.Analysis.Convex.Jensen
+import Mathlib.Analysis.Convex.SpecificFunctions.Basic
+import Mathlib.Analysis.Convex.SpecificFunctions.Pow
+import Mathlib.Analysis.Convex.StdSimplex
+import Mathlib.Analysis.InnerProductSpace.NormPow
+import Mathlib.Analysis.MeanInequalities
+import Mathlib.Analysis.MeanInequalitiesPow
+import Mathlib.Analysis.Normed.Lp.PiLp
+import Mathlib.Analysis.Normed.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
+import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Data.Fin.VecNotation
+import Mathlib.Data.Fintype.Fin
+import Mathlib.Data.List.GetD
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Data.Real.Archimedean
+import Mathlib.Data.Real.Basic
+import Mathlib.Data.Sign.Basic
+import Mathlib.LinearAlgebra.Dimension.Finite
+import Mathlib.MeasureTheory.Integral.DominatedConvergence
+import Mathlib.MeasureTheory.Integral.IntegralEqImproper
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+import Mathlib.MeasureTheory.Measure.Lebesgue.Integral
+import Mathlib.Tactic
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.FunProp
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Module
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Ring
+import Mathlib.Topology.Instances.Sign
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Topology.Order.Compact
+import Mathlib.Topology.Order.OrderClosed
+import Theorems.hex_00.hex_c7.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Calculus_continuous_powerRemainder
+import Theorems.hex_a7.hex_4e.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Calculus_hasDerivAt_signedChordMoment
+import Theorems.hex_da.hex_c4.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Calculus_integral_sign_change_antitone
+import Theorems.hex_65.hex_e7.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Calculus_powerRemainder_nonneg
+import Theorems.hex_3f.hex_e1.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Calculus_powerRemainder_self
+import Theorems.hex_1b.hex_dc.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Calculus_signedChordMoment_quadratic_lower
+import Theorems.hex_d8.hex_4a.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Calculus_signedChordMoment_zero
+import Theorems.hex_0b.hex_d5.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ArithmeticGraph_checked_guard_lower
+import Theorems.hex_f9.hex_07.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ArithmeticGraph_graphCheck_sound
+import Theorems.hex_aa.hex_5a.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_EndpointFinal_all_endpoint_guards_sound
+import Theorems.hex_77.hex_c3.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_EndpointNormalizedModel541_normalized_model
+import Theorems.hex_25.hex_d0.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_GraphWitnessErasure_templateCheck_sound
+import Theorems.hex_98.hex_77.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_NormalizedModelFrame_contains_at
+import Theorems.hex_83.hex_86.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedCoefficientTemplate_base_102
+import Theorems.hex_71.hex_b4.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedCoefficientTemplate_base_11
+import Theorems.hex_f3.hex_b1.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedCoefficientTemplate_base_22
+import Theorems.hex_3a.hex_9e.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedCoefficientTemplate_base_47
+import Theorems.hex_7c.hex_73.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedCoefficientTemplate_base_56
+import Theorems.hex_48.hex_dd.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedCoefficientTemplate_boundsAt_take
+import Theorems.hex_15.hex_50.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedCoefficientTemplate_cyclic_coordinate_quadratic
+import Theorems.hex_aa.hex_96.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedCoefficientTemplate_half0_model
+import Theorems.hex_fc.hex_3f.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedCoefficientTemplate_half1_model
+import Theorems.hex_9a.hex_ae.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedCoefficientTemplate_half2_model
+import Theorems.hex_ac.hex_e5.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedCoefficientTemplate_model_498
+import Theorems.hex_a5.hex_e5.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedCoefficientTemplate_model_501
+import Theorems.hex_0c.hex_05.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedCoefficientTemplate_model_502
+import Theorems.hex_8c.hex_f0.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedCoefficientTemplate_projected_guard_value
+import Theorems.hex_65.hex_3d.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedCoefficientTemplate_projected_values_enclosed
+import Theorems.hex_f2.hex_93.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedEndpointTemplate_base_32
+import Theorems.hex_de.hex_44.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedEndpointTemplate_base_46
+import Theorems.hex_49.hex_c3.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedEndpointTemplate_endpointR_eq_largePairR
+import Theorems.hex_58.hex_b4.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedEndpointTemplate_endpointValue_eq_largePairK1
+import Theorems.hex_21.hex_56.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_ProjectedEndpointTemplate_eval_skeleton
+import Theorems.hex_ae.hex_df.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_RationalPower_rootFence_eq_true
+import Theorems.hex_2c.hex_68.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_comparison_energy_coupling
+import Theorems.hex_a8.hex_2f.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_cyclicCoordinates_powerSum
+import Theorems.hex_62.hex_f4.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_cyclicCoordinates_smul
+import Theorems.hex_73.hex_e2.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_cyclicCoordinates_support
+import Theorems.hex_cf.hex_f2.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_cyclicReference_norms
+import Theorems.hex_ee.hex_70.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_largePairReference_norm
+import Theorems.hex_6d.hex_e2.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_normSupportDefect_nonneg
+import Theorems.hex_43.hex_08.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_normSupportDefect_of_unit_smul
+import Theorems.hex_a8.hex_7d.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_normSupportDefect_unit_large_pair_sq_le
+import Theorems.hex_97.hex_fc.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_normSupportDefect_unit_small_pair_sq_le
+import Theorems.hex_4f.hex_a6.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_normalized_pair_cyclic_coordinates
+import Theorems.hex_48.hex_7a.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_normalized_reference_pair_length
+import Theorems.hex_8a.hex_ba.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_normalized_reference_pair_rows
+import Theorems.hex_d5.hex_bb.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_normalized_reference_rows
+import Theorems.hex_ae.hex_8f.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_normalized_reference_total
+import Theorems.hex_64.hex_3c.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_physical_curvature_length_transfer
+import Theorems.hex_d3.hex_fa.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_positiveReferenceUnit_data
+import Theorems.hex_d1.hex_c0.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_projected_physical_energy
+import Theorems.hex_82.hex_ed.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_reflectCoordinate_powerSum
+import Theorems.hex_08.hex_b2.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_reflectCoordinate_smul
+import Theorems.hex_51.hex_65.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_reflectCoordinate_support
+import Theorems.hex_da.hex_c5.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_skewPowerRemainder_integral
+import Theorems.hex_c3.hex_0c.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_skewPowerRemainder_scale
+import Theorems.hex_59.hex_77.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_skewPowerRemainder_zero_left
+import Theorems.hex_27.hex_1e.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_sum_skewPowerRemainder_eq_unitDefects
+import Theorems.hex_2c.hex_42.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_totalReferenceUnit_data
+import Theorems.hex_99.hex_f6.Thm_HlawkaDiagonal_v1_HlawkaSchatten_DiagonalConstruction_lpNorm_rpow
+import Theorems.hex_10.hex_01.Thm_HlawkaDiagonal_v1_HlawkaSchatten_DiagonalConstruction_lpNorm_smul
+
+namespace HlawkaDiagonal_v1.HlawkaSchatten
+end HlawkaDiagonal_v1.HlawkaSchatten
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Calculus
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Calculus
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.ArithmeticGraph
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.ArithmeticGraph
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.GraphPrefixSemantics
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.GraphPrefixSemantics
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.GraphWitnessErasure
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.GraphWitnessErasure
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.NormalizedModelFrame
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.NormalizedModelFrame
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.ProjectedCoefficientTemplate
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.ProjectedCoefficientTemplate
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.ProjectedEndpointTemplate
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.ProjectedEndpointTemplate
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.RationalInterval
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.RationalInterval
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.RationalPower
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.RationalPower
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.SourceTemplate
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.SourceTemplate
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Geometry
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Geometry
+namespace HlawkaDiagonal_v1.HlawkaSchatten.BelowExponent.Vertex
+end HlawkaDiagonal_v1.HlawkaSchatten.BelowExponent.Vertex
+namespace HlawkaDiagonal_v1.HlawkaSchatten.DiagonalConstruction
+end HlawkaDiagonal_v1.HlawkaSchatten.DiagonalConstruction
+set_option autoImplicit false
+open scoped BigOperators Topology ContDiff
+open HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent
+open HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.ArithmeticGraph
+open HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.ProjectedCoefficientTemplate
+open HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.ProjectedEndpointTemplate
+open HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.RationalPower
+open HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Geometry
+open HlawkaDiagonal_v1.HlawkaSchatten.DiagonalConstruction
+
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.ProjectedEndpointTemplate
+open HlawkaSchatten HlawkaSchatten.DiagonalConstruction Geometry Set
+open HlawkaSchatten.BelowExponent.Vertex
+open RationalInterval ArithmeticGraph SourceTemplate
+set_option maxRecDepth 65536
+theorem _root_.HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.ProjectedEndpointTemplate.original_projected_cost_nonnegative {I : List RatBounds} {nodes : List Node} {guards : List NamedGuard}
+    (thetaQ Dq : ℚ) (p tau mu : ℝ) (hinputs : List.Forall₂ Contains I [p, tau, mu])
+    (hcheck : graphCheck I nodes guards = true) (hshape : endpointTemplateCheck nodes thetaQ Dq = true)
+    (hproj : ProjectedCoefficientTemplate.projectedTemplateCheck nodes thetaQ = true)
+    (hpaid : Payments (actualBounds nodes) thetaQ Dq p tau)
+    (hrequired0 : ∀ g ∈ ([⟨0,157⟩,⟨4,134⟩,⟨2,193⟩,⟨7,142⟩,⟨8,47⟩,⟨9,206⟩] : List NamedGuard), g ∈ guards)
+    (hrequired1 : ∀ g ∈ ([⟨0,278⟩,⟨4,255⟩,⟨2,334⟩,⟨6,259⟩] : List NamedGuard), g ∈ guards)
+    (hrequired2 : ∀ g ∈ ([⟨0,403⟩,⟨4,380⟩,⟨2,459⟩,⟨6,384⟩] : List NamedGuard), g ∈ guards)
+    (hrequiredC : ∀ g ∈ ([⟨22,498⟩,⟨23,501⟩,⟨24,502⟩] : List NamedGuard), g ∈ guards)
+    (hhalf0 : 0 ≤ ProjectedCoefficientTemplate.v160 (ProjectedCoefficientTemplate.actualBounds nodes) thetaQ p tau mu)
+    (hhalf1 : 0 ≤ ProjectedCoefficientTemplate.v281 (ProjectedCoefficientTemplate.actualBounds nodes) thetaQ p tau mu)
+    (hhalf2 : 0 ≤ ProjectedCoefficientTemplate.v406 (ProjectedCoefficientTemplate.actualBounds nodes) thetaQ p tau mu)
+    (hsmall : (⟨13,538⟩ : NamedGuard) ∈ guards)
+    (hR : (⟨14,675⟩ : NamedGuard) ∈ guards) (hG : (⟨20,606⟩ : NamedGuard) ∈ guards)
+    (row : ℕ × ℚ × ℚ) (hrow : row ∈ EndpointFinal.guardRows)
+    (hep : (row.2.1 : ℝ) ≤ p) (hrUpper : (normalizedModel p tau 0).r ≤ (row.2.2 : ℝ))
+    (hp : (27/10 : ℝ) ≤ p) (hp3 : p ≤ 3) (ht : tau ∈ Ioo (7/10 : ℝ) 1)
+    (hmu0 : 0 ≤ mu) (hmu1 : mu ≤ 1) (htheta : 0 < (thetaQ : ℝ))
+    (X : SharpTriple p) (hN : ∀ i, (19/50 : ℝ) ≤ _root_.HlawkaSchatten.DiagonalConstruction.lpNorm p (X.inputs i))
+    (hdiag : ∀ i, X.inputs i i ≤ 0) (hother : ∀ i m, m ≠ i → 0 ≤ X.inputs i m)
+    (hW : ∀ m, 0 ≤ stationarityTotal X.inputs m)
+    (hhead : ∀ i, 0 < stationarityPair X.inputs i i)
+    (hTV : ∀ i, pairOffNorm p (cyclicCoordinates i
+      (fun m => stationarityPair X.inputs i m/_root_.HlawkaSchatten.DiagonalConstruction.lpNorm p (stationarityPair X.inputs i))) ≤ 17/25) :
+    0 ≤ comparisonForwardCost p mu X (cyclicReference p tau) -
+      (thetaQ : ℝ)*comparisonReverseCost p mu X (cyclicReference p tau) := by sorry
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.ProjectedEndpointTemplate

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_2e.Thm_GlobalTheory_T_parameter_large_all_points_bound
 -- name    : GlobalTheory.T.parameter_large_all_points_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:25:46.06307+00:00
 -- url     : https://prove2.me/theorems/202e574f-b354-5f6f-9139-fcbc2439641a

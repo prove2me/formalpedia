@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ab.Thm_RobustTechReg_lemma_11
 -- name    : RobustTechReg.lemma_11
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:52:37.516917+00:00
 -- url     : https://prove2.me/theorems/9fab833c-a842-5dd0-b638-1740ffee38f2

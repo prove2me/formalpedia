@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_92.Thm_PositivityTheory_Rg_BcB_E_E3_centeig_isStable_autSub
 -- name    : PositivityTheory.Rg.BcB.E.E3.centeig.isStable_autSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:09:29.70149+00:00
 -- url     : https://prove2.me/theorems/32920887-2db9-51ff-8b54-275ab35f9a44

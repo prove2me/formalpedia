@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_81.Thm_GlobalTheory_T_series_realization_of_published
 -- name    : GlobalTheory.T.series_realization_of_published
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:45:09.300727+00:00
 -- url     : https://prove2.me/theorems/5881cb01-2d4a-5599-abfd-968072a39e14

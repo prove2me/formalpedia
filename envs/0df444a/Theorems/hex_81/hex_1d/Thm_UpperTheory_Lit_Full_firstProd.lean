@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_1d.Thm_UpperTheory_Lit_Full_firstProd
 -- name    : UpperTheory.Lit.Full.firstProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:16:42.510025+00:00
 -- url     : https://prove2.me/theorems/811da138-a42d-5f38-a12d-7b289523eb28

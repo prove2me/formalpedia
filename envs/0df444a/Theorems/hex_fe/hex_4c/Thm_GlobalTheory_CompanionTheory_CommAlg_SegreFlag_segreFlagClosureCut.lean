@@ -1,0 +1,41 @@
+-- Prove2me | Theorems.hex_fe.hex_4c.Thm_GlobalTheory_CompanionTheory_CommAlg_SegreFlag_segreFlagClosureCut
+-- name    : GlobalTheory.CompanionTheory.CommAlg.SegreFlag.segreFlagClosureCut
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-12-19T02:35:12.752142+00:00
+-- url     : https://prove2.me/theorems/fe4cb051-2d86-52be-88f2-f98778cbe2ba
+-- title:
+--   Segre Flag: segre Flag Closure Cut
+-- statement:
+--   The Segre Flag construction uses the segre Flag Closure Cut property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/AlgebraProofs/ExistsHeckeCorrespondenceOnIntegralShimuraModel.lean#L19-L26
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/AlgebraProofs/ExistsHeckeCorrespondenceOnIntegralShimuraModel.lean#L19-L26
+
+import Mathlib
+import Definitions.hex_db.hex_ee.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PSegreFlagClosureCut
+import Definitions.hex_4b.hex_2a.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PSegreFlagCutSection
+import Definitions.hex_0f.hex_0a.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PSegreFlagCutForms
+import Definitions.hex_22.hex_90.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PSegreFlagCutContraction
+import Definitions.hex_4e.hex_48.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PSegreFlagCutProjection
+import Definitions.hex_54.hex_64.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PPairNumberExpansionIndependence
+import Definitions.hex_08.hex_43.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PSegreFlagCutDivisorX
+import Definitions.hex_03.hex_1e.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PSegreFlagCutLiesOverX
+import Definitions.hex_a4.hex_7b.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_FieldNumbersLocalIntegralClosureFinite
+import Definitions.hex_29.hex_0c.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_NumbersDVRC3ResidualContractionComponent
+import Definitions.hex_99.hex_4b.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_CutEffectiveDivisorStatement
+import Definitions.hex_be.hex_be.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_VerticalDivisorsCommuteStatement
+import Definitions.hex_3b.hex_cd.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_ExistsHeckeCorrespondenceOnIntegralShimuraModel
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.CommAlg GlobalTheory.CompanionTheory.CommAlg.SegreFlag
+open GroundTheory.Heights₂.Heights.NumbersDVR GroundTheory.Heights₂.Heights.AutoClose
+
+theorem GlobalTheory.CompanionTheory.CommAlg.SegreFlag.segreFlagClosureCut : SegreFlagClosureCut.Statement := by sorry

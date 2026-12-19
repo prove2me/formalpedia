@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b5.Thm_GlobalTheory_rowMainEqP_of_siegelWeil
 -- name    : GlobalTheory.rowMainEqP_of_siegelWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-19T00:04:27.541529+00:00
 -- url     : https://prove2.me/theorems/e7b57514-f347-5dda-a3bf-018ae35b574f

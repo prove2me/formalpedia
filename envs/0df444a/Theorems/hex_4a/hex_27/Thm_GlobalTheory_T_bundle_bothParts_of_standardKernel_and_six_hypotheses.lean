@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_27.Thm_GlobalTheory_T_bundle_bothParts_of_standardKernel_and_six_hypotheses
 -- name    : GlobalTheory.T.bundle_bothParts_of_standardKernel_and_six_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T15:57:26.547027+00:00
 -- url     : https://prove2.me/theorems/4a273875-7949-5258-88ee-09907554ab49

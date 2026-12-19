@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_77.Thm_GlobalTheory_T_real_group_inputs_combined_alt_alt
 -- name    : GlobalTheory.T.real_group_inputs_combined_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T02:54:24.841251+00:00
 -- url     : https://prove2.me/theorems/f977273e-6e3f-5b3d-8b1b-e3eab4a0b5d9

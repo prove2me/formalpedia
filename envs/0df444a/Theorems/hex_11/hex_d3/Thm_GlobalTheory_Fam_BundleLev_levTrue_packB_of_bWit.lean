@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_d3.Thm_GlobalTheory_Fam_BundleLev_levTrue_packB_of_bWit
 -- name    : GlobalTheory.Fam.BundleLev.levTrue_packB_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:35:41.244919+00:00
 -- url     : https://prove2.me/theorems/11d394be-d660-53e0-8fed-4c5cfaedb4f5

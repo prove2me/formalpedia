@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b7.Thm_GlobalTheory_T_row_closure_at_prime
 -- name    : GlobalTheory.T.row_closure_at_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T02:36:12.838978+00:00
 -- url     : https://prove2.me/theorems/22b70447-ae7a-50b2-a1d7-490578baec36

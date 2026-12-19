@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_5d.Thm_GlobalTheory_T_segment_length_two_irreducible_sub
 -- name    : GlobalTheory.T.segment_length_two_irreducible_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:20:40.919561+00:00
 -- url     : https://prove2.me/theorems/695dc353-8300-5e70-951c-ab17672b46c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_85.Thm_GlobalTheory_CompanionTheory_LkSegFine2_fine_jacquet_length_two_segment
 -- name    : GlobalTheory.CompanionTheory.LkSegFine2.fine_jacquet_length_two_segment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:31.84263+00:00
 -- url     : https://prove2.me/theorems/1885f883-c7cc-5991-abce-60965e024db7

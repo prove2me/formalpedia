@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_43.Thm_PositivityTheory_Exh_exhaustion_of_three
 -- name    : PositivityTheory.Exh.exhaustion_of_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:55:28.831743+00:00
 -- url     : https://prove2.me/theorems/3d43556d-f273-5fd5-ab56-271dc2753f70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_9c.Thm_GlobalTheory_Fam_PtRowsAt_pins_of_wit
 -- name    : GlobalTheory.Fam.PtRowsAt.pins_of_wit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:07:05.977553+00:00
 -- url     : https://prove2.me/theorems/ee9c1985-f0c9-52aa-8f38-b5efd82852b6

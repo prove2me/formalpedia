@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_a4.Thm_GlobalTheory_T_weight_lambda_shift_nonneg
 -- name    : GlobalTheory.T.weight_lambda_shift_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:49.004751+00:00
 -- url     : https://prove2.me/theorems/e1a48dc0-8bdc-5ae5-99f8-6c6eaa41fd77

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_1d.Thm_UpperTheory_V_Z_Win_Birth_locTrans
 -- name    : UpperTheory.V.Z.Win.Birth.locTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T17:08:24.90062+00:00
 -- url     : https://prove2.me/theorems/5b1d74e8-99ab-5d8f-8c9b-bcf9b09dd2ed

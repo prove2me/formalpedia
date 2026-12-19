@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_16.Thm_GlobalTheory_HeightCounting_Up_bareStatement_of_known_theorems
 -- name    : GlobalTheory.HeightCounting.Up.bareStatement_of_known_theorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-19T00:00:50.300696+00:00
 -- url     : https://prove2.me/theorems/a1161026-3410-5e4d-8520-332a37ad5b1f

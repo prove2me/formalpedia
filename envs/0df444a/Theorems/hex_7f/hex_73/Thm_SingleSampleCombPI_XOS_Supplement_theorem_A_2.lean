@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_73.Thm_SingleSampleCombPI_XOS_Supplement_theorem_A_2
 -- name    : SingleSampleCombPI.XOS.Supplement.theorem_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T17:53:08.580452+00:00
 -- url     : https://prove2.me/theorems/7f732528-5054-4418-8815-db00c04315ac

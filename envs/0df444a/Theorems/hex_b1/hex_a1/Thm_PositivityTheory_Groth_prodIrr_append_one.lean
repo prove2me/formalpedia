@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a1.Thm_PositivityTheory_Groth_prodIrr_append_one
 -- name    : PositivityTheory.Groth.prodIrr_append_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:40:05.501486+00:00
 -- url     : https://prove2.me/theorems/b1a1cec4-9c7d-525d-b91a-e39206c122ef

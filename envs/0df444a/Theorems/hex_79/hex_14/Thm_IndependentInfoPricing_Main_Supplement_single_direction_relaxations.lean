@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_14.Thm_IndependentInfoPricing_Main_Supplement_single_direction_relaxations
 -- name    : IndependentInfoPricing.Main.Supplement.single_direction_relaxations
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T09:49:40.904202+00:00
 -- url     : https://prove2.me/theorems/79144f06-1fdc-4809-8216-2695590ab0be

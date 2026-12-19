@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d1.Thm_GlobalTheory_T_rows_of_inputs_and_jumps
 -- name    : GlobalTheory.T.rows_of_inputs_and_jumps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:51:41.936285+00:00
 -- url     : https://prove2.me/theorems/ccd12ad0-1e4c-555f-9fc8-f80d7b18c9f0

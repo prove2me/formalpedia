@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_1b.Thm_GlobalTheory_T_conclF_of_family_facts_and_bound_at_two_three
 -- name    : GlobalTheory.T.conclF_of_family_facts_and_bound_at_two_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:47:18.267216+00:00
 -- url     : https://prove2.me/theorems/471bc3ae-048f-524b-803e-7aca6a2e6f95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f1.Thm_InventoryExperimentBias_theorem_2
 -- name    : InventoryExperimentBias.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T18:06:12.354042+00:00
 -- url     : https://prove2.me/theorems/cff1f2f6-d408-52a9-ae50-003d67667acb

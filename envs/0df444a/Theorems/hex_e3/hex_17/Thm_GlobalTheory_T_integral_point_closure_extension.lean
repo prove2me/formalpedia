@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_17.Thm_GlobalTheory_T_integral_point_closure_extension
 -- name    : GlobalTheory.T.integral_point_closure_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:23:10.102514+00:00
 -- url     : https://prove2.me/theorems/e3172ea0-1286-5feb-9a81-c44c4124884a

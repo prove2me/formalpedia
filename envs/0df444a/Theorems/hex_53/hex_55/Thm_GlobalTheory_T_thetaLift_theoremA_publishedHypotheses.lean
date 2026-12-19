@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_55.Thm_GlobalTheory_T_thetaLift_theoremA_publishedHypotheses
 -- name    : GlobalTheory.T.thetaLift_theoremA_publishedHypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-17T23:57:59.546946+00:00
 -- url     : https://prove2.me/theorems/53558528-27f0-5e34-bdb9-e49c8f8eb21f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ff.Thm_GlobalTheory_TfJl_exists_isHolo_delta
 -- name    : GlobalTheory.TfJl.exists_isHolo_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T18:50:29.035702+00:00
 -- url     : https://prove2.me/theorems/6dffac03-723f-587e-a37d-d2a25787c05a

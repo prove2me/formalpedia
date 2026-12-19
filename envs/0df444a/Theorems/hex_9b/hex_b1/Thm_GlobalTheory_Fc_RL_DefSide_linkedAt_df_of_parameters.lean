@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b1.Thm_GlobalTheory_Fc_RL_DefSide_linkedAt_df_of_parameters
 -- name    : GlobalTheory.Fc.RL.DefSide.linkedAt_df_of_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T01:05:46.908489+00:00
 -- url     : https://prove2.me/theorems/9bb18b1a-1f4d-5cd0-a34a-db348d0e4a16

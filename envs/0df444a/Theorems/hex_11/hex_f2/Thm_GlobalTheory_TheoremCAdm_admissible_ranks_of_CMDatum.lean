@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f2.Thm_GlobalTheory_TheoremCAdm_admissible_ranks_of_CMDatum
 -- name    : GlobalTheory.TheoremCAdm.admissible_ranks_of_CMDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:54:27.989324+00:00
 -- url     : https://prove2.me/theorems/11f24810-2e84-53bd-9402-127e57e0263b

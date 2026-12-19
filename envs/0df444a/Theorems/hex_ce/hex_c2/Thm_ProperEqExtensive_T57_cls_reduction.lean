@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_c2.Thm_ProperEqExtensive_T57_cls_reduction
 -- name    : ProperEqExtensive.T57.cls_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T07:24:58.152227+00:00
 -- url     : https://prove2.me/theorems/cec28b64-54c2-5e3c-a111-58dc404b9a1f

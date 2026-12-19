@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_58.Thm_QuantumMoment_hudson_theorem
 -- name    : QuantumMoment.hudson_theorem
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-16T18:05:58.765573+00:00
 -- url     : https://prove2.me/theorems/76584328-4beb-5a84-a1fb-7d2597b98abb

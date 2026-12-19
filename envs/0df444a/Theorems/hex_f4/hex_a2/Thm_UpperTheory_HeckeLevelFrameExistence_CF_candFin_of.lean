@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a2.Thm_UpperTheory_HeckeLevelFrameExistence_CF_candFin_of
 -- name    : UpperTheory.HeckeLevelFrameExistence.CF.candFin_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T02:23:44.855609+00:00
 -- url     : https://prove2.me/theorems/f4a2951e-3cec-5357-8c7b-d30b65631a81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_17.Thm_GlobalTheory_T_mem_level_iff_twisted_class_alt
 -- name    : GlobalTheory.T.mem_level_iff_twisted_class_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:16:52.959282+00:00
 -- url     : https://prove2.me/theorems/ef17e3ce-92ef-5b37-b2f6-afc98b87dcf0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_9f.Thm_GlobalTheory_RowEx_Jet_trJet_of_trFlip
 -- name    : GlobalTheory.RowEx.Jet.trJet_of_trFlip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:38:47.381952+00:00
 -- url     : https://prove2.me/theorems/509fb6b5-c5c9-597f-abfc-e6b627720e1b

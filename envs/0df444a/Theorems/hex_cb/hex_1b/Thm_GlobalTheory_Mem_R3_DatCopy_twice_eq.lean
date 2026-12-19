@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_1b.Thm_GlobalTheory_Mem_R3_DatCopy_twice_eq
 -- name    : GlobalTheory.Mem.R3.DatCopy.twice_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T23:48:27.37167+00:00
 -- url     : https://prove2.me/theorems/cb1bdf30-027f-55b9-a2a5-8a29b33138a0

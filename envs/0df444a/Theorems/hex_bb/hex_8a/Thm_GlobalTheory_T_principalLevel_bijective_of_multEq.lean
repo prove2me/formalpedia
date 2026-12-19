@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_8a.Thm_GlobalTheory_T_principalLevel_bijective_of_multEq
 -- name    : GlobalTheory.T.principalLevel_bijective_of_multEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T03:13:39.627417+00:00
 -- url     : https://prove2.me/theorems/bb8ac7b8-5324-547a-a4a3-3655b162b6fd

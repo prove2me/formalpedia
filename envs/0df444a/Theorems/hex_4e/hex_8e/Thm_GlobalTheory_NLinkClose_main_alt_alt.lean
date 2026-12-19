@@ -1,0 +1,71 @@
+-- Prove2me | Theorems.hex_4e.hex_8e.Thm_GlobalTheory_NLinkClose_main_alt_alt
+-- name    : GlobalTheory.NLinkClose.main_alt_alt
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-12-19T08:44:59.759465+00:00
+-- url     : https://prove2.me/theorems/4e8ea38c-7ca6-5294-8238-ca2df834b516
+-- title:
+--   NLink Close: main alt alt
+-- statement:
+--   The NLink Close construction uses the main alt alt property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ImportsFurtherTail.lean#L22-L109
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ImportsFurtherTail.lean#L22-L109
+
+import Definitions.hex_e4.hex_d6.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConclusionOfFamilyFacts
+import Definitions.hex_68.hex_78.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered
+import Definitions.hex_9f.hex_7c.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_BoundAtTwoThreeFamilyFon
+import Definitions.hex_ac.hex_1e.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_PolynomialBoundSetup
+import Definitions.hex_00.hex_36.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_NStarS
+import Definitions.hex_9e.hex_36.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_DeRhamFamilyAway
+import Definitions.hex_ac.hex_01.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_ExistsSetupLargeStatement
+import Definitions.hex_c8.hex_26.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_NormChoiceFacts
+import Definitions.hex_2b.hex_15.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_AdmissibleParameterEventuallyStatement
+import Definitions.hex_77.hex_ce.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_FamJointBCDClosed
+import Definitions.hex_7f.hex_f0.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_HoldsAll
+import Definitions.hex_37.hex_8a.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_RowsADInSettingStatement
+import Definitions.hex_92.hex_e0.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CuspidalGaloisUnramified
+import Definitions.hex_50.hex_86.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_EtaLocLeRhsStatement
+import Definitions.hex_8a.hex_d9.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LocalGlobalCompatibility
+import Definitions.hex_ed.hex_07.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_ImportsFurtherTail
+import Theorems.hex_98.hex_c0.Thm_GlobalTheory_AdmGThreeRest_main_alt_alt
+import Theorems.hex_33.hex_a7.Thm_GlobalTheory_AdmGTwoLarge_main_alt_alt
+import Theorems.hex_22.hex_68.Thm_GlobalTheory_AdmissibleSetting_main_alt_alt
+import Theorems.hex_7b.hex_42.Thm_GlobalTheory_BridgeAdmDict_main_alt_alt
+import Theorems.hex_a8.hex_3c.Thm_GlobalTheory_CrysChiOne_main_alt_alt
+import Theorems.hex_db.hex_e8.Thm_GlobalTheory_CrysFromGTwo_main_alt_alt
+import Theorems.hex_1a.hex_08.Thm_GlobalTheory_DualTwistCrys_main_alt_alt
+import Theorems.hex_82.hex_98.Thm_GlobalTheory_GTwoTheta_main_alt_alt
+import Theorems.hex_ce.hex_fa.Thm_GlobalTheory_HostJumpWin_main_alt_alt
+import Theorems.hex_4e.hex_98.Thm_GlobalTheory_HubFon_main_alt_alt
+import Theorems.hex_97.hex_cf.Thm_GlobalTheory_HubX_Assembly_main_alt_alt
+import Theorems.hex_2b.hex_0b.Thm_GlobalTheory_JumpShapeAt_main_alt_alt
+import Theorems.hex_45.hex_f6.Thm_GlobalTheory_LiftExpSplit_main_alt_alt
+import Theorems.hex_22.hex_61.Thm_GlobalTheory_NLinkE_main_alt_alt
+import Theorems.hex_7f.hex_c0.Thm_GlobalTheory_NLinkTameShape_main_alt_alt
+import Theorems.hex_fd.hex_69.Thm_GlobalTheory_NLinkTyp_main_alt_alt
+import Theorems.hex_2d.hex_6a.Thm_GlobalTheory_NLink_AmbSub_main_alt_alt
+import Theorems.hex_e4.hex_51.Thm_GlobalTheory_NLink_InertStep_main_alt_alt
+import Theorems.hex_08.hex_6c.Thm_GlobalTheory_NLink_PowerSmulVanishing_main_alt_alt
+import Theorems.hex_cb.hex_2c.Thm_GlobalTheory_NSizes_main_alt_alt
+import Theorems.hex_a0.hex_55.Thm_GlobalTheory_QuadAtQ_main_alt_alt
+import Theorems.hex_75.hex_c7.Thm_GlobalTheory_SetPtOff_main_alt_alt
+import Theorems.hex_1e.hex_45.Thm_GlobalTheory_TheoremBQD_main_alt_alt
+import Theorems.hex_9d.hex_23.Thm_GlobalTheory_TheoremFiveAtS_main_alt_alt
+import Theorems.hex_33.hex_3b.Thm_GlobalTheory_UnrNoChi_main_alt_alt
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option synthInstance.maxHeartbeats 200000
+open NumberField IsDedekindDomain Formalism Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.MainNotions Formalism.MainNotions.N Formalism.WeaklyAdmissibleFiltrations GlobalTheory.NLink
+open GlobalTheory GlobalTheory.NLinkClose
+
+theorem GlobalTheory.NLinkClose.main_alt_alt : Hypotheses₂ → ∀ {eps : ℝ} (Fm : FamP eps), ∀ (C : ℝ) (CT : ℕ), 0 ≤ C → TwGood Fm → _root_.GlobalTheory.NLink.FactsFAlt Fm C CT →
+    _root_.GlobalTheory.NLink.BoundAtTwoThreeFamilyFonAlt Fm → ConclF Fm := by sorry

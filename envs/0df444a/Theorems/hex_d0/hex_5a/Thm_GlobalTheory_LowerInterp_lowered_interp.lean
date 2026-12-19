@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_5a.Thm_GlobalTheory_LowerInterp_lowered_interp
 -- name    : GlobalTheory.LowerInterp.lowered_interp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:10:32.432479+00:00
 -- url     : https://prove2.me/theorems/d05a1483-f602-526b-b4ba-42b939e3ac2b

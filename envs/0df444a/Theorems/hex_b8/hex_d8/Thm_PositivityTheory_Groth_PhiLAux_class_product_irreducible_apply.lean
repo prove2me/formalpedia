@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_d8.Thm_PositivityTheory_Groth_PhiLAux_class_product_irreducible_apply
 -- name    : PositivityTheory.Groth.PhiLAux.class_product_irreducible_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T11:00:21.839155+00:00
 -- url     : https://prove2.me/theorems/b8d81f9f-411d-559d-b8d3-0d67ea244ccf

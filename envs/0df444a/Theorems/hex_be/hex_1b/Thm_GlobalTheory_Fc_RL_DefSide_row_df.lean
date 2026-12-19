@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_1b.Thm_GlobalTheory_Fc_RL_DefSide_row_df
 -- name    : GlobalTheory.Fc.RL.DefSide.row_df
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T00:26:43.518224+00:00
 -- url     : https://prove2.me/theorems/be1b6c67-78f3-5ef9-966e-d4796d5afc8f

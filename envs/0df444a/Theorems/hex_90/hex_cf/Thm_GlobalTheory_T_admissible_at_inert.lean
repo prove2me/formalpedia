@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_cf.Thm_GlobalTheory_T_admissible_at_inert
 -- name    : GlobalTheory.T.admissible_at_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:08:37.354934+00:00
 -- url     : https://prove2.me/theorems/90cfc7ff-5fbd-58e0-bcfa-87f89ce5e018

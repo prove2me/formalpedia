@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_42.Thm_ARTreeCover_Supplement_theorem_25
 -- name    : ARTreeCover.Supplement.theorem_25
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-16T04:09:55.478907+00:00
 -- url     : https://prove2.me/theorems/f142f33c-8099-4044-be82-885d98f70eac

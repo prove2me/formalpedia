@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_54.Thm_CompanionTheory_PfEss_Zc2_reach_step
 -- name    : CompanionTheory.PfEss.Zc2.reach_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:16:49.455553+00:00
 -- url     : https://prove2.me/theorems/0e544f88-ddd1-559b-96d7-53e9cc189e03

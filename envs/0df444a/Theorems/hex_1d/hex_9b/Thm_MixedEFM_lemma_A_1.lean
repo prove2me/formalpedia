@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_9b.Thm_MixedEFM_lemma_A_1
 -- name    : MixedEFM.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:03:06.681009+00:00
 -- url     : https://prove2.me/theorems/1d9be1f3-444d-5e0d-be86-532dd947e574

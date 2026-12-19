@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_de.Thm_UpperTheory_V_Z_Tf_GOne_unitOf
 -- name    : UpperTheory.V.Z.Tf.GOne.unitOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:10:40.589899+00:00
 -- url     : https://prove2.me/theorems/5ade3023-0aef-5cf0-92c9-11fcb2e09c48

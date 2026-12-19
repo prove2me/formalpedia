@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_0c.Thm_UpperTheory_ConvolutionTheory_R_partA_holds
 -- name    : UpperTheory.ConvolutionTheory.R.partA_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T19:32:41.044497+00:00
 -- url     : https://prove2.me/theorems/9b0c67db-57a0-54b5-bfe7-90ebf33d1100

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_2c.Thm_GroundTheory_Automorphic_Parabolic_hasFiniteLength_jacquetRep_of_isIrreducible
 -- name    : GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_of_isIrreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:47:57.668108+00:00
 -- url     : https://prove2.me/theorems/b62cb1f4-4ebf-5b83-bc9c-c1b6a7c67731

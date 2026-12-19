@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_63.Thm_P2M_CrystallineSemistableComparison__D_qQ_3b90896f9b65
 -- name    : P2M_CrystallineSemistableComparison__D_qQ_3b90896f9b65
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:06:02.450378+00:00
 -- url     : https://prove2.me/theorems/f5635924-cf47-5985-9f16-bc0d4cfb30c9

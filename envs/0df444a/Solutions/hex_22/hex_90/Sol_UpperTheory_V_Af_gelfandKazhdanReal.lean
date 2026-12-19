@@ -1,0 +1,78 @@
+-- Prove2me | solution 1 for UpperTheory.V.Af.gelfandKazhdanReal
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-19T00:47:23.126005+00:00
+-- url     : https://prove2.me/submissions/8840d297-44a0-4203-aa9e-d9476c0f1b34
+
+import Definitions.hex_04.hex_0d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PublishedTheorems_CuspSemisimpleReal
+import Definitions.hex_be.hex_41.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PublishedTheorems_RepNewform
+import Definitions.hex_99.hex_d3.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HeckeAdjoints_IsHermOfInner
+import Definitions.hex_f9.hex_55.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_CuspidalFiniteness_ExistsZalgOfCenterU
+import Definitions.hex_b2.hex_88.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HeckeAdjoints_ConjSub
+import Definitions.hex_a7.hex_b5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HeckeAdjoints_SatConj
+import Definitions.hex_89.hex_94.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HeckeAdjoints_SatLocFree
+import Definitions.hex_e7.hex_50.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HeckeAdjoints_UnitTwist
+import Definitions.hex_ce.hex_92.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HeckeAdjoints_PairOfTwist
+import Definitions.hex_87.hex_ca.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HeckeAdjoints_PairZero
+import Definitions.hex_81.hex_d5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_TemperedLocalComponents_GelfandKazhdanReal
+import Theorems.hex_03.hex_1a.Thm_Formalism_BaseCaseIdentities_OrdGE_X
+import Theorems.hex_23.hex_07.Thm_Formalism_FourierDecayAlt_P_Mx7_IsPoly_ext
+import Theorems.hex_2e.hex_d1.Thm_Formalism_FourierDecayAlt_P_OperatorRepresentations_Rep_ext
+import Theorems.hex_45.hex_c5.Thm_Formalism_L2_DIV_QLocTied_val
+import Theorems.hex_94.hex_24.Thm_Formalism_MainNotions_LevelRaisingOperators_IsMul_ext
+import Theorems.hex_d8.hex_ff.Thm_GlobalTheory_AbLaw_SecKernel_Computes_refine
+import Theorems.hex_a2.hex_a7.Thm_GlobalTheory_EllipticCM_IsAnalyticIso_ext
+import Theorems.hex_eb.hex_87.Thm_GlobalTheory_Fc_Built_intro
+import Theorems.hex_61.hex_76.Thm_GlobalTheory_FullPoint_IsFibre_ext
+import Theorems.hex_26.hex_b0.Thm_GlobalTheory_HeckeTate_IsUnimod_ext
+import Theorems.hex_9c.hex_31.Thm_GlobalTheory_LevCover_RepTors_ext
+import Theorems.hex_b1.hex_23.Thm_GlobalTheory_LocM_At_GIso_ext
+import Theorems.hex_94.hex_0d.Thm_GlobalTheory_SqZero_IsAway_ext
+import Theorems.hex_10.hex_d7.Thm_GlobalTheory_Svd_StdTie_intro
+import Theorems.hex_fa.hex_62.Thm_GlobalTheory_ToricDistribution_Corr_val
+import Theorems.hex_7d.hex_7c.Thm_GlobalTheory_ZH_PowSec_Reg_val
+import Theorems.hex_29.hex_3e.Thm_GlobalTheory_ZH_TwSec_Cob_refine
+import Theorems.hex_52.hex_d2.Thm_GroundTheory_Automorphic_UnitaryAdmissible_coe_centralZ
+import Theorems.hex_88.hex_4b.Thm_PI_LocMassTypW_SD_ext
+import Theorems.hex_94.hex_d6.Thm_PI_UnitaryGroupMassFormula_LocJacTyp_SD_ext
+import Theorems.hex_d6.hex_dd.Thm_ReciprocityTheory_L2DbarEstimates_C_ext
+import Theorems.hex_ff.hex_1c.Thm_ReciprocityTheory_L2DbarEstimates_ext
+import Theorems.hex_80.hex_8f.Thm_UpperTheory_V_Af_CuspFin_mem_cuspForms_of
+import Theorems.hex_96.hex_ae.Thm_UpperTheory_V_Af_CuspFin_uAction_lieEq
+import Theorems.hex_44.hex_2b.Thm_UpperTheory_V_Af_Gk_conjSub
+import Theorems.hex_8e.hex_a5.Thm_UpperTheory_V_Af_Gk_gelfandKazhdan_of
+import Theorems.hex_4e.hex_20.Thm_UpperTheory_V_Af_Gk_hermEx_of
+import Theorems.hex_1d.hex_ad.Thm_UpperTheory_V_Af_Gk_pairOfTwist
+import Theorems.hex_9b.hex_c0.Thm_UpperTheory_V_Af_Gk_pairZero
+import Theorems.hex_d5.hex_66.Thm_UpperTheory_V_Af_Gk_satAE
+import Theorems.hex_60.hex_51.Thm_UpperTheory_V_Af_Gk_satConj
+import Theorems.hex_96.hex_2b.Thm_UpperTheory_V_Af_Gk_unitTwist
+import Theorems.hex_0c.hex_17.Thm_UpperTheory_V_Fb_lieEq_oneL
+import Theorems.hex_e5.hex_32.Thm_UpperTheory_V_ThmBab_a
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+section
+open NumberField GlobalTheory.CuspRep UpperTheory.V
+open GroundTheory.Automorphic in
+private theorem lieMatch : UpperTheory.V.Af.Gk.LieMatch := by
+  intro F _ _ _ a
+  refine ⟨(Fb.lieEq F a).toLinearMap, Subtype.ext ?_, fun X φ _ =>
+    congrArg Subtype.val (UpperTheory.V.Af.CuspFin.uAction_lieEq X φ)⟩
+  rw [UnitaryAdmissible.coe_centralZ, Algebra.algebraMap_eq_smul_one, ← Fb.lieEq_oneL]
+  rfl
+end
+
+set_option autoImplicit false
+open NumberField GlobalTheory.CuspRep UpperTheory.V
+namespace UpperTheory.V.Af
+theorem _root_.solution :
+    UpperTheory.V.Published.StrongMultOneReal → UpperTheory.V.Published.GelfandKazhdanReal :=
+  Gk.gelfandKazhdan_of Gk.conjSub Gk.satConj Gk.satAE Gk.unitTwist Gk.pairOfTwist Gk.pairZero
+    (Gk.hermEx_of (fun _ _ _ _ _ => CuspFin.mem_cuspForms_of) lieMatch)
+end UpperTheory.V.Af

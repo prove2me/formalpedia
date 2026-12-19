@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_fe.Thm_PositivityTheory_Gud_Symm_Pf_isLSeg_dualCl
 -- name    : PositivityTheory.Gud.Symm.Pf.isLSeg_dualCl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:47:17.787397+00:00
 -- url     : https://prove2.me/theorems/51fe95f1-b5b3-5705-88e8-f8974fd44fc6

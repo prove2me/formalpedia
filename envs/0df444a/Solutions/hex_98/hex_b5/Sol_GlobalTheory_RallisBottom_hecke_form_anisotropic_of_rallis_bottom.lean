@@ -1,0 +1,76 @@
+-- Prove2me | solution 1 for GlobalTheory.RallisBottom.hecke_form_anisotropic_of_rallis_bottom
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-19T07:16:10.254079+00:00
+-- url     : https://prove2.me/submissions/9684ae3d-3d9f-41b8-a9ce-32cb1d13a198
+
+import Definitions.hex_53.hex_bf.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_DiscreteSpectrumResidualClassification
+import Definitions.hex_e9.hex_7e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeFormAnisotropicRallis
+import Definitions.hex_cb.hex_fc.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_BernsteinUnitaryProductIrreducible
+import Definitions.hex_3c.hex_69.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_ThetaTowerCompatibility
+import Definitions.hex_c2.hex_20.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_SiegelWeilFockAnisotropicUnconditional
+import Definitions.hex_8f.hex_05.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_FockModels_FockAnisoFree
+import Definitions.hex_29.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeFormAnisotropicRallisStatement
+import Definitions.hex_0d.hex_ef.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_HeckeFormAnisotropicOfRallisBottom
+import Theorems.hex_65.hex_67.Thm_Formalism_FourierDecayAlt_P_CapelliAbstractCharacter_IsPol_up
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_2c.hex_4f.Thm_Formalism_IndefR_CxPass_LevelOperators_Hyp_up
+import Theorems.hex_c3.hex_73.Thm_Formalism_InvariantFactorPaths_GelfandTsetlinBases_Pieri_up
+import Theorems.hex_59.hex_86.Thm_Formalism_L2_Forms_FormsTied_up
+import Theorems.hex_c6.hex_7e.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_SO_up
+import Theorems.hex_86.hex_b0.Thm_Formalism_MainNotions_Lnk_up
+import Theorems.hex_32.hex_a4.Thm_GlobalTheory_BottomRallis_heckeFormAniso_of_global_euler
+import Theorems.hex_57.hex_5b.Thm_GlobalTheory_CommonField_HomOf_up
+import Theorems.hex_d1.hex_be.Thm_GlobalTheory_Core_Rk_IP_localZetaOn_all_of_split_inert
+import Theorems.hex_c4.hex_92.Thm_GlobalTheory_Core_Rk_IP_paramBoundOn_all_of_split_inert
+import Theorems.hex_19.hex_2e.Thm_GlobalTheory_Ex_OneGen_ThG_up
+import Theorems.hex_b7.hex_3d.Thm_GlobalTheory_FourthRootStd_up
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_63.hex_49.Thm_GlobalTheory_T_doublingSphericalFactorization_of_weilDualPair
+import Theorems.hex_a6.hex_f8.Thm_GlobalTheory_T_doubling_eulerProduct_farRight
+import Theorems.hex_b5.hex_3a.Thm_GlobalTheory_T_sphericalParameterBound_nonsplit_places
+import Theorems.hex_49.hex_c5.Thm_GlobalTheory_T_sphericalParameterBound_split_place
+import Theorems.hex_40.hex_c2.Thm_GlobalTheory_T_theta_tower_compatibility
+import Theorems.hex_c9.hex_ab.Thm_GlobalTheory_T_unramifiedDoublingIntegral_inert_place
+import Theorems.hex_24.hex_99.Thm_GlobalTheory_T_unramifiedDoublingIntegral_splitPlace_adelic
+import Theorems.hex_a0.hex_97.Thm_GlobalTheory_T_unramified_doubling_integral_inert_adelic
+import Theorems.hex_1a.hex_16.Thm_GlobalTheory_TateIsoFieldExt_up
+import Theorems.hex_d3.hex_a2.Thm_GlobalTheory_weilRepresentationUnitaryPair
+import Theorems.hex_5b.hex_5a.Thm_GroundTheory_Automorphic_Whittaker_GoodPiece_up
+import Theorems.hex_c3.hex_99.Thm_UpperTheory_Lit_Sw47_siegelWeil_fock_anisotropic_unconditional
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.IndefR Formalism.IndefR.Datum Formalism.IndefR.Links Formalism.L2.Theta IsDedekindDomain NumberField Finset MeasureTheory
+open GlobalTheory.ChiGrid GlobalTheory.FunObj GlobalTheory.FunObj.SqNum GlobalTheory.RowTest GlobalTheory.SqTop
+open GlobalTheory.IndefiniteRowSideFullHecke.UnitCharTriangle (Tri)
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open scoped ComplexConjugate Matrix NNReal
+open GlobalTheory.AutomorphicL2Unitary GlobalTheory.Cusp GlobalTheory.AdelicU GlobalTheory.Doubling GlobalTheory.Cont
+open GlobalTheory.IndefiniteRowSideFullHecke.SphericalVolumeLift (FinPl RealMat Lat IsFockVec IsSphOff HidaSetting volQ)
+open GlobalTheory.IndefiniteRowSideFullHecke.SphericalZero (sZero)
+open GlobalTheory.Mem.Th (CptF)
+open GlobalTheory.Core.Rk.IP (Pair Unram SphFun openOff integrand wcoef rcoef up)
+open GlobalTheory.Core.Rk.IP
+namespace GlobalTheory.RallisBottom
+theorem _root_.solution : _root_.GlobalTheory.FunPr.ThetaLocalInputs → ∀ D : D7, GlobalTheory.RallisBottom.HeckeFormAniso D := by
+  intro hP D
+  have hU19 := GlobalTheory.T.unramifiedDoublingIntegral_inert_place
+  have hPB := paramBoundOn_all_of_split_inert D (GlobalTheory.T.sphericalParameterBound_split_place D) (GlobalTheory.T.sphericalParameterBound_nonsplit_places hU19 D)
+  have hLZ := localZetaOn_all_of_split_inert D (GlobalTheory.T.unramifiedDoublingIntegral_splitPlace_adelic hP.unramifiedDoublingGL D)
+    (GlobalTheory.T.unramified_doubling_integral_inert_adelic hU19 D (GlobalTheory.T.sphericalParameterBound_nonsplit_places hU19 D))
+  have hE : EulerRight D :=
+    GlobalTheory.T.doubling_eulerProduct_farRight hP.cuspRapidDecay D (GlobalTheory.T.doublingSphericalFactorization_of_weilDualPair hP.weilRepresentationUnitaryPair D) hLZ hPB
+  have hG : GlobalTheory.BottomRallis.GlobalFormAniso D :=
+    _root_.GlobalTheory.T.theta_tower_compatibility hP.weilRepresentationUnitaryPair hP.cuspRapidDecay hP.doublingMethod D
+      (_root_.UpperTheory.Lit.Sw47.siegelWeil_fock_anisotropic_unconditional D)
+  exact GlobalTheory.BottomRallis.heckeFormAniso_of_global_euler D hG hE
+end GlobalTheory.RallisBottom

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_66.Thm_GlobalTheory_Closing3_primRows3_typesSep3_alt
 -- name    : GlobalTheory.Closing3.primRows3_typesSep3_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T03:55:42.235306+00:00
 -- url     : https://prove2.me/theorems/7866037b-2fe7-50c9-9346-74ec8c6fdeec

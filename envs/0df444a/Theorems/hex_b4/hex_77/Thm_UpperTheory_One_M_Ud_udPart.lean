@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_77.Thm_UpperTheory_One_M_Ud_udPart
 -- name    : UpperTheory.One.M.Ud.udPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:48.547363+00:00
 -- url     : https://prove2.me/theorems/b477fc29-cb8e-5d77-8a5d-36697aab75c4

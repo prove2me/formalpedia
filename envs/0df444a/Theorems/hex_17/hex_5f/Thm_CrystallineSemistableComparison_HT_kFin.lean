@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_5f.Thm_CrystallineSemistableComparison_HT_kFin
 -- name    : CrystallineSemistableComparison.HT.kFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:34:45.01693+00:00
 -- url     : https://prove2.me/theorems/175f8483-0826-57ee-984b-a9dff8f8e2d6

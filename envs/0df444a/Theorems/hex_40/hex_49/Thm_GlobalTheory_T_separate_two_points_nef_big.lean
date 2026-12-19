@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_49.Thm_GlobalTheory_T_separate_two_points_nef_big
 -- name    : GlobalTheory.T.separate_two_points_nef_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T04:09:17.47973+00:00
 -- url     : https://prove2.me/theorems/4049f6d1-f2be-5f6c-919e-1178b0456c9e

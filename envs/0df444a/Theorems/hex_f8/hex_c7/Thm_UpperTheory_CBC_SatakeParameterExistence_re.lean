@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_c7.Thm_UpperTheory_CBC_SatakeParameterExistence_re
 -- name    : UpperTheory.CBC.SatakeParameterExistence.re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:37:22.695081+00:00
 -- url     : https://prove2.me/theorems/f8c72149-8107-58ea-83f9-f0b86d157541

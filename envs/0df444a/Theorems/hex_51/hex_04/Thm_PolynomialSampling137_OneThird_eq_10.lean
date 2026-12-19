@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_04.Thm_PolynomialSampling137_OneThird_eq_10
 -- name    : PolynomialSampling137.OneThird.eq_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T10:26:11.920453+00:00
 -- url     : https://prove2.me/theorems/510480a1-30d3-4805-9f92-3968aee59a35

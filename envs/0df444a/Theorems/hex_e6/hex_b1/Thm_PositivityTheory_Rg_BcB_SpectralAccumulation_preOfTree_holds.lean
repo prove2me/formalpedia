@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_b1.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_preOfTree_holds
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.preOfTree_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:36:02.747987+00:00
 -- url     : https://prove2.me/theorems/e6b126b9-5899-5be7-b20f-c091057b8848

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_5e.Thm_P2M_CompanionTheory_Exh_swapP__b044b0c4067e
 -- name    : P2M_CompanionTheory_Exh_swapP__b044b0c4067e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:51:51.076103+00:00
 -- url     : https://prove2.me/theorems/875edd07-5e15-5060-b494-366664681f97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5a.Thm_GlobalTheory_Mem_R3_Rw_RowAt_atDat_rowTest
 -- name    : GlobalTheory.Mem.R3.Rw.RowAt.atDat_rowTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T23:56:39.595178+00:00
 -- url     : https://prove2.me/theorems/015a64c0-0c88-542f-b287-c1c917359ee4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_5e.Thm_RootFieldNumerics_RF_rootFlatOnHodge_of
 -- name    : RootFieldNumerics.RF.rootFlatOnHodge_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:55.598071+00:00
 -- url     : https://prove2.me/theorems/5c5eeaa2-9c40-50d0-a71a-ebde0ea0ada4

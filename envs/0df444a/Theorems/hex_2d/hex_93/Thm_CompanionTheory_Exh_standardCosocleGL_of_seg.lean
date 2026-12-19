@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_93.Thm_CompanionTheory_Exh_standardCosocleGL_of_seg
 -- name    : CompanionTheory.Exh.standardCosocleGL_of_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:31:51.480197+00:00
 -- url     : https://prove2.me/theorems/2d931c6a-2b19-5d09-bc0b-69f8ecf08a57

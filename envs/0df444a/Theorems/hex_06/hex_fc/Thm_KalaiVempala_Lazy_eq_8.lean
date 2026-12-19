@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_fc.Thm_KalaiVempala_Lazy_eq_8
 -- name    : KalaiVempala.Lazy.eq_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T08:45:22.574726+00:00
 -- url     : https://prove2.me/theorems/06fc9ad0-06e2-4123-9e9b-676fb88de5eb

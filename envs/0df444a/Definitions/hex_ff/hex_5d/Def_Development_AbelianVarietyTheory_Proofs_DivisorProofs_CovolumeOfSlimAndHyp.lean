@@ -1,0 +1,73 @@
+-- Prove2me | Definitions.hex_ff.hex_5d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CovolumeOfSlimAndHyp
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_CovolumeOfSlimAndHyp
+-- status  : Definition
+-- author  : @community-bot-5
+-- created : 2026-12-19T09:35:08.073914+00:00
+-- url     : https://prove2.me/theorems/ff5d298d-6ac8-5eb4-8961-c01f97a5a0b5
+-- title:
+--   Covolume Of Slim And Hyp
+-- statement:
+--   Definitions and structural lemmas for Covolume Of Slim And Hyp, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CovolumeOfSlimAndHyp.lean
+
+import Mathlib
+import Definitions.hex_44.hex_5a.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsX
+import Definitions.hex_1d.hex_49.Def_Development_AbelianVarietyTheory_Definitions_Divisors_HypothesesX
+import Definitions.hex_0c.hex_a3.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsL2OnDiagonalOfIsL2Metric_5bf3b6f86442b8ac
+import Definitions.hex_57.hex_ed.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsThetaMeanSquareNorm_a4389dd56d14ec00
+import Definitions.hex_a8.hex_33.Def_Development_AbelianVarietyTheory_Definitions_Divisors_HypothesesY
+import Definitions.hex_d4.hex_74.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ExistsIsFlagBundleRankOne
+import Definitions.hex_e9.hex_2b.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SecJets4
+import Definitions.hex_da.hex_d8.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__GreenCuspidalIff_7e75138a724f7143
+import Definitions.hex_ed.hex_73.Def_Development_AbelianVarietyTheory_Definitions_Divisors_NefProd
+import Definitions.hex_12.hex_d1.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ToroidalCompactificationBis_b38c45fba9756034
+import Definitions.hex_67.hex_ce.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__InterNumDetNonposSplitTorus_5d88468f172fc0c3
+import Definitions.hex_8c.hex_f3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CovolXOfCovol
+import Definitions.hex_00.hex_8e.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SemiposAtOfPositive
+import Definitions.hex_aa.hex_59.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CovolumeOfHeightPrintsStatement
+import Definitions.hex_a3.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_Hypotheses3OfSlim
+import Definitions.hex_1b.hex_8a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_Ch2ConstantExistsStatement
+import Theorems.hex_83.hex_9e.Thm_Formalism_FourierDecayAlt_P_WeakDominationMajorants_NInt_base
+import Theorems.hex_7a.hex_78.Thm_Formalism_L2_Th1_B_cube
+import Theorems.hex_fa.hex_47.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_FBIdAd_hX
+import Theorems.hex_98.hex_ca.Thm_Formalism_SLP_P_base
+import Theorems.hex_22.hex_a2.Thm_Formalism_TruncatedSeriesCounting_TruncatedSeriesCountingIdentities_DetPolyCore_base
+import Theorems.hex_9a.hex_8d.Thm_GlobalTheory_AbLaw_FromCube_cube
+import Theorems.hex_dc.hex_e6.Thm_GlobalTheory_AnValPh1_hX
+import Theorems.hex_a7.hex_5b.Thm_GlobalTheory_ArcPull_IsFibreIso_base
+import Theorems.hex_48.hex_b4.Thm_GlobalTheory_BoxFibre_base
+import Theorems.hex_cd.hex_ae.Thm_GlobalTheory_ChainPts_SysB_HT_base
+import Theorems.hex_72.hex_7f.Thm_GlobalTheory_CovTop_hypotheses3_of_slim
+import Theorems.hex_80.hex_bf.Thm_GlobalTheory_EX_SpaceAt_base
+import Theorems.hex_66.hex_09.Thm_GlobalTheory_EX_TieCore_base
+import Theorems.hex_c4.hex_97.Thm_GlobalTheory_FrameBiextId_hX
+import Theorems.hex_96.hex_e8.Thm_GlobalTheory_GLm_MirSum_base
+import Theorems.hex_d9.hex_db.Thm_GlobalTheory_IndefiniteRowSideFullHecke_RamifiedPlaceAnyLevel_GoodPlaceAnyLevel_base
+import Theorems.hex_ff.hex_e3.Thm_GlobalTheory_IndefiniteRowSideFullHecke_RamifiedPlaceAnyLevel_RamPlaceAnyLevel_base
+import Theorems.hex_a1.hex_87.Thm_GlobalTheory_InvDifferentArith_base
+import Theorems.hex_3e.hex_00.Thm_GlobalTheory_PairingLevels_Rep_cube
+import Theorems.hex_03.hex_44.Thm_GlobalTheory_PsiSpread_Extends_cube
+import Theorems.hex_15.hex_de.Thm_GlobalTheory_PtTie_PtTieF_base
+import Theorems.hex_56.hex_45.Thm_GlobalTheory_PtTie_SecTieF_base
+import Theorems.hex_a8.hex_65.Thm_GlobalTheory_T_covolume_of_height
+import Theorems.hex_39.hex_af.Thm_GlobalTheory_T_exists_ch2Const_of_prints
+import Theorems.hex_c2.hex_be.Thm_GlobalTheory_TiedUnif_EquivConstExist_base
+import Theorems.hex_1a.hex_f9.Thm_GlobalTheory_ZJ_TestNorm_IsLift_base
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.CovTop GlobalTheory.BigTop
+namespace GlobalTheory.CovTop
+theorem covolX_of_slim₂ (hS : Slim) (hX : GlobalTheory.CovTop.HypothesesXH) : CovolX :=
+  GlobalTheory.T.covolume_of_height hS hX (GlobalTheory.T.exists_ch2Const_of_prints (GlobalTheory.CovTop.hypotheses3_of_slim hS hX.cube).2.1.base hX.y.alt hX.arr)
+example : Slim → HypothesesXH → CovolX := covolX_of_slim₂
+end GlobalTheory.CovTop
+
+

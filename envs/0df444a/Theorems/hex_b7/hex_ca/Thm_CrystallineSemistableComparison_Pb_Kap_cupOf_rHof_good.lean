@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ca.Thm_CrystallineSemistableComparison_Pb_Kap_cupOf_rHof_good
 -- name    : CrystallineSemistableComparison.Pb.Kap.cupOf_rHof_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:37:22.176813+00:00
 -- url     : https://prove2.me/theorems/b7cafefc-10f7-55cb-a727-12622321eda0

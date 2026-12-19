@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_e9.Thm_GlobalTheory_CurveRootGeometry_curveData_roots
 -- name    : GlobalTheory.CurveRootGeometry.curveData_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T00:51:17.411858+00:00
 -- url     : https://prove2.me/theorems/f8e9674b-1d5b-5345-9971-76aed417b54b

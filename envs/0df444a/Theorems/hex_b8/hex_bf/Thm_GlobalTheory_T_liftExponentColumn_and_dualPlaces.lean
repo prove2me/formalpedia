@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_bf.Thm_GlobalTheory_T_liftExponentColumn_and_dualPlaces
 -- name    : GlobalTheory.T.liftExponentColumn_and_dualPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:31:24.795486+00:00
 -- url     : https://prove2.me/theorems/b8bfeaa8-7fcb-5cea-994a-d1b34622c079

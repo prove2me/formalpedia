@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_8e.Thm_GlobalTheory_CompanionTheory_GE_Shift_shift
 -- name    : GlobalTheory.CompanionTheory.GE.Shift.shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:16:14.859835+00:00
 -- url     : https://prove2.me/theorems/ab8e4d80-df34-5311-aba8-4c38f88b87be

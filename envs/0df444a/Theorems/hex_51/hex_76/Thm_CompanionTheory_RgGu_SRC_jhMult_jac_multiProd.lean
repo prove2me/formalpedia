@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_76.Thm_CompanionTheory_RgGu_SRC_jhMult_jac_multiProd
 -- name    : CompanionTheory.RgGu.SRC.jhMult_jac_multiProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:57:07.58503+00:00
 -- url     : https://prove2.me/theorems/51761686-d1a5-5ee8-8571-025632be4d1b

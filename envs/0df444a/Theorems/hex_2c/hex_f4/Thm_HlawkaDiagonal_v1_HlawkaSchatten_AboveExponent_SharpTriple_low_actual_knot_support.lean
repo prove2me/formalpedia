@@ -1,0 +1,112 @@
+-- Prove2me | Theorems.hex_2c.hex_f4.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_SharpTriple_low_actual_knot_support
+-- name    : HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.SharpTriple.low_actual_knot_support
+-- status  : Proved
+-- author  : @savarin
+-- created : 2026-12-18T03:09:14.875648+00:00
+-- url     : https://prove2.me/theorems/2cf47093-f7e9-5982-996f-ce4431f71bf0
+-- title:
+--   low_actual_knot_support
+-- statement:
+--   The unchanged original support theorem HlawkaSchatten.AboveExponent.SharpTriple.low_actual_knot_support.
+-- source:
+--   Ezzeri Esa; source commit a44077beaa7eaa4529303f6802523f7c8b4b4755; source path HlawkaSchatten/AboveExponent/Geometry/MainActualArguments.lean; Git blob 172e52837afb92981891e70b809a57b0db7eca4f; source SHA-256 7a76aa801a39b8cc9dee88e0d00c8af3f6afdc30329b6f50ad464f1e5a2f0c32; target Lean 4.33.1 / Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. Exact pinned support; grouped finite checks are conjunctions of the listed original checked statements; all unexported helpers are proof-local.
+
+import Definitions.hex_bb.hex_1b.Def_HlawkaDiagonal_v1_Data_AboveExponent_Foundation_CriticalExponent
+import Definitions.hex_bf.hex_2f.Def_HlawkaDiagonal_v1_Data_AboveExponent_Geometry_Stationarity
+import Definitions.hex_08.hex_33.Def_HlawkaDiagonal_v1_Data_AboveExponent_Reduction_SharpData
+import Definitions.hex_8b.hex_b8.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Checks_MainLowArgumentDomains
+import Definitions.hex_45.hex_64.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Checks_MainLowContract
+import Definitions.hex_de.hex_dd.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Checks_MainLowValue
+import Definitions.hex_95.hex_a9.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Checks_Support
+import Definitions.hex_da.hex_2b.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Geometry_ColumnClassification
+import Definitions.hex_83.hex_1d.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Geometry_MainActualArguments
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+import Mathlib.Analysis.Calculus.ContDiff.Deriv
+import Mathlib.Analysis.Calculus.Deriv.Add
+import Mathlib.Analysis.Calculus.Deriv.Inv
+import Mathlib.Analysis.Calculus.Deriv.MeanValue
+import Mathlib.Analysis.Calculus.Deriv.Mul
+import Mathlib.Analysis.Calculus.Deriv.Pow
+import Mathlib.Analysis.Calculus.Deriv.Slope
+import Mathlib.Analysis.Calculus.DerivativeTest
+import Mathlib.Analysis.Calculus.LocalExtr.Basic
+import Mathlib.Analysis.Calculus.MeanValue
+import Mathlib.Analysis.Complex.ExponentialBounds
+import Mathlib.Analysis.Convex.Combination
+import Mathlib.Analysis.Convex.Deriv
+import Mathlib.Analysis.Convex.Function
+import Mathlib.Analysis.Convex.Jensen
+import Mathlib.Analysis.Convex.SpecificFunctions.Basic
+import Mathlib.Analysis.Convex.SpecificFunctions.Pow
+import Mathlib.Analysis.Convex.StdSimplex
+import Mathlib.Analysis.InnerProductSpace.NormPow
+import Mathlib.Analysis.MeanInequalities
+import Mathlib.Analysis.MeanInequalitiesPow
+import Mathlib.Analysis.Normed.Lp.PiLp
+import Mathlib.Analysis.Normed.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
+import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Data.Fin.VecNotation
+import Mathlib.Data.Fintype.Fin
+import Mathlib.Data.List.GetD
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Data.Real.Archimedean
+import Mathlib.Data.Real.Basic
+import Mathlib.Data.Sign.Basic
+import Mathlib.LinearAlgebra.Dimension.Finite
+import Mathlib.MeasureTheory.Integral.DominatedConvergence
+import Mathlib.MeasureTheory.Integral.IntegralEqImproper
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+import Mathlib.MeasureTheory.Measure.Lebesgue.Integral
+import Mathlib.Tactic
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.FunProp
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Module
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Ring
+import Mathlib.Topology.Instances.Sign
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Topology.Order.Compact
+import Mathlib.Topology.Order.OrderClosed
+import Theorems.hex_62.hex_9c.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_MainLow_LowParameters_endpoint_real_mem
+import Theorems.hex_77.hex_63.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_MainLow_LowParameters_low_checked_support
+import Theorems.hex_ad.hex_32.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_SharpTriple_main_d_argument_domains
+import Theorems.hex_aa.hex_59.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_SharpTriple_main_t_argument_domains
+namespace HlawkaDiagonal_v1.HlawkaSchatten
+end HlawkaDiagonal_v1.HlawkaSchatten
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.MainLow
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.MainLow
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Geometry
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Geometry
+namespace HlawkaDiagonal_v1.HlawkaSchatten.DiagonalConstruction
+end HlawkaDiagonal_v1.HlawkaSchatten.DiagonalConstruction
+set_option autoImplicit false
+open scoped BigOperators Topology ContDiff
+
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent
+open HlawkaSchatten HlawkaSchatten.DiagonalConstruction Geometry Checks.MainLow
+/-- Every original low finite row pays the SAME actual angular arguments at either of its endpoints. -/
+theorem _root_.HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.SharpTriple.low_actual_knot_support {p : ℝ} (hp : criticalExponent < p) (hp3 : p ≤ 3)
+    (Y : SharpTriple p) (hw : ∀ i, 0 < stationarityTotal Y.inputs i)
+    (hD0 : Y.IsDColumn 0 0) (hD1 : Y.IsDColumn 1 1) (hT : Y.IsTColumn 2 2)
+    (hhead : stationarityTotal Y.inputs 2 < Y.pairUnit 2 2)
+    {P : LowParameters} {knot : ℕ} {R : Checks.Support.Row}
+    (hbind : P.check knot R = true) (hcheck : R.check = true) (b : Fin 2) :
+    (P.expectedSignature knot).value (lowChoose b) (Y.lowActualArguments P b) <
+      ((P.expectedSignature knot).target : ℝ) := by sorry
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent

@@ -88612,9 +88612,9 @@
 {"parent": "GroundTheory.Automorphic.GL2Classical.Zop_weightSpan", "child": "GroundTheory_AutomorphicForms_GL2Classical_IrreducibleSpan", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.GL2Classical.Zop_weightSpan", "child": "GroundTheory_AutomorphicForms_GL2Classical_CuspWeights", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.GL2Classical.Zop_weightSpan", "child": "GroundTheory_AutomorphicForms_GL2Classical_EigenformTranslatesIrreducible", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.injOn_cuspToL2", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_CuspCompact", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.injOn_cuspToL2", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_CuspFormsSiegel", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.injOn_cuspToL2", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_CuspFormsDecay", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.injOn_cuspToL2", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_CuspCompact", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.injOn_cuspToL2", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_CuspFormsSiegel", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.injOn_cuspToL2", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_CuspFormsDecay", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplittingHeckeCharExistsArchimedeanExponentStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplittingHeckeCharExistsArchimedeanExponent", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplittingHeckeCharExistsArchimedeanExponentStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_L2UnitaryRepresentationData", "via": ["statement"]}
 {"parent": "GlobalTheory.CapPair.qdet_prod", "child": "Formalism_FlagUnipotentLattices_MinkowskiFactorialBounds_AntisymmetrizedProductEqFactorialSmulQdet", "via": ["solution", "statement"]}
@@ -89724,10 +89724,10 @@
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Nelson_nelson_word_growth_estimate_5550a39dc0dd", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_NelsonExistsWordGrowthConstant", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Nelson_nelson_word_growth_estimate_5550a39dc0dd", "child": "GlobalTheory.Orb.IsRegSS.map", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.Pimp_integrand_local_C2_bounds", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspToL2_eq_of_isZKFinite", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsContinuous", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspToL2_eq_of_isZKFinite", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsAreCuspForms", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspToL2_eq_of_isZKFinite", "child": "GroundTheory_AutomorphicForms_DiscreteSpectrumAbstract", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspToL2_eq_of_isZKFinite", "child": "GroundTheory_AutomorphicForms_GKModules_KernelCalculus", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspToL2_eq_of_isZKFinite", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsContinuous", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspToL2_eq_of_isZKFinite", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsAreCuspForms", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspToL2_eq_of_isZKFinite", "child": "GroundTheory_AutomorphicForms_DiscreteSpectrumAbstract", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspToL2_eq_of_isZKFinite", "child": "GroundTheory_AutomorphicForms_GKModules_KernelCalculus", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompactIntertwiner.finite_tensor", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsRealIntertwinerOfCompactGroupIntertwiner", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompactIntertwiner.finite_tensor", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsStepWeil", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompactIntertwiner.finite_tensor", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TotalDegreeSubstFLe", "via": ["solution", "statement"]}

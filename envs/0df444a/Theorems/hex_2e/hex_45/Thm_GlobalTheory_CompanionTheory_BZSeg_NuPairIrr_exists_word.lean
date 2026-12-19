@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_45.Thm_GlobalTheory_CompanionTheory_BZSeg_NuPairIrr_exists_word
 -- name    : GlobalTheory.CompanionTheory.BZSeg.NuPairIrr.exists_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:53:22.267803+00:00
 -- url     : https://prove2.me/theorems/2e45ab63-0a68-5ec4-bdb1-066204dc1103

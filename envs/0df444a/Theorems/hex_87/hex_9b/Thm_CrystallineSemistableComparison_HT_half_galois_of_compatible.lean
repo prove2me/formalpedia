@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_9b.Thm_CrystallineSemistableComparison_HT_half_galois_of_compatible
 -- name    : CrystallineSemistableComparison.HT.half_galois_of_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:22:19.842921+00:00
 -- url     : https://prove2.me/theorems/879b5bfa-df64-5405-a916-fd5e8985b36c

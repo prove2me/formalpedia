@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_37.Thm_GlobalTheory_Mem_R3_Rw_Mv_pkT_tr
 -- name    : GlobalTheory.Mem.R3.Rw.Mv.pkT_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T23:46:32.729881+00:00
 -- url     : https://prove2.me/theorems/db37e104-996b-5222-b39f-f4d1ee37ee29

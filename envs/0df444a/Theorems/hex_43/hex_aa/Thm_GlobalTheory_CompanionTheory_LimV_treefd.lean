@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_aa.Thm_GlobalTheory_CompanionTheory_LimV_treefd
 -- name    : GlobalTheory.CompanionTheory.LimV.treefd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:51:40.060815+00:00
 -- url     : https://prove2.me/theorems/43aa33f3-8a0b-5701-a6c0-9e6737995cec

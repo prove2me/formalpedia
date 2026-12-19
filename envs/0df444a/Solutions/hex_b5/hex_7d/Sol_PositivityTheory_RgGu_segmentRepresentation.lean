@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for PositivityTheory.RgGu.segmentRepresentation
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-19T08:27:56.23407+00:00
+-- url     : https://prove2.me/submissions/6729a467-5ab6-467c-ae61-769bedc9ff87
+
+import Definitions.hex_74.hex_b2.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_SegmentJacquetSubquotients_StageC
+import Definitions.hex_66.hex_26.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_SegmentJacquetSubquotients_RhoNuRhoReducibleC
+import Definitions.hex_f5.hex_9f.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_GeometricSplitting_Imports
+import Definitions.hex_34.hex_99.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_GeometricLemmaOfFiltration
+import Definitions.hex_8f.hex_c7.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_BernsteinZelevinskyFiniteness
+import Definitions.hex_8c.hex_5f.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_SegmentJacquetSubquotients_SegmentRepresentation
+import Theorems.hex_d7.hex_b4.Thm_GlobalTheory_CompanionTheory_Published_bernsteinZelevinskyFiniteness
+import Theorems.hex_c9.hex_cb.Thm_GlobalTheory_geometricLemma_of_filtration
+import Theorems.hex_3e.hex_bb.Thm_PositivityTheory_Geo_geometricLemmaFiltration
+import Theorems.hex_af.hex_ea.Thm_PositivityTheory_RgGu_NR_rhoNuRhoReducibleC
+import Theorems.hex_58.hex_53.Thm_PositivityTheory_RgGu_SRC_segRep_of
+import Theorems.hex_61.hex_dd.Thm_PositivityTheory_RgGu_SRC_segTwo_of
+import Theorems.hex_c9.hex_8a.Thm_PositivityTheory_RgGu_SRC_stageP
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.RgGu
+namespace PositivityTheory.RgGu
+theorem _root_.solution : GlobalTheory.Published.SegmentRepresentation :=
+  have hG : GlobalTheory.Published.GeometricLemma :=
+    GlobalTheory.geometricLemma_of_filtration GlobalTheory.CompanionTheory.Published.bernsteinZelevinskyFiniteness PositivityTheory.Geo.geometricLemmaFiltration
+  SRC.segRep_of SRC.stageP hG (SRC.segTwo_of hG NR.rhoNuRhoReducibleC)
+end PositivityTheory.RgGu

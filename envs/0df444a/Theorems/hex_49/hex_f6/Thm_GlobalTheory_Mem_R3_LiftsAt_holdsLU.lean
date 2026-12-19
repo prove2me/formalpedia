@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f6.Thm_GlobalTheory_Mem_R3_LiftsAt_holdsLU
 -- name    : GlobalTheory.Mem.R3.LiftsAt.holdsLU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T23:54:55.201697+00:00
 -- url     : https://prove2.me/theorems/49f6e045-6f83-5fe6-9986-dc01646a4b82

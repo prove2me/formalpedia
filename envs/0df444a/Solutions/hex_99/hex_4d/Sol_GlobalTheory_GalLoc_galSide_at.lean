@@ -1,0 +1,111 @@
+-- Prove2me | solution 1 for GlobalTheory.GalLoc.galSide_at
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-19T09:00:24.709311+00:00
+-- url     : https://prove2.me/submissions/83407a97-3ab0-4fbb-aacb-aba22d238b05
+
+import Mathlib
+import Definitions.hex_ea.hex_ea.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CenLocOfCenReal
+import Definitions.hex_5e.hex_2d.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_CoreEq
+import Definitions.hex_86.hex_ff.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NoFormsOff
+import Definitions.hex_3f.hex_58.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsRhoPtOfSplitting
+import Definitions.hex_73.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsComp
+import Definitions.hex_4a.hex_8c.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__DepthZeroWild_bcd00ddcccd6dbbf
+import Definitions.hex_37.hex_38.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__DepthZeroSupport_dfb73a3cc2ec71f1
+import Definitions.hex_9d.hex_9e.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalGlobalAboveL
+import Definitions.hex_63.hex_70.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsEmptyOfNotAll
+import Definitions.hex_dc.hex_d2.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EventuallySizesCongruencesHostFactsColumnChoicesStatement
+import Definitions.hex_6d.hex_40.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FcLargeOfSup
+import Definitions.hex_b0.hex_a5.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SideEigenExportStatement
+import Definitions.hex_f6.hex_36.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TwistSecondStepKeptWithLocalisationsStatement
+import Definitions.hex_b3.hex_39.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_GaloisHodgeOfCuspidalStatement
+import Definitions.hex_a4.hex_33.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ResidualCompatibleRowsStatement
+import Definitions.hex_9f.hex_17.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_GoodPartEigensystemIsTripleEigensystemStatement
+import Definitions.hex_47.hex_c6.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_StableGoodFormsMeetGenericTypeStatement
+import Definitions.hex_8e.hex_22.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TwistedPlaceLocalIndexStatement
+import Definitions.hex_e9.hex_28.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GoodCuspidalParameterLocalSideStatement
+import Definitions.hex_54.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AuxiliaryPrimeNeTypePrime
+import Definitions.hex_c6.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_GaloisRepsOfCgTrue
+import Definitions.hex_8b.hex_d3.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AtMemAnd
+import Definitions.hex_b8.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_EigenOccurrenceWithLocalDataStatement
+import Definitions.hex_9b.hex_2d.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CoefficientFieldValuationFactsStatement
+import Definitions.hex_4a.hex_be.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RowParameterOfLocalLanglandsStatement
+import Definitions.hex_7a.hex_96.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CommutantFullOfLocalLanglandsStatement
+import Definitions.hex_e3.hex_ef.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsGaloisSide
+import Theorems.hex_b7.hex_16.Thm_GlobalTheory_GalLoc_triple_at
+import Theorems.hex_f3.hex_76.Thm_Formalism_FG_FormalGroupCoefficients_hs
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_30.hex_e9.Thm_Formalism_FourierDecayAlt_P_NFRadRedS_wd
+import Theorems.hex_0b.hex_f6.Thm_Formalism_FourierDecayAlt_Q_QRR_lam
+import Theorems.hex_e1.hex_49.Thm_Formalism_L2_SG_Pf_RedBasicsPf_inter
+import Theorems.hex_75.hex_55.Thm_Formalism_L2_Th1_B_Ph_hs
+import Theorems.hex_88.hex_09.Thm_Formalism_MainNotions_Closed_imp
+import Theorems.hex_2b.hex_2d.Thm_Formalism_MainNotions_DIV_Ev_imp
+import Theorems.hex_fa.hex_47.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_FBIdAd_hX
+import Theorems.hex_24.hex_76.Thm_Formalism_MainNotions_WeightFamilies_PacketAlongFamilyInClass_lam
+import Theorems.hex_d8.hex_ff.Thm_GlobalTheory_AbLaw_SecKernel_Computes_refine
+import Theorems.hex_dc.hex_e6.Thm_GlobalTheory_AnValPh1_hX
+import Theorems.hex_c8.hex_f4.Thm_GlobalTheory_EX_DC_HostExQW_imp
+import Theorems.hex_96.hex_b4.Thm_GlobalTheory_EX_DC_HostWW_imp
+import Theorems.hex_88.hex_aa.Thm_GlobalTheory_EX_DC_ObjC_imp
+import Theorems.hex_69.hex_e8.Thm_GlobalTheory_EX_HostExP_imp
+import Theorems.hex_89.hex_29.Thm_GlobalTheory_EX_HostExW_imp
+import Theorems.hex_f4.hex_52.Thm_GlobalTheory_EX_KitExW_imp
+import Theorems.hex_fa.hex_81.Thm_GlobalTheory_EX_KitEx_imp
+import Theorems.hex_4e.hex_02.Thm_GlobalTheory_EX_OB_RecEx_imp
+import Theorems.hex_f4.hex_51.Thm_GlobalTheory_EX_SzRow_imp
+import Theorems.hex_eb.hex_87.Thm_GlobalTheory_Fc_Built_intro
+import Theorems.hex_73.hex_75.Thm_GlobalTheory_Fc_RowE_imp
+import Theorems.hex_77.hex_e2.Thm_GlobalTheory_Fc_Row_imp
+import Theorems.hex_fb.hex_05.Thm_GlobalTheory_FieldBCModel_wd
+import Theorems.hex_c4.hex_97.Thm_GlobalTheory_FrameBiextId_hX
+import Theorems.hex_9f.hex_fd.Thm_GlobalTheory_HeightCounting_Up_Model_AtMem_imp
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_1b.hex_7b.Thm_GlobalTheory_Mem_Top_EvG_imp
+import Theorems.hex_a1.hex_b6.Thm_GlobalTheory_Mem_Top_EvG_inter
+import Theorems.hex_6e.hex_4e.Thm_GlobalTheory_Mem_Top_LgOn_imp
+import Theorems.hex_20.hex_be.Thm_GlobalTheory_Mem_Top_LgOn_inter
+import Theorems.hex_72.hex_ce.Thm_GlobalTheory_Mem_Top_RecAtG_imp
+import Theorems.hex_80.hex_7f.Thm_GlobalTheory_NRows_Inputs_lam
+import Theorems.hex_3c.hex_6b.Thm_GlobalTheory_ObjExCompare_Common_imp
+import Theorems.hex_10.hex_d7.Thm_GlobalTheory_Svd_StdTie_intro
+import Theorems.hex_d1.hex_15.Thm_GlobalTheory_T_coefficient_field_valuation_facts
+import Theorems.hex_70.hex_f6.Thm_GlobalTheory_T_commutant_full_of_local_langlands
+import Theorems.hex_c1.hex_27.Thm_GlobalTheory_T_eigen_occurrence_with_local_data
+import Theorems.hex_47.hex_eb.Thm_GlobalTheory_T_eventually_sizes_congruences_hostFacts_columnChoices
+import Theorems.hex_a3.hex_d8.Thm_GlobalTheory_T_row_parameter_of_local_langlands
+import Theorems.hex_6d.hex_74.Thm_GlobalTheory_TwInputs_JoinModel_gal_of
+import Theorems.hex_26.hex_99.Thm_GlobalTheory_UnitarySwap_SelfDual_inter
+import Theorems.hex_29.hex_3e.Thm_GlobalTheory_ZH_TwSec_Cob_refine
+import Theorems.hex_51.hex_b3.Thm_P2M_Formalism_BasicNotions_Examples__NZ_wd_c2435b3d2677
+import Theorems.hex_9b.hex_4a.Thm_P2M_GlobalTheory_Mem_Top_large__imp_d2106af18c96
+import Theorems.hex_1a.hex_5c.Thm_P2M_GlobalTheory_Mem_Top_large__inter_5dff088e728b
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.N Formalism.L2 Formalism.L2.Host Formalism.L2.NT Formalism.IndefR.NX NumberField IsDedekindDomain GlobalTheory.Mem GlobalTheory.Mem.Col2 GlobalTheory.Mem.Top GlobalTheory.Mem.Top.GroupRetwisting GlobalTheory.Mem.Top.Bl GlobalTheory.Mem.R3 GlobalTheory.Mem.R3.Rw GlobalTheory.HeightCounting GlobalTheory.HeightCounting.Up
+attribute [local instance] Formalism.BasicNotions.Host.cmStar GlobalTheory.TypeRec.factG
+open GlobalTheory GlobalTheory.GalLoc
+set_option maxHeartbeats 4000000
+namespace GlobalTheory.GalLoc
+theorem _root_.solution : PrN → SerN → ∀ hL : GlobalTheory.Published.LocalLanglandsGL, AtMem hL fun _ _ _ _ w Z _ _ t nch n c =>
+    ∃ G : GlobalTheory.TwInputs.GalSide (w.st Z).toD7, G.cf = (TC.cf w.I w.l Z) ∧ G.lam.C = (TC.cf w.I w.l Z) ∧
+      Nonempty (CGTrue hL _ G.wd) := by
+  intro hP hS hL
+  have htr : AtMem hL fun _ _ _ _ w Z _ _ t nch n c => GlobalTheory.Triple.IsTriple (w.D Z) :=
+    triple_at hP hS hL (GlobalTheory.T.eigen_occurrence_with_local_data hP hS hL) (GlobalTheory.T.coefficient_field_valuation_facts hP hS hL) (GlobalTheory.T.row_parameter_of_local_langlands hP hS hL) (GlobalTheory.T.commutant_full_of_local_langlands hP hS hL)
+  refine (GlobalTheory.T.eventually_sizes_congruences_hostFacts_columnChoices.inter htr).imp fun K _ _ _ _ H => ?_
+  refine (H.1.inter H.2).imp fun B f T _ H => ?_
+  intro hK w Z Wt p0 t nch n xd c hE hX hC
+  obtain ⟨e⟩ := hE
+  have hs := H.1 hK T w Z
+  exact GlobalTheory.TwInputs.JoinModel.gal_of e (H.2 hK w Z Wt p0 t nch n xd c ⟨e⟩ hX hC) hs.1 hs.2.1
+end GlobalTheory.GalLoc

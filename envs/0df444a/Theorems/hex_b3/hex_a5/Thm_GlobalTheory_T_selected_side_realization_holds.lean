@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_a5.Thm_GlobalTheory_T_selected_side_realization_holds
 -- name    : GlobalTheory.T.selected_side_realization_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T09:33:31.497475+00:00
 -- url     : https://prove2.me/theorems/b3a54fbf-0b33-53fe-8a57-a44065b23bb4

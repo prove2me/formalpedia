@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_47.Thm_RelativityIntegration_velocity_addition_relativistic
 -- name    : RelativityIntegration.velocity_addition_relativistic
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-16T17:33:08.96425+00:00
 -- url     : https://prove2.me/theorems/ff47eb90-4686-5fe3-92c6-b853868aa544

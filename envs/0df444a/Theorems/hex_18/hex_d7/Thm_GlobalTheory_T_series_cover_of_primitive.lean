@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d7.Thm_GlobalTheory_T_series_cover_of_primitive
 -- name    : GlobalTheory.T.series_cover_of_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T18:59:30.991454+00:00
 -- url     : https://prove2.me/theorems/18d75d0d-70eb-5bc7-8302-f87abc9fe366

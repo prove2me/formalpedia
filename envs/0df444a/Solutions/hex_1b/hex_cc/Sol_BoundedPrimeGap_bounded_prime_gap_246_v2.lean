@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BoundedPrimeGap.bounded_prime_gap_246_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Brian Carpenter
 -- created : 2026-12-14T16:25:54.175208+00:00
 -- url     : https://prove2.me/submissions/68982254-0169-4953-ac9d-4986098adf85
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_32.hex_bc.Thm_BoundedPrimeGap_dhl_50_2_v2
 

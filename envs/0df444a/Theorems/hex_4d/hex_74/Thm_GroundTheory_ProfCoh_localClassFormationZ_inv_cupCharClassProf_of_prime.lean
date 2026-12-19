@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_74.Thm_GroundTheory_ProfCoh_localClassFormationZ_inv_cupCharClassProf_of_prime
 -- name    : GroundTheory.ProfCoh.localClassFormationZ_inv_cupCharClassProf_of_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:34:13.741975+00:00
 -- url     : https://prove2.me/theorems/4d74497b-5bd3-56bb-a5d8-857181160824

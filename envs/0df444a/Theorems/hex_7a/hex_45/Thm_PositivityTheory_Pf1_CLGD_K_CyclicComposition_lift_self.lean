@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_45.Thm_PositivityTheory_Pf1_CLGD_K_CyclicComposition_lift_self
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicComposition.lift_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:14.26473+00:00
 -- url     : https://prove2.me/theorems/7a455607-3863-5459-82b8-9a5b7f9e290a

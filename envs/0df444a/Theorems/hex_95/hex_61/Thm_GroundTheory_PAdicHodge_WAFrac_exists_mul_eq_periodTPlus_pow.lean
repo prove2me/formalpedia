@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_61.Thm_GroundTheory_PAdicHodge_WAFrac_exists_mul_eq_periodTPlus_pow
 -- name    : GroundTheory.PAdicHodge.WAFrac.exists_mul_eq_periodTPlus_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-19T00:08:58.691622+00:00
 -- url     : https://prove2.me/theorems/95618fe0-0058-59c3-9c74-13b7e49255cf

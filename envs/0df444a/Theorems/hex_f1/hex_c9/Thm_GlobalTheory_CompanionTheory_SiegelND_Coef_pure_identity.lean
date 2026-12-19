@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c9.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_pure_identity
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.pure_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:30:46.357752+00:00
 -- url     : https://prove2.me/theorems/f1c91e14-cb60-5f73-ad97-591aed0d1254

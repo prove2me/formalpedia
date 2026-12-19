@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_cd.Thm_GlobalTheory_T_derivative_cuspidal_pair_length
 -- name    : GlobalTheory.T.derivative_cuspidal_pair_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:46.488271+00:00
 -- url     : https://prove2.me/theorems/dacd915d-050f-5ed4-943c-947df4d0ccc4

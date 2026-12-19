@@ -1,0 +1,144 @@
+-- Prove2me | solution 1 for UpperTheory.Zero.ConvolutionTheory.EB.lefModel
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-19T01:29:06.504245+00:00
+-- url     : https://prove2.me/submissions/b1096f58-c71b-4947-8b5b-ec5e00f75a86
+
+import Definitions.hex_67.hex_1a.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_SphComm2
+import Definitions.hex_fe.hex_f8.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_HyperbolicEntryBounds_ArchFinal
+import Definitions.hex_e5.hex_ea.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_LefschetzHolds
+import Definitions.hex_fc.hex_1b.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaNormCommutation_LocalComparisonSplitting_GlobalCharacterOfFiniteInputs
+import Definitions.hex_bf.hex_25.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_HeckeFubiniCompatibility_TrMulComm
+import Definitions.hex_f4.hex_5f.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_VcStHolds
+import Theorems.hex_9f.hex_0b.Thm_CrisExtensionUnit_Bridge_CrisLoc_CrisExtensionUnitLemmas_main
+import Theorems.hex_6c.hex_75.Thm_CrisExtension_Bridge_CrisLoc_CrisExtensionLemmas_main
+import Theorems.hex_76.hex_ae.Thm_Formalism_BranchingDeterminantCap_OrthogonalSumAlt_main
+import Theorems.hex_36.hex_78.Thm_Formalism_DivisionValues_ReductionFirst_main
+import Theorems.hex_24.hex_76.Thm_Formalism_MainNotions_WeightFamilies_PacketAlongFamilyInClass_lam
+import Theorems.hex_a5.hex_03.Thm_GlobalTheory_AbelianSumIdentityFirst_main
+import Theorems.hex_9b.hex_79.Thm_GlobalTheory_AevalTotalDegreeLinear_main
+import Theorems.hex_7e.hex_48.Thm_GlobalTheory_CharacterSumInverse_main
+import Theorems.hex_3a.hex_ea.Thm_GlobalTheory_ClosedFibreTerm_main
+import Theorems.hex_a5.hex_50.Thm_GlobalTheory_CompanionTheory_ConeHaar_coneSt
+import Theorems.hex_96.hex_36.Thm_GlobalTheory_CompanionTheory_FlagHerm_flagField_holds
+import Theorems.hex_7c.hex_c0.Thm_GlobalTheory_CompanionTheory_GelC_gelComm
+import Theorems.hex_7a.hex_2d.Thm_GlobalTheory_CompanionTheory_GelFlagPf_gelFlag_holds
+import Theorems.hex_48.hex_b9.Thm_GlobalTheory_CompanionTheory_KerUniq_main
+import Theorems.hex_63.hex_b7.Thm_GlobalTheory_CompanionTheory_KerZeroPf_main
+import Theorems.hex_de.hex_b9.Thm_GlobalTheory_CompanionTheory_NilUnimod_nilUni
+import Theorems.hex_43.hex_ec.Thm_GlobalTheory_CompanionTheory_SuperHomot_homot
+import Theorems.hex_da.hex_61.Thm_GlobalTheory_CompanionTheory_SuppBound_suppSt
+import Theorems.hex_2f.hex_c5.Thm_GlobalTheory_ConjAtPlace_main
+import Theorems.hex_e4.hex_58.Thm_GlobalTheory_CubeTop_main
+import Theorems.hex_6a.hex_31.Thm_GlobalTheory_DoubleCosetIndicatorSum_main
+import Theorems.hex_52.hex_bf.Thm_GlobalTheory_ExtDiv_main
+import Theorems.hex_ec.hex_f1.Thm_GlobalTheory_FJZero_main
+import Theorems.hex_cf.hex_d3.Thm_GlobalTheory_FiltrationEquivalenceRelation_main
+import Theorems.hex_06.hex_6d.Thm_GlobalTheory_FiniteFlatKilled_main
+import Theorems.hex_7a.hex_d9.Thm_GlobalTheory_GermDiv_main
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_dd.hex_c0.Thm_GlobalTheory_IntegerScalarIntegral_main
+import Theorems.hex_43.hex_2e.Thm_GlobalTheory_IntegerShiftSingle_main
+import Theorems.hex_6d.hex_18.Thm_GlobalTheory_IntegralCoord_main
+import Theorems.hex_5c.hex_09.Thm_GlobalTheory_IntegralCriterion_main
+import Theorems.hex_9e.hex_30.Thm_GlobalTheory_IntegralExpansionLocal_main
+import Theorems.hex_1f.hex_37.Thm_GlobalTheory_IntegralExpansion_main
+import Theorems.hex_40.hex_42.Thm_GlobalTheory_IntegralMultiple_main
+import Theorems.hex_02.hex_8f.Thm_GlobalTheory_IntegralMultiples_main
+import Theorems.hex_0a.hex_bc.Thm_GlobalTheory_IrreducibleGeneralizations_main
+import Theorems.hex_ff.hex_f6.Thm_GlobalTheory_IsolatedTheoremThree_main
+import Theorems.hex_a7.hex_06.Thm_GlobalTheory_IterationConvergence_main
+import Theorems.hex_db.hex_eb.Thm_GlobalTheory_IterativeScalingBound_main
+import Theorems.hex_ea.hex_5e.Thm_GlobalTheory_LatticeBoundedAction_main
+import Theorems.hex_a1.hex_0c.Thm_GlobalTheory_LevelOneIdeal_main
+import Theorems.hex_cf.hex_f9.Thm_GlobalTheory_LocalNormBound_main
+import Theorems.hex_a9.hex_f1.Thm_GlobalTheory_LocalNormNegOne_main
+import Theorems.hex_49.hex_c9.Thm_GlobalTheory_LowerTriangularMul_main
+import Theorems.hex_18.hex_aa.Thm_GlobalTheory_MatrixEntryBound_main
+import Theorems.hex_03.hex_2c.Thm_GlobalTheory_MemLoc_SecUniq_main
+import Theorems.hex_5f.hex_fd.Thm_GlobalTheory_MiscellaneousLemmas_main
+import Theorems.hex_57.hex_17.Thm_GlobalTheory_NatMulMemUnitaryExistence_main
+import Theorems.hex_e3.hex_c1.Thm_GlobalTheory_NatMulMem_main
+import Theorems.hex_bf.hex_3d.Thm_GlobalTheory_NormPowSubOne_main
+import Theorems.hex_dc.hex_b0.Thm_GlobalTheory_OrbitGrowth_main
+import Theorems.hex_4f.hex_d7.Thm_GlobalTheory_PolynomialCoeffEq_main
+import Theorems.hex_6e.hex_fc.Thm_GlobalTheory_PowerTwoNormLowerBound_main
+import Theorems.hex_c3.hex_b5.Thm_GlobalTheory_ProductLeftMaps_main
+import Theorems.hex_94.hex_82.Thm_GlobalTheory_PullIntegral_main
+import Theorems.hex_8a.hex_d7.Thm_GlobalTheory_RootsOfUnityInjectiveInertiaEigenvalues_main
+import Theorems.hex_9e.hex_ae.Thm_GlobalTheory_SmallIntegerVanishing_main
+import Theorems.hex_24.hex_34.Thm_GlobalTheory_SmoothForms_SecondKind_main
+import Theorems.hex_6d.hex_df.Thm_GlobalTheory_SpanQuotientTensor_main
+import Theorems.hex_62.hex_cc.Thm_GlobalTheory_SublatticeFacts_main
+import Theorems.hex_d1.hex_e7.Thm_GlobalTheory_ThickDiv_main
+import Theorems.hex_fa.hex_62.Thm_GlobalTheory_ToricDistribution_Corr_val
+import Theorems.hex_17.hex_5c.Thm_GlobalTheory_TwistBC_main
+import Theorems.hex_b1.hex_96.Thm_GlobalTheory_UnRep_StdInhab_main
+import Theorems.hex_f0.hex_c7.Thm_GlobalTheory_VectorInclusion_main
+import Theorems.hex_50.hex_8c.Thm_MulPowEq_Bridge_CrisLoc_MulPowEqLemmas_main
+import Theorems.hex_55.hex_a3.Thm_P2M_GlobalTheory_ExistsNatMulIsIntegral__main_38cfb947c5e1
+import Theorems.hex_2d.hex_3e.Thm_P2M_PositivityTheory_RgBcC_LfSt_chainOf__holds_531c9d3bfb93
+import Theorems.hex_41.hex_5e.Thm_PI_IntAdCpctOpenWork_main
+import Theorems.hex_00.hex_f7.Thm_PI_LocGlobInclWork_main
+import Theorems.hex_0d.hex_49.Thm_PositivityTheory_RgBcC_LfSt_kChain_holds
+import Theorems.hex_f4.hex_ba.Thm_PositivityTheory_RgBcC_LfSt_lOf_of_kChain
+import Theorems.hex_da.hex_6e.Thm_PositivityTheory_RgBcC_VC_vcOf
+import Theorems.hex_33.hex_a5.Thm_PositivityTheory_RgBcC_cxData_model
+import Theorems.hex_55.hex_c4.Thm_PositivityTheory_RgBcC_wave_existence_speed_multiplicity
+import Theorems.hex_54.hex_b9.Thm_PositivityTheory_Rg_BcB_CV_LocP_main
+import Theorems.hex_fc.hex_4d.Thm_PositivityTheory_Rg_BcB_CV_QuotientIntegral_main
+import Theorems.hex_67.hex_26.Thm_PowMulEqZero_Bridge_CrisLoc_PowMulEqZeroLemmas_main
+import Theorems.hex_cb.hex_30.Thm_UpperTheory_Reformulated_B_SelectionLemmas_main
+import Theorems.hex_bf.hex_64.Thm_UpperTheory_Reformulated_B_Yvb3_main
+import Theorems.hex_6c.hex_c3.Thm_UpperTheory_Reformulated_B_Yxa1_main
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+section
+noncomputable section
+open NumberField IsDedekindDomain Matrix MeasureTheory Filter Topology
+open GlobalTheory.CuspRep GlobalTheory.PRep Formalism.UG Formalism.BasicNotions GlobalTheory.UnitaryBC Formalism.L2.Host GlobalTheory.BCT GlobalTheory.LFun
+open PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.E PositivityTheory.RgBcC PositivityTheory.Rg.BcB.CG PositivityTheory.Rg.BcB.G8 PositivityTheory.Rg.BcB.F PositivityTheory.Rg.BcB.Desc
+open PositivityTheory.RgTw (Mat G)
+open PositivityTheory.Rg.BcB.SpectralAccumulation (Hf TypeB TypeH)
+open UpperTheory.V.Z.Tf.GlobalTraceComparison
+open UpperTheory.V.Af.Bc (cPl)
+open scoped Classical
+set_option synthInstance.maxHeartbeats 200000
+namespace UpperTheory.Zero.ConvolutionTheory.EB
+attribute [local instance] borelG borelF borelA borelH
+private theorem vcSt_holds : VCSt :=
+  VC.vcOf wave_existence_speed_multiplicity.1 wave_existence_speed_multiplicity.2.1 wave_existence_speed_multiplicity.2.2.2 GlobalTheory.CompanionTheory.GelC.gelComm GlobalTheory.CompanionTheory.GelFlagPf.gelFlag_holds
+    GlobalTheory.CompanionTheory.FlagHerm.flagField_holds GlobalTheory.CompanionTheory.NilUnimod.nilUni GlobalTheory.CompanionTheory.KerZeroPf.main
+private theorem lSt_holds : LSt :=
+  LfSt.lOf_of_kChain LfSt.kChain_holds wave_existence_speed_multiplicity.1 wave_existence_speed_multiplicity.2.1 wave_existence_speed_multiplicity.2.2.1 wave_existence_speed_multiplicity.2.2.2
+    (LfSt.chainOf'_holds wave_existence_speed_multiplicity.1 wave_existence_speed_multiplicity.2.1 GlobalTheory.CompanionTheory.GelC.gelComm GlobalTheory.CompanionTheory.KerZeroPf.main)
+    GlobalTheory.CompanionTheory.ConeHaar.coneSt GlobalTheory.CompanionTheory.SuperHomot.homot GlobalTheory.CompanionTheory.SuppBound.suppSt
+end UpperTheory.Zero.ConvolutionTheory.EB
+end
+end
+
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Matrix MeasureTheory Filter Topology
+open GlobalTheory.CuspRep GlobalTheory.PRep Formalism.UG Formalism.BasicNotions GlobalTheory.UnitaryBC Formalism.L2.Host GlobalTheory.BCT GlobalTheory.LFun
+open PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.E PositivityTheory.RgBcC PositivityTheory.Rg.BcB.CG PositivityTheory.Rg.BcB.G8 PositivityTheory.Rg.BcB.F PositivityTheory.Rg.BcB.Desc
+open PositivityTheory.RgTw (Mat G)
+open PositivityTheory.Rg.BcB.SpectralAccumulation (Hf TypeB TypeH)
+open UpperTheory.V.Z.Tf.GlobalTraceComparison
+open UpperTheory.V.Af.Bc (cPl)
+open scoped Classical
+set_option synthInstance.maxHeartbeats 200000
+open UpperTheory UpperTheory.Zero UpperTheory.Zero.ConvolutionTheory UpperTheory.Zero.ConvolutionTheory.EB
+attribute [local instance] borelG borelF borelA borelH
+namespace UpperTheory.Zero.ConvolutionTheory.EB
+theorem _root_.solution (n : ℕ) (lam : Fin n → ℤ) (hlam : Antitone lam) : LefConcl lam (lefE n lam) (lefT n lam) := by
+  have h := cxData_model lam hlam
+  exact ⟨h.TK, h.Tiso, h.Tsq, fun μ _ k val τ hk =>
+    ⟨vcSt_holds n lam _ _ _ _ _ _ _ h μ k val τ hk, lSt_holds n lam _ _ _ _ _ _ _ h μ k val τ hk⟩⟩
+end UpperTheory.Zero.ConvolutionTheory.EB

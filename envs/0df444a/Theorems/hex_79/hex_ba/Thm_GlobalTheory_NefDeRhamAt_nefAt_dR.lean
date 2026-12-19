@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ba.Thm_GlobalTheory_NefDeRhamAt_nefAt_dR
 -- name    : GlobalTheory.NefDeRhamAt.nefAt_dR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T07:30:01.843645+00:00
 -- url     : https://prove2.me/theorems/79ba2908-72f8-57b3-87f3-3cd72d5d86a0

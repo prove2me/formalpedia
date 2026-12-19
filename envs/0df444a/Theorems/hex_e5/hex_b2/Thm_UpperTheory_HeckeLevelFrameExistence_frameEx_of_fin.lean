@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b2.Thm_UpperTheory_HeckeLevelFrameExistence_frameEx_of_fin
 -- name    : UpperTheory.HeckeLevelFrameExistence.frameEx_of_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T01:02:54.337107+00:00
 -- url     : https://prove2.me/theorems/e5b2a079-0291-5543-adb2-a649d7d2c17f

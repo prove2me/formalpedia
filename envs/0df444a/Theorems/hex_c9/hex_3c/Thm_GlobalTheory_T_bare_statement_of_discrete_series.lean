@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_3c.Thm_GlobalTheory_T_bare_statement_of_discrete_series
 -- name    : GlobalTheory.T.bare_statement_of_discrete_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T23:59:54.72068+00:00
 -- url     : https://prove2.me/theorems/c93cfe23-93f4-55b8-b191-73b1e04b6442

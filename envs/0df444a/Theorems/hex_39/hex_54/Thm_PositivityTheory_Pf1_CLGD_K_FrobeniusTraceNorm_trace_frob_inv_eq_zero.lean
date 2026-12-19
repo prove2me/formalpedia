@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_54.Thm_PositivityTheory_Pf1_CLGD_K_FrobeniusTraceNorm_trace_frob_inv_eq_zero
 -- name    : PositivityTheory.Pf1.CLGD.K.FrobeniusTraceNorm.trace_frob_inv_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:41:10.996697+00:00
 -- url     : https://prove2.me/theorems/39542d5b-44d5-5498-b2a2-5bd2276baad5

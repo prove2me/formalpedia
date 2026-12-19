@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f2.Thm_GlobalTheory_T_block_coefficient_local_global_factor
 -- name    : GlobalTheory.T.block_coefficient_local_global_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:51:20.595217+00:00
 -- url     : https://prove2.me/theorems/11f20330-0c68-5979-9842-4c52fa43a079

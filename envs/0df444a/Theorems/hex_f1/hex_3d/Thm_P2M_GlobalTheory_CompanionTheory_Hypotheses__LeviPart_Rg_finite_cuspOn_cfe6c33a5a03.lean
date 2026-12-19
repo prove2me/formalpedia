@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_3d.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_Rg_finite_cuspOn_cfe6c33a5a03
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_Rg_finite_cuspOn_cfe6c33a5a03
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:13:09.301487+00:00
 -- url     : https://prove2.me/theorems/f13d5c6c-0588-5b47-8588-667516a6074d

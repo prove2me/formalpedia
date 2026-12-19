@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_45.Thm_DatasetValuationPMI_generated_datasets_preserve_mutual_information
 -- name    : DatasetValuationPMI.generated_datasets_preserve_mutual_information
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T16:27:18.975763+00:00
 -- url     : https://prove2.me/theorems/fb453f1c-2b18-5295-aae4-0e63338b95a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c4.Thm_GlobalTheory_T_exists_seed_theta_lattice_fixedPointFree
 -- name    : GlobalTheory.T.exists_seed_theta_lattice_fixedPointFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T17:49:24.075218+00:00
 -- url     : https://prove2.me/theorems/50c4029b-8417-5bcc-8d01-1aa34aa19df0

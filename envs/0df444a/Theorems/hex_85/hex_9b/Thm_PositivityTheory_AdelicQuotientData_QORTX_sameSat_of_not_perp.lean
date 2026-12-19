@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_9b.Thm_PositivityTheory_AdelicQuotientData_QORTX_sameSat_of_not_perp
 -- name    : PositivityTheory.AdelicQuotientData.QORTX.sameSat_of_not_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:20:22.338289+00:00
 -- url     : https://prove2.me/theorems/859b6a69-9093-543f-a250-b655c56fdef3

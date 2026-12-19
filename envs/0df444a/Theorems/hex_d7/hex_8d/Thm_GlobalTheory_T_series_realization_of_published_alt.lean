@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_8d.Thm_GlobalTheory_T_series_realization_of_published_alt
 -- name    : GlobalTheory.T.series_realization_of_published_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T19:08:19.762055+00:00
 -- url     : https://prove2.me/theorems/d78d799b-857f-570c-a47b-19865510d677

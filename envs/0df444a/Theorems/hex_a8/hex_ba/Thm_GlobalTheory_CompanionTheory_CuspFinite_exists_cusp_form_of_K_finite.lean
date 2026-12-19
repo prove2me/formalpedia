@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ba.Thm_GlobalTheory_CompanionTheory_CuspFinite_exists_cusp_form_of_K_finite
 -- name    : GlobalTheory.CompanionTheory.CuspFinite.exists_cusp_form_of_K_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:14:10.376555+00:00
 -- url     : https://prove2.me/theorems/a8ba953a-78b9-5d2f-880e-b7ad1516d115

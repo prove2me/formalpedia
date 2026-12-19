@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_bd.Thm_GlobalTheory_CompanionTheory_ReorderRev_prodIrr_append_middle
 -- name    : GlobalTheory.CompanionTheory.ReorderRev.prodIrr_append_middle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:58:34.793582+00:00
 -- url     : https://prove2.me/theorems/dfbd6879-9ced-5b26-b3e7-837ef4034a10

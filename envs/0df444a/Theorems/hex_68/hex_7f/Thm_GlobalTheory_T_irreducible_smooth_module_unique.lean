@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_7f.Thm_GlobalTheory_T_irreducible_smooth_module_unique
 -- name    : GlobalTheory.T.irreducible_smooth_module_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T08:52:01.265958+00:00
 -- url     : https://prove2.me/theorems/687f7782-5a11-5f0a-a668-bc2cd16744fb

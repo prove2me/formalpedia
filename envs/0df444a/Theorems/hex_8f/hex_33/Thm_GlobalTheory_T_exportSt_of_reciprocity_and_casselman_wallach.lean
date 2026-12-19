@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_33.Thm_GlobalTheory_T_exportSt_of_reciprocity_and_casselman_wallach
 -- name    : GlobalTheory.T.exportSt_of_reciprocity_and_casselman_wallach
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T13:49:17.932545+00:00
 -- url     : https://prove2.me/theorems/8f33ec5e-ab0d-5c0a-8d50-5ae66a8776ce

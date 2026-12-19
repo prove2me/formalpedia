@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_fe.Thm_PositivityTheory_Rg_Rsw_L_LatticeFibreBump_finCpt_of_integrable
 -- name    : PositivityTheory.Rg.Rsw.L.LatticeFibreBump.finCpt_of_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:32:53.727038+00:00
 -- url     : https://prove2.me/theorems/4ffe3771-decc-58f4-8fe5-6fa71fb8dde4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_24.Thm_GlobalTheory_CompanionTheory_BZDerivJac_derivJac
 -- name    : GlobalTheory.CompanionTheory.BZDerivJac.derivJac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:38:39.138621+00:00
 -- url     : https://prove2.me/theorems/59245ff5-09a2-5b1c-a368-bdc0cf7c1ccf

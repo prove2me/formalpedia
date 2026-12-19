@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_7d.Thm_GlobalTheory_T_admH0_setup
 -- name    : GlobalTheory.T.admH0_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:51:07.795641+00:00
 -- url     : https://prove2.me/theorems/3e7dbb87-761e-5ab2-b447-25a4e84b82d7

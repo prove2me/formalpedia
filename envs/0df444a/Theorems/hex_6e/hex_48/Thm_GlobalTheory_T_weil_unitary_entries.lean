@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_48.Thm_GlobalTheory_T_weil_unitary_entries
 -- name    : GlobalTheory.T.weil_unitary_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T01:04:31.194722+00:00
 -- url     : https://prove2.me/theorems/6e488e48-a7fc-534a-8577-581ef4869f84

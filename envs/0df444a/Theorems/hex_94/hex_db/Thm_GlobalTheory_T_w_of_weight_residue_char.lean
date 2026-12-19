@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_db.Thm_GlobalTheory_T_w_of_weight_residue_char
 -- name    : GlobalTheory.T.w_of_weight_residue_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T23:58:26.61772+00:00
 -- url     : https://prove2.me/theorems/94dbf708-0ce7-5e2c-a79b-ac6d1f6b187d

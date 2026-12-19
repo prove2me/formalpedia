@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_41.Thm_GlobalTheory_CompanionTheory_FinDiscN_finDiscN
 -- name    : GlobalTheory.CompanionTheory.FinDiscN.finDiscN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:21:29.337207+00:00
 -- url     : https://prove2.me/theorems/9141f7c8-1709-5a4c-9953-9b8998a1418f

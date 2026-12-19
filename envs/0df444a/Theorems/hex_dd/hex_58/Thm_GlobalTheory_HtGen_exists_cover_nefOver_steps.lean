@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_58.Thm_GlobalTheory_HtGen_exists_cover_nefOver_steps
 -- name    : GlobalTheory.HtGen.exists_cover_nefOver_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T07:05:27.934987+00:00
 -- url     : https://prove2.me/theorems/dd58af28-ec5e-5d68-8b65-e9dc2dff63bd

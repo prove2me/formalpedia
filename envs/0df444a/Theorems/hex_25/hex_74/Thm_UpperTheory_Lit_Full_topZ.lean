@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_74.Thm_UpperTheory_Lit_Full_topZ
 -- name    : UpperTheory.Lit.Full.topZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:32:31.099203+00:00
 -- url     : https://prove2.me/theorems/25743832-430e-5426-a900-3ae8fd952081

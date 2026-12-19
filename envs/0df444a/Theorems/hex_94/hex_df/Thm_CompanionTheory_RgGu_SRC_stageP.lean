@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_df.Thm_CompanionTheory_RgGu_SRC_stageP
 -- name    : CompanionTheory.RgGu.SRC.stageP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:23:01.063596+00:00
 -- url     : https://prove2.me/theorems/94df808f-2290-5c7b-a6a3-f190fbbfa861

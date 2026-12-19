@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e2.Thm_GlobalTheory_T_determinant_line_arithmetic_intersection_number
 -- name    : GlobalTheory.T.determinant_line_arithmetic_intersection_number
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T07:41:52.272272+00:00
 -- url     : https://prove2.me/theorems/53e229a6-685f-5fee-9840-a0788656c944

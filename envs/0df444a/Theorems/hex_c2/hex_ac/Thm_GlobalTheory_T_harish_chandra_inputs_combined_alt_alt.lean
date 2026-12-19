@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ac.Thm_GlobalTheory_T_harish_chandra_inputs_combined_alt_alt
 -- name    : GlobalTheory.T.harish_chandra_inputs_combined_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T02:01:41.669794+00:00
 -- url     : https://prove2.me/theorems/c2ac83c3-7a9e-5970-b8d9-17faa9c41169

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_48.Thm_UpperTheory_Cb_holomorphic_lefschetz_finiteEtale_correspondence
 -- name    : UpperTheory.Cb.holomorphic_lefschetz_finiteEtale_correspondence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T03:25:08.986439+00:00
 -- url     : https://prove2.me/theorems/4848a0ab-4761-5a48-8cb9-60831cbc9901

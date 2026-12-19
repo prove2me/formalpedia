@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_92.Thm_GlobalTheory_CompanionTheory_CuspRep_cuspDiscreteDecompositionGL
 -- name    : GlobalTheory.CompanionTheory.CuspRep.cuspDiscreteDecompositionGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:20:18.151484+00:00
 -- url     : https://prove2.me/theorems/98928f25-e8a7-563c-9731-18326c2667a3

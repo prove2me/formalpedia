@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d2.Thm_GlobalTheory_RowTestAssembly_rowTest_atDat_of_join
 -- name    : GlobalTheory.RowTestAssembly.rowTest_atDat_of_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-19T00:07:18.418161+00:00
 -- url     : https://prove2.me/theorems/d5d20e67-246d-5231-8e4e-2ec35ff5cb5d

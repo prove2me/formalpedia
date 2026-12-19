@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b7.Thm_MixedEFM_claim_3_3
 -- name    : MixedEFM.claim_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T16:25:12.052857+00:00
 -- url     : https://prove2.me/theorems/19b73967-a828-5e43-b323-65a9f1e877f5

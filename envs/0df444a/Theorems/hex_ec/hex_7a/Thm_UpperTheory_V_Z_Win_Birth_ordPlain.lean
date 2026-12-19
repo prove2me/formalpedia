@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_7a.Thm_UpperTheory_V_Z_Win_Birth_ordPlain
 -- name    : UpperTheory.V.Z.Win.Birth.ordPlain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T19:15:42.086395+00:00
 -- url     : https://prove2.me/theorems/ec7a8e52-c521-5ecf-8ba7-fee999561895

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_c3.Thm_GlobalTheory_LayerMove_exists_row
 -- name    : GlobalTheory.LayerMove.exists_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T13:38:13.578959+00:00
 -- url     : https://prove2.me/theorems/cec3a7cb-3862-5b54-81c9-a5e4aa307a16

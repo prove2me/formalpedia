@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_85.Thm_UpperTheory_V_Z_J_D_bcOf
 -- name    : UpperTheory.V.Z.J.D.bcOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T15:48:36.793315+00:00
 -- url     : https://prove2.me/theorems/c485d6c2-323f-5cf7-81fe-2f3102520775

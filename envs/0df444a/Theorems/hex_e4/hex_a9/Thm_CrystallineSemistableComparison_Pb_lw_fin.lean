@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_a9.Thm_CrystallineSemistableComparison_Pb_lw_fin
 -- name    : CrystallineSemistableComparison.Pb.lw_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:36:02.507388+00:00
 -- url     : https://prove2.me/theorems/e4a9ddae-441c-5745-a3c3-e26712c9c12d

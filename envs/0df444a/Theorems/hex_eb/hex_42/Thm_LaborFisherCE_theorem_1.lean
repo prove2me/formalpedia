@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_42.Thm_LaborFisherCE_theorem_1
 -- name    : LaborFisherCE.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:46:35.250796+00:00
 -- url     : https://prove2.me/theorems/eb42051d-0f04-5899-b121-a7908c409556

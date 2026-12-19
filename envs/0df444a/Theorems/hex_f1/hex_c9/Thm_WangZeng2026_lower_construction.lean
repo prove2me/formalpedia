@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c9.Thm_WangZeng2026_lower_construction
 -- name    : WangZeng2026.lower_construction
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T23:25:09.339339+00:00
 -- url     : https://prove2.me/theorems/f1c98933-29fa-5fad-8e3b-e58e8501968a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_e8.Thm_GlobalTheory_T_geometric_from_page_estimate
 -- name    : GlobalTheory.T.geometric_from_page_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:21:19.019061+00:00
 -- url     : https://prove2.me/theorems/8de87b85-3da3-5324-8e1e-4a03589b2af9

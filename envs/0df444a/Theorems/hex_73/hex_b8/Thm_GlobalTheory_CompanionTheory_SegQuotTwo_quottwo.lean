@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b8.Thm_GlobalTheory_CompanionTheory_SegQuotTwo_quottwo
 -- name    : GlobalTheory.CompanionTheory.SegQuotTwo.quottwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:06:22.454472+00:00
 -- url     : https://prove2.me/theorems/73b82685-0df6-534a-9cd0-dd2ca0e2d9cf

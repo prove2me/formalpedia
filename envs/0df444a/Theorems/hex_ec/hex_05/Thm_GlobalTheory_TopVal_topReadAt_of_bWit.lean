@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_05.Thm_GlobalTheory_TopVal_topReadAt_of_bWit
 -- name    : GlobalTheory.TopVal.topReadAt_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:56:47.186594+00:00
 -- url     : https://prove2.me/theorems/ec050b55-dd99-5425-9ef2-d9066dc43fa0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_1f.Thm_RfCs_FrobeniusSplitPrimeDatum_mem_of_stable
 -- name    : RfCs.FrobeniusSplitPrimeDatum.mem_of_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:48:53.607113+00:00
 -- url     : https://prove2.me/theorems/6c1fde2b-a9d4-52cf-9011-c8fa765ac35e

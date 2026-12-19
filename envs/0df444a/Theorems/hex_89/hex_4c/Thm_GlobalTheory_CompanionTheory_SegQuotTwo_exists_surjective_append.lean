@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_4c.Thm_GlobalTheory_CompanionTheory_SegQuotTwo_exists_surjective_append
 -- name    : GlobalTheory.CompanionTheory.SegQuotTwo.exists_surjective_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:04:51.30949+00:00
 -- url     : https://prove2.me/theorems/894c82d4-fd20-5ea6-860e-00dba9e1cada

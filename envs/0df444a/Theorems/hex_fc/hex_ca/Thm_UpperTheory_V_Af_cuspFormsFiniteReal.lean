@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ca.Thm_UpperTheory_V_Af_cuspFormsFiniteReal
 -- name    : UpperTheory.V.Af.cuspFormsFiniteReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:05:52.967477+00:00
 -- url     : https://prove2.me/theorems/fcca226f-8f23-551b-9804-fd93aa10ca52

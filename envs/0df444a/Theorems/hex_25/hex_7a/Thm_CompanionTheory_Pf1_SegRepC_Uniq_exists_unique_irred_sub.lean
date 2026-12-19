@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_7a.Thm_CompanionTheory_Pf1_SegRepC_Uniq_exists_unique_irred_sub
 -- name    : CompanionTheory.Pf1.SegRepC.Uniq.exists_unique_irred_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:16:37.992561+00:00
 -- url     : https://prove2.me/theorems/257aed2b-0d96-50c3-b6d1-ead12053b003

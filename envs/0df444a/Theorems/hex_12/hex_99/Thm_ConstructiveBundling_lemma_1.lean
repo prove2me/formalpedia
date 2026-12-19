@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_99.Thm_ConstructiveBundling_lemma_1
 -- name    : ConstructiveBundling.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:32:52.434418+00:00
 -- url     : https://prove2.me/theorems/129952a3-632c-526d-9c06-24aca0e710da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_d1.Thm_GlobalTheory_Svd_modelsAt_of_part
 -- name    : GlobalTheory.Svd.modelsAt_of_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T14:13:59.093619+00:00
 -- url     : https://prove2.me/theorems/afd1bff0-f0ef-56d7-a6b0-f8a2a5131062

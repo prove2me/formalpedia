@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9d.Thm_GlobalTheory_T_formal_existence_proper_pushforward
 -- name    : GlobalTheory.T.formal_existence_proper_pushforward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:10.408347+00:00
 -- url     : https://prove2.me/theorems/d49dcdda-13b2-5b37-82a9-7a3f34d39873

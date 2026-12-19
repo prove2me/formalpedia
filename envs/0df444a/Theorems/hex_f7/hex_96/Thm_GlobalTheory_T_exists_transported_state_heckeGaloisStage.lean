@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_96.Thm_GlobalTheory_T_exists_transported_state_heckeGaloisStage
 -- name    : GlobalTheory.T.exists_transported_state_heckeGaloisStage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T23:51:04.122967+00:00
 -- url     : https://prove2.me/theorems/f796b6d3-b8d5-5235-b37b-74480ad509ea

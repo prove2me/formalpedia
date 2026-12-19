@@ -1,0 +1,33 @@
+-- Prove2me | solution 2 for CrystallineSemistableComparison.Pb.afgA
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-19T00:53:19.598924+00:00
+-- url     : https://prove2.me/submissions/8edb8fcf-3f29-4fc1-b17c-70bdc768d7d8
+
+import Mathlib
+import Definitions.hex_8c.hex_a9.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SplittingFieldLattices_Kh3
+import Definitions.hex_d3.hex_ef.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SplittingFieldLattices_SplitField
+import Definitions.hex_54.hex_44.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_GrCechFin
+import Definitions.hex_df.hex_6c.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_GlobalSerreRelations_Transport
+import Definitions.hex_df.hex_ca.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SplittingFieldLattices_BcOnFalse
+import Theorems.hex_ee.hex_48.Thm_CrystallineSemistableComparison_Pb_bcOn_false
+import Theorems.hex_85.hex_c6.Thm_P2M_CrystallineSemistableComparison_Pb_finO__1102349af877
+import Theorems.hex_26.hex_76.Thm_CrystallineSemistableComparison_Pb_afg_a
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+noncomputable section
+open CategoryTheory AlgebraicGeometry TensorProduct GlobalTheory.LogCris DividedPowers
+open CrystallineSemistableComparison CrystallineSemistableComparison.Pb
+namespace CrystallineSemistableComparison.Pb
+theorem _root_.solution : AfgA := afg_a bcOn_false finO'.2
+end CrystallineSemistableComparison.Pb

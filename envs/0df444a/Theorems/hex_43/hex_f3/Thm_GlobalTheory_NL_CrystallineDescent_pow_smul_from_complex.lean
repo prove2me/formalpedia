@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f3.Thm_GlobalTheory_NL_CrystallineDescent_pow_smul_from_complex
 -- name    : GlobalTheory.NL.CrystallineDescent.pow_smul_from_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:01:20.351701+00:00
 -- url     : https://prove2.me/theorems/43f304df-4dc4-56e2-be54-9d3a970c68bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_13.Thm_UpperTheory_Esk_holWC
 -- name    : UpperTheory.Esk.holWC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T19:46:26.037847+00:00
 -- url     : https://prove2.me/theorems/4413fc12-9aa0-5ad7-84b9-3288bbcd0109

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9c.Thm_PositivityTheory_LocInh_tied_regular
 -- name    : PositivityTheory.LocInh.tied_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:28:47.548231+00:00
 -- url     : https://prove2.me/theorems/559c2c17-e192-55de-ae57-6bb069b6295d

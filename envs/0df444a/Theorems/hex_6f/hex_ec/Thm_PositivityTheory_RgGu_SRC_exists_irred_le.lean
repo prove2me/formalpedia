@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ec.Thm_PositivityTheory_RgGu_SRC_exists_irred_le
 -- name    : PositivityTheory.RgGu.SRC.exists_irred_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:41:31.361485+00:00
 -- url     : https://prove2.me/theorems/6fecf179-d555-5cb9-ad81-e842c65d04d3

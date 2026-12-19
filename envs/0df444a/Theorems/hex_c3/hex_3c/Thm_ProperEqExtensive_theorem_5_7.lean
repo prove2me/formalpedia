@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_3c.Thm_ProperEqExtensive_theorem_5_7
 -- name    : ProperEqExtensive.theorem_5_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T22:01:53.523933+00:00
 -- url     : https://prove2.me/theorems/c33c02fa-8b43-5db2-b058-f60dbdd2c5da

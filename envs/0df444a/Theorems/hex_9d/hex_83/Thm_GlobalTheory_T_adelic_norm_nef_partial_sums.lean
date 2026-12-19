@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_83.Thm_GlobalTheory_T_adelic_norm_nef_partial_sums
 -- name    : GlobalTheory.T.adelic_norm_nef_partial_sums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T07:07:41.246482+00:00
 -- url     : https://prove2.me/theorems/9d836fcf-f904-565d-b97a-e6a820bb3f20

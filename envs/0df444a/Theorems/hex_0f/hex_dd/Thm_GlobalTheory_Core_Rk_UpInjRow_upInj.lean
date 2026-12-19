@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_dd.Thm_GlobalTheory_Core_Rk_UpInjRow_upInj
 -- name    : GlobalTheory.Core.Rk.UpInjRow.upInj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:24:38.997356+00:00
 -- url     : https://prove2.me/theorems/0fddc837-9a7a-559b-9c2f-c91000d9c7c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_e8.Thm_PositivityTheory_Rg_Rs_C3_UC_spehCosocle_uc
 -- name    : PositivityTheory.Rg.Rs.C3.UC.spehCosocle_uc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:42:34.196977+00:00
 -- url     : https://prove2.me/theorems/6be8408a-1f58-5ff7-a61f-09aaf4f2427a

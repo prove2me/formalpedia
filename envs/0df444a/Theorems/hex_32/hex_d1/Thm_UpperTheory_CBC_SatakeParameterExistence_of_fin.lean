@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d1.Thm_UpperTheory_CBC_SatakeParameterExistence_of_fin
 -- name    : UpperTheory.CBC.SatakeParameterExistence.of_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T11:42:12.723775+00:00
 -- url     : https://prove2.me/theorems/32d12cde-4874-5a16-9c12-e942e6dbe07a

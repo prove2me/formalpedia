@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_62.Thm_CompanionTheory_RgGu_NR_nuPair_of
 -- name    : CompanionTheory.RgGu.NR.nuPair_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:52:11.973317+00:00
 -- url     : https://prove2.me/theorems/3d62613f-2dcd-55b3-b9ec-0f28edbbe918

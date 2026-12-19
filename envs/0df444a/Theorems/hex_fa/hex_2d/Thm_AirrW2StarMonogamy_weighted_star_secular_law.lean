@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_2d.Thm_AirrW2StarMonogamy_weighted_star_secular_law
 -- name    : AirrW2StarMonogamy.weighted_star_secular_law
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-18T18:43:35.582015+00:00
 -- url     : https://prove2.me/theorems/fa2d07b2-3d75-507c-8500-0adebaeb2999

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_7e.Thm_GlobalTheory_ChoiceRead_exists_stC
 -- name    : GlobalTheory.ChoiceRead.exists_stC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T18:33:47.485856+00:00
 -- url     : https://prove2.me/theorems/597efe33-da4b-5435-9212-4e294f1908f4

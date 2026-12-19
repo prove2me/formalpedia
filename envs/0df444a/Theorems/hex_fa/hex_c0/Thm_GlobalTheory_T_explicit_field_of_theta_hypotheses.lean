@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_c0.Thm_GlobalTheory_T_explicit_field_of_theta_hypotheses
 -- name    : GlobalTheory.T.explicit_field_of_theta_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:20:18.860689+00:00
 -- url     : https://prove2.me/theorems/fac0f09f-15c5-5161-9a40-b9a5cc4db9d9

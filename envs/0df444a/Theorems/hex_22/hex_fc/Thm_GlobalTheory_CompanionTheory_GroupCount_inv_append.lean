@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_fc.Thm_GlobalTheory_CompanionTheory_GroupCount_inv_append
 -- name    : GlobalTheory.CompanionTheory.GroupCount.inv_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:23:19.036972+00:00
 -- url     : https://prove2.me/theorems/22fc7e38-e6ae-5b22-a469-cefcafe2671a

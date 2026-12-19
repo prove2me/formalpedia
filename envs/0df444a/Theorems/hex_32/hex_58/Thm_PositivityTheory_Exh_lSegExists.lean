@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_58.Thm_PositivityTheory_Exh_lSegExists
 -- name    : PositivityTheory.Exh.lSegExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:30:12.335286+00:00
 -- url     : https://prove2.me/theorems/3258f380-ab32-5320-901a-1cf017cfe532

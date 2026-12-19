@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_80.Thm_GlobalTheory_TopBridge_stmtAt_of_real
 -- name    : GlobalTheory.TopBridge.stmtAt_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:28:38.355766+00:00
 -- url     : https://prove2.me/theorems/d9805eb3-a3be-59a7-8f67-2360de01bcb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_51.Thm_CompanionTheory_Groth_GrothendieckPhiBijection_msupp_seg
 -- name    : CompanionTheory.Groth.GrothendieckPhiBijection.msupp_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:30:28.489294+00:00
 -- url     : https://prove2.me/theorems/0a517a3b-e610-5132-8f52-98174e47b140

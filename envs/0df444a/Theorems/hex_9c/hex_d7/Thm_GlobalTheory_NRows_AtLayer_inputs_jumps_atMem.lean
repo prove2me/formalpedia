@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_d7.Thm_GlobalTheory_NRows_AtLayer_inputs_jumps_atMem
 -- name    : GlobalTheory.NRows.AtLayer.inputs_jumps_atMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T15:28:42.296017+00:00
 -- url     : https://prove2.me/theorems/9cd76e48-906a-53a5-9ccd-2999c5c53b1a

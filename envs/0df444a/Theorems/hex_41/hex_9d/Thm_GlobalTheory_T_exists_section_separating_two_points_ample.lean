@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_9d.Thm_GlobalTheory_T_exists_section_separating_two_points_ample
 -- name    : GlobalTheory.T.exists_section_separating_two_points_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T03:49:59.327733+00:00
 -- url     : https://prove2.me/theorems/419d632f-b6ba-534d-8895-99f38f628b8d

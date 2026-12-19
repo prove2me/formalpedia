@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d1.Thm_GlobalTheory_InputsAtRecord_inputsNet_recPlus
 -- name    : GlobalTheory.InputsAtRecord.inputsNet_recPlus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:49:22.732798+00:00
 -- url     : https://prove2.me/theorems/c8d16d34-8815-5990-ae26-66d8bc68b22b

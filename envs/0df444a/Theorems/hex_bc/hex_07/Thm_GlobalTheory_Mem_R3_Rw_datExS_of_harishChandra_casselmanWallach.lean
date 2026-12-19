@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_07.Thm_GlobalTheory_Mem_R3_Rw_datExS_of_harishChandra_casselmanWallach
 -- name    : GlobalTheory.Mem.R3.Rw.datExS_of_harishChandra_casselmanWallach
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T09:11:11.03822+00:00
 -- url     : https://prove2.me/theorems/bc07a0a8-b696-5dc7-9e58-6331afd2563e

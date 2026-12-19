@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ad.Thm_GlobalTheory_T_twist_character_matches_witness
 -- name    : GlobalTheory.T.twist_character_matches_witness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:35:56.469071+00:00
 -- url     : https://prove2.me/theorems/e1ad1932-5e3a-58b0-a96e-a28a60d74ed5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_41.Thm_GlobalTheory_T_realPins_of_bWit_third_place_series
 -- name    : GlobalTheory.T.realPins_of_bWit_third_place_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:17:55.329997+00:00
 -- url     : https://prove2.me/theorems/8b411f28-8a6e-5458-a317-72bfaf693030

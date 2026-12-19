@@ -6634,24 +6634,24 @@
 {"parent": "GlobalTheory.PrismS.Poly.exists_poly", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormPrimitiveRootPrimePowSubOnePadicComplex", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PrismS.Poly.exists_poly", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormEqZpowOfMemMaxUnramifiedSubfield", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PrismS.Poly.exists_poly", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CyclotomicIntegersEqWittZetaSubOne", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfT", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_BigCellPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PairUnfoldPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_SumBoundStatementPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_RhGradFPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_EtaStatementHolds", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PoinStatementPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpCStatementPfA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KronHolPsiStatementHolds", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FrameMeasStatementPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExhaustGPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OmFConnPf", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfT", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_BigCellPf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PairUnfoldPf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_SumBoundStatementPf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_RhGradFPf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_EtaStatementHolds", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PoinStatementPf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpCStatementPfA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KronHolPsiStatementHolds", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FrameMeasStatementPf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExhaustGPf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.interpC_of_poin", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OmFConnPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EigOcc.exists_common_eigvec", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UnitsLiftSpec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EigOcc.exists_common_eigvec", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsUniqueHcharOfFiniteOrder_ea3c3b0616a9bf04", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EigOcc.exists_common_eigvec", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeEigenspaceNeBotEveryLocalisationPoint", "via": ["solution", "statement"]}
@@ -16262,12 +16262,12 @@
 {"parent": "GlobalTheory.LamT.evalFr_mul_tri", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LowerTriIsUnitDet", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LamT.evalFr_mul_tri", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FrameChangeByMatricesReflAndComp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LamT.evalFr_mul_tri", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FrameChangeExistsUniqueOfSamePoint", "via": ["solution", "statement"]}
-{"parent": "CompanionTheory.PfEss.Zc2.swap_adj", "child": "CompanionTheory_AutomorphicTheory_ProductFormulaTheory_SquareIntegrableSegments_SegmentReordering_ReorderCommon", "via": ["statement"]}
-{"parent": "CompanionTheory.PfEss.Zc2.swap_adj", "child": "BuildAid_D1", "via": ["statement"]}
-{"parent": "CompanionTheory.PfEss.Zc2.swap_adj", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ProductIrreducibleAppendEquivStatement", "via": ["statement"]}
-{"parent": "CompanionTheory.PfEss.Zc2.swap_adj", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsListPairwiseNotRel", "via": ["statement"]}
-{"parent": "CompanionTheory.PfEss.Zc2.swap_adj", "child": "CompanionTheory_AutomorphicTheory_TemperedLocalSpectra_ZelevinskyClassification_ZelevinskyCosets_Imports", "via": ["statement"]}
-{"parent": "CompanionTheory.PfEss.Zc2.swap_adj", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsEquivProdIrrTw", "via": ["statement"]}
+{"parent": "CompanionTheory.PfEss.Zc2.swap_adj", "child": "CompanionTheory_AutomorphicTheory_ProductFormulaTheory_SquareIntegrableSegments_SegmentReordering_ReorderCommon", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.PfEss.Zc2.swap_adj", "child": "BuildAid_D1", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.PfEss.Zc2.swap_adj", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ProductIrreducibleAppendEquivStatement", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.PfEss.Zc2.swap_adj", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsListPairwiseNotRel", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.PfEss.Zc2.swap_adj", "child": "CompanionTheory_AutomorphicTheory_TemperedLocalSpectra_ZelevinskyClassification_ZelevinskyCosets_Imports", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.PfEss.Zc2.swap_adj", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsEquivProdIrrTw", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LetterLen.le_sq_of_log", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_LieCombBaseChange", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LetterLen.le_sq_of_log", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_CmMetrisedLineLengthsEqSectionLieNorms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LetterLen.le_sq_of_log", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_AnVecTorusLetter", "via": ["solution", "statement"]}
@@ -34531,12 +34531,12 @@
 {"parent": "GlobalTheory.NormDescent.exists_points", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_AdditivePointsDescendFieldExtension", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NormDescent.exists_points", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsRatioDescendsDegenerationPsiFamily", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NormDescent.exists_points", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.PfEss.Zc2.reach_step", "child": "BuildAid_D4", "via": ["statement"]}
-{"parent": "PositivityTheory.PfEss.Zc2.reach_step", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_ZelevinskyJacquet_ZelevinskyCosocles_LUnlinkedComm", "via": ["statement"]}
-{"parent": "PositivityTheory.PfEss.Zc2.reach_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ProductIrreducibleAppendEquivStatement", "via": ["statement"]}
-{"parent": "PositivityTheory.PfEss.Zc2.reach_step", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsListPairwiseNotRel", "via": ["statement"]}
-{"parent": "PositivityTheory.PfEss.Zc2.reach_step", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SquareIntegrableSegments_SegmentProductEquivalence_ReorderCommon", "via": ["statement"]}
-{"parent": "PositivityTheory.PfEss.Zc2.reach_step", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsEquivProdIrrTw", "via": ["statement"]}
+{"parent": "PositivityTheory.PfEss.Zc2.reach_step", "child": "BuildAid_D4", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfEss.Zc2.reach_step", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_ZelevinskyJacquet_ZelevinskyCosocles_LUnlinkedComm", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfEss.Zc2.reach_step", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ProductIrreducibleAppendEquivStatement", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfEss.Zc2.reach_step", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsListPairwiseNotRel", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfEss.Zc2.reach_step", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SquareIntegrableSegments_SegmentProductEquivalence_ReorderCommon", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfEss.Zc2.reach_step", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsEquivProdIrrTw", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FormalAlg.quadric_app_iff", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_IsHomogeneousXPowMulAddXPowMul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FormalAlg.quadric_app_iff", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FormalSectionsCompatibleSystem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FormalAlg.quadric_app_iff", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsProjectiveAlgebraisationFormalCompleteLoca", "via": ["solution", "statement"]}
@@ -34712,13 +34712,13 @@
 {"parent": "GlobalTheory.FockOpp.fockS_of_opposite", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FockSourceGlActionSymmetrisedOppositeSigns", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockOpp.fockS_of_opposite", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ColDerApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockOpp.fockS_of_opposite", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_RaisingLoweringOperators", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BZSwap.swap_core", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ParabolicInductionProductBlockRenamingEquivStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BZSwap.swap_core", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_GeometricLemmaFiltration", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BZSwap.swap_core", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsSubquotientParIndProductsFlattened", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BZSwap.swap_core", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SwapProductSegments", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BZSwap.swap_core", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_MultiProdCompCongr", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BZSwap.swap_core", "child": "BuildAid_D3", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BZSwap.swap_core", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_MirabolicDerivatives_SegmentCuspLines_ProdIrrFiniteLength", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BZSwap.swap_core", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ParabolicInductionProductBlockRenamingEquivStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BZSwap.swap_core", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_GeometricLemmaFiltration", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BZSwap.swap_core", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsSubquotientParIndProductsFlattened", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BZSwap.swap_core", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SwapProductSegments", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BZSwap.swap_core", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_MultiProdCompCongr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BZSwap.swap_core", "child": "BuildAid_D3", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BZSwap.swap_core", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_MirabolicDerivatives_SegmentCuspLines_ProdIrrFiniteLength", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_BlockSectionsRank_full_96e08d17e0e1", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ExistsIsSheetFinZero", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_BlockSectionsRank_full_96e08d17e0e1", "child": "P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_OneComponentGeneralPoint_full_835d090ca2db", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_BlockSectionsRank_full_96e08d17e0e1", "child": "P2M_GroundTheory_Heights__Heights_ChowFormMultiHomog_full_170d305c33fb", "via": ["solution", "statement"]}

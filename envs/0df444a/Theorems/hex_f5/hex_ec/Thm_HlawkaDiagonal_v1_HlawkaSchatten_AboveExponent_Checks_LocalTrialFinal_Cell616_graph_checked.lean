@@ -1,0 +1,26 @@
+-- Prove2me | Theorems.hex_f5.hex_ec.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_LocalTrialFinal_Cell616_graph_checked
+-- name    : HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.LocalTrialFinal.Cell616.graph_checked
+-- status  : Proved
+-- author  : @savarin
+-- created : 2026-12-15T07:51:11.626455+00:00
+-- url     : https://prove2.me/theorems/f5ec4ff1-513d-5710-82e3-390e0b4cd7e0
+-- title:
+--   Local-trial certificate graph_checked: LocalTrialCell616FinalV2
+-- statement:
+--   Original graph_checked statement from HlawkaSchatten.AboveExponent.Checks.LocalTrialFinal.LocalTrialCell616FinalV2, retaining the exact fixed rational data and every source hypothesis. The formal statement records the precise computational certificate equality.
+-- source:
+--   Ezzeri Esa; source commit a44077beaa7eaa4529303f6802523f7c8b4b4755; source path HlawkaSchatten/AboveExponent/Checks/LocalTrialFinal/LocalTrialCell616FinalV2.lean; Git blob ecf402ce45dce43511cf86ba24d518d8e9a131e7; source SHA-256 ccaf2f130e9b61fc751233a55aac079fad245cb91a9274e823beb60b4e6bed38; target Lean 4.33.1 / Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. Exact original declaration types/data; mechanical module/public header, namespace/import and previously checked compatibility translations only. Original direct kernel proof of the unindexed graphCheck with empty input and guard lists; exact source statement and certificate data unchanged.
+
+import Definitions.hex_23.hex_6d.Def_HlawkaDiagonal_v1_Bounds
+import Definitions.hex_9f.hex_bb.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_ArithmeticGraph
+import Definitions.hex_67.hex_c4.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_ExtraGraphGuardsV2
+import Definitions.hex_68.hex_39.Def_HlawkaDiagonal_v1_Data_AboveExponent_Checks_LocalTrialFinal_LocalTrialCell616FinalV2
+import Definitions.hex_01.hex_0a.Def_HlawkaDiagonal_v1_IntervalPredicates
+
+open HlawkaDiagonal_v1
+open HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.LocalTrialFinal.Cell616
+open HlawkaDiagonal_v1.HlawkaSchatten.BelowExponent.Vertex
+open HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks
+open RationalInterval VaryingPowerTrace ArithmeticGraph ArithmeticGraph.Indexed
+
+theorem HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.LocalTrialFinal.Cell616.graph_checked : graphCheck [] nodes [] = true := by sorry

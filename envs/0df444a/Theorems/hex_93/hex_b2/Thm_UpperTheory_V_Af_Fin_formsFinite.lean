@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b2.Thm_UpperTheory_V_Af_Fin_formsFinite
 -- name    : UpperTheory.V.Af.Fin.formsFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:38:25.766512+00:00
 -- url     : https://prove2.me/theorems/93b213df-d4a4-5763-b855-91dc793d313c

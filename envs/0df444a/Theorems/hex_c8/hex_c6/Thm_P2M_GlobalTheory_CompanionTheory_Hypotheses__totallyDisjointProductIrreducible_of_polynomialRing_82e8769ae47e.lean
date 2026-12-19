@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c6.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__totallyDisjointProductIrreducible_of_polynomialRing_82e8769ae47e
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__totallyDisjointProductIrreducible_of_polynomialRing_82e8769ae47e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:17:13.875469+00:00
 -- url     : https://prove2.me/theorems/c8c63efc-904f-542f-b7ae-3f08d41fe40b

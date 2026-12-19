@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_10.Thm_RfCs_cuspFiniteVectorsGL
 -- name    : RfCs.cuspFiniteVectorsGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:42:34.671913+00:00
 -- url     : https://prove2.me/theorems/3510ac5a-34f5-5cdc-a0c0-0bd8357deec7

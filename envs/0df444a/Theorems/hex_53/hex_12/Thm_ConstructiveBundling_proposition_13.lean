@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_12.Thm_ConstructiveBundling_proposition_13
 -- name    : ConstructiveBundling.proposition_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:32:29.069158+00:00
 -- url     : https://prove2.me/theorems/5312add7-275d-5412-a19b-190438625f4f

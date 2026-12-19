@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_1a.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__ConstFin_Rg_finite_constTerm_9cbc803d2ed4
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__ConstFin_Rg_finite_constTerm_9cbc803d2ed4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:16:45.323581+00:00
 -- url     : https://prove2.me/theorems/8d1aa3a0-36ea-5b2d-ae2e-9465182b5244

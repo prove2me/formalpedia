@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0b.Thm_DynThreshRD_cellini_reduction
 -- name    : DynThreshRD.cellini_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:45:22.997825+00:00
 -- url     : https://prove2.me/theorems/db0bfd92-9610-56e4-b4a1-6e7ce0b3ba1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_69.Thm_GlobalTheory_CompanionTheory_FinDisc_integral_eq_zero_of_not_isoV
 -- name    : GlobalTheory.CompanionTheory.FinDisc.integral_eq_zero_of_not_isoV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:30.915315+00:00
 -- url     : https://prove2.me/theorems/2269cbaa-f137-57af-a5d1-0e1fb03b0575

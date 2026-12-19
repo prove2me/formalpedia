@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_69.Thm_GlobalTheory_Fc_RL_LamLinked_isotRank_of_wit_alt
 -- name    : GlobalTheory.Fc.RL.LamLinked.isotRank_of_wit_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T02:10:20.619864+00:00
 -- url     : https://prove2.me/theorems/2a691769-157a-59b9-b29f-d72d416341e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_aa.Thm_GroundTheory_PAdicHodge_WAPeriodT_natCast_mul_tildeFrobSymm_tTilde
 -- name    : GroundTheory.PAdicHodge.WAPeriodT.natCast_mul_tildeFrobSymm_tTilde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-19T00:04:24.859419+00:00
 -- url     : https://prove2.me/theorems/bbaae8b2-cce3-58bd-a751-df2fee70cc25

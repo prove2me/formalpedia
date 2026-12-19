@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_42.Thm_CompanionTheory_Groth_cls_of
 -- name    : CompanionTheory.Groth.cls_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:56:21.018049+00:00
 -- url     : https://prove2.me/theorems/3c42b1ad-ad10-523f-b743-5c31568f085b

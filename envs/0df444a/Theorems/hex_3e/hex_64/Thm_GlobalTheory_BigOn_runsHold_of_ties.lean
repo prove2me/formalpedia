@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_64.Thm_GlobalTheory_BigOn_runsHold_of_ties
 -- name    : GlobalTheory.BigOn.runsHold_of_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:12:56.981088+00:00
 -- url     : https://prove2.me/theorems/3e6428be-ae73-53bd-86e4-976ded95f166

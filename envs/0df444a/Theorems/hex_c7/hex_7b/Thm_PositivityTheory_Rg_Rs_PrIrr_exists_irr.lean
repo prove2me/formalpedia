@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_7b.Thm_PositivityTheory_Rg_Rs_PrIrr_exists_irr
 -- name    : PositivityTheory.Rg.Rs.PrIrr.exists_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:47:27.348573+00:00
 -- url     : https://prove2.me/theorems/c77b71ee-95d7-5e2f-8ea0-fd059852657e

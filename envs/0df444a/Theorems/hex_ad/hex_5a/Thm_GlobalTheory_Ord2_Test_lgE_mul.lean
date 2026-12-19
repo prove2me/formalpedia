@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_5a.Thm_GlobalTheory_Ord2_Test_lgE_mul
 -- name    : GlobalTheory.Ord2.Test.lgE_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:28:34.115402+00:00
 -- url     : https://prove2.me/theorems/ad5a0ae5-4ffc-5def-9a5a-4c7a3acd075d

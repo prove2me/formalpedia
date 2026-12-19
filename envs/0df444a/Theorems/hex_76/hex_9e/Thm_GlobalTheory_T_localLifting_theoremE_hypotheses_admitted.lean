@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_9e.Thm_GlobalTheory_T_localLifting_theoremE_hypotheses_admitted
 -- name    : GlobalTheory.T.localLifting_theoremE_hypotheses_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T13:16:24.712504+00:00
 -- url     : https://prove2.me/theorems/769e83e2-9461-5c72-bfb7-a7f8a9953490

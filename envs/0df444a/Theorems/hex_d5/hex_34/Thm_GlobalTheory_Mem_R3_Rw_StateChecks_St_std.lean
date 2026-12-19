@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_34.Thm_GlobalTheory_Mem_R3_Rw_StateChecks_St_std
 -- name    : GlobalTheory.Mem.R3.Rw.StateChecks.St.std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T13:05:28.076565+00:00
 -- url     : https://prove2.me/theorems/d5346973-5dc7-5013-895f-c54456ef712c

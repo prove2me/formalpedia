@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_cb.Thm_P2M_CompanionTheory_Exh_refineP__f2723f7500e0
 -- name    : P2M_CompanionTheory_Exh_refineP__f2723f7500e0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:51:13.05039+00:00
 -- url     : https://prove2.me/theorems/82cb7b60-4e01-5dff-80ec-eaee4b511cca

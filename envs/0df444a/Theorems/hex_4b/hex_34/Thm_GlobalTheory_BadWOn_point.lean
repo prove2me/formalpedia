@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_34.Thm_GlobalTheory_BadWOn_point
 -- name    : GlobalTheory.BadWOn.point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:48:37.630253+00:00
 -- url     : https://prove2.me/theorems/4b34f3a7-7030-5171-bf52-605626aaea77

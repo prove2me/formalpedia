@@ -1,0 +1,48 @@
+-- Prove2me | Theorems.hex_9c.hex_fb.Thm_GlobalTheory_CompanionTheory_Ar_Pub_genDeg_of_resExists
+-- name    : GlobalTheory.CompanionTheory.Ar.Pub.genDeg_of_resExists
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-12-19T01:35:04.482856+00:00
+-- url     : https://prove2.me/theorems/9cfbdb26-9bb7-501a-9e5d-4e415b6f378d
+-- title:
+--   Pub: gen Deg of res Exists
+-- statement:
+--   The Pub construction uses the gen Deg of res Exists property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/MetricProofs/DegreeAndCoordinatesOfResolution.lean#L25-L41
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/MetricProofs/DegreeAndCoordinatesOfResolution.lean#L25-L41
+
+import Mathlib
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed
+import Definitions.hex_23.hex_f7.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt
+import Definitions.hex_be.hex_7b.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRes
+import Definitions.hex_f8.hex_01.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement
+import Definitions.hex_6d.hex_8a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_RationalSections_ThmISt
+import Definitions.hex_3b.hex_84.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MixedFieldContraction_ContractMixedFieldStatement
+import Definitions.hex_17.hex_d9.Def_P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__PoincareLelong_e61d89ea90cf58ae
+import Definitions.hex_17.hex_09.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PFCoord
+import Definitions.hex_a6.hex_d8.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_GenDeg
+import Definitions.hex_09.hex_af.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ChangeOfModel
+import Definitions.hex_1b.hex_4d.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ExistsUnique
+import Definitions.hex_ab.hex_cc.Def_GroundTheory_HeightsAndTheta_Heights_Intersections_PullWMemFibre
+import Definitions.hex_90.hex_3d.Def_GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly
+import Definitions.hex_8f.hex_3d.Def_GroundTheory_HeightsAndTheta_Heights_SemipositiveHeights_SemilocResidueDegOfFibreIncomp
+import Definitions.hex_88.hex_5a.Def_GroundTheory_HeightsAndTheta_Heights_SemipositiveHeights_FibreIncomp
+import Definitions.hex_d7.hex_96.Def_GroundTheory_HeightsAndTheta_Heights_SemipositiveHeights_PtsIntegrable
+import Definitions.hex_29.hex_0c.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_NumbersDVRC3ResidualContractionComponent
+import Definitions.hex_f3.hex_f4.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FibreDim
+import Definitions.hex_88.hex_6c.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_DegreeAndCoordinatesOfResolution
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Pub
+open GroundTheory.Heights₂.Heights
+
+theorem GlobalTheory.CompanionTheory.Ar.Pub.genDeg_of_resExists (hE : ReciprocityTheory.ChartRestriction.G.Geo.ResExistsStatement) :
+    ReciprocityTheory.ChartRestriction.G.AI.I4.GenDegStatement := by sorry

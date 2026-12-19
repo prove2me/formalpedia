@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.CuspRep.cuspDiscreteDecompositionGL
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-19T00:24:19.088588+00:00
+-- url     : https://prove2.me/submissions/a1cebff1-9342-435d-8f93-fade07549b09
+
+import Mathlib
+import Definitions.hex_6b.hex_3a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspDiscreteDecompositionGL_cc6f76c3b871ab14
+import Definitions.hex_cd.hex_0e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__NotIsFinitePartOfBot_411f8648bdf7f9f3
+import Definitions.hex_4a.hex_12.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_CuspDiscreteDecompositionOfTraceClass
+import Definitions.hex_e0.hex_d7.Def_GroundTheory_AutomorphicForms_CuspidalDiscreteness
+import Definitions.hex_c8.hex_7d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalDecompositionOfCompactStatement
+import Definitions.hex_19.hex_33.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalConvolutionCompactStatement
+import Definitions.hex_4d.hex_93.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspDiscreteDecompositionGL
+import Theorems.hex_3a.hex_b1.Thm_GlobalTheory_T_cuspidal_convolution_compact
+import Theorems.hex_21.hex_ee.Thm_GlobalTheory_T_cuspidal_decomposition_of_compact
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField MeasureTheory Topology GlobalTheory.AutomorphicL2Unitary GlobalTheory.DiscreteSum GlobalTheory.OpTrace GlobalTheory.CuspRep GlobalTheory.CuspRep.CuspidalL2GL GlobalTheory.UnitaryBC
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.CuspRep
+namespace GlobalTheory.CompanionTheory.CuspRep
+theorem _root_.solution : GlobalTheory.Published.CuspDiscreteDecompositionGL :=
+  GlobalTheory.T.cuspidal_decomposition_of_compact GlobalTheory.T.cuspidal_convolution_compact
+end GlobalTheory.CompanionTheory.CuspRep

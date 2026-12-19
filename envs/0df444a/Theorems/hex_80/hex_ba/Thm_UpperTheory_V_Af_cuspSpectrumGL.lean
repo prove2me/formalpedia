@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_80.hex_ba.Thm_UpperTheory_V_Af_cuspSpectrumGL
+-- name    : UpperTheory.V.Af.cuspSpectrumGL
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-19T01:54:13.924075+00:00
+-- url     : https://prove2.me/theorems/80ba4f06-d775-5872-ab9d-d4d7739477cc
+-- title:
+--   Af: cusp Spectrum GL
+-- statement:
+--   The Af construction uses the cusp Spectrum GL property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/TemperedLocalComponents/PSpecC.lean#L19-L24
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/TemperedLocalComponents/PSpecC.lean#L19-L24
+
+import Definitions.hex_6b.hex_3a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspDiscreteDecompositionGL_cc6f76c3b871ab14
+import Definitions.hex_48.hex_62.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_L2Cusps_Assemble
+import Definitions.hex_0e.hex_00.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_L2Cusps_SplitEq
+import Definitions.hex_58.hex_0a.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_L2Cusps_MuHaar
+import Definitions.hex_6e.hex_5b.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_L2Cusps_QuotPres
+import Definitions.hex_72.hex_8e.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_L2Cusps_CmpEquiv
+import Definitions.hex_66.hex_ea.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_L2Cusps_CmpForm
+import Definitions.hex_03.hex_da.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_L2Cusps_RangeLe
+import Definitions.hex_01.hex_da.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_L2Cusps_ContMem
+import Definitions.hex_33.hex_4d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_L2Cusps_AbsCompact
+import Definitions.hex_01.hex_32.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_L2Cusps_AbsIrr
+import Definitions.hex_5b.hex_b4.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_L2Cusps_KernelIndexFullLatticeNeBot
+import Definitions.hex_8d.hex_16.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_L2Cusps_KFinTr
+import Definitions.hex_5b.hex_3a.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_L2Cusps_KFinMem
+import Definitions.hex_02.hex_30.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_L2Cusps_BrCusp
+import Definitions.hex_16.hex_ae.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_L2Cusps_BrRepHolds
+import Definitions.hex_f8.hex_82.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_TemperedLocalComponents_PSpecC
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+open UpperTheory.V.KernelIndexFullLattice
+
+theorem UpperTheory.V.Af.cuspSpectrumGL :
+    GlobalTheory.Published.CuspidalSpectrumGL := by sorry

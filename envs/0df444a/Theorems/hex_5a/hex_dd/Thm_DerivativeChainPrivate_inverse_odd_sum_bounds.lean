@@ -9,7 +9,7 @@
 -- statement:
 --   For finite real coefficients $c_i$, natural $k_i$, real $T>0$, and $z=x+iy$ with $x,y>0$, $x^2\ge T$, put $E=\sum_i c_i z^{-2k_i-1}$. Then $|\Re E/x|\le\sum_i|c_i|T^{-k_i-1}$ and $|(3\Re E/x-\Im E/y)/2|\le\sum_i|c_i|(k_i+2)T^{-k_i-1}$.
 -- source:
---   Preserved formal source snapshot /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/sixth_power/join78/InversePowerCoordinates.lean, lines 91-129, SHA-256 0ba4ed1f230fc8ee6c4a7f6f64180cc1c8fa9bd50285e1f1e157b75ef4c79286.
+--   Preserved formal source snapshot submission_sync/new_formal/sixth_power/join78/InversePowerCoordinates.lean, lines 91-129, SHA-256 0ba4ed1f230fc8ee6c4a7f6f64180cc1c8fa9bd50285e1f1e157b75ef4c79286.
 
 import Mathlib
 import Definitions.hex_68.hex_b9.Def_DerivativeChainPrivate_foundations

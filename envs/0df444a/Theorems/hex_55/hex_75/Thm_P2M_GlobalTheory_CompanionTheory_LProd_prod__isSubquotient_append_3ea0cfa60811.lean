@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_75.Thm_P2M_GlobalTheory_CompanionTheory_LProd_prod__isSubquotient_append_3ea0cfa60811
 -- name    : P2M_GlobalTheory_CompanionTheory_LProd_prod__isSubquotient_append_3ea0cfa60811
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:42:21.317534+00:00
 -- url     : https://prove2.me/theorems/55755ecd-e77f-5416-905e-1d324f1aa635

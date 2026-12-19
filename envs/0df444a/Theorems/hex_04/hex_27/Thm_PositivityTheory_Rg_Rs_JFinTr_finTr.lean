@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_27.Thm_PositivityTheory_Rg_Rs_JFinTr_finTr
 -- name    : PositivityTheory.Rg.Rs.JFinTr.finTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:48.479272+00:00
 -- url     : https://prove2.me/theorems/0427c887-fe3a-518a-8ef2-4b9bc55249c3

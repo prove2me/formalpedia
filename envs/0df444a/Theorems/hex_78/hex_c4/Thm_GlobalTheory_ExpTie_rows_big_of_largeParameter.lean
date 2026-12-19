@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c4.Thm_GlobalTheory_ExpTie_rows_big_of_largeParameter
 -- name    : GlobalTheory.ExpTie.rows_big_of_largeParameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:38:51.000592+00:00
 -- url     : https://prove2.me/theorems/78c479f0-abef-545b-9454-ff52c3a1bfdc

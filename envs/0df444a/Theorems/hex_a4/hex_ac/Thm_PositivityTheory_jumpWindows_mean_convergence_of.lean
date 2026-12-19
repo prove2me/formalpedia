@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ac.Thm_PositivityTheory_jumpWindows_mean_convergence_of
 -- name    : PositivityTheory.jumpWindows.mean_convergence_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:37.50359+00:00
 -- url     : https://prove2.me/theorems/a4ac7630-c08b-58aa-992a-a641125baac7

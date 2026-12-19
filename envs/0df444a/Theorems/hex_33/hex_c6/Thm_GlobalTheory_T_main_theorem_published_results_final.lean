@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c6.Thm_GlobalTheory_T_main_theorem_published_results_final
 -- name    : GlobalTheory.T.main_theorem_published_results_final
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T09:19:01.213136+00:00
 -- url     : https://prove2.me/theorems/33c6b771-14da-5d55-9968-6d0c23ca79c0

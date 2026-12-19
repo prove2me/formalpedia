@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_5c.Thm_RobustTechReg_proposition_10
 -- name    : RobustTechReg.proposition_10
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:51:40.702621+00:00
 -- url     : https://prove2.me/theorems/795ca9dd-1489-54d4-9cc0-b3dcf248ae84

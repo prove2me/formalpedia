@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_87.Thm_GlobalTheory_T_finite_discrete_spectrum
 -- name    : GlobalTheory.T.finite_discrete_spectrum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:46:40.075411+00:00
 -- url     : https://prove2.me/theorems/a587e6a0-6dee-5ce3-b691-5a13f4e1628e

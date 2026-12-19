@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for NumberField.exists_isUnramifiedIn_le_sup_of_prime_ne
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @ebayuser
 -- created : 2026-10-04T10:13:12.694067+00:00
 -- url     : https://prove2.me/submissions/22b851c4-0ee5-47e8-b756-eecdda4c7337
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_4c.hex_ed.Thm_NumberField_exists_injective_inertia_monoidHom_zmod_units
 import Theorems.hex_1f.hex_02.Thm_IsCyclotomicExtension_Rat_exists_intermediateField_finrank_eq_of_dvd_sub_one

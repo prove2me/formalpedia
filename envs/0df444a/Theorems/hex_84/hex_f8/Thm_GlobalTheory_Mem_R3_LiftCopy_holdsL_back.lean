@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f8.Thm_GlobalTheory_Mem_R3_LiftCopy_holdsL_back
 -- name    : GlobalTheory.Mem.R3.LiftCopy.holdsL_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T23:49:38.147998+00:00
 -- url     : https://prove2.me/theorems/84f861d5-8f16-534c-8118-ed6b8d4a3845

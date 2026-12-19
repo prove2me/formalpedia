@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_e3.Thm_GlobalTheory_theoremB_closing
 -- name    : GlobalTheory.theoremB_closing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T16:32:17.043902+00:00
 -- url     : https://prove2.me/theorems/bee37b9e-a2c0-5b5a-9d90-e0d8dd755db9

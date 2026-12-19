@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_1f.Thm_KalaiVempala_Multiplicative_fpl_star_bound
 -- name    : KalaiVempala.Multiplicative.fpl_star_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T07:52:42.273396+00:00
 -- url     : https://prove2.me/theorems/de1f6a84-8607-4306-a501-2c735c0ddc99

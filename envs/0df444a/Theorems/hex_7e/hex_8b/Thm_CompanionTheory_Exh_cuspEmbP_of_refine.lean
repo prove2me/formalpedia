@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_8b.Thm_CompanionTheory_Exh_cuspEmbP_of_refine
 -- name    : CompanionTheory.Exh.cuspEmbP_of_refine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:35:18.496464+00:00
 -- url     : https://prove2.me/theorems/7e8bd848-bfdf-5769-97ed-5dc714951d29

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_9e.Thm_AirrW2CliffordJump_controlled_periodicity_lower_bound
 -- name    : AirrW2CliffordJump.controlled_periodicity_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-18T18:43:32.404338+00:00
 -- url     : https://prove2.me/theorems/3b9e9e4a-f875-5efc-964b-ab3e61cc3fb2

@@ -2391,7 +2391,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P09.private_operator_bell_bound", "child": "QAlgorithms_Papers_Independent_Intakethird100_P09", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P09.separable_distance_bell_bound", "child": "QAlgorithms_Papers_Independent_Intakethird100_P09", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P09.swap_private_chsh", "child": "QAlgorithms_Papers_Independent_Intakethird100_P09", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P09.threshold_protocol_aborts", "child": "QAlgorithms_Papers_Independent_Intakethird100_P09", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P09.threshold_protocol_aborts", "child": "QAlgorithms_Papers_Independent_Intakethird100_P09", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P09.uniform_input_entropy_bounds", "child": "QAlgorithms_Papers_Independent_Intakethird100_P09", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P10.amplitudeDamping_classical_environment", "child": "QAlgorithms_Papers_Independent_Intakethird100_P10", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P10.assistance_rate_vanishes", "child": "QAlgorithms_Papers_Independent_Intakethird100_P10", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_45.Thm_GlobalTheory_CompanionTheory_FinDiscP_main
 -- name    : GlobalTheory.CompanionTheory.FinDiscP.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:42:11.254186+00:00
 -- url     : https://prove2.me/theorems/b6453000-62e1-5dce-bee4-38302137c685

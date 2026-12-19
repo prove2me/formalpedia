@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_bd.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_eisenstein_final_of_separation
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.eisenstein_final_of_separation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:36:13.045483+00:00
 -- url     : https://prove2.me/theorems/90bdd1a5-2f77-5ac4-9977-23e238fcc0b7

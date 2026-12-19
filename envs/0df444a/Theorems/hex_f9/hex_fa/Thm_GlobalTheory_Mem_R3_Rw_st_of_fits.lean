@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_fa.Thm_GlobalTheory_Mem_R3_Rw_st_of_fits
 -- name    : GlobalTheory.Mem.R3.Rw.st_of_fits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T23:52:29.045165+00:00
 -- url     : https://prove2.me/theorems/f9fa3d53-ea6b-5161-9219-a0c2351d4b66

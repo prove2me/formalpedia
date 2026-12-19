@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ef.Thm_GlobalTheory_BlockSplitProd_reorder
 -- name    : GlobalTheory.BlockSplitProd.reorder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:05:50.031082+00:00
 -- url     : https://prove2.me/theorems/caef69e4-66ba-5a92-b19a-c903d0ccf6d0

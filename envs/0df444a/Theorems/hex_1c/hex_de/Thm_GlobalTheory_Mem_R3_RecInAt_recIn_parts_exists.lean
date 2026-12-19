@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_de.Thm_GlobalTheory_Mem_R3_RecInAt_recIn_parts_exists
 -- name    : GlobalTheory.Mem.R3.RecInAt.recIn_parts_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T10:10:56.010291+00:00
 -- url     : https://prove2.me/theorems/1cde8728-ef05-5938-8461-e89f57a027d3

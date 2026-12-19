@@ -1,0 +1,153 @@
+-- Prove2me | Theorems.hex_05.hex_c6.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_SharpTriple_not_peak_cell_payload
+-- name    : HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.SharpTriple.not_peak_cell_payload
+-- status  : Proved
+-- author  : @savarin
+-- created : 2026-12-18T05:04:11.287937+00:00
+-- url     : https://prove2.me/theorems/05c6f8f3-6a09-5b62-8a6b-73ff5632b8aa
+-- title:
+--   not_peak_cell_payload
+-- statement:
+--   The unchanged original support theorem HlawkaSchatten.AboveExponent.SharpTriple.not_peak_cell_payload.
+-- source:
+--   Ezzeri Esa; source commit a44077beaa7eaa4529303f6802523f7c8b4b4755; source path HlawkaSchatten/AboveExponent/Geometry/MainPeakPayloadExclusion.lean; Git blob 2666dfcd37c66d7b6bc323281ba97c971c991bea; source SHA-256 ddf679cd7e5c1e45cbd2150dfe4bb2c7b1fcd22e06c4d4423c9db2938fc250fb; target Lean 4.33.1 / Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. Exact pinned support; grouped finite checks are conjunctions of the listed original checked statements; all unexported helpers are proof-local.
+
+import Definitions.hex_bb.hex_1b.Def_HlawkaDiagonal_v1_Data_AboveExponent_Foundation_CriticalExponent
+import Definitions.hex_09.hex_25.Def_HlawkaDiagonal_v1_Data_AboveExponent_Foundation_Defs
+import Definitions.hex_7f.hex_b3.Def_HlawkaDiagonal_v1_Data_AboveExponent_Geometry_Projection
+import Definitions.hex_bf.hex_2f.Def_HlawkaDiagonal_v1_Data_AboveExponent_Geometry_Stationarity
+import Definitions.hex_08.hex_33.Def_HlawkaDiagonal_v1_Data_AboveExponent_Reduction_SharpData
+import Definitions.hex_6c.hex_44.Def_HlawkaDiagonal_v1_Data_AboveExponent_Reduction_SharpReciprocal
+import Definitions.hex_d5.hex_af.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Calculus_PeakDiscountClosedDomain
+import Definitions.hex_64.hex_9b.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Calculus_PeakDiscountDifferentiation
+import Definitions.hex_b2.hex_0d.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Calculus_WeightedDddFields
+import Definitions.hex_e9.hex_d3.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Checks_CurveTrial
+import Definitions.hex_8f.hex_62.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Checks_MainFloorContract
+import Definitions.hex_24.hex_cb.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Checks_MainFloorDecomposition
+import Definitions.hex_7f.hex_63.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Checks_MainFloorFunctional
+import Definitions.hex_b2.hex_c4.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Checks_MainPeakBonusPayment
+import Definitions.hex_21.hex_e6.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Checks_MainPeakContract
+import Definitions.hex_73.hex_09.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Checks_MainPeakMixture
+import Definitions.hex_35.hex_f6.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Checks_MainPeakPayloads
+import Definitions.hex_da.hex_2b.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Geometry_ColumnClassification
+import Definitions.hex_2d.hex_44.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Geometry_DDDColumnPairForms
+import Definitions.hex_e5.hex_94.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Geometry_MainFloorActualArgumentDomains
+import Definitions.hex_c4.hex_f5.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Geometry_MainFloorActualRows
+import Definitions.hex_28.hex_db.Def_HlawkaDiagonal_v1_Data_FinalSupport_AboveExponent_Reduction_TrialCurveValues
+import Definitions.hex_f1.hex_24.Def_HlawkaSchatten_DiagonalConstruction_Basic
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+import Mathlib.Analysis.Calculus.ContDiff.Deriv
+import Mathlib.Analysis.Calculus.Deriv.Add
+import Mathlib.Analysis.Calculus.Deriv.Inv
+import Mathlib.Analysis.Calculus.Deriv.MeanValue
+import Mathlib.Analysis.Calculus.Deriv.Mul
+import Mathlib.Analysis.Calculus.Deriv.Pow
+import Mathlib.Analysis.Calculus.Deriv.Slope
+import Mathlib.Analysis.Calculus.DerivativeTest
+import Mathlib.Analysis.Calculus.LocalExtr.Basic
+import Mathlib.Analysis.Calculus.MeanValue
+import Mathlib.Analysis.Complex.ExponentialBounds
+import Mathlib.Analysis.Convex.Combination
+import Mathlib.Analysis.Convex.Deriv
+import Mathlib.Analysis.Convex.Function
+import Mathlib.Analysis.Convex.Jensen
+import Mathlib.Analysis.Convex.SpecificFunctions.Basic
+import Mathlib.Analysis.Convex.SpecificFunctions.Pow
+import Mathlib.Analysis.Convex.StdSimplex
+import Mathlib.Analysis.InnerProductSpace.NormPow
+import Mathlib.Analysis.MeanInequalities
+import Mathlib.Analysis.MeanInequalitiesPow
+import Mathlib.Analysis.Normed.Lp.PiLp
+import Mathlib.Analysis.Normed.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
+import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Data.Fin.VecNotation
+import Mathlib.Data.Fintype.Fin
+import Mathlib.Data.List.GetD
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Data.Real.Archimedean
+import Mathlib.Data.Real.Basic
+import Mathlib.Data.Sign.Basic
+import Mathlib.LinearAlgebra.Dimension.Finite
+import Mathlib.MeasureTheory.Integral.DominatedConvergence
+import Mathlib.MeasureTheory.Integral.IntegralEqImproper
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+import Mathlib.MeasureTheory.Measure.Lebesgue.Integral
+import Mathlib.Tactic
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.FunProp
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Module
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Ring
+import Mathlib.Topology.Instances.Sign
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Topology.Order.Compact
+import Mathlib.Topology.Order.OrderClosed
+import Theorems.hex_35.hex_47.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_MainFloor_floorKnotT_reciprocal
+import Theorems.hex_58.hex_0d.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_MainPeak_PeakCellPayload_mixed_d_comparable
+import Theorems.hex_c1.hex_8e.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_MainPeak_PeakCellPayload_mixed_d_nonneg
+import Theorems.hex_d4.hex_40.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_MainPeak_PeakCellPayload_mixed_e_nonneg
+import Theorems.hex_1e.hex_d7.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_MainPeak_PeakCellPayload_theta_real_cap
+import Theorems.hex_84.hex_4e.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_MainPeak_PeakCellPayload_xyz_real_nonneg
+import Theorems.hex_ee.hex_6d.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_MainPeak_main_peak_adjacent_fee
+import Theorems.hex_69.hex_83.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_MainPeak_main_peak_adjacent_orders
+import Theorems.hex_f3.hex_ce.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_MainPeak_main_peak_knot_t_mem
+import Theorems.hex_21.hex_07.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_MainPeak_mixed_peak_knot_strict
+import Theorems.hex_e1.hex_89.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_Checks_MainPeak_peak_real_discount_knot_le
+import Theorems.hex_ba.hex_ad.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_SharpTriple_ddd_column_pair_forms
+import Theorems.hex_ce.hex_5c.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_SharpTriple_ddd_column_pair_upper
+import Theorems.hex_f5.hex_6c.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_SharpTriple_ddd_comparable_angular_nonneg_of_pairwise
+import Theorems.hex_77.hex_47.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_SharpTriple_floor_nat_both_endpoint_domains
+import Theorems.hex_d6.hex_46.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_SharpTriple_floor_nat_power_rows_fin
+import Theorems.hex_5d.hex_95.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_SharpTriple_floor_rows_column_identity
+import Theorems.hex_a8.hex_33.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_SharpTriple_floor_rows_input_le_one
+import Theorems.hex_7c.hex_99.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_SharpTriple_floor_rows_nonneg
+import Theorems.hex_e8.hex_12.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_SharpTriple_pair_sum_eq_original_target
+import Theorems.hex_c7.hex_16.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_SharpTriple_peak_rows_column_budget
+import Theorems.hex_8a.hex_b5.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_SharpTriple_peak_rows_constant_angular_nonneg
+import Theorems.hex_4f.hex_a1.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_SharpTriple_peak_rows_discounted_unit_bonus
+import Theorems.hex_27.hex_38.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_main_actual_reciprocal_knots
+import Theorems.hex_2c.hex_2d.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_main_adjacent_reciprocal_order
+import Theorems.hex_48.hex_bb.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_original_finite_strict_weighted_bounds
+import Theorems.hex_7f.hex_5d.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_peak_full_two_knot_lower
+import Theorems.hex_e2.hex_fb.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_sharpReciprocal_pos_and_lt_one
+import Theorems.hex_9e.hex_47.Thm_HlawkaDiagonal_v1_HlawkaSchatten_AboveExponent_two_knot_target_upper
+namespace HlawkaDiagonal_v1.HlawkaSchatten
+end HlawkaDiagonal_v1.HlawkaSchatten
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.MainFloor
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.MainFloor
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.MainLow
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.MainLow
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.MainPeak
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Checks.MainPeak
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Geometry
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.Geometry
+namespace HlawkaDiagonal_v1.HlawkaSchatten.DiagonalConstruction
+end HlawkaDiagonal_v1.HlawkaSchatten.DiagonalConstruction
+set_option autoImplicit false
+open scoped BigOperators Topology ContDiff
+
+namespace HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent
+open HlawkaSchatten HlawkaSchatten.DiagonalConstruction Geometry Checks.MainPeak Checks.MainFloor Checks.MainLow
+/-- No cap, finite check, domain, sign, pair form or transport remains an oracle. -/
+theorem _root_.HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent.SharpTriple.not_peak_cell_payload {p : ℝ} (hp : criticalExponent < p) (hp4 : p ≤ 17/4)
+    (Y : SharpTriple p) (hw : ∀ i,0<stationarityTotal Y.inputs i) (hD : ∀ i,Y.IsDColumn i i)
+    (cell : PeakCellPayload) (w : Fin cell.vertexCount → ℝ)
+    (hw0 : ∀ v,0 ≤ w v) (hwsum : (∑ v,w v)=1)
+    (hn : ∀ j,(∑ v,w v*((cell.parameters v).point j:ℝ))=_root_.HlawkaSchatten.DiagonalConstruction.lpNorm p (Y.inputs j))
+    (hbeta : Y.pairUnit 2 2^p ≤ peakDiscountBeta peakDiscountC (1/(p-1))) : False := by sorry
+end HlawkaDiagonal_v1.HlawkaSchatten.AboveExponent

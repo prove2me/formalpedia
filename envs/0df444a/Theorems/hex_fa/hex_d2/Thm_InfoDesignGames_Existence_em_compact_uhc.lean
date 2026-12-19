@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d2.Thm_InfoDesignGames_Existence_em_compact_uhc
 -- name    : InfoDesignGames.Existence.em_compact_uhc
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:44:34.642739+00:00
 -- url     : https://prove2.me/theorems/fad2e8c4-fd10-45ca-97cc-0d1b0f1f9124

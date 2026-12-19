@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_6e.Thm_GlobalTheory_Unframe_exists_framed
 -- name    : GlobalTheory.Unframe.exists_framed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:15.576578+00:00
 -- url     : https://prove2.me/theorems/ef6e892c-15e9-55df-af43-3df38c7b1cd0

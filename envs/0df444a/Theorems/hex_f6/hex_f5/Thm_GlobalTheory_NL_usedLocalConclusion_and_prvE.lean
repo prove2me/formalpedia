@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f5.Thm_GlobalTheory_NL_usedLocalConclusion_and_prvE
 -- name    : GlobalTheory.NL.usedLocalConclusion_and_prvE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:07.391025+00:00
 -- url     : https://prove2.me/theorems/f6f5a6dc-8c53-55ab-b7ae-de4f706228fc

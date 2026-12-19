@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_be.Thm_PositivityTheory_Gud_Pf_unitarisable_of_unitCC
 -- name    : PositivityTheory.Gud.Pf.unitarisable_of_unitCC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:47:27.026343+00:00
 -- url     : https://prove2.me/theorems/55be366c-c128-564f-96a8-b94fb964628f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_92.Thm_GlobalTheory_ShareOn_runModel_arch
 -- name    : GlobalTheory.ShareOn.runModel_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:25:21.399144+00:00
 -- url     : https://prove2.me/theorems/93921310-f6e7-5dcf-93ef-294cc26ee6eb

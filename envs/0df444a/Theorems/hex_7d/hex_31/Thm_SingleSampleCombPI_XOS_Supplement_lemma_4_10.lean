@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_31.Thm_SingleSampleCombPI_XOS_Supplement_lemma_4_10
 -- name    : SingleSampleCombPI.XOS.Supplement.lemma_4_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T17:45:20.452333+00:00
 -- url     : https://prove2.me/theorems/7d31e9dc-d7ee-4fa9-ad33-1e1998fd078d

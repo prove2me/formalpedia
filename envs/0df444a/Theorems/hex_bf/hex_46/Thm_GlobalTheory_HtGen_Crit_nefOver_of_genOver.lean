@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_46.Thm_GlobalTheory_HtGen_Crit_nefOver_of_genOver
 -- name    : GlobalTheory.HtGen.Crit.nefOver_of_genOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:32:25.053645+00:00
 -- url     : https://prove2.me/theorems/bf46cf31-51ef-5f92-bce0-e088e5f96ba3

@@ -1,0 +1,57 @@
+-- Prove2me | Theorems.hex_a9.hex_d6.Thm_GlobalTheory_CompanionTheory_CommAlg_FlagModelValue_main
+-- name    : GlobalTheory.CompanionTheory.CommAlg.FlagModelValue.main
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-12-19T04:32:34.166597+00:00
+-- url     : https://prove2.me/theorems/a9d6cd98-a243-5c5d-9251-8719ff57cf8f
+-- title:
+--   Flag Model Value: main
+-- statement:
+--   The Flag Model Value construction uses the main property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/AlgebraProofs/FlagModelValueIndependent.lean#L18-L22
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/AlgebraProofs/FlagModelValueIndependent.lean#L18-L22
+
+import Mathlib
+import Definitions.hex_3a.hex_3f.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_InhabitBis
+import Definitions.hex_ae.hex_00.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinFlagModelValueIndep
+import Definitions.hex_c2.hex_40.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinFlagPairValueIndep
+import Definitions.hex_98.hex_f5.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinFlagModelCommonModel
+import Definitions.hex_4c.hex_0b.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_ImportsAlt
+import Definitions.hex_fd.hex_ee.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_JoinVerticalDivisorStatement
+import Definitions.hex_94.hex_5c.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_JoinTwoModels
+import Definitions.hex_ee.hex_2f.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FlagModelJoinLeftStatement
+import Definitions.hex_3f.hex_55.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FlagModelJoinRightStatement
+import Definitions.hex_c2.hex_c2.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FlagPlainValueIndependentStatement
+import Definitions.hex_0b.hex_05.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FlagFurtherTermIndependentStatementStatement
+import Definitions.hex_a2.hex_cd.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FlagModelValueIndependent
+import Theorems.hex_7c.hex_7e.Thm_GlobalTheory_CompanionTheory_Ar_Num_BundleOfFamily_main
+import Theorems.hex_ea.hex_b2.Thm_GlobalTheory_CompanionTheory_Ar_Num_CutClosed_main
+import Theorems.hex_56.hex_29.Thm_GlobalTheory_CompanionTheory_Ar_Num_FlagModelJoinLeft_main
+import Theorems.hex_43.hex_3c.Thm_GlobalTheory_CompanionTheory_Ar_Num_FlagModelJoinRight_main
+import Theorems.hex_8e.hex_53.Thm_GlobalTheory_CompanionTheory_Ar_Num_PairNumberPullback_main
+import Theorems.hex_e7.hex_fe.Thm_GlobalTheory_CompanionTheory_Ar_Num_PullExists_main
+import Theorems.hex_d2.hex_dd.Thm_GlobalTheory_CompanionTheory_CommAlg_BlowUpFibre_main
+import Theorems.hex_88.hex_e1.Thm_GlobalTheory_CompanionTheory_CommAlg_FlagIndependence_main
+import Theorems.hex_21.hex_bf.Thm_GlobalTheory_CompanionTheory_CommAlg_FlagPlainValue_main
+import Theorems.hex_7b.hex_ef.Thm_GlobalTheory_CompanionTheory_CommAlg_JoinPullbackAlt_main
+import Theorems.hex_fe.hex_54.Thm_P2M_GroundTheory_Heights__Heights_GramPivotProduct_main_cb7868b60e1a
+import Theorems.hex_c7.hex_2d.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_SupBoundCount_main_6557a1457b08
+import Theorems.hex_c4.hex_cc.Thm_P2M_GroundTheory_Heights__Heights_Model_SpreadHomSectionsLoc_main_de3e7704d2b0
+import Theorems.hex_32.hex_57.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_HsymmShiftProof_main_e040666f8a69
+import Theorems.hex_21.hex_5a.Thm_ReciprocityTheory_GeometryOfNumbersTheory_SimplexSum_main
+import Theorems.hex_79.hex_78.Thm_UpperTheory_Reformulated_B_Ydb6_main
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.CommAlg GlobalTheory.CompanionTheory.CommAlg.FlagModelValue
+open GroundTheory.Heights₂.Heights.NumbersDVR
+
+theorem GlobalTheory.CompanionTheory.CommAlg.FlagModelValue.main : FlagModelValueIndependence.Statement := by sorry

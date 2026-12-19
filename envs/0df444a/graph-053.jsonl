@@ -4972,7 +4972,7 @@
 {"parent": "WilliamsonShmoys.planarDrawingOn_feasible_supergraph_max_edge_count__p2m_116cb30c_31c6_4209_bff7_5b138df84190_a2", "child": "WilliamsonShmoys.exists_max_nat_on_bounded_fiber__p2m_72a88d75_c4c5_4835_9c9d_bd87f2bf6ce8_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planarDrawingOn_feasible_supergraph_max_edge_count__p2m_116cb30c_31c6_4209_bff7_5b138df84190_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planarDrawingOn_finset__p2m_d414e93e_8443_4d15_9623_1bfdbaebf7cf_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planarDrawingOn_glue_bridge__p2m_bde12a09_c3ff_49b5_827a_2421e10fc278_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planarDrawingOn_glue_bridge__p2m_bde12a09_c3ff_49b5_827a_2421e10fc278_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planarDrawingOn_has_connected_supergraph_extension", "child": "WilliamsonShmoys.exists_maximal_planar_supergraph_for_connected_extension_b575eb0b_092c_4d6e_a44b_f1a402a11573", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planarDrawingOn_has_connected_supergraph_extension", "child": "WilliamsonShmoys.planar_disconnected_has_drawable_edge_extension_for_connected_extension_b575eb0b_092c_4d6e_a44b_f1a402a11573", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planarDrawingOn_has_connected_supergraph_extension", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}

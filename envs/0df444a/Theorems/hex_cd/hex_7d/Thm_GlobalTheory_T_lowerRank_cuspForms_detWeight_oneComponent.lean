@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_7d.Thm_GlobalTheory_T_lowerRank_cuspForms_detWeight_oneComponent
 -- name    : GlobalTheory.T.lowerRank_cuspForms_detWeight_oneComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:25:12.100617+00:00
 -- url     : https://prove2.me/theorems/cd7d1e68-fa67-52ba-953a-17873f69fb90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_96.Thm_GlobalTheory_T_exists_smooth_boundary_potential
 -- name    : GlobalTheory.T.exists_smooth_boundary_potential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T08:51:03.354102+00:00
 -- url     : https://prove2.me/theorems/6296b207-9e39-592c-a7b6-02dc812f80da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_7f.Thm_UpperTheory_V_Hi_upU
 -- name    : UpperTheory.V.Hi.upU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T18:00:55.307276+00:00
 -- url     : https://prove2.me/theorems/277feb66-f553-5223-abf6-e4a1df5a9137

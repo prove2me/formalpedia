@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_02.Thm_GlobalTheory_CompanionTheory_SegCoarse_lSegJacquet
 -- name    : GlobalTheory.CompanionTheory.SegCoarse.lSegJacquet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:43:13.637365+00:00
 -- url     : https://prove2.me/theorems/c102b1c2-1f9b-5296-ac13-48179cc141ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_39.Thm_IndependentInfoPricing_Main_Supplement_fixed_orthant_approximation
 -- name    : IndependentInfoPricing.Main.Supplement.fixed_orthant_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T09:56:51.112932+00:00
 -- url     : https://prove2.me/theorems/8a398946-aeb6-44b5-acd3-6f87a6d14a23

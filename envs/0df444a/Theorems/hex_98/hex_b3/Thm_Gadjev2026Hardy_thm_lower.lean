@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_b3.Thm_Gadjev2026Hardy_thm_lower
 -- name    : Gadjev2026Hardy.thm_lower
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:00:58.031164+00:00
 -- url     : https://prove2.me/theorems/98b3252d-7bf2-5a72-8b20-4251401200f0

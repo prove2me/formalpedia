@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d2.Thm_GlobalTheory_T_true_pack_of_bundle_witness
 -- name    : GlobalTheory.T.true_pack_of_bundle_witness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:14:33.453378+00:00
 -- url     : https://prove2.me/theorems/40d2f569-a359-5efa-aed1-a75c2a32e1ef

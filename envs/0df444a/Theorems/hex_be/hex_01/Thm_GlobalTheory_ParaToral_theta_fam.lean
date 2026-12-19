@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_01.Thm_GlobalTheory_ParaToral_theta_fam
 -- name    : GlobalTheory.ParaToral.theta_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T09:13:32.467343+00:00
 -- url     : https://prove2.me/theorems/be018981-eb27-5053-8cb1-040cb4f67a26

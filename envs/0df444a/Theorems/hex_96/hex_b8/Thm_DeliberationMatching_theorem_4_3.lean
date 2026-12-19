@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b8.Thm_DeliberationMatching_theorem_4_3
 -- name    : DeliberationMatching.theorem_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:31:03.047483+00:00
 -- url     : https://prove2.me/theorems/96b8321d-2f9b-556b-b501-66ccd9d7b009

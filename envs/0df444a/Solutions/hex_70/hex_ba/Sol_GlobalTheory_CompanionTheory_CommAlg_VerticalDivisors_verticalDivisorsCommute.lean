@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.CommAlg.VerticalDivisors.verticalDivisorsCommute
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-19T02:52:42.870373+00:00
+-- url     : https://prove2.me/submissions/484f53d9-16cf-4bd3-8092-3abfeea16230
+
+import Mathlib
+import Definitions.hex_99.hex_4b.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_CutEffectiveDivisorStatement
+import Definitions.hex_cd.hex_66.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_OfSteps
+import Definitions.hex_fd.hex_88.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_VerticalDivisorsCommute
+import Theorems.hex_31.hex_d6.Thm_GlobalTheory_T_cut_effective_divisor
+import Theorems.hex_48.hex_46.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_DimStrictDrop_full_79815419df15
+import Theorems.hex_01.hex_1e.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_DivCycleFiniteSupport_full_d6a4a54ce7a1
+import Theorems.hex_6a.hex_b6.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_IntNumAddFirst_full_7b3fe873157e
+import Theorems.hex_ba.hex_6d.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_MinimalPrimeMultiHomog_full_5c18f995faa6
+import Theorems.hex_b3.hex_f5.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_Representative_full_84d682538147
+import Theorems.hex_d7.hex_f4.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_SpecialIdealCorresp_full_47011ebc762b
+import Theorems.hex_0c.hex_fd.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_SpecialIdealMultiHomog_full_2811bc85ebb5
+import Theorems.hex_e8.hex_2f.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_SpecialQuotDim_full_95b03c96e5cd
+import Theorems.hex_82.hex_9c.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_SupSpanMultiHomog_full_d040b0af54bf
+import Theorems.hex_4c.hex_02.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_VerticalDivisorsCommute_proof_79421367f623
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.CommAlg GlobalTheory.CompanionTheory.CommAlg.VerticalDivisors
+open GroundTheory.Heights₂.Heights.NumbersDVR
+namespace GlobalTheory.CompanionTheory.CommAlg.VerticalDivisors
+theorem _root_.solution : VerticalDivisorsCommute.Statement.{0} :=
+  VerticalDivisorsCommute.proof GlobalTheory.T.cut_effective_divisor Representative.full
+    IntNumAddFirst.full DivCycleFiniteSupport.full MinimalPrimeMultiHomog.full
+    SupSpanMultiHomog.full SpecialQuotDim.full SpecialIdealCorresp.full SpecialIdealMultiHomog.full
+    DimStrictDrop.full
+end GlobalTheory.CompanionTheory.CommAlg.VerticalDivisors

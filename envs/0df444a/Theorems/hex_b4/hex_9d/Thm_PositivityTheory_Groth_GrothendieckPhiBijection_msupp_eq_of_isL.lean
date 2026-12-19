@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_9d.Thm_PositivityTheory_Groth_GrothendieckPhiBijection_msupp_eq_of_isL
 -- name    : PositivityTheory.Groth.GrothendieckPhiBijection.msupp_eq_of_isL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:31:17.314508+00:00
 -- url     : https://prove2.me/theorems/b49d5f83-3f23-53e6-b434-fb2cd04cb11a

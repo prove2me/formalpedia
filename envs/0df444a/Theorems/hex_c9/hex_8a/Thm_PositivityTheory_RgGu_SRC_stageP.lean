@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_8a.Thm_PositivityTheory_RgGu_SRC_stageP
 -- name    : PositivityTheory.RgGu.SRC.stageP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:24:59.527917+00:00
 -- url     : https://prove2.me/theorems/c98a6288-2dbd-5a1b-ac70-c01806c9701d

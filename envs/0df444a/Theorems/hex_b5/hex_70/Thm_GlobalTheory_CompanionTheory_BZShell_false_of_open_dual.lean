@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_70.Thm_GlobalTheory_CompanionTheory_BZShell_false_of_open_dual
 -- name    : GlobalTheory.CompanionTheory.BZShell.false_of_open_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:41:06.054562+00:00
 -- url     : https://prove2.me/theorems/b57053fa-02bc-5155-891d-6456ebea16b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_87.Thm_GlobalTheory_CompanionTheory_ReorderRev_prodIrr_swap_adj
 -- name    : GlobalTheory.CompanionTheory.ReorderRev.prodIrr_swap_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:44:48.860499+00:00
 -- url     : https://prove2.me/theorems/5e870250-01b8-5e7e-a581-de1286e1229b

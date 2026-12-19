@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_45.Thm_UpperTheory_V_Hi_levelUR2LocEq
 -- name    : UpperTheory.V.Hi.levelUR2LocEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T17:29:59.457095+00:00
 -- url     : https://prove2.me/theorems/e9455d05-8cc1-5cf5-9980-f1203064d2fb

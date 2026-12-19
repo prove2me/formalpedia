@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_18.Thm_ProperEqExtensive_T57_pls_reduction
 -- name    : ProperEqExtensive.T57.pls_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T07:25:09.037291+00:00
 -- url     : https://prove2.me/theorems/5818cdf5-7f66-58a9-9eac-1c851cde59ad

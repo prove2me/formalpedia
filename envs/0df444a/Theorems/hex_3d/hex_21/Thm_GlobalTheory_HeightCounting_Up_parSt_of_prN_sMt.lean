@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_21.Thm_GlobalTheory_HeightCounting_Up_parSt_of_prN_sMt
 -- name    : GlobalTheory.HeightCounting.Up.parSt_of_prN_sMt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T12:50:24.629246+00:00
 -- url     : https://prove2.me/theorems/3d2178b6-59ba-5338-8db8-54c16ebe8609

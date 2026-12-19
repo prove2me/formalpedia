@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a3.Thm_GlobalTheory_Fam_BundleLev_pg_eq_vGs_and_xiH_eq_xi_of_twArgs
 -- name    : GlobalTheory.Fam.BundleLev.pg_eq_vGs_and_xiH_eq_xi_of_twArgs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:46:01.254263+00:00
 -- url     : https://prove2.me/theorems/d9a38584-fbd9-58e2-b7a8-33629277c686

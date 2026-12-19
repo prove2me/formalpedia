@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_e4.Thm_PositivityTheory_Rg_BcB_F_FX_fixFin
 -- name    : PositivityTheory.Rg.BcB.F.FX.fixFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T00:08:10.964159+00:00
 -- url     : https://prove2.me/theorems/6fe44c23-8697-5183-acd6-64cb088ccd62

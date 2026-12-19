@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_a3.Thm_GlobalTheory_T_local_langlands_speh_product
 -- name    : GlobalTheory.T.local_langlands_speh_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:32:12.065779+00:00
 -- url     : https://prove2.me/theorems/79a3ed57-49d3-5ee4-a357-97c67f748e9c

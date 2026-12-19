@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_cf.Thm_GroundTheory_PAdicHodge_WAFrac_frobCirc_tTilde
 -- name    : GroundTheory.PAdicHodge.WAFrac.frobCirc_tTilde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-19T00:08:49.886732+00:00
 -- url     : https://prove2.me/theorems/f4cfca8c-bcd9-533f-a46a-58b7b67272a1

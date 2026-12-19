@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_6a.Thm_GlobalTheory_PairStep_exists_lcCut_induction
 -- name    : GlobalTheory.PairStep.exists_lcCut_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T03:09:39.411648+00:00
 -- url     : https://prove2.me/theorems/7c6aed0a-21ba-5d12-b030-d4c3ee8f3bd1

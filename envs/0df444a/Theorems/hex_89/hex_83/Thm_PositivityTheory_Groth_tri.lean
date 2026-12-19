@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_83.Thm_PositivityTheory_Groth_tri
 -- name    : PositivityTheory.Groth.tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:07:32.672994+00:00
 -- url     : https://prove2.me/theorems/89835bf4-2694-5d79-9437-9561fcc74130

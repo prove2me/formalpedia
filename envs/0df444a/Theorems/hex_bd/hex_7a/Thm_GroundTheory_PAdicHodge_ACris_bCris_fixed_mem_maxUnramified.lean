@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_7a.Thm_GroundTheory_PAdicHodge_ACris_bCris_fixed_mem_maxUnramified
 -- name    : GroundTheory.PAdicHodge.ACris.bCris_fixed_mem_maxUnramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:32:10.475485+00:00
 -- url     : https://prove2.me/theorems/bd7ab6cc-e9f8-5444-9262-10a79990a283

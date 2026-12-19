@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_c3.Thm_P2M_CrystallineSemistableComparison__D_tQ_ada36fdc053f
 -- name    : P2M_CrystallineSemistableComparison__D_tQ_ada36fdc053f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:03:59.482379+00:00
 -- url     : https://prove2.me/theorems/dcc3ebba-bb36-57b7-a2b7-cc8020ef7aa8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ce.Thm_P2M_PositivityTheory_Rg_BcB_SpectralAccumulation_Lim5_caseB__cb09186d3aae
 -- name    : P2M_PositivityTheory_Rg_BcB_SpectralAccumulation_Lim5_caseB__cb09186d3aae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:58:19.781935+00:00
 -- url     : https://prove2.me/theorems/a8ce16e8-acd8-52a1-b561-3ac463e218b6

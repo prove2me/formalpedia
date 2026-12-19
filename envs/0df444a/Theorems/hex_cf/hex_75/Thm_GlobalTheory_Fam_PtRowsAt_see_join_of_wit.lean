@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_75.Thm_GlobalTheory_Fam_PtRowsAt_see_join_of_wit
 -- name    : GlobalTheory.Fam.PtRowsAt.see_join_of_wit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:09:58.816559+00:00
 -- url     : https://prove2.me/theorems/cf753f06-4a4a-53c8-99b8-72b86655e5da

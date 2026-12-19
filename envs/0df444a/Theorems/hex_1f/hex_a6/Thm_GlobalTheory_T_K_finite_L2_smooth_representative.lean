@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a6.Thm_GlobalTheory_T_K_finite_L2_smooth_representative
 -- name    : GlobalTheory.T.K_finite_L2_smooth_representative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:14:11.164227+00:00
 -- url     : https://prove2.me/theorems/1fa69fa7-f4b4-5ca2-bc03-54c1e51871e8

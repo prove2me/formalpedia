@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_27.Thm_GroundTheory_PAdicHodge_WAFrac_bcrisToAnn_periodTPlus
 -- name    : GroundTheory.PAdicHodge.WAFrac.bcrisToAnn_periodTPlus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-19T00:08:33.257908+00:00
 -- url     : https://prove2.me/theorems/fa276c88-0ce6-5288-8ce8-38f2499b4b68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_72.Thm_GlobalTheory_T_twisted_multiplicity_one
 -- name    : GlobalTheory.T.twisted_multiplicity_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:12:58.773481+00:00
 -- url     : https://prove2.me/theorems/19728029-b5a4-56fd-bb2c-0b7d48a6c34b

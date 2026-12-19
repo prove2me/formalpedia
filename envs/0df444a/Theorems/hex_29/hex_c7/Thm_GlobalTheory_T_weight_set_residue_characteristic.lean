@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c7.Thm_GlobalTheory_T_weight_set_residue_characteristic
 -- name    : GlobalTheory.T.weight_set_residue_characteristic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T23:56:49.473403+00:00
 -- url     : https://prove2.me/theorems/29c75fa9-9f32-5582-ba8d-85996092e14e

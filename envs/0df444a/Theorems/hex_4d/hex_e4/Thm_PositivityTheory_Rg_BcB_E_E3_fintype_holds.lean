@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_e4.Thm_PositivityTheory_Rg_BcB_E_E3_fintype_holds
 -- name    : PositivityTheory.Rg.BcB.E.E3.fintype_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:20.38633+00:00
 -- url     : https://prove2.me/theorems/4de47a0d-8777-57c0-8b87-df91821d1b41

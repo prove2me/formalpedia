@@ -1,0 +1,51 @@
+-- Prove2me | solution 1 for GlobalTheory.BigOn.ontoX_of_twist_shares_exp
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-19T07:26:48.68966+00:00
+-- url     : https://prove2.me/submissions/1b7b0760-ead1-42fc-835c-d16dfc498081
+
+import Mathlib
+import Definitions.hex_f0.hex_a9.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_SingleIndexPlacesAreTwisted
+import Definitions.hex_ca.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_OnWithOfIsEmpty
+import Definitions.hex_f5.hex_25.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SurjectivityFromAllEstimatesStatement
+import Definitions.hex_c2.hex_aa.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RunsEstimateStatementStatement
+import Definitions.hex_2a.hex_86.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalEstimateStatementStatement
+import Definitions.hex_9a.hex_2f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GeometricFromPageEstimateStatement
+import Definitions.hex_1b.hex_ed.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RankAtPlacesFromComparisonStatement
+import Definitions.hex_7e.hex_1e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MaximumEstimateStatementStatement
+import Definitions.hex_3b.hex_b6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComparisonOffTypePlacesStatement
+import Definitions.hex_e5.hex_81.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PageEstimateStatementStatement
+import Definitions.hex_31.hex_15.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OntoXOfTwistSharesExp
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_74.hex_6c.Thm_Formalism_FourierDecayAlt_P_MAx2_R2_hT
+import Theorems.hex_d6.hex_d6.Thm_GlobalTheory_T_comparison_off_type_places
+import Theorems.hex_8d.hex_e8.Thm_GlobalTheory_T_geometric_from_page_estimate
+import Theorems.hex_00.hex_99.Thm_GlobalTheory_T_maximum_estimate_statement
+import Theorems.hex_21.hex_20.Thm_GlobalTheory_T_page_estimate_statement
+import Theorems.hex_ba.hex_90.Thm_GlobalTheory_T_rank_at_places_from_comparison
+import Theorems.hex_08.hex_71.Thm_GlobalTheory_T_rational_estimate_statement
+import Theorems.hex_d5.hex_1d.Thm_GlobalTheory_T_runs_estimate_statement
+import Theorems.hex_89.hex_16.Thm_GlobalTheory_T_surjectivity_from_all_estimates
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+open NumberField IsDedekindDomain
+open Formalism.BasicNotions Formalism.MainNotions Formalism.L2.Pj Formalism.L2.DIV Formalism.L2.Indef Formalism.L2.Indef.Tree Formalism.IndefR Formalism.IndefR.Links Formalism.IndefR.Cx Formalism.IndefR.FWT
+open GlobalTheory.BigTop GlobalTheory.BigOn GlobalTheory.OntoChain GlobalTheory.RealIndexBound GlobalTheory.OnTies
+open GlobalTheory GlobalTheory.BigOn
+namespace GlobalTheory.BigOn
+theorem _root_.solution : ExportSt → TwistSt → ShareSt → BadSt → ExpSt → OntoX := by
+  intro _ hT hS hB hE
+  have hP : PageSt := GlobalTheory.T.page_estimate_statement
+  have hG : GeoSt := GlobalTheory.T.geometric_from_page_estimate hP
+  exact GlobalTheory.T.surjectivity_from_all_estimates GlobalTheory.T.runs_estimate_statement GlobalTheory.T.rational_estimate_statement hG (GlobalTheory.T.rank_at_places_from_comparison GlobalTheory.T.maximum_estimate_statement hG GlobalTheory.T.comparison_off_type_places) hT hS hB hE hP
+end GlobalTheory.BigOn

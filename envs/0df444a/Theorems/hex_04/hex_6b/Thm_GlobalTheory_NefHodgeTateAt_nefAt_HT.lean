@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_6b.Thm_GlobalTheory_NefHodgeTateAt_nefAt_HT
 -- name    : GlobalTheory.NefHodgeTateAt.nefAt_HT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T07:18:37.681624+00:00
 -- url     : https://prove2.me/theorems/046bb379-4401-5ba8-8268-7bc17ffe899b

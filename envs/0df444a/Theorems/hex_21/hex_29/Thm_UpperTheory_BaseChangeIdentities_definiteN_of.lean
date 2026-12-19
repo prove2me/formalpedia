@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_29.Thm_UpperTheory_BaseChangeIdentities_definiteN_of
 -- name    : UpperTheory.BaseChangeIdentities.definiteN_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:13:09.125219+00:00
 -- url     : https://prove2.me/theorems/2129711b-eff6-53c5-a96d-b5f09f64d21a

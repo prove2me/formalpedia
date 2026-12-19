@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_15.Thm_GlobalTheory_CompanionTheory_Ar_Flat_thmFlatA_of_parts
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.thmFlatA_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:24:54.780161+00:00
 -- url     : https://prove2.me/theorems/a6157ed3-bc93-5392-b6fb-ecd89f906b8a

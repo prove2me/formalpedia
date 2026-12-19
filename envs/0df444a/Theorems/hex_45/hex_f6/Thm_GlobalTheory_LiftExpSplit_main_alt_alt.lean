@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f6.Thm_GlobalTheory_LiftExpSplit_main_alt_alt
 -- name    : GlobalTheory.LiftExpSplit.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:33:28.30119+00:00
 -- url     : https://prove2.me/theorems/45f6b198-176e-549f-92a5-e2e3b85979c9

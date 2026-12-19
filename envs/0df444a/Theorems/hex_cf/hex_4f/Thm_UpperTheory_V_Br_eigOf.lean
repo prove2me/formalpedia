@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_4f.Thm_UpperTheory_V_Br_eigOf
 -- name    : UpperTheory.V.Br.eigOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T18:48:45.545692+00:00
 -- url     : https://prove2.me/theorems/cf4fd51e-c645-55cc-806f-d52ab59badf8

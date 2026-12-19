@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_82.Thm_GlobalTheory_BadWOn_badW_of_del_bound_of_T_bound
 -- name    : GlobalTheory.BadWOn.badW_of_del_bound_of_T_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:47:04.913886+00:00
 -- url     : https://prove2.me/theorems/88821af2-929a-5940-8c9e-3620193784ed

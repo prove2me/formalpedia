@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_6f.Thm_GlobalTheory_CompanionTheory_BZNuPair_deriv_jm
 -- name    : GlobalTheory.CompanionTheory.BZNuPair.deriv_jm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:26:26.781485+00:00
 -- url     : https://prove2.me/theorems/146f62f6-d1f4-5002-a7a9-cf015b4ee549

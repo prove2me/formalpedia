@@ -9,7 +9,7 @@
 -- statement:
 --   For every real $|x|\le3/10$, $R_8(x)>0$ for the exact fixed quintic radicand.
 -- source:
---   Preserved formal source snapshot /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/sixth_power/join78/SixthOcticSlit.lean, lines 6-21, SHA-256 67aa5d06279bc377e130819f0739f653fc81e4fafeb8c7801b850a9493fb8e62.
+--   Preserved formal source snapshot submission_sync/new_formal/sixth_power/join78/SixthOcticSlit.lean, lines 6-21, SHA-256 67aa5d06279bc377e130819f0739f653fc81e4fafeb8c7801b850a9493fb8e62.
 
 import Mathlib
 import Definitions.hex_68.hex_b9.Def_DerivativeChainPrivate_foundations

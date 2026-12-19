@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_5c.Thm_GlobalTheory_T_twist_of_cusp_params
 -- name    : GlobalTheory.T.twist_of_cusp_params
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T17:01:41.395482+00:00
 -- url     : https://prove2.me/theorems/bb5cb459-296e-595e-8461-26d63d440b27

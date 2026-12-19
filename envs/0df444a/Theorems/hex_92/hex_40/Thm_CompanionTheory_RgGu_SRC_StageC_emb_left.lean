@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_40.Thm_CompanionTheory_RgGu_SRC_StageC_emb_left
 -- name    : CompanionTheory.RgGu.SRC.StageC.emb_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:25:59.322876+00:00
 -- url     : https://prove2.me/theorems/9240fabc-e1af-5f26-9bf5-525585511056

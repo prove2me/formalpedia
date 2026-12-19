@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_12.Thm_UpperTheory_N_boundAtTwoThree_at_prm_of_prints
 -- name    : UpperTheory.N.boundAtTwoThree_at_prm_of_prints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T01:02:48.242767+00:00
 -- url     : https://prove2.me/theorems/46120633-6d99-55a7-84d2-1093edc76cd9

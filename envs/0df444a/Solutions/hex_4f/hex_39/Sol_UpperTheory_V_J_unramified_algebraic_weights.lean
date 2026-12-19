@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for UpperTheory.V.J.unramified_algebraic_weights
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-19T03:53:05.479328+00:00
+-- url     : https://prove2.me/submissions/bee59df1-5462-4c84-b015-abc73f9e9218
+
+import Definitions.hex_bf.hex_30.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_DiscreteSeriesCoefficientsCuspidal
+import Definitions.hex_73.hex_3c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_CuspidalDescent_GLDenseRanges_InertiaPartMaps_UnrAlgE
+import Definitions.hex_9a.hex_fe.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_CuspidalDescent_GLDenseRanges_InertiaPartMaps_UnrAlgW
+import Definitions.hex_44.hex_55.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_CuspidalDescent_GLDenseRanges_InertiaPartMaps_MuRange
+import Definitions.hex_0e.hex_21.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_LevelRelationTwoX
+import Definitions.hex_48.hex_c5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_UnrE
+import Definitions.hex_a2.hex_f2.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ThresholdArguments_DenseThresholdCases_ChainRankFourGood
+import Theorems.hex_95.hex_0a.Thm_UpperTheory_V_Z_Desc_V0_muRange
+import Theorems.hex_09.hex_b7.Thm_UpperTheory_V_Z_Desc_V0_unrAlgE
+import Theorems.hex_4d.hex_36.Thm_UpperTheory_V_Z_Desc_V0_unrAlgW
+import Theorems.hex_4d.hex_c7.Thm_UpperTheory_V_Z_Desc_V0_unramified_at_of_dense_purity_num_e_power_series
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 800000
+set_option synthInstance.maxHeartbeats 200000
+open UpperTheory.V.Z.Desc.V0
+namespace UpperTheory.V.J
+theorem _root_.solution : _root_.UpperTheory.V.J.UnramifiedEndsStatement := _root_.UpperTheory.V.Z.Desc.V0.unramified_at_of_dense_purity_num_e_power_series (unrAlgE unrAlgW muRange)
+end UpperTheory.V.J

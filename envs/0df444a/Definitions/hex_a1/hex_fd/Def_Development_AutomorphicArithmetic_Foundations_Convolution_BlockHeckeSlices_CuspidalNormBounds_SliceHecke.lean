@@ -1,0 +1,43 @@
+-- Prove2me | Definitions.hex_a1.hex_fd.Def_Development_AutomorphicArithmetic_Foundations_Convolution_BlockHeckeSlices_CuspidalNormBounds_SliceHecke
+-- name    : Development_AutomorphicArithmetic_Foundations_Convolution_BlockHeckeSlices_CuspidalNormBounds_SliceHecke
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-19T01:33:27.356372+00:00
+-- url     : https://prove2.me/theorems/a1fd03dd-e4e0-5d78-89b2-10fae497f4a9
+-- title:
+--   Slice Hecke
+-- statement:
+--   Definitions and structural lemmas for Slice Hecke, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/BlockHeckeSlices/CuspidalNormBounds/SliceHecke.lean
+
+import Definitions.hex_a7.hex_2a.Def_Development_AutomorphicArithmetic_Foundations_Convolution_BlockHeckeSlices_SliceShift
+import Definitions.hex_2f.hex_fd.Def_Development_AutomorphicArithmetic_Foundations_Convolution_BlockHeckeSlices_CuspidalNormBounds_UmgOps
+import Definitions.hex_e3.hex_db.Def_Development_AutomorphicArithmetic_Foundations_Convolution_BlockHeckeSlices_CuspidalNormBounds_HkApply
+import Definitions.hex_96.hex_ed.Def_Development_AutomorphicArithmetic_Foundations_Convolution_BlockHeckeSlices_CuspidalNormBounds_GoodSmul
+import Definitions.hex_48.hex_b3.Def_Development_AutomorphicArithmetic_Foundations_Convolution_BlockHeckeSlices_CuspidalNormBounds_SliceUmg
+import Definitions.hex_45.hex_51.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ConjugateRepresentations_CuspidalSupport_HkSum
+import Definitions.hex_b4.hex_f2.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ConjugateRepresentations_CuspidalSupport_Gl2LocalToAdelicEmbedding
+import Definitions.hex_d5.hex_d2.Def_Development_AutomorphicArithmetic_WhittakerHecke_IntegrableConstantTermLeviEmbeddingMulConjCuspFo
+import Definitions.hex_16.hex_73.Def_Development_AutomorphicArithmetic_WhittakerHecke_DetModuleSatakeTsetEqInvPow
+import Definitions.hex_09.hex_58.Def_Development_AutomorphicArithmetic_WhittakerHecke_ExistsSatakeTsetSumEigenvector
+import Definitions.hex_15.hex_16.Def_Development_AutomorphicArithmetic_WhittakerHecke_IntegrableTranslateMulConjAndInnerSelfNeZero
+import Definitions.hex_81.hex_23.Def_Development_AutomorphicArithmetic_WhittakerHecke_IntegralQuotientRightTranslateEqAndIntegrableIff
+import Definitions.hex_83.hex_c1.Def_Development_AutomorphicArithmetic_WhittakerHecke_BlockDiagonalEqLeviEmbedding
+import Definitions.hex_03.hex_63.Def_Development_AutomorphicArithmetic_WhittakerHecke_ConstantTermHeckeOperatorEqSumSatake
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory NumberField IsDedekindDomain GlobalTheory.CuspRep GlobalTheory.CompanionTheory.CTFin GlobalTheory.LFun Formalism.UG Formalism.UG.P
+open GroundTheory.Automorphic GroundTheory.Automorphic.Reduction GroundTheory.Automorphic.RightCosetSpace UpperTheory.ConvolutionTheory.BW
+section
+variable {E : Type} [Field E] [NumberField E] {r : ℕ}
+variable [IsTotallyComplex E] {S : Set (Pl E)}
+end
+
+

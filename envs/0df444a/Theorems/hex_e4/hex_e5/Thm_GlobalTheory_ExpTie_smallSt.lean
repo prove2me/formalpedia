@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e5.Thm_GlobalTheory_ExpTie_smallSt
 -- name    : GlobalTheory.ExpTie.smallSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:09:07.889664+00:00
 -- url     : https://prove2.me/theorems/e4e54557-515b-5b99-9560-8c6e26e9ef97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_6e.Thm_GlobalTheory_ShareRanks_compX
 -- name    : GlobalTheory.ShareRanks.compX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:36:39.428576+00:00
 -- url     : https://prove2.me/theorems/b86ef9cf-7554-5519-a162-8302c7080e12

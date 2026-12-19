@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_6a.Thm_WilliamsonShmoys_planar_drawing_bridge_step__p2m_5de40fa3_9823_4b85_b185_5f75a9f0282e_a2
 -- name    : WilliamsonShmoys.planar_drawing_bridge_step__p2m_5de40fa3_9823_4b85_b185_5f75a9f0282e_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T02:09:59.722641+00:00
 -- url     : https://prove2.me/theorems/806ab279-09f1-47fe-9b7f-fe9caced9bd3

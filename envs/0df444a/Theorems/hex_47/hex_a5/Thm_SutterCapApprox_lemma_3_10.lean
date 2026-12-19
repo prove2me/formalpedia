@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_a5.Thm_SutterCapApprox_lemma_3_10
 -- name    : SutterCapApprox.lemma_3_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:37:22.268762+00:00
 -- url     : https://prove2.me/theorems/47a508b1-5014-5f37-b50d-b66c0c6aebe0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_37.Thm_P2M_GlobalTheory_T_weil_unitary_entries__856686328ee6
 -- name    : P2M_GlobalTheory_T_weil_unitary_entries__856686328ee6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T02:10:26.652998+00:00
 -- url     : https://prove2.me/theorems/e637e753-aee2-5056-95cf-f3d41ba79276

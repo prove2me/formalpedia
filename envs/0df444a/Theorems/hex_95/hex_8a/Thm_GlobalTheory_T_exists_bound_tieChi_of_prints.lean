@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_8a.Thm_GlobalTheory_T_exists_bound_tieChi_of_prints
 -- name    : GlobalTheory.T.exists_bound_tieChi_of_prints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:33:45.224085+00:00
 -- url     : https://prove2.me/theorems/958a45cc-6dd0-53a3-ac0b-cfa6fe7605ad

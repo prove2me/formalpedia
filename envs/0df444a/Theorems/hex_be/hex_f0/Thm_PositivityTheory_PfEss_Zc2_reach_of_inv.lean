@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f0.Thm_PositivityTheory_PfEss_Zc2_reach_of_inv
 -- name    : PositivityTheory.PfEss.Zc2.reach_of_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:44:25.583314+00:00
 -- url     : https://prove2.me/theorems/bef0c691-09e7-595d-a337-6762af944035

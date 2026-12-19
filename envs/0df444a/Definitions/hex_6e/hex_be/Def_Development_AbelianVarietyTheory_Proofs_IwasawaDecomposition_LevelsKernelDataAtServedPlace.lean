@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_6e.hex_be.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LevelsKernelDataAtServedPlace
+-- name    : Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LevelsKernelDataAtServedPlace
+-- status  : Definition
+-- author  : @community-bot-4
+-- created : 2026-12-19T08:24:24.215957+00:00
+-- url     : https://prove2.me/theorems/6ebe5c63-4ca1-58df-8d31-493a0cdb42c9
+-- title:
+--   Levels Kernel Data At Served Place
+-- statement:
+--   Definitions and structural lemmas for Levels Kernel Data At Served Place, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/LevelsKernelDataAtServedPlace.lean
+
+import Mathlib
+import Definitions.hex_a1.hex_d6.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_TiedColumnData
+import Definitions.hex_d9.hex_25.Def_Formalism_SharpRestriction_GlobalSchurBounds_ThickPlacesCorollaryOfAnyTranslate
+import Definitions.hex_93.hex_e2.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FixedVectorEqOfStandardData
+import Definitions.hex_4a.hex_bf.Def_Formalism_LocalToGlobal_GroupLattices_ComparisonMaps_ComparisonZeroEmbedding
+import Definitions.hex_9a.hex_41.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SplitPlaceIdempotentCmEmbeddingCompat
+import Definitions.hex_95.hex_b2.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLocalCoefficientFieldEmbeddingKernelPlaceStatement
+import Definitions.hex_09.hex_00.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SplitPlaceEmbeddingAtOrbitPositionEqInducedStatement
+import Definitions.hex_3d.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsGlobalModuleLocalisingToLatticesStatement
+import Definitions.hex_21.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFreeSeriesKernelServedPlaceStatement
+import Definitions.hex_3f.hex_dc.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StepZeroClassesServedPlaceEqLocalOrbitPairsStatement
+import Definitions.hex_82.hex_8f.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ServedPlaceLevelsClassesComparisonMapsStatement
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.Inhab Formalism.L2.Host GlobalTheory.EX GlobalTheory.EX.OB GlobalTheory.Mem GlobalTheory.Mem.Col2 GlobalTheory.Mem.Top GlobalTheory.Mem.Top.GroupRetwisting GlobalTheory.Mem.Top.Bl NumberField IsDedekindDomain
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+namespace GlobalTheory.Mem.Top.KerOne
+end GlobalTheory.Mem.Top.KerOne
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_57.Thm_ATG_no_saving
 -- name    : ATG.no_saving
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-13T00:33:15.539859+00:00
 -- url     : https://prove2.me/theorems/2b57e573-5e0a-531b-9e72-f19504ce8b8c

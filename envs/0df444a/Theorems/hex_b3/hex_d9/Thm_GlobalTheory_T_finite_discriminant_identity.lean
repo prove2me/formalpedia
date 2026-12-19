@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d9.Thm_GlobalTheory_T_finite_discriminant_identity
 -- name    : GlobalTheory.T.finite_discriminant_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:54:00.566064+00:00
 -- url     : https://prove2.me/theorems/b3d94e2d-f216-5fac-9188-88dcef2ab094

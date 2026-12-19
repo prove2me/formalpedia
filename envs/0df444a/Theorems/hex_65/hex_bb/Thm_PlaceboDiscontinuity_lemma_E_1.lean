@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_bb.Thm_PlaceboDiscontinuity_lemma_E_1
 -- name    : PlaceboDiscontinuity.lemma_E_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:58:46.719671+00:00
 -- url     : https://prove2.me/theorems/65bb9f69-fcea-5777-9142-baa3b0dadd68

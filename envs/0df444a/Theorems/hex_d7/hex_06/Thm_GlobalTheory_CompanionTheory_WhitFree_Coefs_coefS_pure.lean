@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_06.Thm_GlobalTheory_CompanionTheory_WhitFree_Coefs_coefS_pure
 -- name    : GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T22:31:47.674901+00:00
 -- url     : https://prove2.me/theorems/d7062de9-bac3-5efb-aab6-a97fb5d52150

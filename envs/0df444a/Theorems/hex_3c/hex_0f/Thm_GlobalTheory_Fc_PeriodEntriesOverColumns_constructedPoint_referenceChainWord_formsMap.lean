@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_0f.Thm_GlobalTheory_Fc_PeriodEntriesOverColumns_constructedPoint_referenceChainWord_formsMap
 -- name    : GlobalTheory.Fc.PeriodEntriesOverColumns.constructedPoint_referenceChainWord_formsMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:20:01.290733+00:00
 -- url     : https://prove2.me/theorems/3c0faf2e-dab2-598a-b48b-c21a3af73241

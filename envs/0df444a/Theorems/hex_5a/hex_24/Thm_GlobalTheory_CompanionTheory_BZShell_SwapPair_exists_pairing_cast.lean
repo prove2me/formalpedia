@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_24.Thm_GlobalTheory_CompanionTheory_BZShell_SwapPair_exists_pairing_cast
 -- name    : GlobalTheory.CompanionTheory.BZShell.SwapPair.exists_pairing_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:42:50.002292+00:00
 -- url     : https://prove2.me/theorems/5a248cb2-12e9-509b-b6ab-a8c7dacfafbf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_78.Thm_GlobalTheory_NLink_exists_setup_large
 -- name    : GlobalTheory.NLink.exists_setup_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:40:09.605074+00:00
 -- url     : https://prove2.me/theorems/55781c50-dbb0-5d76-83db-ad52001d4c6b

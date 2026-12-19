@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_0c.Thm_PositivityTheory_LocInh_fund_core
 -- name    : PositivityTheory.LocInh.fund_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:58:08.648488+00:00
 -- url     : https://prove2.me/theorems/cf0ce680-fcff-543f-b2dd-92ec25c88409

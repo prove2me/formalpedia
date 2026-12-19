@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d2.Thm_Gadjev2026Hardy_thm_upper
 -- name    : Gadjev2026Hardy.thm_upper
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:01:21.92284+00:00
 -- url     : https://prove2.me/theorems/31d27383-e1a1-5e6d-b21f-43e79f8c005e

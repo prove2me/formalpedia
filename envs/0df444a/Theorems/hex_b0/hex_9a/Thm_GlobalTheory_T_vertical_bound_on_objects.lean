@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_9a.Thm_GlobalTheory_T_vertical_bound_on_objects
 -- name    : GlobalTheory.T.vertical_bound_on_objects
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T07:20:53.845182+00:00
 -- url     : https://prove2.me/theorems/b09a783d-88a8-5a08-94b4-de40b5b8bbd3

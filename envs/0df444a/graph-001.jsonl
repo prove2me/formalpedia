@@ -96928,7 +96928,7 @@
 {"parent": "BatchStabilizer.Learning.lemma_4_3", "child": "BatchStabilizer_Learning_Bell", "via": ["statement"]}
 {"parent": "BatchStabilizer.Learning.lemma_4_4", "child": "BatchStabilizer_Learning_Target", "via": ["statement"]}
 {"parent": "BatchStabilizer.Learning.lemma_5_2", "child": "BatchStabilizer_Learning_Target", "via": ["statement"]}
-{"parent": "BatchStabilizer.Learning.lemma_5_4", "child": "BatchStabilizer_Learning_Target", "via": ["statement"]}
+{"parent": "BatchStabilizer.Learning.lemma_5_4", "child": "BatchStabilizer_Learning_Target", "via": ["solution", "statement"]}
 {"parent": "BatchStabilizer.Learning.lemma_5_8", "child": "BatchStabilizer_Learning_Target", "via": ["solution", "statement"]}
 {"parent": "BatchStabilizer.Learning.lemma_6_1", "child": "BatchStabilizer_Learning_Algorithms", "via": ["statement"]}
 {"parent": "BatchStabilizer.Learning.lemma_6_2", "child": "BatchStabilizer_Learning_Algorithms", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_03.Thm_GlobalTheory_TL_irreducible_sub_segment_product
 -- name    : GlobalTheory.TL.irreducible_sub_segment_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:29:06.153109+00:00
 -- url     : https://prove2.me/theorems/fb0315a6-b735-5e34-8247-f8ac1bf78e87

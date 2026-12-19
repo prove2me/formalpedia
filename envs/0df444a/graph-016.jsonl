@@ -20277,39 +20277,39 @@
 {"parent": "GlynnSTS_Length_Setting", "child": "GlynnSTS_Limit_Setting", "via": ["statement"]}
 {"parent": "GlynnSTS_NoAttain_Setting", "child": "GlynnSTS_Length_Setting", "via": ["statement"]}
 {"parent": "GlynnSTS_NoAttain_Setting", "child": "GlynnSTS_Limit_Setting", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_IsFeasible", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_IsValidPartition", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_PortCovBound", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_accelSingle", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_alphaW", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_blockLap", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_blocks", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_deltaBar", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_expect", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_extBoundary", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_portGrad", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_portOf", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_ports", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_recolorGrad", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_15", "child": "mm_spectral", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_IsFeasible", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_IsValidPartition", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_PortCovBound", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_alphaW", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_blocks", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_bochnerOp", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_boundaryAdj", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_combinedGrad", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_deltaBar", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_expect", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_26", "child": "mm_spectral", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_6", "child": "GnpColoring_IsValidPartition", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_6", "child": "GnpColoring_accelSingle", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_6", "child": "GnpColoring_alphaW", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_6", "child": "GnpColoring_deltaBar", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_6", "child": "GnpColoring_expect", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_6", "child": "GnpColoring_recolorGrad", "via": ["statement"]}
-{"parent": "GnpColoring.corollary_3_6", "child": "mm_spectral", "via": ["statement"]}
+{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_IsFeasible", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_IsValidPartition", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_PortCovBound", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_accelSingle", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_alphaW", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_blockLap", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_blocks", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_deltaBar", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_expect", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_extBoundary", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_portGrad", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_portOf", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_ports", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_15", "child": "GnpColoring_recolorGrad", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_15", "child": "mm_spectral", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_IsFeasible", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_IsValidPartition", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_PortCovBound", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_alphaW", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_blocks", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_bochnerOp", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_boundaryAdj", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_combinedGrad", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_deltaBar", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_26", "child": "GnpColoring_expect", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_26", "child": "mm_spectral", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_6", "child": "GnpColoring_IsValidPartition", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_6", "child": "GnpColoring_accelSingle", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_6", "child": "GnpColoring_alphaW", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_6", "child": "GnpColoring_deltaBar", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_6", "child": "GnpColoring_expect", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_6", "child": "GnpColoring_recolorGrad", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.corollary_3_6", "child": "mm_spectral", "via": ["solution", "statement"]}
 {"parent": "GnpColoring.lemma_3_18", "child": "GnpColoring_IsFeasible", "via": ["statement"]}
 {"parent": "GnpColoring.lemma_3_18", "child": "GnpColoring_IsTreeBlock", "via": ["statement"]}
 {"parent": "GnpColoring.lemma_3_18", "child": "GnpColoring_IsValidPartition", "via": ["statement"]}
@@ -20323,13 +20323,13 @@
 {"parent": "GnpColoring.lemma_3_27", "child": "GnpColoring_IsValidPartition", "via": ["statement"]}
 {"parent": "GnpColoring.lemma_3_27", "child": "GnpColoring_boundaryAdj", "via": ["statement"]}
 {"parent": "GnpColoring.lemma_3_27", "child": "LPCommunity_SBMRecovery_Setting", "via": ["statement"]}
-{"parent": "GnpColoring.lemma_3_4", "child": "GnpColoring_IsValidPartition", "via": ["statement"]}
-{"parent": "GnpColoring.lemma_3_4", "child": "GnpColoring_KernelOnlyConstants", "via": ["statement"]}
-{"parent": "GnpColoring.lemma_3_4", "child": "GnpColoring_alphaW", "via": ["statement"]}
-{"parent": "GnpColoring.lemma_3_4", "child": "GnpColoring_blockGen", "via": ["statement"]}
-{"parent": "GnpColoring.lemma_3_4", "child": "GnpColoring_bochnerOp", "via": ["statement"]}
-{"parent": "GnpColoring.lemma_3_4", "child": "SpinGirth5_heatBath", "via": ["statement"]}
-{"parent": "GnpColoring.lemma_3_4", "child": "mm_spectral", "via": ["statement"]}
+{"parent": "GnpColoring.lemma_3_4", "child": "GnpColoring_IsValidPartition", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.lemma_3_4", "child": "GnpColoring_KernelOnlyConstants", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.lemma_3_4", "child": "GnpColoring_alphaW", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.lemma_3_4", "child": "GnpColoring_blockGen", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.lemma_3_4", "child": "GnpColoring_bochnerOp", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.lemma_3_4", "child": "SpinGirth5_heatBath", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.lemma_3_4", "child": "mm_spectral", "via": ["solution", "statement"]}
 {"parent": "GnpColoring.lemma_5_6", "child": "GnpColoring_IsAdmissible", "via": ["statement"]}
 {"parent": "GnpColoring.lemma_5_6", "child": "GnpColoring_IsFeasible", "via": ["statement"]}
 {"parent": "GnpColoring.lemma_5_6", "child": "GnpColoring_IsSeparator", "via": ["statement"]}
@@ -20345,14 +20345,14 @@
 {"parent": "GnpColoring.lemma_5_8", "child": "GnpColoring_IsTreeOrUnicyclic", "via": ["statement"]}
 {"parent": "GnpColoring.lemma_5_8", "child": "GnpColoring_hubs", "via": ["statement"]}
 {"parent": "GnpColoring.lemma_5_8", "child": "LPCommunity_SBMRecovery_Setting", "via": ["statement"]}
-{"parent": "GnpColoring.lemma_5_9", "child": "GnpColoring_IsValidPartition", "via": ["statement"]}
-{"parent": "GnpColoring.lemma_5_9", "child": "GnpColoring_KernelOnlyConstants", "via": ["statement"]}
-{"parent": "GnpColoring.lemma_5_9", "child": "GnpColoring_alphaW", "via": ["statement"]}
-{"parent": "GnpColoring.lemma_5_9", "child": "GnpColoring_blockChain", "via": ["statement"]}
-{"parent": "GnpColoring.lemma_5_9", "child": "GnpColoring_blockGen", "via": ["statement"]}
-{"parent": "GnpColoring.lemma_5_9", "child": "GnpColoring_deltaBar", "via": ["statement"]}
-{"parent": "GnpColoring.lemma_5_9", "child": "SpinGirth5_heatBath", "via": ["statement"]}
-{"parent": "GnpColoring.lemma_5_9", "child": "mm_transport", "via": ["statement"]}
+{"parent": "GnpColoring.lemma_5_9", "child": "GnpColoring_IsValidPartition", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.lemma_5_9", "child": "GnpColoring_KernelOnlyConstants", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.lemma_5_9", "child": "GnpColoring_alphaW", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.lemma_5_9", "child": "GnpColoring_blockChain", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.lemma_5_9", "child": "GnpColoring_blockGen", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.lemma_5_9", "child": "GnpColoring_deltaBar", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.lemma_5_9", "child": "SpinGirth5_heatBath", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.lemma_5_9", "child": "mm_transport", "via": ["solution", "statement"]}
 {"parent": "GnpColoring.theorem_1_1", "child": "LPCommunity_SBMRecovery_Setting", "via": ["statement"]}
 {"parent": "GnpColoring.theorem_1_1", "child": "mm_basic", "via": ["statement"]}
 {"parent": "GnpColoring.theorem_1_1", "child": "mm_mixing", "via": ["statement"]}
@@ -20372,14 +20372,14 @@
 {"parent": "GnpColoring.theorem_4_2", "child": "GnpColoring_globalBreakpoints", "via": ["statement"]}
 {"parent": "GnpColoring.theorem_4_2", "child": "GnpColoring_rBreakpoints", "via": ["statement"]}
 {"parent": "GnpColoring.theorem_4_2", "child": "LPCommunity_SBMRecovery_Setting", "via": ["statement"]}
-{"parent": "GnpColoring.theorem_5_10", "child": "GnpColoring_IsFeasible", "via": ["statement"]}
-{"parent": "GnpColoring.theorem_5_10", "child": "GnpColoring_IsValidPartition", "via": ["statement"]}
-{"parent": "GnpColoring.theorem_5_10", "child": "GnpColoring_RelaxBound", "via": ["statement"]}
-{"parent": "GnpColoring.theorem_5_10", "child": "GnpColoring_alphaW", "via": ["statement"]}
-{"parent": "GnpColoring.theorem_5_10", "child": "GnpColoring_blockGen", "via": ["statement"]}
-{"parent": "GnpColoring.theorem_5_10", "child": "GnpColoring_blocks", "via": ["statement"]}
-{"parent": "GnpColoring.theorem_5_10", "child": "SpinGirth5_heatBath", "via": ["statement"]}
-{"parent": "GnpColoring.theorem_5_10", "child": "mm_transport", "via": ["statement"]}
+{"parent": "GnpColoring.theorem_5_10", "child": "GnpColoring_IsFeasible", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.theorem_5_10", "child": "GnpColoring_IsValidPartition", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.theorem_5_10", "child": "GnpColoring_RelaxBound", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.theorem_5_10", "child": "GnpColoring_alphaW", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.theorem_5_10", "child": "GnpColoring_blockGen", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.theorem_5_10", "child": "GnpColoring_blocks", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.theorem_5_10", "child": "SpinGirth5_heatBath", "via": ["solution", "statement"]}
+{"parent": "GnpColoring.theorem_5_10", "child": "mm_transport", "via": ["solution", "statement"]}
 {"parent": "GnpColoring.theorem_5_3", "child": "GnpColoring_IsFeasible", "via": ["statement"]}
 {"parent": "GnpColoring.theorem_5_3", "child": "GnpColoring_IsTreeOrUnicyclic", "via": ["statement"]}
 {"parent": "GnpColoring.theorem_5_3", "child": "GnpColoring_RelaxBound", "via": ["statement"]}
@@ -30920,24 +30920,24 @@
 {"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "GraphTensorCP_uCPDelta", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "GraphTensorCP_wt", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "mme_tensor_rank", "via": ["solution", "statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_6_10", "child": "GraphTensorCP_Supplement_completeMultipartiteGraph", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_6_10", "child": "GraphTensorCP_Supplement_uCP", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_6_10", "child": "GraphTensorCP_maxCut", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_6_10", "child": "GraphTensorCP_specWeight", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_6_12", "child": "GraphTensorCP_Supplement_completeSplitGraph", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_6_12", "child": "GraphTensorCP_Supplement_uCP", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_6_12", "child": "GraphTensorCP_maxCut", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_6_12", "child": "GraphTensorCP_specWeight", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_6_12", "child": "GraphTensorCP_uCPDelta", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_6_14", "child": "GraphTensorCP_Supplement_uCP", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_6_14", "child": "GraphTensorCP_Supplement_uSDPDelta", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_6_14", "child": "GraphTensorCP_maxCut", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_6_14", "child": "GraphTensorCP_specWeight", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_6_14", "child": "GraphTensorCP_uCPDelta", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_6_14", "child": "SparseDisc_wheel", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_6_6", "child": "GraphTensorCP_Supplement_uSDPDelta", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_6_6", "child": "GraphTensorCP_specWeight", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_6_6", "child": "GraphTensorCP_uCPDelta", "via": ["statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_6_10", "child": "GraphTensorCP_Supplement_completeMultipartiteGraph", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_6_10", "child": "GraphTensorCP_Supplement_uCP", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_6_10", "child": "GraphTensorCP_maxCut", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_6_10", "child": "GraphTensorCP_specWeight", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_6_12", "child": "GraphTensorCP_Supplement_completeSplitGraph", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_6_12", "child": "GraphTensorCP_Supplement_uCP", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_6_12", "child": "GraphTensorCP_maxCut", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_6_12", "child": "GraphTensorCP_specWeight", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_6_12", "child": "GraphTensorCP_uCPDelta", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_6_14", "child": "GraphTensorCP_Supplement_uCP", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_6_14", "child": "GraphTensorCP_Supplement_uSDPDelta", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_6_14", "child": "GraphTensorCP_maxCut", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_6_14", "child": "GraphTensorCP_specWeight", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_6_14", "child": "GraphTensorCP_uCPDelta", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_6_14", "child": "SparseDisc_wheel", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_6_6", "child": "GraphTensorCP_Supplement_uSDPDelta", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_6_6", "child": "GraphTensorCP_specWeight", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_6_6", "child": "GraphTensorCP_uCPDelta", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.Supplement.theorem_B_5", "child": "GraphTensorCP_IsDimMatrix", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.Supplement.theorem_B_5", "child": "GraphTensorCP_Supplement_minCut", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.Supplement.theorem_B_5", "child": "GraphTensorCP_Supplement_tensorAsymptoticSubrank", "via": ["solution", "statement"]}
@@ -30970,11 +30970,11 @@
 {"parent": "GraphTensorCP.proposition_A_4", "child": "GraphTensorCP_specWeight", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.proposition_A_4", "child": "GraphTensorCP_wt", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.proposition_A_4", "child": "mme_tensor_rank", "via": ["solution", "statement"]}
-{"parent": "GraphTensorCP.theorem_1_2", "child": "GraphTensorCP_IsDimMatrix", "via": ["statement"]}
-{"parent": "GraphTensorCP.theorem_1_2", "child": "GraphTensorCP_maxCut", "via": ["statement"]}
-{"parent": "GraphTensorCP.theorem_1_2", "child": "GraphTensorCP_uCPDelta", "via": ["statement"]}
-{"parent": "GraphTensorCP.theorem_1_2", "child": "GraphTensorCP_wt", "via": ["statement"]}
-{"parent": "GraphTensorCP.theorem_1_2", "child": "mme_tensor_rank", "via": ["statement"]}
+{"parent": "GraphTensorCP.theorem_1_2", "child": "GraphTensorCP_IsDimMatrix", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.theorem_1_2", "child": "GraphTensorCP_maxCut", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.theorem_1_2", "child": "GraphTensorCP_uCPDelta", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.theorem_1_2", "child": "GraphTensorCP_wt", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.theorem_1_2", "child": "mme_tensor_rank", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.theorem_2_20", "child": "GraphTensorCP_AsympRestrict", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.theorem_2_20", "child": "GraphTensorCP_specWeight", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.theorem_2_20", "child": "mme_tensor_rank", "via": ["solution", "statement"]}

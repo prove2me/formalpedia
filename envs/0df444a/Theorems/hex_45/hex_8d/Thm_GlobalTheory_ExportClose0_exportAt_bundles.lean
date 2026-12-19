@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8d.Thm_GlobalTheory_ExportClose0_exportAt_bundles
 -- name    : GlobalTheory.ExportClose0.exportAt_bundles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:07:53.83881+00:00
 -- url     : https://prove2.me/theorems/458d8689-ce3e-50fb-b025-b15c124de78e

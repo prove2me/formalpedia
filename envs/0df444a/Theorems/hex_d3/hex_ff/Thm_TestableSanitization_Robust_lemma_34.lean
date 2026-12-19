@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_ff.Thm_TestableSanitization_Robust_lemma_34
 -- name    : TestableSanitization.Robust.lemma_34
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:52:40.283278+00:00
 -- url     : https://prove2.me/theorems/d3ff06e7-db29-4068-a9d1-52b7194e03a4

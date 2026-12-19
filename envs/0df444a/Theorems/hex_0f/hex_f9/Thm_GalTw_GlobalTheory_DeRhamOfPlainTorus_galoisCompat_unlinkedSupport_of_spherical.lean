@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_f9.Thm_GalTw_GlobalTheory_DeRhamOfPlainTorus_galoisCompat_unlinkedSupport_of_spherical
 -- name    : GalTw.GlobalTheory.DeRhamOfPlainTorus.galoisCompat_unlinkedSupport_of_spherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T17:31:30.073255+00:00
 -- url     : https://prove2.me/theorems/0ff9a1c2-7b26-5b41-b0cb-84c66f18edbf

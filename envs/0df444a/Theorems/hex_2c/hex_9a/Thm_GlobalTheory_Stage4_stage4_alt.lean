@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_9a.Thm_GlobalTheory_Stage4_stage4_alt
 -- name    : GlobalTheory.Stage4.stage4_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T03:58:08.888253+00:00
 -- url     : https://prove2.me/theorems/2c9abf63-603d-5b40-928c-e1a4ac6b55b8

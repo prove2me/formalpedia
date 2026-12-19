@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c2.Thm_GlobalTheory_CompanionTheory_FinitePart_exists_isFinitePartOf
 -- name    : GlobalTheory.CompanionTheory.FinitePart.exists_isFinitePartOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:24:32.981803+00:00
 -- url     : https://prove2.me/theorems/8fc26b06-87f4-5532-9fd5-999531ffc8f5

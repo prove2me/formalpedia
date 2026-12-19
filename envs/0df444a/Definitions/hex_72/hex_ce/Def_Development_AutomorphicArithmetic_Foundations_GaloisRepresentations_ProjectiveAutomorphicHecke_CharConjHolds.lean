@@ -1,0 +1,41 @@
+-- Prove2me | Definitions.hex_72.hex_ce.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_CharConjHolds
+-- name    : Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_CharConjHolds
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-12-19T01:43:33.19419+00:00
+-- url     : https://prove2.me/theorems/72ce4ff5-7431-5f81-be1c-75b76d2753ab
+-- title:
+--   Char Conj Holds
+-- statement:
+--   Definitions and structural lemmas for Char Conj Holds, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ProjectiveAutomorphicHecke/CharConjHolds.lean
+
+import Mathlib
+import Definitions.hex_08.hex_c0.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_NhdsBasisLevelSubgroup
+import Definitions.hex_1c.hex_64.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IntegralStructures_GeometricFlagBases_PrimeLevelLocalization_PVecWt
+import Definitions.hex_20.hex_f8.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PThLoc
+import Definitions.hex_45.hex_b4.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PTrRho
+import Definitions.hex_43.hex_e7.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PTrSch
+import Definitions.hex_23.hex_f8.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PSchHom
+import Definitions.hex_b2.hex_55.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PCharConj
+import Definitions.hex_7f.hex_b7.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PWtCore
+import Definitions.hex_85.hex_60.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PAutEx
+import Definitions.hex_47.hex_f1.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PWtAtOf
+import Definitions.hex_0e.hex_fb.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PEpsIff
+import Definitions.hex_7d.hex_68.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PExpSum
+import Definitions.hex_d7.hex_ec.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ProjectiveAutomorphicHecke_PExpCore
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace UpperTheory.Gal.CertificateRingHomMap
+end UpperTheory.Gal.CertificateRingHomMap
+namespace UpperTheory.Gal.Int.Geo.Pl
+end UpperTheory.Gal.Int.Geo.Pl
+
+

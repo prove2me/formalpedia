@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_5a.Thm_GroundTheory_PAdicHodge_WAFrac_ptEval_tTilde_eq_zero_of_dvd
 -- name    : GroundTheory.PAdicHodge.WAFrac.ptEval_tTilde_eq_zero_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-19T00:08:54.109785+00:00
 -- url     : https://prove2.me/theorems/5b5ad1a4-4ace-535b-962f-2b72dfccaee5

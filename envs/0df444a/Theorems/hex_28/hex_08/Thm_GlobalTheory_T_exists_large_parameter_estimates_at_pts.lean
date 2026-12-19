@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_08.Thm_GlobalTheory_T_exists_large_parameter_estimates_at_pts
 -- name    : GlobalTheory.T.exists_large_parameter_estimates_at_pts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:53:58.12076+00:00
 -- url     : https://prove2.me/theorems/2808a0ad-498c-5e24-93a9-46e168954a55

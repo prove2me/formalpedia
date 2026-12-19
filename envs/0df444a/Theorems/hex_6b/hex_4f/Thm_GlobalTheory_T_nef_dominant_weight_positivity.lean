@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_4f.Thm_GlobalTheory_T_nef_dominant_weight_positivity
 -- name    : GlobalTheory.T.nef_dominant_weight_positivity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T02:39:25.460961+00:00
 -- url     : https://prove2.me/theorems/6b4f551f-abde-5b39-b372-57af8c9ffa6f

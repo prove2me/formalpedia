@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_3f.Thm_UpperTheory_V_Af_Nf_liftExp
 -- name    : UpperTheory.V.Af.Nf.liftExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T18:40:05.52059+00:00
 -- url     : https://prove2.me/theorems/513f34c3-64a1-5cdc-bbe9-cee307f73333

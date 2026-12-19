@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_74.Thm_GlobalTheory_T_level_group_reference_tuple
 -- name    : GlobalTheory.T.level_group_reference_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:09:21.313485+00:00
 -- url     : https://prove2.me/theorems/98740752-2e2c-530d-916e-2df8949b4b24

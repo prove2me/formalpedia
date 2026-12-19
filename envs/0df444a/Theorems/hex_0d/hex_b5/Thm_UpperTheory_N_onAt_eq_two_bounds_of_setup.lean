@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_b5.Thm_UpperTheory_N_onAt_eq_two_bounds_of_setup
 -- name    : UpperTheory.N.onAt_eq_two_bounds_of_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:35:19.90653+00:00
 -- url     : https://prove2.me/theorems/0db51105-9368-52e4-974c-ce68024dca6e

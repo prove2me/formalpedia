@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_3e.Thm_KellyLossNetworks_Primal_dual_exists
 -- name    : KellyLossNetworks.Primal.dual_exists
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T11:07:16.223+00:00
 -- url     : https://prove2.me/theorems/e33e766d-c8ab-4d84-a9f9-21b10d2dd440

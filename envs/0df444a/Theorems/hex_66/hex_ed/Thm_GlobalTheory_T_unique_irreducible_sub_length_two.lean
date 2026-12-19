@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ed.Thm_GlobalTheory_T_unique_irreducible_sub_length_two
 -- name    : GlobalTheory.T.unique_irreducible_sub_length_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T08:36:59.482439+00:00
 -- url     : https://prove2.me/theorems/66eda84b-dd32-59f7-9d03-315e0e9975a9

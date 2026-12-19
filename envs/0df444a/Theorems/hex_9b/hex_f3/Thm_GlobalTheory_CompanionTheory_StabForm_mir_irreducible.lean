@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_f3.Thm_GlobalTheory_CompanionTheory_StabForm_mir_irreducible
 -- name    : GlobalTheory.CompanionTheory.StabForm.mir_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:37:47.406772+00:00
 -- url     : https://prove2.me/theorems/9bf3b8bb-d4a7-5e8f-b0ad-e0e83d25370a

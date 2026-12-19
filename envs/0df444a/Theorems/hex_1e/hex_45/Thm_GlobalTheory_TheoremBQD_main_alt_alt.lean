@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_45.Thm_GlobalTheory_TheoremBQD_main_alt_alt
 -- name    : GlobalTheory.TheoremBQD.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:42:10.535368+00:00
 -- url     : https://prove2.me/theorems/1e455888-2bc0-53ab-a87f-b7542df59099

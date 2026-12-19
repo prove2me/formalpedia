@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_80.Thm_LipStableCA_claim_4_9
 -- name    : LipStableCA.claim_4_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T20:52:35.150983+00:00
 -- url     : https://prove2.me/theorems/7c8022d4-d122-4f8d-9c85-725f577f0a19

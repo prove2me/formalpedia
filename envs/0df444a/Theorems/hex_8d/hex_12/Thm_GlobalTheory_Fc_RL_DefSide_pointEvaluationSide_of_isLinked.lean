@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_12.Thm_GlobalTheory_Fc_RL_DefSide_pointEvaluationSide_of_isLinked
 -- name    : GlobalTheory.Fc.RL.DefSide.pointEvaluationSide_of_isLinked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T01:05:56.586485+00:00
 -- url     : https://prove2.me/theorems/8d124328-c1d8-5231-9669-2c963528e391

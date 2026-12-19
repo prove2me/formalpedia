@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_56.Thm_GlobalTheory_T_combined_metrized_bundle_nef_antitone
 -- name    : GlobalTheory.T.combined_metrized_bundle_nef_antitone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T07:11:59.544058+00:00
 -- url     : https://prove2.me/theorems/fe569711-3830-54e6-b0de-d0072ae28ce4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_df.Thm_CrystallineSemistableComparison_B_P_cp_gal
 -- name    : CrystallineSemistableComparison.B.P.cp_gal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T17:50:17.396367+00:00
 -- url     : https://prove2.me/theorems/91df252d-b551-517d-81ff-3f84b61b2330

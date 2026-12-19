@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a6.Thm_GlobalTheory_Mem_member_hodgeHyp_of_localInputs_rationalWeights
 -- name    : GlobalTheory.Mem.member_hodgeHyp_of_localInputs_rationalWeights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-19T00:03:09.291095+00:00
 -- url     : https://prove2.me/theorems/24a656c1-7271-59c3-a33f-1c9777a66c9d

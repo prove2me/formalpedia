@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a0.Thm_RootFieldNumerics_RF_exists_norms
 -- name    : RootFieldNumerics.RF.exists_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:49.792794+00:00
 -- url     : https://prove2.me/theorems/a8a061ed-57d0-50eb-9e1d-235db763075b

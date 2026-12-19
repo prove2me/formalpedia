@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c8.Thm_GlobalTheory_T_defect_torsion_second_cohomology_kernel
 -- name    : GlobalTheory.T.defect_torsion_second_cohomology_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:09:27.466874+00:00
 -- url     : https://prove2.me/theorems/b8c82509-ff29-5af6-bd3f-c289e1c26c62

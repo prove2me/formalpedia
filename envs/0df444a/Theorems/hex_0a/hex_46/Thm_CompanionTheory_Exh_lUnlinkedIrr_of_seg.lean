@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_46.Thm_CompanionTheory_Exh_lUnlinkedIrr_of_seg
 -- name    : CompanionTheory.Exh.lUnlinkedIrr_of_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:28:52.330175+00:00
 -- url     : https://prove2.me/theorems/0a466a0b-6624-5552-b262-6a1e2b999ef2

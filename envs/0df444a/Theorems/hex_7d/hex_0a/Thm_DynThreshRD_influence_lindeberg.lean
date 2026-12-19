@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_0a.Thm_DynThreshRD_influence_lindeberg
 -- name    : DynThreshRD.influence_lindeberg
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T23:42:48.62031+00:00
 -- url     : https://prove2.me/theorems/7d0aaa7c-8d7d-5863-9f37-bdde288108c7

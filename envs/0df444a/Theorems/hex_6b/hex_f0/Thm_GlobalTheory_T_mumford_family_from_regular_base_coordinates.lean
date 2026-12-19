@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f0.Thm_GlobalTheory_T_mumford_family_from_regular_base_coordinates
 -- name    : GlobalTheory.T.mumford_family_from_regular_base_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T05:02:03.760027+00:00
 -- url     : https://prove2.me/theorems/6bf09af2-710e-546c-b7d6-824e86a4fa8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_fd.Thm_GlobalTheory_CompanionTheory_IsoTypes_enoughCompact_fixedPart
 -- name    : GlobalTheory.CompanionTheory.IsoTypes.enoughCompact_fixedPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:22:21.082916+00:00
 -- url     : https://prove2.me/theorems/f6fd8431-54c3-5cd5-9c4e-aa39f7209a3b

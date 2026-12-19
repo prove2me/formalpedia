@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_f9.Thm_GlobalTheory_T_whittaker_two_block_subquotient_tensor
 -- name    : GlobalTheory.T.whittaker_two_block_subquotient_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T18:23:37.680067+00:00
 -- url     : https://prove2.me/theorems/42f91e9e-50e7-5a4f-8751-581ebf93b4fa

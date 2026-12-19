@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_1d.Thm_UpperTheory_N_rowThree
 -- name    : UpperTheory.N.rowThree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:18:34.207564+00:00
 -- url     : https://prove2.me/theorems/c71d69df-1809-5e63-b505-4d15e94b6dc5

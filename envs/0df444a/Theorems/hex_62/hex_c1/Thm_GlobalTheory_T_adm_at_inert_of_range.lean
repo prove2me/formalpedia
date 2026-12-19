@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_c1.Thm_GlobalTheory_T_adm_at_inert_of_range
 -- name    : GlobalTheory.T.adm_at_inert_of_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:35:16.193761+00:00
 -- url     : https://prove2.me/theorems/62c11118-a3d6-5ba5-97c8-2679456a3770

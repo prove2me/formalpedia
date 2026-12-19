@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_6e.Thm_InventoryExperimentBias_theorem_6
 -- name    : InventoryExperimentBias.theorem_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T18:13:11.460073+00:00
 -- url     : https://prove2.me/theorems/8d6e316d-92ea-59d3-b4ca-57a44bcced1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_f3.Thm_PositivityTheory_Pf1_LocalLanglands_LDual_langlandsDataDualGL_of_cosocle
 -- name    : PositivityTheory.Pf1.LocalLanglands.LDual.langlandsDataDualGL_of_cosocle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T13:14:42.075159+00:00
 -- url     : https://prove2.me/theorems/35f3785b-aa33-5891-885e-f6b26c7ad997

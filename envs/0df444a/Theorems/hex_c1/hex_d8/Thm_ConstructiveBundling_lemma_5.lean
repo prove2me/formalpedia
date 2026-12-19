@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d8.Thm_ConstructiveBundling_lemma_5
 -- name    : ConstructiveBundling.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:29:46.256507+00:00
 -- url     : https://prove2.me/theorems/c1d8567a-8b16-5a57-b6d1-01c69e18db08

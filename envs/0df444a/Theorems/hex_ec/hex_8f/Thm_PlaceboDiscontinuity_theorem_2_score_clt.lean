@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_8f.Thm_PlaceboDiscontinuity_theorem_2_score_clt
 -- name    : PlaceboDiscontinuity.theorem_2_score_clt
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T23:25:53.471849+00:00
 -- url     : https://prove2.me/theorems/ec8fcbfc-bcec-57b8-91c7-af96057d1ab9

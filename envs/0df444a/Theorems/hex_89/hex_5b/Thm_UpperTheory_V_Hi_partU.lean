@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_5b.Thm_UpperTheory_V_Hi_partU
 -- name    : UpperTheory.V.Hi.partU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T16:53:36.383225+00:00
 -- url     : https://prove2.me/theorems/895bb351-305e-586e-81b7-5d126e51d2df

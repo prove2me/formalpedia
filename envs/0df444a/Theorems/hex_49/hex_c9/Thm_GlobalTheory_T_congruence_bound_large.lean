@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_c9.Thm_GlobalTheory_T_congruence_bound_large
 -- name    : GlobalTheory.T.congruence_bound_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:28:48.80268+00:00
 -- url     : https://prove2.me/theorems/49c91a16-f19e-5825-93b1-15c2f19bb487

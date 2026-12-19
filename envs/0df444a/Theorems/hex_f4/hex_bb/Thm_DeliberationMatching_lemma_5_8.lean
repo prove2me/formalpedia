@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_bb.Thm_DeliberationMatching_lemma_5_8
 -- name    : DeliberationMatching.lemma_5_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:30:21.662573+00:00
 -- url     : https://prove2.me/theorems/f4bb9309-3861-543d-8f4e-1943d874db2a

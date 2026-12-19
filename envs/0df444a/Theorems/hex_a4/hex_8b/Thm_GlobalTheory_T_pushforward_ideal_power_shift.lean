@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_8b.Thm_GlobalTheory_T_pushforward_ideal_power_shift
 -- name    : GlobalTheory.T.pushforward_ideal_power_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:10:35.018494+00:00
 -- url     : https://prove2.me/theorems/a48b2899-4e0a-5619-92ac-2c4236b33ac7

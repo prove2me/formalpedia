@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_27.Thm_GlobalTheory_BadWOn_badWSt_of_greenCuspidal_of_modelSt
 -- name    : GlobalTheory.BadWOn.badWSt_of_greenCuspidal_of_modelSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:48:02.482726+00:00
 -- url     : https://prove2.me/theorems/82274571-9780-5dba-9cc3-428d365952e9

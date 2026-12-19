@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b5.Thm_GlobalTheory_T_star_ad_and_bb_le_of_joint_cond
 -- name    : GlobalTheory.T.star_ad_and_bb_le_of_joint_cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:42:46.783598+00:00
 -- url     : https://prove2.me/theorems/bab547bd-dc26-5e17-9ca7-f03867ec9728

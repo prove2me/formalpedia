@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e8.Thm_PositivityTheory_PfEss_Zc2_swap_adj
 -- name    : PositivityTheory.PfEss.Zc2.swap_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:41:21.872002+00:00
 -- url     : https://prove2.me/theorems/4ee872e9-493b-542d-80df-cd715e25d623

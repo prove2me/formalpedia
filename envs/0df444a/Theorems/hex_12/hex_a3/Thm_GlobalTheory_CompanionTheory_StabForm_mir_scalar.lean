@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a3.Thm_GlobalTheory_CompanionTheory_StabForm_mir_scalar
 -- name    : GlobalTheory.CompanionTheory.StabForm.mir_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:39:35.52673+00:00
 -- url     : https://prove2.me/theorems/12a3ee63-6ef6-55fd-8168-992bdd2d5548

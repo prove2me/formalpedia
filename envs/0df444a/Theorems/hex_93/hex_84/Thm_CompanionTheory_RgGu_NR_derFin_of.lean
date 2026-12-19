@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_84.Thm_CompanionTheory_RgGu_NR_derFin_of
 -- name    : CompanionTheory.RgGu.NR.derFin_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:52:01.43827+00:00
 -- url     : https://prove2.me/theorems/9384773a-e1e5-58f6-b19b-23eac70f7eab

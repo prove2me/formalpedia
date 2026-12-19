@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f5.Thm_SingleSampleCombPI_XOS_proposition_2_4
 -- name    : SingleSampleCombPI.XOS.proposition_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T09:08:36.976531+00:00
 -- url     : https://prove2.me/theorems/88f5e237-9378-40bc-bd0c-66b89d863eaf

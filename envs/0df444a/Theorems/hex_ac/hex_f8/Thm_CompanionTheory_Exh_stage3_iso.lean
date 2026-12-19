@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_f8.Thm_CompanionTheory_Exh_stage3_iso
 -- name    : CompanionTheory.Exh.stage3_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:21:59.462057+00:00
 -- url     : https://prove2.me/theorems/acf8632a-e998-5f1c-8acf-36a64f3ce229

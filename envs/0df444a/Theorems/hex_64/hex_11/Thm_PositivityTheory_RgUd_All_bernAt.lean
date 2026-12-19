@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_11.Thm_PositivityTheory_RgUd_All_bernAt
 -- name    : PositivityTheory.RgUd.All.bernAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:56:05.597696+00:00
 -- url     : https://prove2.me/theorems/64119a76-db64-5549-85e6-f601c1c28df0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_20.Thm_KellyLossNetworks_Primal_primal_unique
 -- name    : KellyLossNetworks.Primal.primal_unique
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T11:06:27.374934+00:00
 -- url     : https://prove2.me/theorems/6d205dba-3a76-4449-a749-062977a715ff

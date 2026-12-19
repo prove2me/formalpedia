@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_77.Thm_CompanionTheory_PfEss_Zc2_cs_orderfree
 -- name    : CompanionTheory.PfEss.Zc2.cs_orderfree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:16:13.654576+00:00
 -- url     : https://prove2.me/theorems/cb77bba7-f900-56b8-99f1-7f257e350c6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_35.Thm_UpperTheory_V_Z_Tf_GOne_notTwo
 -- name    : UpperTheory.V.Z.Tf.GOne.notTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:08:01.335149+00:00
 -- url     : https://prove2.me/theorems/11354ab6-738f-5125-afa3-845fc74418d4

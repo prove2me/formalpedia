@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ed.Thm_DynThreshRD_triangular_array_wlln
 -- name    : DynThreshRD.triangular_array_wlln
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:44:57.745727+00:00
 -- url     : https://prove2.me/theorems/5ced8ca4-2767-5a00-86e0-9ef9df095bc0

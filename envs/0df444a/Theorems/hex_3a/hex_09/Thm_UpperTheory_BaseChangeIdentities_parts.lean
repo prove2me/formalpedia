@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_09.Thm_UpperTheory_BaseChangeIdentities_parts
 -- name    : UpperTheory.BaseChangeIdentities.parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:05:17.915573+00:00
 -- url     : https://prove2.me/theorems/3a09d518-d3b0-5462-92c0-ee054a7ac2b6

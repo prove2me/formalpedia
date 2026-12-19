@@ -26661,43 +26661,43 @@
 {"parent": "GlobalTheory.Mum.DescHom.isOpenImmersion_emb", "child": "GlobalTheory.VB.IsVB.pullback", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mum.DescHom.isOpenImmersion_emb", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDescentDatumOfDescendedMultiplicationImpor", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mum.DescHom.isOpenImmersion_emb", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "GlobalTheory.HasLogGrowth.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.OperatorRepresentations.Rep.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.StationaryPhaseModel.Sym.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FG.InjVAux.HasOrd.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.MainNotions.S.LevR.Ctx.IsEePM.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.GM.gammaIntegralityLemmas.IsIntP.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.EtaleIntegralityFacts.DB.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.MainNotions.BridgeCSB.Fil.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.Qx6.IntJ.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "GlobalTheory.AffineThickening.Lifts.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "GlobalTheory.KS.Sym.Der.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "PI.TermsAtPtFiniteW.IntE.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "ReciprocityTheory.L2DbarEstimates.Ck.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "PI.UnitaryCorollaryDerivatives.LatticeLocalGlobalTheory.Good.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.OrbitalIntegralReduction.Sm.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwoLevelFlagDomainCuspFormRanksShiftedWeights", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.OrbitalIntegralReduction.Bd.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.MainNotions.Pk.Closed.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "GlobalTheory.HasQExpansion.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Development_AbelianVarietyTheory_BlockTheory_PoincareCuspForms_SmallUnipotentElements", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.L2.Col.IsFrameMod.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.Mx7.IsPoly.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.Qx6.IntQ.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "GlobalTheory.KS.IsCob.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPoly.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.Qx6.HatData.Rep.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.GM.gammaIntegralityLemmas.AllMono.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.MainNotions.LatticeVariant.AdmQ.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwoLevelFlagDomainCuspFormRanksShiftedWeightsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "ReciprocityTheory.L2DbarEstimates.Holo.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsArchOne", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "ReciprocityTheory.L2DbarEstimates.WeakAdj.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPolyS.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.PairingDivisionLocalBalance.GeV.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "ReciprocityTheory.L2DbarEstimates.Smooth.sub", "via": ["statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "GlobalTheory.HasLogGrowth.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.OperatorRepresentations.Rep.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.StationaryPhaseModel.Sym.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FG.InjVAux.HasOrd.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.MainNotions.S.LevR.Ctx.IsEePM.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.GM.gammaIntegralityLemmas.IsIntP.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.EtaleIntegralityFacts.DB.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.MainNotions.BridgeCSB.Fil.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.Qx6.IntJ.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "GlobalTheory.AffineThickening.Lifts.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "GlobalTheory.KS.Sym.Der.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "PI.TermsAtPtFiniteW.IntE.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "ReciprocityTheory.L2DbarEstimates.Ck.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "PI.UnitaryCorollaryDerivatives.LatticeLocalGlobalTheory.Good.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.OrbitalIntegralReduction.Sm.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwoLevelFlagDomainCuspFormRanksShiftedWeights", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.OrbitalIntegralReduction.Bd.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.MainNotions.Pk.Closed.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "GlobalTheory.HasQExpansion.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Development_AbelianVarietyTheory_BlockTheory_PoincareCuspForms_SmallUnipotentElements", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.L2.Col.IsFrameMod.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.Mx7.IsPoly.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.Qx6.IntQ.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "GlobalTheory.KS.IsCob.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPoly.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.Qx6.HatData.Rep.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.GM.gammaIntegralityLemmas.AllMono.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.MainNotions.LatticeVariant.AdmQ.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwoLevelFlagDomainCuspFormRanksShiftedWeightsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "ReciprocityTheory.L2DbarEstimates.Holo.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsArchOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "ReciprocityTheory.L2DbarEstimates.WeakAdj.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPolyS.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "Formalism.PairingDivisionLocalBalance.GeV.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_cuspForm_ranks_shifted_weights", "child": "ReciprocityTheory.L2DbarEstimates.Smooth.sub", "via": ["solution", "statement"]}
 {"parent": "V2T54_small_000", "child": "V2T46b_PsiTable", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1169", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEqAddNsmul", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsoFreePerpLabelKernelWeights", "via": ["statement"]}
@@ -35140,11 +35140,11 @@
 {"parent": "GlobalTheory.TopVol.InKConj.conj_mem_levG", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FinitePartMemFrameStabilizerIffLocalStabilizer", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TopVol.InKConj.conj_mem_levG", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CmHostImaginaryGeneratorNeZero", "via": ["solution", "statement"]}
 {"parent": "V2T50_psi_065", "child": "V2T47_PsiSieve", "via": ["statement"]}
-{"parent": "GlobalTheory.T.orthogonal_of_non_isomorphic", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OrthogonalOfNonIsomorphic", "via": ["statement"]}
-{"parent": "GlobalTheory.T.orthogonal_of_non_isomorphic", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_InfinitesimalCharacterGlue", "via": ["statement"]}
-{"parent": "GlobalTheory.T.orthogonal_of_non_isomorphic", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OrthogonalOfNonIsomorphicStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.orthogonal_of_non_isomorphic", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_T2SpaceAdelicGeneralLinearGroupNumberField", "via": ["statement"]}
-{"parent": "GlobalTheory.T.orthogonal_of_non_isomorphic", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousOfIsOpenStab", "via": ["statement"]}
+{"parent": "GlobalTheory.T.orthogonal_of_non_isomorphic", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OrthogonalOfNonIsomorphic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.orthogonal_of_non_isomorphic", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_InfinitesimalCharacterGlue", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.orthogonal_of_non_isomorphic", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OrthogonalOfNonIsomorphicStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.orthogonal_of_non_isomorphic", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_T2SpaceAdelicGeneralLinearGroupNumberField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.orthogonal_of_non_isomorphic", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousOfIsOpenStab", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnfoldingHolds", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosetCell", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnfoldingHolds", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_SiegelWeilSchrodinger_SiegelWeilUnitarySchrodingerLit", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnfoldingHolds", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__EisensteinMaximalParabolic_ba70374362366937", "via": ["statement"]}

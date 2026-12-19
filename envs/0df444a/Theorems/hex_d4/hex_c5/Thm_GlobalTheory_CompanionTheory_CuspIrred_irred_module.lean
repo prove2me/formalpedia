@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c5.Thm_GlobalTheory_CompanionTheory_CuspIrred_irred_module
 -- name    : GlobalTheory.CompanionTheory.CuspIrred.irred_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:50:59.924167+00:00
 -- url     : https://prove2.me/theorems/d4c568d0-7fa5-5157-b112-d1231d5b8b5d

@@ -54699,7 +54699,7 @@
 {"parent": "GroundTheory.Automorphic.Parabolic.exists_piece_of_isSubquotient_jacquetRep", "child": "GroundTheory_AutomorphicForms_FiniteLengthPieces", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Parabolic.exists_piece_of_isSubquotient_jacquetRep", "child": "GroundTheory_AutomorphicForms_FiniteLengthCuspidal", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Parabolic.exists_piece_of_isSubquotient_jacquetRep", "child": "GroundTheory_AutomorphicForms_FiniteLengthLevi", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.exists_piece_of_isSubquotient_jacquetRep", "child": "GroundTheory.Automorphic.IsSubquotient.jacquetRep", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.exists_piece_of_isSubquotient_jacquetRep", "child": "GroundTheory.Automorphic.IsSubquotient.jacquetRep", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsJacobianSectionCanonicalWeightStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__L2ExtensionLogCanonical_fb563d4d44e4f50d", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsJacobianSectionCanonicalWeightStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_EtaleEmpty", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsJacobianSectionCanonicalWeightStatement", "child": "ReciprocityTheory_L2DbarEstimates_PlurisubharmonicCharts_FourSignHolds", "via": ["statement"]}

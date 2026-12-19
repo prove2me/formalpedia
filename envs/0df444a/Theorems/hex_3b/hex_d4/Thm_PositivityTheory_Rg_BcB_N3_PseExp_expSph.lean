@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_d4.Thm_PositivityTheory_Rg_BcB_N3_PseExp_expSph
 -- name    : PositivityTheory.Rg.BcB.N3.PseExp.expSph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:21:57.650125+00:00
 -- url     : https://prove2.me/theorems/3bd4adb2-7c6b-5a08-961e-3a84686cfad5

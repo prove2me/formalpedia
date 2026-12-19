@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_15.Thm_GlobalTheory_CompanionTheory_ReorderRev_prodIrr_equiv_of_isRevOrdered
 -- name    : GlobalTheory.CompanionTheory.ReorderRev.prodIrr_equiv_of_isRevOrdered
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:57:50.901301+00:00
 -- url     : https://prove2.me/theorems/f215004e-7dee-519a-8690-bc168b165e91

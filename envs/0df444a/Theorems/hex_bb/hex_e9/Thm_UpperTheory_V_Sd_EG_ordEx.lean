@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e9.Thm_UpperTheory_V_Sd_EG_ordEx
 -- name    : UpperTheory.V.Sd.EG.ordEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T18:52:27.1295+00:00
 -- url     : https://prove2.me/theorems/bbe9871a-5eb8-5fa6-844e-58edb68bdcc5

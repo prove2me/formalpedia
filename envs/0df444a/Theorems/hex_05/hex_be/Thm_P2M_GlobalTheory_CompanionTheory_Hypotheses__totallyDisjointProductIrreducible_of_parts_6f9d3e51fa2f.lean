@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_be.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__totallyDisjointProductIrreducible_of_parts_6f9d3e51fa2f
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__totallyDisjointProductIrreducible_of_parts_6f9d3e51fa2f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:49:30.849174+00:00
 -- url     : https://prove2.me/theorems/05bed5d2-1517-514f-9c9d-29691cdb19b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a1.Thm_GlobalTheory_CompanionTheory_GE_geClosed
 -- name    : GlobalTheory.CompanionTheory.GE.geClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:27:14.184794+00:00
 -- url     : https://prove2.me/theorems/fda10db0-f456-5224-829b-07712764b088

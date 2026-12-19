@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_c4.Thm_GlobalTheory_LiftAdmitted_all_admitted
 -- name    : GlobalTheory.LiftAdmitted.all_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:53:45.167201+00:00
 -- url     : https://prove2.me/theorems/ecc4aa18-ebfa-5826-bf4f-08a26256ab65

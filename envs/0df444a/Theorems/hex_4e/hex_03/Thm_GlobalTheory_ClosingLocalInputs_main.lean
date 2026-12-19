@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_03.Thm_GlobalTheory_ClosingLocalInputs_main
 -- name    : GlobalTheory.ClosingLocalInputs.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T19:16:53.918498+00:00
 -- url     : https://prove2.me/theorems/4e0322b4-beb4-55c3-a975-e0f50d06ed25

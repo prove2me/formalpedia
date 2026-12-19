@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_88.Thm_GlobalTheory_RgGu_Unl_lUnlinkedIrr_nu
 -- name    : GlobalTheory.RgGu.Unl.lUnlinkedIrr_nu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:03:26.548834+00:00
 -- url     : https://prove2.me/theorems/d6883674-fe9a-5a08-84e2-02181f83abdc

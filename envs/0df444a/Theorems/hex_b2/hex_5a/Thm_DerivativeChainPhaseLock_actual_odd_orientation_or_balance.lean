@@ -35,7 +35,7 @@
 --
 --   Formalization Note. Natural-number subtraction is truncated. Named functions, index embeddings and field projections use their exact imported definitions.
 -- source:
---   New frozen formal source /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/phase_lock/OddMomentOrientation.lean, lines 53-95, SHA-256 2f0ba12fa5cc223342070846846b7de9e5594f8676a33d43225cb596bc301cb7. The source manifest pins the author receipts and analytic provenance. This new code is not attributed to the older public checkpoint. Shared canonical history and prefix interfaces. The phase26 and prefix-core19 frozen author manifests supply exact proof receipts and source provenance; no extension or new global U is included.
+--   New frozen formal source submission_sync/new_formal/phase_lock/OddMomentOrientation.lean, lines 53-95, SHA-256 2f0ba12fa5cc223342070846846b7de9e5594f8676a33d43225cb596bc301cb7. The source manifest pins the author receipts and analytic provenance. This new code is not attributed to the older public checkpoint. Shared canonical history and prefix interfaces. The phase26 and prefix-core19 frozen author manifests supply exact proof receipts and source provenance; no extension or new global U is included.
 
 import Mathlib
 import Definitions.hex_f3.hex_20.Def_DerivativeChainAnalytic_MomentErrorBounds

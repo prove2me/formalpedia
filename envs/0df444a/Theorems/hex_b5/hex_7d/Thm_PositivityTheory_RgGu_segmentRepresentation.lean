@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_7d.Thm_PositivityTheory_RgGu_segmentRepresentation
 -- name    : PositivityTheory.RgGu.segmentRepresentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:36:35.307663+00:00
 -- url     : https://prove2.me/theorems/b57d5c2f-ecb8-5d17-afa6-b3a640681bc3

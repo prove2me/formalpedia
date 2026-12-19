@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ae.Thm_GroundTheory_PAdicHodge_WAPeriodT_tTilde_ne_zero
 -- name    : GroundTheory.PAdicHodge.WAPeriodT.tTilde_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-19T00:04:24.828312+00:00
 -- url     : https://prove2.me/theorems/29aeefef-53bb-52e4-b37a-40e681a3f7a2

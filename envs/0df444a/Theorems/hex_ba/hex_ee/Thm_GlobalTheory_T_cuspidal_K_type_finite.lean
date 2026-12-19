@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ee.Thm_GlobalTheory_T_cuspidal_K_type_finite
 -- name    : GlobalTheory.T.cuspidal_K_type_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:55:00.674639+00:00
 -- url     : https://prove2.me/theorems/baee26b4-7274-5b94-9f21-e9a20737ed32

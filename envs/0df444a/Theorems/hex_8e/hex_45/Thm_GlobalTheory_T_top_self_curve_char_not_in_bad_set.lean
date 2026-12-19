@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_45.Thm_GlobalTheory_T_top_self_curve_char_not_in_bad_set
 -- name    : GlobalTheory.T.top_self_curve_char_not_in_bad_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T02:34:25.776484+00:00
 -- url     : https://prove2.me/theorems/8e45793a-b64a-53fb-8981-2eaef4201ffa

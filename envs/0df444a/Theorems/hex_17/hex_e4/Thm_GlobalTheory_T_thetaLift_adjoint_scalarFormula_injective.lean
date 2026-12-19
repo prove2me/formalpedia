@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e4.Thm_GlobalTheory_T_thetaLift_adjoint_scalarFormula_injective
 -- name    : GlobalTheory.T.thetaLift_adjoint_scalarFormula_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:35:54.992723+00:00
 -- url     : https://prove2.me/theorems/17e48b7e-c8a7-5879-883d-0cffc0fe1c59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_fa.Thm_GlobalTheory_CovHt_Link_meanAll
 -- name    : GlobalTheory.CovHt.Link.meanAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T07:45:28.011536+00:00
 -- url     : https://prove2.me/theorems/9afa92eb-3971-5f15-96b5-199dca4f133c

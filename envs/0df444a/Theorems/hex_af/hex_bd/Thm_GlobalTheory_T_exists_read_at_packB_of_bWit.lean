@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_bd.Thm_GlobalTheory_T_exists_read_at_packB_of_bWit
 -- name    : GlobalTheory.T.exists_read_at_packB_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:45.413649+00:00
 -- url     : https://prove2.me/theorems/afbd6e4e-e010-5af6-869d-e199a05ef974

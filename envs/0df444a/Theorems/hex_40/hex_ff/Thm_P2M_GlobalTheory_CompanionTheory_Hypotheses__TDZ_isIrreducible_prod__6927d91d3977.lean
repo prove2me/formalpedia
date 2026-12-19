@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ff.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TDZ_isIrreducible_prod__6927d91d3977
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TDZ_isIrreducible_prod__6927d91d3977
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:16:40.874357+00:00
 -- url     : https://prove2.me/theorems/40ff24af-9d2d-5f9a-91fb-5f9e3d368126

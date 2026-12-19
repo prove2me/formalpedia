@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_3a.Thm_GlobalTheory_T_crystallineLatticeWachModuleExists_proof
 -- name    : GlobalTheory.T.crystallineLatticeWachModuleExists_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:27:42.623543+00:00
 -- url     : https://prove2.me/theorems/7f3a73c8-d05a-594e-8817-a63bf4f23b60

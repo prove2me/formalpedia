@@ -20497,7 +20497,7 @@
 {"parent": "RandOrderKnapGAP.Integral.lemma_2_1", "child": "RandOrderKnapGAP_Integral_RandomOrder", "via": ["solution", "statement"]}
 {"parent": "RandOrderKnapGAP.Integral.lemma_B_7", "child": "RandOrderKnapGAP_Integral_Constants", "via": ["solution", "statement"]}
 {"parent": "RandOrderKnapGAP.Integral.sec_5_gap_in_gpap", "child": "RandOrderKnapGAP_Integral_Instances", "via": ["solution", "statement"]}
-{"parent": "RandOrderKnapGAP.Integral.sec_B_10_2", "child": "RandOrderKnapGAP_Integral_DummyInsertion", "via": ["statement"]}
+{"parent": "RandOrderKnapGAP.Integral.sec_B_10_2", "child": "RandOrderKnapGAP_Integral_DummyInsertion", "via": ["solution", "statement"]}
 {"parent": "RandOrderKnapGAP.Integral.sec_B_9_4", "child": "RandOrderKnapGAP_Integral_Constants", "via": ["solution", "statement"]}
 {"parent": "RandOrderKnapGAP.Integral.theorem_1_1", "child": "RandOrderKnapGAP_Integral_Instances", "via": ["statement"]}
 {"parent": "RandOrderKnapGAP.Integral.theorem_1_1", "child": "RandOrderKnapGAP_Integral_OnlineModel", "via": ["statement"]}

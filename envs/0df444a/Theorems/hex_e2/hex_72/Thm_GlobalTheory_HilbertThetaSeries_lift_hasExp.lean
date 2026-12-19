@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_72.Thm_GlobalTheory_HilbertThetaSeries_lift_hasExp
 -- name    : GlobalTheory.HilbertThetaSeries.lift_hasExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T15:37:44.561162+00:00
 -- url     : https://prove2.me/theorems/e272c774-1594-5f2c-aca2-c73f2a58c1ab

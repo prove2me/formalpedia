@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b7.Thm_GlobalTheory_BCen_SuppEmbed_exists_embedding_prodIrr_support
 -- name    : GlobalTheory.BCen.SuppEmbed.exists_embedding_prodIrr_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:21:00.568818+00:00
 -- url     : https://prove2.me/theorems/b6b77539-7c06-5d0e-b8d9-13a37f2b68b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e1.Thm_GlobalTheory_T_exists_divisor_nonKlt_points_numerically_multiple
 -- name    : GlobalTheory.T.exists_divisor_nonKlt_points_numerically_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T01:43:04.109505+00:00
 -- url     : https://prove2.me/theorems/0ce11e04-6966-5e11-9e07-dbeadeafb781

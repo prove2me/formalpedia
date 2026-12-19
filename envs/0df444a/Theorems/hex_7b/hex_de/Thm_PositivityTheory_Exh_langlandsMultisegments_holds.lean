@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_de.Thm_PositivityTheory_Exh_langlandsMultisegments_holds
 -- name    : PositivityTheory.Exh.langlandsMultisegments_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:37:53.791751+00:00
 -- url     : https://prove2.me/theorems/7bde2348-087f-5206-807f-41fb241ae497

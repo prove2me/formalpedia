@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_81.Thm_GlobalTheory_Mem_Col2_TC_colsTiedSym_chiFin0
 -- name    : GlobalTheory.Mem.Col2.TC.colsTiedSym_chiFin0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:55:13.245921+00:00
 -- url     : https://prove2.me/theorems/fa8143cc-c2cc-517e-9cea-d4a01fe00ac3

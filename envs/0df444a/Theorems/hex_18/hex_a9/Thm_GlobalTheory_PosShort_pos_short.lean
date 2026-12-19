@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a9.Thm_GlobalTheory_PosShort_pos_short
 -- name    : GlobalTheory.PosShort.pos_short
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-17T23:18:41.530108+00:00
 -- url     : https://prove2.me/theorems/18a93137-09c6-5fb6-ab14-d1d4fcc57204

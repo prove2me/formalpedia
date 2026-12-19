@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_9e.Thm_GlobalTheory_Core_Rk_LiftOnto_liftInj_nonVan_typeNZ_of_hypotheses_alt
 -- name    : GlobalTheory.Core.Rk.LiftOnto.liftInj_nonVan_typeNZ_of_hypotheses_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:09:20.826995+00:00
 -- url     : https://prove2.me/theorems/e29ed41e-591f-5036-9538-6d9d4b801223

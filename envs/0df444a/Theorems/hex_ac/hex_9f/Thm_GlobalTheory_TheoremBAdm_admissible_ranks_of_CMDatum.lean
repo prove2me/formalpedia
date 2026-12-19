@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_9f.Thm_GlobalTheory_TheoremBAdm_admissible_ranks_of_CMDatum
 -- name    : GlobalTheory.TheoremBAdm.admissible_ranks_of_CMDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T13:35:24.700013+00:00
 -- url     : https://prove2.me/theorems/ac9fdb98-d07d-5d6e-a2bf-24e88e86419c

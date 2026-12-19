@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_62.Thm_CompanionTheory_Exh_cuspEmbP
 -- name    : CompanionTheory.Exh.cuspEmbP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:33:48.140491+00:00
 -- url     : https://prove2.me/theorems/b86272e5-90de-5dac-91a7-02cda44acb81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_03.Thm_GlobalTheory_CompanionTheory_Shuffle2_shuffle2
 -- name    : GlobalTheory.CompanionTheory.Shuffle2.shuffle2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:58:24.714906+00:00
 -- url     : https://prove2.me/theorems/5503d92c-09ca-5e5b-a5ce-f6efed10bff9

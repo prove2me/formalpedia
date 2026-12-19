@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_38.Thm_GlobalTheory_T_hServ_of_linkR
 -- name    : GlobalTheory.T.hServ_of_linkR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T19:10:37.090183+00:00
 -- url     : https://prove2.me/theorems/d1384e05-e7ba-5af8-bff0-9f88dcc4ad97

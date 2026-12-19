@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_bc.Thm_UpperTheory_Lit_Full_redUnique
 -- name    : UpperTheory.Lit.Full.redUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:16:39.776073+00:00
 -- url     : https://prove2.me/theorems/62bc404c-9526-5f30-9a73-f2ca8fc1d39d

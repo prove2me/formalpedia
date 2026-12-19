@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_cf.Thm_UniformKIV_lemma_A_1
 -- name    : UniformKIV.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:25:46.998975+00:00
 -- url     : https://prove2.me/theorems/6ecfb631-d849-5d20-bf1f-810040682412

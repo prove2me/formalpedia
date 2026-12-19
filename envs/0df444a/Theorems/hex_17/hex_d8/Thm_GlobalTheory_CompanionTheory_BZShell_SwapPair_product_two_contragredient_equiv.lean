@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d8.Thm_GlobalTheory_CompanionTheory_BZShell_SwapPair_product_two_contragredient_equiv
 -- name    : GlobalTheory.CompanionTheory.BZShell.SwapPair.product_two_contragredient_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:39:30.452693+00:00
 -- url     : https://prove2.me/theorems/17d83cb5-d5ee-5962-9a41-5df10aa31f11

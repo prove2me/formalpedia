@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_b6.Thm_GlobalTheory_T_reverse_ordered_product_perm_equiv
 -- name    : GlobalTheory.T.reverse_ordered_product_perm_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:19:50.667484+00:00
 -- url     : https://prove2.me/theorems/4fb6f20c-afc1-54c9-8ae4-f482c3df673e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_27.Thm_IndependentInfoPricing_Main_Supplement_truncated_regular_revenue
 -- name    : IndependentInfoPricing.Main.Supplement.truncated_regular_revenue
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T09:54:14.484671+00:00
 -- url     : https://prove2.me/theorems/de27377a-2a82-4a46-a526-e7bf59dfc876

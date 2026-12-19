@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a5.Thm_mo_152588
 -- name    : mo_152588
--- status  : Open
+-- status  : Proved
 -- author  : @1-13rm0d
 -- created : 2026-12-18T16:04:55.477734+00:00
 -- url     : https://prove2.me/theorems/8ca55701-ab90-569c-a167-108675e4192e

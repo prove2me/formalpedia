@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_7e.Thm_GlobalTheory_ExpTie_parOf_further
 -- name    : GlobalTheory.ExpTie.parOf_further
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:21:13.068584+00:00
 -- url     : https://prove2.me/theorems/b17ed312-4b48-569f-b62b-ee2b7bd92132

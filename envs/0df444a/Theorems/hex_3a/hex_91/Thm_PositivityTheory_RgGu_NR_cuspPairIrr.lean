@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_91.Thm_PositivityTheory_RgGu_NR_cuspPairIrr
 -- name    : PositivityTheory.RgGu.NR.cuspPairIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:56:55.199766+00:00
 -- url     : https://prove2.me/theorems/3a91e4ad-517d-5a84-9655-eaab22d55b0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_da.Thm_GlobalTheory_Fc_PeriodEntriesOverColumns_row_tie_of_overCols
 -- name    : GlobalTheory.Fc.PeriodEntriesOverColumns.row_tie_of_overCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:25:34.556385+00:00
 -- url     : https://prove2.me/theorems/f3da9a7c-7fb5-5c70-a188-683f9b66e041

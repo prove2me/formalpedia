@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_13.Thm_CompanionTheory_PfEss_Zc2_head_swap
 -- name    : CompanionTheory.PfEss.Zc2.head_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:17:57.079511+00:00
 -- url     : https://prove2.me/theorems/21135190-8d4f-5772-a66b-92fd834d3c44

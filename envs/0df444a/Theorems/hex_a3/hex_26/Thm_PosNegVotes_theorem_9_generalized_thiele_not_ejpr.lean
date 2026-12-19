@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_26.Thm_PosNegVotes_theorem_9_generalized_thiele_not_ejpr
 -- name    : PosNegVotes.theorem_9_generalized_thiele_not_ejpr
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:35:14.342475+00:00
 -- url     : https://prove2.me/theorems/a3264dff-a1dd-579a-83bb-01a8a7e41e58

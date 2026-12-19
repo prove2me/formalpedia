@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_c8.Thm_SingleSampleCombPI_XOS_Supplement_claim_4_9
 -- name    : SingleSampleCombPI.XOS.Supplement.claim_4_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T17:43:36.144196+00:00
 -- url     : https://prove2.me/theorems/07c86209-fd02-4f59-9f1b-90e83fd65f7c

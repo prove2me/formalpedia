@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ec.Thm_UpperTheory_V_Br_hermEx
 -- name    : UpperTheory.V.Br.hermEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T19:18:37.202129+00:00
 -- url     : https://prove2.me/theorems/64ec0bf1-133d-5ac5-bcbc-95fec2293bff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_9d.Thm_CSPSubsample_lemma_5_1
 -- name    : CSPSubsample.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-08T07:29:15.727968+00:00
 -- url     : https://prove2.me/theorems/269dcfef-2227-42a7-ab6b-0685619c46a5

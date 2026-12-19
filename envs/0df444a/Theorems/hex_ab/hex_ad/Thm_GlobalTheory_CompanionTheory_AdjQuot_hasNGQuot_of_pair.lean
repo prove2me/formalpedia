@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ad.Thm_GlobalTheory_CompanionTheory_AdjQuot_hasNGQuot_of_pair
 -- name    : GlobalTheory.CompanionTheory.AdjQuot.hasNGQuot_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:30:05.785287+00:00
 -- url     : https://prove2.me/theorems/abadae58-19d8-53a8-9c16-01cdaf91889e

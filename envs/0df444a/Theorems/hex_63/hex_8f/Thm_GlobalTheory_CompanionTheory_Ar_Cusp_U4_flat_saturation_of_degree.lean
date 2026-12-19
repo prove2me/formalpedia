@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_8f.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_U4_flat_saturation_of_degree
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.U4.flat_saturation_of_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:28:57.303851+00:00
 -- url     : https://prove2.me/theorems/638f42d1-f233-50b3-9838-3b2b94af31ce

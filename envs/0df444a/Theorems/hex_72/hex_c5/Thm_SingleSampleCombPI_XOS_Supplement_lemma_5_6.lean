@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_c5.Thm_SingleSampleCombPI_XOS_Supplement_lemma_5_6
 -- name    : SingleSampleCombPI.XOS.Supplement.lemma_5_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T17:49:19.788165+00:00
 -- url     : https://prove2.me/theorems/72c50a25-b5e5-449d-9656-8b29cccf61dd

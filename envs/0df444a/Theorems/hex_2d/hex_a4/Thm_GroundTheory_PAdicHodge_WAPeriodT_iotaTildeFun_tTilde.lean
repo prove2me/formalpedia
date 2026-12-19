@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_a4.Thm_GroundTheory_PAdicHodge_WAPeriodT_iotaTildeFun_tTilde
 -- name    : GroundTheory.PAdicHodge.WAPeriodT.iotaTildeFun_tTilde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-19T00:02:50.051513+00:00
 -- url     : https://prove2.me/theorems/2da467f2-a6c3-5347-8518-173504747b18

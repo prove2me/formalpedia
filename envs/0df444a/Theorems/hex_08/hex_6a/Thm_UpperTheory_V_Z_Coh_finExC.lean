@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_6a.Thm_UpperTheory_V_Z_Coh_finExC
 -- name    : UpperTheory.V.Z.Coh.finExC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:41:41.857722+00:00
 -- url     : https://prove2.me/theorems/086a23cc-ba51-5dd2-ab81-5e190a09f7d3

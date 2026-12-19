@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3e.Thm_GlobalTheory_Mem_SRe_finX_reY
 -- name    : GlobalTheory.Mem.SRe.finX_reY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:08:56.987802+00:00
 -- url     : https://prove2.me/theorems/b13ec0a2-3075-574d-bdb0-331b8d0fc12e

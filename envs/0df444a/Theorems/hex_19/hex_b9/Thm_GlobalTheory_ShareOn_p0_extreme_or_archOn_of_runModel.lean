@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b9.Thm_GlobalTheory_ShareOn_p0_extreme_or_archOn_of_runModel
 -- name    : GlobalTheory.ShareOn.p0_extreme_or_archOn_of_runModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:26:31.750288+00:00
 -- url     : https://prove2.me/theorems/19b9524f-e613-51d0-a880-9377099f5a1f

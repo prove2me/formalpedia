@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_81.Thm_P2M_PositivityTheory_Rg_BcB_SpectralAccumulation_eFinal_holds__8174a03b6d25
 -- name    : P2M_PositivityTheory_Rg_BcB_SpectralAccumulation_eFinal_holds__8174a03b6d25
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:50:54.059584+00:00
 -- url     : https://prove2.me/theorems/cf81f132-5f69-584e-b88d-1b2d2dcce047

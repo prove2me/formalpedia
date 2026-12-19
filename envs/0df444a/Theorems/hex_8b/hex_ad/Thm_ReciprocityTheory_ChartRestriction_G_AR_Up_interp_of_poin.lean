@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_ad.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_interp_of_poin
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.interp_of_poin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:03:04.18098+00:00
 -- url     : https://prove2.me/theorems/8bad4bba-e19f-5e62-81b1-635ad9c20d2a

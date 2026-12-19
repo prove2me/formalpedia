@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_10.Thm_PosNegVotes_proposition_12_base_ejr_vs_def1
 -- name    : PosNegVotes.proposition_12_base_ejr_vs_def1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:32:46.863884+00:00
 -- url     : https://prove2.me/theorems/d11083b9-d11b-5498-96f0-7bc6d7aa3492

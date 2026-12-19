@@ -9,7 +9,7 @@
 -- statement:
 --   For a uniform polynomial-root tower through row n and h≤n, some h-level prefix history z has length plus terminal distance to c at most h√(V_n/n)+√(hV_n/n+|r₀₀−c|²), where V_n is the uniform variance of row n about its degree-one root. Natural zero indices retain Lean’s total-division convention.
 -- source:
---   Previously frozen formal source /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/cluster_anchor/ClusterBudget.lean, lines 12-39, SHA-256 1d385fca9cde10cc53f95d116f42a747aba58943a19a961bdad65fd4c05c926f. Supporting statement retained exactly from the verified archive.
+--   Previously frozen formal source submission_sync/new_formal/cluster_anchor/ClusterBudget.lean, lines 12-39, SHA-256 1d385fca9cde10cc53f95d116f42a747aba58943a19a961bdad65fd4c05c926f. Supporting statement retained exactly from the verified archive.
 
 import Mathlib
 import Definitions.hex_0f.hex_68.Def_DerivativeChainAnalytic_ClusterPrefix

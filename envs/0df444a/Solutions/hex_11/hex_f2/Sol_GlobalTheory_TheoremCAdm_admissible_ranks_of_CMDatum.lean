@@ -1,0 +1,74 @@
+-- Prove2me | solution 1 for GlobalTheory.TheoremCAdm.admissible_ranks_of_CMDatum
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-19T08:18:59.160484+00:00
+-- url     : https://prove2.me/submissions/7fe6e15f-4646-4073-b71e-8359fa0293d3
+
+import Mathlib
+import Definitions.hex_1c.hex_49.Def_Formalism_SharpRestriction_LevelLetterCocycles_RamifiedCoefficientChains
+import Definitions.hex_60.hex_6f.Def_Formalism_GaloisCohomology_LocalTateDualityK
+import Definitions.hex_43.hex_ff.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__RationalDualityOfAllCoefficients_8c9efc4f333ec483
+import Definitions.hex_25.hex_3a.Def_Formalism_SharpRestriction_LevelLetterCocycles_HerrClassFieldOfNorms
+import Definitions.hex_ed.hex_3b.Def_Formalism_SharpRestriction_LevelLetterCocycles_JointConditionsZpowers_HerrDescriptionH1OfHerr
+import Definitions.hex_ef.hex_55.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HerrPartAEveryRecord
+import Definitions.hex_d3.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HerrExtensionClassFormula
+import Definitions.hex_10.hex_ec.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FontaineDcrisStatement
+import Definitions.hex_24.hex_f2.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BlochKatoDimFormulaAllLocalSituationsStatement
+import Definitions.hex_2a.hex_bf.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_H1fGeneratorsAllStatement
+import Definitions.hex_03.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BlochKatoCrystallineExtensionCriterionStatement
+import Definitions.hex_67.hex_af.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_H1fGenerationUnramifiedStatement
+import Definitions.hex_3b.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachLatticeLaterClausesHoldStatement
+import Definitions.hex_ae.hex_44.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_GammaSubOneDivUniformiserAtLetterOfConclusionsStatement
+import Definitions.hex_3e.hex_22.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalConstantsFromAdmittedLocalGaloisStatementsStatement
+import Definitions.hex_39.hex_48.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachModuleLocalConclusionsUsedFormsStatement
+import Definitions.hex_49.hex_8a.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalLiftingTheoremCHypothesesAdmitted
+import Theorems.hex_3b.hex_22.Thm_Formalism_MainNotions_ArcLiftingSetup_lemma_M_prime_hypothesis
+import Theorems.hex_64.hex_2e.Thm_Formalism_MainNotions_HerrComplexNaturality_herr_naturality_theorem_holds
+import Theorems.hex_bc.hex_e6.Thm_Formalism_MainNotions_N_herr_description_H1_of_herr
+import Theorems.hex_44.hex_b3.Thm_Formalism_MainNotions_RamifiedCoefficientChains_crystalline_lift_of_theorem_c
+import Theorems.hex_52.hex_f6.Thm_Formalism_MainNotions_RamifiedCoefficientChains_lemma_M_prime_hypothesis
+import Theorems.hex_56.hex_75.Thm_Formalism_MainNotions_RamifiedCoefficientChains_level_tools_of_admitted
+import Theorems.hex_1f.hex_90.Thm_Formalism_MainNotions_RamifiedCoefficientChains_lifting_bounds_of_theorem_c
+import Theorems.hex_12.hex_a5.Thm_Formalism_MainNotions_RamifiedCoefficientChains_restriction_dimension_of_division
+import Theorems.hex_5f.hex_3e.Thm_Formalism_MainNotions_RamifiedCoefficientChains_sizes_bound_of_log_estimates
+import Theorems.hex_f6.hex_2b.Thm_GlobalTheory_HerrExtClass_herr_extension_class_formula
+import Theorems.hex_ec.hex_be.Thm_GlobalTheory_HerrFull_herr_part_a_every_record
+import Theorems.hex_f8.hex_51.Thm_GlobalTheory_T_blochKato_crystalline_extension_criterion
+import Theorems.hex_15.hex_f8.Thm_GlobalTheory_T_blochKato_dimFormula_all_localSituations
+import Theorems.hex_79.hex_77.Thm_GlobalTheory_T_gamma_sub_one_div_uniformiser_at_letter_of_conclusions
+import Theorems.hex_04.hex_a0.Thm_GlobalTheory_T_h1fGeneratorBoundAll_loc
+import Theorems.hex_e8.hex_52.Thm_GlobalTheory_T_localConstants_from_admitted_local_Galois_statements
+import Theorems.hex_2d.hex_dc.Thm_GlobalTheory_T_ramifiedCoefficientChains_adm11
+import Theorems.hex_6a.hex_5b.Thm_GlobalTheory_T_ramifiedCoefficientChains_adm13
+import Theorems.hex_69.hex_68.Thm_GlobalTheory_T_wachLattice_laterClauses_hold
+import Theorems.hex_69.hex_8f.Thm_GlobalTheory_T_wachModuleLocalConclusions_usedForms
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.N
+open GlobalTheory GlobalTheory.TheoremCAdm
+namespace GlobalTheory.TheoremCAdm
+theorem _root_.solution : GlobalTheory.Published.BlochKatoLocal → Formalism.GaloisCohomology.LocalTateDualityK → Formalism.GaloisCohomology.LocalEulerCharK →
+    ∀ (D : D7) (HW : HWOf D.loc) (F : FonOf D.loc D.locA HW) (Cm : CmpOf D.loc D.locA HW F),
+      RamifiedCoefficientChains.admitted D HW F Cm 10 23 32 32 := by
+  intro hBK hTD hEC D HW F Cm
+  have hU := (GlobalTheory.T.wachModuleLocalConclusions_usedForms D HW F Cm).1
+  have h54 := GlobalTheory.T.localConstants_from_admitted_local_Galois_statements hBK hTD hEC D HW F Cm
+  have h6a := GlobalTheory.HerrFull.herr_part_a_every_record D HW F
+  exact ⟨hU.1, hU.2.1, hU.2.2.1, hU.2.2.2,
+    RamifiedCoefficientChains.sizes_bound_of_log_estimates D HW F h54, RamifiedCoefficientChains.restriction_dimension_of_division D HW F h54, RamifiedCoefficientChains.level_tools_of_admitted D HW F h54, RamifiedCoefficientChains.lemma_M_prime_hypothesis D HW F h54,
+    RamifiedCoefficientChains.crystalline_lift_of_theorem_c D HW F h54, RamifiedCoefficientChains.lifting_bounds_of_theorem_c D HW F h54,
+    GlobalTheory.T.ramifiedCoefficientChains_adm11 D, GlobalTheory.T.blochKato_dimFormula_all_localSituations D, GlobalTheory.T.ramifiedCoefficientChains_adm13 D,
+    Formalism.MainNotions.N.herr_description_H1_of_herr D HW F h6a, GlobalTheory.T.blochKato_crystalline_extension_criterion D,
+    GlobalTheory.HerrExtClass.herr_extension_class_formula D HW F,
+    Formalism.MainNotions.HerrComplexNaturality.herr_naturality_theorem_holds D HW F h6a,
+    GlobalTheory.T.gamma_sub_one_div_uniformiser_at_letter_of_conclusions D HW F Cm (GlobalTheory.T.wachLattice_laterClauses_hold D HW F Cm),
+    GlobalTheory.T.h1fGeneratorBoundAll_loc D⟩
+end GlobalTheory.TheoremCAdm

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_41.Thm_GlobalTheory_T_all_triples_local
 -- name    : GlobalTheory.T.all_triples_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T17:46:18.57465+00:00
 -- url     : https://prove2.me/theorems/f941169f-9107-5af0-a666-65937f1baaea

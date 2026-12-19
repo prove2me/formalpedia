@@ -21520,8 +21520,8 @@
 {"parent": "CSPSubsample.lemma_4_4", "child": "CSPSubsample_Instance", "via": ["solution", "statement"]}
 {"parent": "CSPSubsample.lemma_4_4", "child": "CSPSubsample_fPoly", "via": ["solution", "statement"]}
 {"parent": "CSPSubsample.lemma_4_4", "child": "CSPSubsample_probWR", "via": ["solution", "statement"]}
-{"parent": "CSPSubsample.lemma_5_1", "child": "CSPSubsample_Instance", "via": ["statement"]}
-{"parent": "CSPSubsample.lemma_5_1", "child": "CSPSubsample_valbal", "via": ["statement"]}
+{"parent": "CSPSubsample.lemma_5_1", "child": "CSPSubsample_Instance", "via": ["solution", "statement"]}
+{"parent": "CSPSubsample.lemma_5_1", "child": "CSPSubsample_valbal", "via": ["solution", "statement"]}
 {"parent": "CSPSubsample.lemma_5_3", "child": "CSPSubsample_Instance", "via": ["statement"]}
 {"parent": "CSPSubsample.lemma_5_3", "child": "CSPSubsample_extender", "via": ["statement"]}
 {"parent": "CSPSubsample.lemma_5_3", "child": "CSPSubsample_valbal", "via": ["statement"]}

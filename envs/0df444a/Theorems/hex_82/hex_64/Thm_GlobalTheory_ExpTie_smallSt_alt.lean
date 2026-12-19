@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_64.Thm_GlobalTheory_ExpTie_smallSt_alt
 -- name    : GlobalTheory.ExpTie.smallSt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:18:17.415646+00:00
 -- url     : https://prove2.me/theorems/8264d1bd-7e10-5dfd-8611-260f9f4902e0

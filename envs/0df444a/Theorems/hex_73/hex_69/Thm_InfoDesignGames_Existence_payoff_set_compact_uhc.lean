@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_69.Thm_InfoDesignGames_Existence_payoff_set_compact_uhc
 -- name    : InfoDesignGames.Existence.payoff_set_compact_uhc
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:44:29.029027+00:00
 -- url     : https://prove2.me/theorems/736947b4-c349-4888-9aaf-8e5c4cf69922

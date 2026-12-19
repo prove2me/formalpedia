@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_99.Thm_GlobalTheory_T_polynomial_bound_setup
 -- name    : GlobalTheory.T.polynomial_bound_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:33:13.153873+00:00
 -- url     : https://prove2.me/theorems/5099bd86-27d7-53ed-af4c-0c6671d34790

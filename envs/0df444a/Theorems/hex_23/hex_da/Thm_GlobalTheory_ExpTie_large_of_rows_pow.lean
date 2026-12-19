@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_da.Thm_GlobalTheory_ExpTie_large_of_rows_pow
 -- name    : GlobalTheory.ExpTie.large_of_rows_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:08:22.094045+00:00
 -- url     : https://prove2.me/theorems/23dad643-0453-59e2-b054-d84587896167

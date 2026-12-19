@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_8b.Thm_IndependentInfoPricing_Main_reflection_symmetry
 -- name    : IndependentInfoPricing.Main.reflection_symmetry
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:34:08.448276+00:00
 -- url     : https://prove2.me/theorems/868b975f-b449-4ac2-a2ac-cce1873882d9

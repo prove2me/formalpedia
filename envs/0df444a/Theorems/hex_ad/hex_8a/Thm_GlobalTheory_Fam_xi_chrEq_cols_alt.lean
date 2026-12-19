@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_8a.Thm_GlobalTheory_Fam_xi_chrEq_cols_alt
 -- name    : GlobalTheory.Fam.xi_chrEq_cols_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:47:24.099945+00:00
 -- url     : https://prove2.me/theorems/ad8a8a39-c34a-5533-b2f4-d6355a162c60

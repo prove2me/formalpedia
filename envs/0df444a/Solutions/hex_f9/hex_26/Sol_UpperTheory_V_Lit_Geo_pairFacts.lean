@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for UpperTheory.V.Lit.Geo.pairFacts
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-19T01:22:34.746306+00:00
+-- url     : https://prove2.me/submissions/927f13a1-1126-433e-9e9c-fa67f3507a0b
+
+import Definitions.hex_9e.hex_20.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_FNonneg
+import Definitions.hex_62.hex_d2.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_PfBddInt
+import Definitions.hex_38.hex_c4.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_PfCsBdd
+import Definitions.hex_3c.hex_b1.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_PfLevInv
+import Definitions.hex_08.hex_bd.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_PfPtInv
+import Definitions.hex_3f.hex_e5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_PfAdjInt
+import Definitions.hex_c2.hex_56.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_PtZsmulRight
+import Definitions.hex_42.hex_b0.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_PfRapidBdd
+import Definitions.hex_9a.hex_e0.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_PfZeroInt
+import Definitions.hex_02.hex_e4.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_PfPtPos
+import Definitions.hex_fe.hex_60.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_LieGeometryGrowth_PairFacts
+import Theorems.hex_ba.hex_6c.Thm_UpperTheory_V_Lit_Geo_Pf_adjInt
+import Theorems.hex_34.hex_70.Thm_UpperTheory_V_Lit_Geo_Pf_bddInt
+import Theorems.hex_30.hex_da.Thm_UpperTheory_V_Lit_Geo_Pf_csBdd
+import Theorems.hex_01.hex_5b.Thm_UpperTheory_V_Lit_Geo_Pf_levInv
+import Theorems.hex_26.hex_0a.Thm_UpperTheory_V_Lit_Geo_Pf_pairFacts_of_steps
+import Theorems.hex_a9.hex_00.Thm_UpperTheory_V_Lit_Geo_Pf_ptD
+import Theorems.hex_b9.hex_d5.Thm_UpperTheory_V_Lit_Geo_Pf_ptInv
+import Theorems.hex_cb.hex_4d.Thm_UpperTheory_V_Lit_Geo_Pf_ptPos
+import Theorems.hex_b3.hex_f3.Thm_UpperTheory_V_Lit_Geo_Pf_rapidBdd
+import Theorems.hex_95.hex_e8.Thm_UpperTheory_V_Lit_Geo_Pf_zeroInt
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory.V.Lit.Geo
+namespace UpperTheory.V.Lit.Geo
+theorem _root_.solution :
+    PairFacts :=
+  Pf.pairFacts_of_steps Pf.bddInt Pf.csBdd Pf.levInv Pf.ptInv Pf.adjInt Pf.ptD Pf.rapidBdd Pf.zeroInt Pf.ptPos
+end UpperTheory.V.Lit.Geo

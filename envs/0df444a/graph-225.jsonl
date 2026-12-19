@@ -69186,13 +69186,13 @@
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Formalism.ELL.CubeTwoAlt.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.HWL.TensorWitt.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.Pass.LocCrysU.main", "via": ["statement"]}
-{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_Conclusion41OfHyp", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_Conclusion41OfHyp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.TContNbhd.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.Pass.HfCharStep.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Formalism.GaloisIrreducibility.BorderedIndexCases.main", "via": ["statement"]}
-{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.CuspRep.CG.IsLoc.loc", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.CuspRep.CG.IsLoc.loc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.BKCoord.main", "via": ["statement"]}
-{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ResidualRepSpansMatrixAlgebraOfGoodPoint", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ResidualRepSpansMatrixAlgebraOfGoodPoint", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Formalism.DivisionValues.ReductionFirst.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.InertiaChars.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.Pass.FinDesc.main", "via": ["statement"]}
@@ -69205,16 +69205,16 @@
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "UpperTheory.Reformulated.B.SelectionLemmas.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.BKGal.IdentRank.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.BKGal.StableFix.main", "via": ["statement"]}
-{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Formalism_GaloisCohomology_LocalTateDualityK", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Formalism_GaloisCohomology_LocalTateDualityK", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.Cut.SelClass.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.DoubleCosetIndicatorSum.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.ExpStep.main", "via": ["statement"]}
-{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BlochKatoLocalAllOfTateDualityEulerCharStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BlochKatoLocalAllOfTateDualityEulerCharStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.WildAdditive.main", "via": ["statement"]}
-{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CrystallinePeriodBoundAllConstantGeFortyStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CrystallinePeriodBoundAllConstantGeFortyStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "CrisExtensionUnit.Bridge.CrisLoc.CrisExtensionUnitLemmas.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.CrysGalValue.main", "via": ["statement"]}
-{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeIntegral_d879f240b77b1e29", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeIntegral_d879f240b77b1e29", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.IsolatedTheoremThree.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.JumpsOfM.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Formalism.ELL.Lemma2Aux.main", "via": ["statement"]}
@@ -69223,7 +69223,7 @@
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.StepLiftPf.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.BKBasis.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.PolynomialNormBound.main", "via": ["statement"]}
-{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TheoremTbOfLocalBlochKatoDualityEulerStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TheoremTbOfLocalBlochKatoDualityEulerStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.Cut.Quad.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.Pass.CentralStep.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.CompanionTheory.InertiaEigenvalues.LPow.main", "via": ["statement"]}
@@ -69231,7 +69231,7 @@
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.ArtinSchreierWitt.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.BlockDet.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.Cut.LocCoc.main", "via": ["statement"]}
-{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__OneSubPhiOntoOfFilZero_780206c7eb754b4a", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__OneSubPhiOntoOfFilZero_780206c7eb754b4a", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.NormPowSubOne.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.TameCoeff.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.SummandDualDR.main", "via": ["statement"]}
@@ -69239,10 +69239,10 @@
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.TameAct.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Formalism.FG.FunctionalEquationHom.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.LenModAgree.main", "via": ["statement"]}
-{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsUniqueHcharOfFiniteOrder_ea3c3b0616a9bf04", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsUniqueHcharOfFiniteOrder_ea3c3b0616a9bf04", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.TameDesign.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Formalism.FG.HeightVAux.main", "via": ["statement"]}
-{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LemmaOpenOfIntegrality", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LemmaOpenOfIntegrality", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.BKGal.JumpDR.Horiz.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.CrysInertDescent.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.CycUnram.main", "via": ["statement"]}
@@ -69271,12 +69271,12 @@
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.PowerImageOpen.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.ProofStatement.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.SpanQuotientTensor.main", "via": ["statement"]}
-{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__RationalDualityOfAllCoefficients_8c9efc4f333ec483", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__RationalDualityOfAllCoefficients_8c9efc4f333ec483", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.GalStep.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.PowFixNear.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.IterationConvergence.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.DiscEval.main", "via": ["statement"]}
-{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Formalism_SharpRestriction_LevelLetterCocycles_JointConditionsZpowers_ResidualIrreducibleRankR", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Formalism_SharpRestriction_LevelLetterCocycles_JointConditionsZpowers_ResidualIrreducibleRankR", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.PassPolyPow.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.PadicComplexHost.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.BCPerm.main", "via": ["statement"]}
@@ -69284,7 +69284,7 @@
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.Pst.NoLogTheta.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.TameCover.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.TameCoverGen.main", "via": ["statement"]}
-{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_StepJumpDirect", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_StepJumpDirect", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.TypeAbove.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.CoverOne.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.RootsOfUnityInjectiveInertiaEigenvalues.main", "via": ["statement"]}
@@ -69293,7 +69293,7 @@
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.Cut.Peel.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.PermutationExistence.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.AcrisMuBound.main", "via": ["statement"]}
-{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_InjPrimeTo", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_InjPrimeTo", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.BCGal.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "PowMulEqZero.Bridge.CrisLoc.PowMulEqZeroLemmas.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.MuOfEps.main", "via": ["statement"]}
@@ -69303,7 +69303,7 @@
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.KinfFin.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.BKGal.CrisTensDR.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.Proof.cokernel_latticeMap_killed_by_prime_pow.main", "via": ["statement"]}
-{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalAbsorptionLengthBoundOfBlochKatoStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalAbsorptionLengthBoundOfBlochKatoStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.BK.CoordInv.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.Pass.LocDual.OneX.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Formalism.LIFT.CocyclePolynomialSubmodules.main", "via": ["statement"]}
@@ -69312,7 +69312,7 @@
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.GoodLatt.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.BKReal.Full.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.CutTrivIne.main", "via": ["statement"]}
-{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Formalism_SharpRestriction_LevelLetterCocycles_TypePrimeCongruences", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Formalism_SharpRestriction_LevelLetterCocycles_TypePrimeCongruences", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.AcrisPrism.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.Cut.PolyInertia.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.BKGal.UnitDatum.main", "via": ["statement"]}
@@ -69340,7 +69340,7 @@
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.ExpImage.EpsSolve.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.InertiaMod.main", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.Pass.LocDirect.main", "via": ["statement"]}
-{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConclusionOfLocalConditionsStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConclusionOfLocalConditionsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosingLocalInputs.main", "child": "GlobalTheory.TameIner.main", "via": ["statement"]}
 {"parent": "GlobalTheory.LocFlat.CQLast.coupleBil_injective", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FourierTransformInversionLocalFieldPi", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocFlat.CQLast.coupleBil_injective", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsCombAt", "via": ["solution", "statement"]}
@@ -86713,22 +86713,22 @@
 {"parent": "GlobalTheory.SphOffFinite.vac_unique_split", "child": "Formalism_SharpRestriction_Divisibility_SchurIrreducible", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SphOffFinite.vac_unique_split", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "GlobalTheory.LeadJets.main", "via": ["statement"]}
-{"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_CardExponentsAndChooseRatioBoundsPair", "via": ["statement"]}
-{"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "Development_AbelianVarietyTheory_Definitions_UpperBounds_CountAt", "via": ["statement"]}
-{"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FinrankDomainSpanLeBinomialStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_BddMulProd", "via": ["statement"]}
+{"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_CardExponentsAndChooseRatioBoundsPair", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "Development_AbelianVarietyTheory_Definitions_UpperBounds_CountAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FinrankDomainSpanLeBinomialStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_BddMulProd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "GlobalTheory.IntegralMultiples.main", "via": ["statement"]}
 {"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "PI.UnitaryGroupMassFormula.HassePresH.main", "via": ["statement"]}
 {"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "GlobalTheory.Shares.LeadDeep.main", "via": ["statement"]}
-{"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LocalUnfoldBStatementHolds", "via": ["statement"]}
+{"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LocalUnfoldBStatementHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "GlobalTheory.JetsPure.main", "via": ["statement"]}
-{"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_Generic", "via": ["statement"]}
+{"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_Generic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "GlobalTheory.QuotientMax.main", "via": ["statement"]}
-{"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_LeadingProductsIndependentModuloDeepProducts", "via": ["statement"]}
+{"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_LeadingProductsIndependentModuloDeepProducts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "PI.HJP.main", "via": ["statement"]}
-{"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FirstMinimumInvariantContinuousPosOnFrames", "via": ["statement"]}
+{"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FirstMinimumInvariantContinuousPosOnFrames", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "GlobalTheory.LeviFibre.main", "via": ["statement"]}
-{"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_CuspidalExponentialDecay", "via": ["statement"]}
+{"parent": "GlobalTheory.UpTie.LeadCount.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_CuspidalExponentialDecay", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MiTop.miStar2_of_anchored", "child": "Formalism.FourierDecayAlt.P.DeterminantVectorSums.zs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MiTop.miStar2_of_anchored", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_DiscreteSeriesUnitary__DiscreteSeriesClassificationIff_9075060b63dba916", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MiTop.miStar2_of_anchored", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}

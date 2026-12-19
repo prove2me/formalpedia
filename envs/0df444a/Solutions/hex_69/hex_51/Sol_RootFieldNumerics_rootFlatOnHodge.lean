@@ -1,0 +1,58 @@
+-- Prove2me | solution 1 for RootFieldNumerics.rootFlatOnHodge
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-19T04:16:29.596538+00:00
+-- url     : https://prove2.me/submissions/0fd30750-b61a-4f55-adbc-c91e40f6aec3
+
+import Definitions.hex_6b.hex_79.Def_Development_WeilBound_CoreStatements_FlagImmersions_RootFlatOnHodgeOf
+import Definitions.hex_e4.hex_5f.Def_Development_WeilBound_CoreStatements_FlagImmersions_CptEx
+import Definitions.hex_0a.hex_a6.Def_Development_WeilBound_CoreStatements_FlagImmersions_HostRd
+import Definitions.hex_c6.hex_b4.Def_Development_WeilBound_CoreStatements_FlagImmersions_RangeSubIff
+import Definitions.hex_2c.hex_7f.Def_Development_WeilBound_CoreStatements_FlagImmersions_UnitAtOfSpan
+import Definitions.hex_95.hex_0e.Def_Development_WeilBound_CoreStatements_FlagImmersions_ExistsLiftGenFibre
+import Definitions.hex_0c.hex_9a.Def_Development_WeilBound_CoreStatements_FlagImmersions_MemGenFibre
+import Definitions.hex_67.hex_70.Def_Development_WeilBound_CoreStatements_FlagImmersions_ValAtOfExtends
+import Definitions.hex_fb.hex_53.Def_Development_WeilBound_CoreStatements_FlagImmersions_ExistsIntProj
+import Definitions.hex_45.hex_85.Def_Development_WeilBound_CoreStatements_FlagImmersions_LocalCmpOf
+import Definitions.hex_dd.hex_f1.Def_Development_WeilBound_CoreStatements_FlagImmersions_LogIdealNonpos
+import Definitions.hex_34.hex_d0.Def_Development_AutomorphicSpectrum_Statements_TowerExistence_GoodTowerExistsX
+import Definitions.hex_69.hex_e3.Def_Development_AutomorphicSpectrum_Statements_GeometryStatements_HodgeLatticeFlagBound
+import Definitions.hex_c4.hex_d4.Def_Development_AutomorphicSpectrum_Statements_GeometryStatements_TrivFlagOnHodge
+import Definitions.hex_80.hex_9f.Def_Development_AutomorphicSpectrum_Statements_GeometryStatements_FlatDegree
+import Definitions.hex_bd.hex_8f.Def_Development_AutomorphicSpectrum_Statements_GeometryStatements_PadicIntegersHenselianFiniteResidue
+import Definitions.hex_cd.hex_b2.Def_Development_AutomorphicSpectrum_Statements_GeometryStatements_HodgeComparisonCompatibility
+import Definitions.hex_84.hex_e1.Def_Development_AutomorphicSpectrum_Statements_GeometryStatements_CmpSt
+import Definitions.hex_30.hex_8a.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_NumberField
+import Definitions.hex_78.hex_97.Def_Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_LocalAtPlaces
+import Definitions.hex_23.hex_f7.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt
+import Definitions.hex_df.hex_9e.Def_Development_WeilBound_CoreStatements_FlagImmersions_GlobalModelTowerFinalCondition
+import Theorems.hex_7e.hex_e8.Thm_Formalism_L2_Pj_intFrames
+import Theorems.hex_e5.hex_e1.Thm_RootFieldNumerics_RF_chiEx
+import Theorems.hex_c2.hex_ca.Thm_RootFieldNumerics_RF_cptEx
+import Theorems.hex_ef.hex_a5.Thm_RootFieldNumerics_RF_fibSandwich
+import Theorems.hex_ef.hex_63.Thm_RootFieldNumerics_RF_intFrames
+import Theorems.hex_e6.hex_35.Thm_RootFieldNumerics_RF_localCmp_of
+import Theorems.hex_2a.hex_f4.Thm_RootFieldNumerics_RF_numerics
+import Theorems.hex_ca.hex_cb.Thm_RootFieldNumerics_RF_periodOf
+import Theorems.hex_9b.hex_0e.Thm_RootFieldNumerics_RF_pointEx
+import Theorems.hex_5c.hex_5e.Thm_RootFieldNumerics_RF_rootFlatOnHodge_of
+import Theorems.hex_d0.hex_be.Thm_RootFieldNumerics_RF_smoothLine
+import Theorems.hex_75.hex_af.Thm_RootFieldNumerics_RF_valuePhi
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory NumberField ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Top
+open GroundTheory.Heights₂.Heights.LowerBoundFree (ComponentData ComponentSetting degMu ArLimExists slX)
+open RootFieldNumerics
+namespace RootFieldNumerics
+theorem _root_.solution (hFD : Fl.FlatDegree) (hG : Given) : Flat.RootFlatOnHodge :=
+  RF.rootFlatOnHodge_of RF.cptEx RF.periodOf RF.smoothLine
+    (RF.localCmp_of RF.pointEx RF.valuePhi RF.intFrames RF.fibSandwich) RF.chiEx RF.numerics hFD hG
+end RootFieldNumerics

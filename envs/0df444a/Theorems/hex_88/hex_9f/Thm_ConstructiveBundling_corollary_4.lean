@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_9f.Thm_ConstructiveBundling_corollary_4
 -- name    : ConstructiveBundling.corollary_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:33:12.872964+00:00
 -- url     : https://prove2.me/theorems/889f0ab1-26af-5f08-b305-31ed411edab6

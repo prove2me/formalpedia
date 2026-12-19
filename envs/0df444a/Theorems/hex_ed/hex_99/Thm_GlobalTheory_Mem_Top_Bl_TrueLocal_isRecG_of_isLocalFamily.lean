@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_99.Thm_GlobalTheory_Mem_Top_Bl_TrueLocal_isRecG_of_isLocalFamily
 -- name    : GlobalTheory.Mem.Top.Bl.TrueLocal.isRecG_of_isLocalFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:58:54.96974+00:00
 -- url     : https://prove2.me/theorems/ed99aea9-2c5d-508d-8fed-162089f427d0

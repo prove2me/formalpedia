@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_98.Thm_GlobalTheory_CompanionTheory_GE_FormalShift_formal_shift
 -- name    : GlobalTheory.CompanionTheory.GE.FormalShift.formal_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:22:24.309765+00:00
 -- url     : https://prove2.me/theorems/5f98d349-3a3d-5f6b-924a-257fde168836

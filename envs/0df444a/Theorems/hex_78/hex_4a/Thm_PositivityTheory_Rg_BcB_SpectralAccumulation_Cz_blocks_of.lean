@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_4a.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_blocks_of
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.blocks_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:19:43.591774+00:00
 -- url     : https://prove2.me/theorems/784a606c-a445-51ca-af9a-94ea8d12bb55

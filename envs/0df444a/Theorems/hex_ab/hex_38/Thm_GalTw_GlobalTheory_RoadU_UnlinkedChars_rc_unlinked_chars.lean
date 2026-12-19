@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_38.Thm_GalTw_GlobalTheory_RoadU_UnlinkedChars_rc_unlinked_chars
 -- name    : GalTw.GlobalTheory.RoadU.UnlinkedChars.rc_unlinked_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:04:44.404146+00:00
 -- url     : https://prove2.me/theorems/ab38a899-79fa-5068-bcb0-187ea1bc6c6c

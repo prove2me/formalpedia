@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e0.Thm_GlobalTheory_Mem_R3_SelSideW_selected_side_realization_alt
 -- name    : GlobalTheory.Mem.R3.SelSideW.selected_side_realization_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T09:42:26.057805+00:00
 -- url     : https://prove2.me/theorems/31e0da67-2a04-5324-9a50-c35127c65903

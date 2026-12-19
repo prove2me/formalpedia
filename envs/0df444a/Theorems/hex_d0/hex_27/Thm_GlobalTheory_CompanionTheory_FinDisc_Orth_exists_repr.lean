@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_27.Thm_GlobalTheory_CompanionTheory_FinDisc_Orth_exists_repr
 -- name    : GlobalTheory.CompanionTheory.FinDisc.Orth.exists_repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:58.809039+00:00
 -- url     : https://prove2.me/theorems/d027746b-6299-5349-86d6-0f8e9d5d4a6f

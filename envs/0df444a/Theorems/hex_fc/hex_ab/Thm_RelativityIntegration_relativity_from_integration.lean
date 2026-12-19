@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ab.Thm_RelativityIntegration_relativity_from_integration
 -- name    : RelativityIntegration.relativity_from_integration
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-16T17:36:18.731797+00:00
 -- url     : https://prove2.me/theorems/fcab0170-e830-536d-98c3-4b98f1ef2a4c

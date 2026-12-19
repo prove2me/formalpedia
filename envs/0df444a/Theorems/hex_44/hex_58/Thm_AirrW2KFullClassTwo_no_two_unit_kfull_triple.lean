@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_58.Thm_AirrW2KFullClassTwo_no_two_unit_kfull_triple
 -- name    : AirrW2KFullClassTwo.no_two_unit_kfull_triple
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-18T18:43:35.54823+00:00
 -- url     : https://prove2.me/theorems/4458b3d5-a1c2-57be-8c7f-8290924d95ef

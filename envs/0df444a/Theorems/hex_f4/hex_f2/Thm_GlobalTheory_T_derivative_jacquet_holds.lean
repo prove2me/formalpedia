@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f2.Thm_GlobalTheory_T_derivative_jacquet_holds
 -- name    : GlobalTheory.T.derivative_jacquet_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:42:48.675004+00:00
 -- url     : https://prove2.me/theorems/f4f24535-a873-5180-92e3-db07fd0232d5

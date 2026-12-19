@@ -43755,12 +43755,12 @@
 {"parent": "RunIntersect.Tight.corollary_3", "child": "RunIntersect_Tight_Setting", "via": ["statement"]}
 {"parent": "RunIntersect.Tight.gOmega_kiteFree_betaAcyclic", "child": "RunIntersect_Tight_Setting", "via": ["statement"]}
 {"parent": "RunIntersect.Tight.lemma_3", "child": "RunIntersect_Tight_Setting", "via": ["solution", "statement"]}
-{"parent": "RunIntersect.Tight.lemma_4", "child": "RunIntersect_Tight_Setting", "via": ["statement"]}
+{"parent": "RunIntersect.Tight.lemma_4", "child": "RunIntersect_Tight_Setting", "via": ["solution", "statement"]}
 {"parent": "RunIntersect.Tight.lemma_7", "child": "RunIntersect_Tight_Setting", "via": ["solution", "statement"]}
 {"parent": "RunIntersect.Tight.mp_eq_proj_mp_gplus", "child": "RunIntersect_Tight_Setting", "via": ["solution", "statement"]}
 {"parent": "RunIntersect.Tight.mp_gplus_eq_mpri", "child": "RunIntersect_Tight_Setting", "via": ["statement"]}
 {"parent": "RunIntersect.Tight.mpri_subset_proj_mpri_gplus", "child": "RunIntersect_Tight_Setting", "via": ["statement"]}
-{"parent": "RunIntersect.Tight.proposition_1", "child": "RunIntersect_Tight_Setting", "via": ["statement"]}
+{"parent": "RunIntersect.Tight.proposition_1", "child": "RunIntersect_Tight_Setting", "via": ["solution", "statement"]}
 {"parent": "RunIntersect.Tight.proposition_6", "child": "RunIntersect_Tight_Setting", "via": ["statement"]}
 {"parent": "RunIntersect.Tight.theorem_1", "child": "RunIntersect_Tight_Setting", "via": ["statement"]}
 {"parent": "RunIntersect.Tight.theorem_3", "child": "RunIntersect_Tight_Setting", "via": ["statement"]}
@@ -56501,7 +56501,7 @@
 {"parent": "SchrijverSFM.Alg.caseOne_minimizes", "child": "SchrijverSFM_Alg_Setting", "via": ["solution", "statement"]}
 {"parent": "SchrijverSFM.Alg.dist_monotone", "child": "SchrijverSFM_Alg_Setting", "via": ["solution", "statement"]}
 {"parent": "SchrijverSFM.Alg.greedy_mem_baseB", "child": "SchrijverSFM_Alg_Setting", "via": ["solution", "statement"]}
-{"parent": "SchrijverSFM.Alg.greedy_moved_compare", "child": "SchrijverSFM_Alg_Setting", "via": ["statement"]}
+{"parent": "SchrijverSFM.Alg.greedy_moved_compare", "child": "SchrijverSFM_Alg_Setting", "via": ["solution", "statement"]}
 {"parent": "SchrijverSFM.Alg.lex_decrease", "child": "SchrijverSFM_Alg_Setting", "via": ["statement"]}
 {"parent": "SchrijverSFM.Alg.marginal_antitone", "child": "SchrijverSFM_Alg_Setting", "via": ["solution", "statement"]}
 {"parent": "SchrijverSFM.Alg.new_arcs_in_interval", "child": "SchrijverSFM_Alg_Setting", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_eb.Thm_GlobalTheory_Mem_Top_ExportTrue_exportF_prmR
 -- name    : GlobalTheory.Mem.Top.ExportTrue.exportF_prmR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T17:32:47.530718+00:00
 -- url     : https://prove2.me/theorems/aceba266-b5ab-527a-92d7-27b790696399

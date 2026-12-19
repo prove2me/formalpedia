@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a3.Thm_DeliberationMatching_lemma_6_1
 -- name    : DeliberationMatching.lemma_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T18:03:06.600819+00:00
 -- url     : https://prove2.me/theorems/89a3e432-83ac-5277-9cfd-a006720ec030

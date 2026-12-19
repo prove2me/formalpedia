@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_41.Thm_GlobalTheory_T_good_cuspidal_parameter_local_side
 -- name    : GlobalTheory.T.good_cuspidal_parameter_local_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T13:07:23.814937+00:00
 -- url     : https://prove2.me/theorems/b941623f-3750-5c09-92f1-da5d847371f8

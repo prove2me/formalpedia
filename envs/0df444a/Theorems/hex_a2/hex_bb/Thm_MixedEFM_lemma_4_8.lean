@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_bb.Thm_MixedEFM_lemma_4_8
 -- name    : MixedEFM.lemma_4_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:05:29.681035+00:00
 -- url     : https://prove2.me/theorems/a2bb73eb-c63f-5d49-92d0-797435eaadb2

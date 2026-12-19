@@ -1,0 +1,46 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.Rs.C3.clause3Asc_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-19T08:47:24.561739+00:00
+-- url     : https://prove2.me/submissions/f725ff18-0994-4af4-81cc-a1768299faac
+
+import Definitions.hex_a4.hex_fc.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_Clause3Asc
+import Definitions.hex_44.hex_2e.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_ResidualSpectrumHilbertSum_ResidualSpectrumTensors_LocalComponentGL
+import Definitions.hex_03.hex_25.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DiscreteAutomorphicRepGLLocalComponentIsUnitaris
+import Definitions.hex_d0.hex_74.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_IwasawaCompletion_SpehCosocleUc
+import Definitions.hex_17.hex_56.Def_Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_BernsteinExponentBounds_ExpBound
+import Definitions.hex_bf.hex_17.Def_Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_GenericIrreducibility_GenericUnitary_IsGenericOfEquiv
+import Definitions.hex_8c.hex_5f.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_SegmentJacquetSubquotients_SegmentRepresentation
+import Definitions.hex_82.hex_ec.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_GenericUnlinkedGL_GenericUnlinkedGLOfSegRep2
+import Definitions.hex_7c.hex_f8.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_LanglandsExhaustion_LanglandsMultisegmentsOfSeg
+import Definitions.hex_b0.hex_70.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_IwasawaCompletion_CharZeroCompletion
+import Theorems.hex_4a.hex_f9.Thm_PositivityTheory_Rg_Rs_C3_clause3Asc_of
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_70.hex_e5.Thm_GlobalTheory_RgGu_genericUnlinkedGL_of_segRep2
+import Theorems.hex_ff.hex_27.Thm_PositivityTheory_Exh_standardCosocleGL_of_seg
+import Theorems.hex_b5.hex_7d.Thm_PositivityTheory_RgGu_segmentRepresentation
+import Theorems.hex_5c.hex_32.Thm_PositivityTheory_RgUd_Exp_Final_expBound
+import Theorems.hex_98.hex_bc.Thm_PositivityTheory_RgUd_Exp_genUnitCCOf
+import Theorems.hex_b1.hex_fa.Thm_PositivityTheory_RgUd_expBound
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Formalism.L2.Host
+open GlobalTheory.CuspRep GlobalTheory.UnitaryBC GlobalTheory.SmGL GlobalTheory.DiscSpec
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Rs PositivityTheory.Rg.Rs.C3
+namespace PositivityTheory.Rg.Rs.C3
+theorem _root_.solution (hL : LocSub) (hD : LocDual) : Clause3Asc :=
+  have hZ := PositivityTheory.RgGu.segmentRepresentation
+  clause3Asc_of hL hD
+    (PositivityTheory.RgUd.Exp.genUnitCCOf (fun k _ _ _ _ => PositivityTheory.RgUd.expBound k) (GlobalTheory.RgGu.genericUnlinkedGL_of_segRep2 hZ))
+    (PositivityTheory.Exh.standardCosocleGL_of_seg hZ)
+end PositivityTheory.Rg.Rs.C3

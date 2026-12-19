@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_3b.Thm_UpperTheory_Esk_s_HFinC
 -- name    : UpperTheory.Esk.s_HFinC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T19:32:01.83465+00:00
 -- url     : https://prove2.me/theorems/193bab9a-0de9-5d45-9f2e-a74c0f0a7a3a

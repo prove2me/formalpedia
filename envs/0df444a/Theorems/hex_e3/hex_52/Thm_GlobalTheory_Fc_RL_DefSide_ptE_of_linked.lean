@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_52.Thm_GlobalTheory_Fc_RL_DefSide_ptE_of_linked
 -- name    : GlobalTheory.Fc.RL.DefSide.ptE_of_linked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T00:27:04.229332+00:00
 -- url     : https://prove2.me/theorems/e3527ee5-8469-5b9b-883e-a235945580ee

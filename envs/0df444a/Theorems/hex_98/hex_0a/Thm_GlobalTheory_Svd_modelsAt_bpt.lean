@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_0a.Thm_GlobalTheory_Svd_modelsAt_bpt
 -- name    : GlobalTheory.Svd.modelsAt_bpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T15:05:27.715878+00:00
 -- url     : https://prove2.me/theorems/980a2a2c-c112-5540-bffb-f227f2564335

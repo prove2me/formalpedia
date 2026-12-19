@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_49.Thm_CrystallineSemistableComparison_HT_comp_pull
 -- name    : CrystallineSemistableComparison.HT.comp_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:44:53.813218+00:00
 -- url     : https://prove2.me/theorems/6049e00a-1aaf-5237-a782-91a847fd6519

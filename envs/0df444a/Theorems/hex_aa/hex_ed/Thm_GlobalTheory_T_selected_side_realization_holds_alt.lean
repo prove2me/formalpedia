@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ed.Thm_GlobalTheory_T_selected_side_realization_holds_alt
 -- name    : GlobalTheory.T.selected_side_realization_holds_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T09:49:02.610998+00:00
 -- url     : https://prove2.me/theorems/aaed19de-98c3-53a0-af23-5aa56674e6d5

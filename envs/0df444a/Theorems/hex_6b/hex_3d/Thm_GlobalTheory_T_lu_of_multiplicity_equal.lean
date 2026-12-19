@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_3d.Thm_GlobalTheory_T_lu_of_multiplicity_equal
 -- name    : GlobalTheory.T.lu_of_multiplicity_equal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-19T00:03:12.754259+00:00
 -- url     : https://prove2.me/theorems/6b3d3f2b-c4e2-5046-94c9-23fc85592a22

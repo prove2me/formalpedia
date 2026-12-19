@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_9e.Thm_GlobalTheory_BaseChangeClosing_conclusion1_of_baseChange
 -- name    : GlobalTheory.BaseChangeClosing.conclusion1_of_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:57:12.724635+00:00
 -- url     : https://prove2.me/theorems/049e6cc4-50ed-5f58-9da1-346714d20387

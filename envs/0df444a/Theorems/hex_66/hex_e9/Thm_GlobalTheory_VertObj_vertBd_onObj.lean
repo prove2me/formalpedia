@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_e9.Thm_GlobalTheory_VertObj_vertBd_onObj
 -- name    : GlobalTheory.VertObj.vertBd_onObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T07:19:17.227737+00:00
 -- url     : https://prove2.me/theorems/66e9b4d4-7850-5853-a397-89d662c63e8c

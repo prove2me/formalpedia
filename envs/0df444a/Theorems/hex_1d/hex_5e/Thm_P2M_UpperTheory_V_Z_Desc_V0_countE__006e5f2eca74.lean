@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_5e.Thm_P2M_UpperTheory_V_Z_Desc_V0_countE__006e5f2eca74
 -- name    : P2M_UpperTheory_V_Z_Desc_V0_countE__006e5f2eca74
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T18:04:31.581949+00:00
 -- url     : https://prove2.me/theorems/1d5e3f29-e725-516c-89fb-d2418dd15a05

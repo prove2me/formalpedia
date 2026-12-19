@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_e7.Thm_PositivityTheory_jumpWindows_finite_part_of_meet_holds
 -- name    : PositivityTheory.jumpWindows.finite_part_of_meet_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:10.460482+00:00
 -- url     : https://prove2.me/theorems/2be79714-6e18-507b-906e-3e428a9fdc6b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_9b.Thm_GlobalTheory_RoadU_UnlinkedChars_rc_unlinked_chars
 -- name    : GlobalTheory.RoadU.UnlinkedChars.rc_unlinked_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:31:43.328833+00:00
 -- url     : https://prove2.me/theorems/da9ba4fc-9b79-5eb1-bea1-cd0bd2e2f4e7

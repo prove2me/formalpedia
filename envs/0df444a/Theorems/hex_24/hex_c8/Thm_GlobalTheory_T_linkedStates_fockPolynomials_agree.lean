@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c8.Thm_GlobalTheory_T_linkedStates_fockPolynomials_agree
 -- name    : GlobalTheory.T.linkedStates_fockPolynomials_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T13:24:26.466484+00:00
 -- url     : https://prove2.me/theorems/24c81574-f22b-509d-ba8a-91f4ba1068c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_d8.Thm_UpperTheory_N_starS
 -- name    : UpperTheory.N.starS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:19:21.423322+00:00
 -- url     : https://prove2.me/theorems/6ad879c2-4329-5712-b554-936c100c2557

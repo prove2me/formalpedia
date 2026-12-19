@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_47.Thm_SocialLearningInefficiency_Main_theorem_2
 -- name    : SocialLearningInefficiency.Main.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T18:06:17.278103+00:00
 -- url     : https://prove2.me/theorems/e447f9fa-1fa4-5682-a469-a693b9c5d45c

@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for CompanionTheory.RgGu.segmentRepresentation
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-19T08:29:23.685043+00:00
+-- url     : https://prove2.me/submissions/b3f64d2a-1874-4e3a-81ab-3289b0f524c7
+
+import Definitions.hex_d6.hex_57.Def_CompanionTheory_RealGroups_GeneralUnitaryRepresentations_ArchimedeanJacquetSegments_SegmentSubquotients_StageC
+import Definitions.hex_12.hex_f8.Def_CompanionTheory_RealGroups_GeneralUnitaryRepresentations_ArchimedeanJacquetSegments_SegmentSubquotients_RhoNuRhoReducibleC
+import Definitions.hex_4e.hex_e3.Def_CompanionTheory_AutomorphicTheory_TemperedLocalSpectra_LocalGeometry_Imports
+import Definitions.hex_34.hex_99.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_GeometricLemmaOfFiltration
+import Definitions.hex_6b.hex_1d.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_GlobalTheory_BernsteinZelevinskyFiniteness
+import Definitions.hex_d7.hex_93.Def_CompanionTheory_RealGroups_GeneralUnitaryRepresentations_ArchimedeanJacquetSegments_SegmentSubquotients_SegmentRepresentation
+import Theorems.hex_a2.hex_17.Thm_CompanionTheory_Geo_geometricLemmaFiltration
+import Theorems.hex_95.hex_cf.Thm_CompanionTheory_RgGu_NR_rhoNuRhoReducibleC
+import Theorems.hex_99.hex_da.Thm_CompanionTheory_RgGu_SRC_segRep_of
+import Theorems.hex_24.hex_59.Thm_CompanionTheory_RgGu_SRC_segTwo_of
+import Theorems.hex_94.hex_df.Thm_CompanionTheory_RgGu_SRC_stageP
+import Theorems.hex_d7.hex_b4.Thm_GlobalTheory_CompanionTheory_Published_bernsteinZelevinskyFiniteness
+import Theorems.hex_c9.hex_cb.Thm_GlobalTheory_geometricLemma_of_filtration
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CompanionTheory CompanionTheory.RgGu
+namespace CompanionTheory.RgGu
+theorem _root_.solution : GlobalTheory.Published.SegmentRepresentation :=
+  have hG : GlobalTheory.Published.GeometricLemma :=
+    GlobalTheory.geometricLemma_of_filtration GlobalTheory.CompanionTheory.Published.bernsteinZelevinskyFiniteness CompanionTheory.Geo.geometricLemmaFiltration
+  SRC.segRep_of SRC.stageP hG (SRC.segTwo_of hG NR.rhoNuRhoReducibleC)
+end CompanionTheory.RgGu

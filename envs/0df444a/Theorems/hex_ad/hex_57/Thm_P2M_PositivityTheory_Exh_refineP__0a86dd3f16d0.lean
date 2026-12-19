@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_57.Thm_P2M_PositivityTheory_Exh_refineP__0a86dd3f16d0
 -- name    : P2M_PositivityTheory_Exh_refineP__0a86dd3f16d0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:52:21.77226+00:00
 -- url     : https://prove2.me/theorems/ad57966b-4ba7-5d21-a079-712e766dceb9

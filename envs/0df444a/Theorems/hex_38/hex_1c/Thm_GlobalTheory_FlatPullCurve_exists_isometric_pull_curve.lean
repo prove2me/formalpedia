@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_1c.Thm_GlobalTheory_FlatPullCurve_exists_isometric_pull_curve
 -- name    : GlobalTheory.FlatPullCurve.exists_isometric_pull_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T07:29:08.020576+00:00
 -- url     : https://prove2.me/theorems/381c531b-9af0-5fec-8a87-35dbc446f748

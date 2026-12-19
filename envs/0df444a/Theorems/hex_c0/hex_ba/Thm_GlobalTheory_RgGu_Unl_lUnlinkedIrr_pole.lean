@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ba.Thm_GlobalTheory_RgGu_Unl_lUnlinkedIrr_pole
 -- name    : GlobalTheory.RgGu.Unl.lUnlinkedIrr_pole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:13:08.217977+00:00
 -- url     : https://prove2.me/theorems/c0ba4c06-fba1-5abd-a12d-ca4a0d09925e

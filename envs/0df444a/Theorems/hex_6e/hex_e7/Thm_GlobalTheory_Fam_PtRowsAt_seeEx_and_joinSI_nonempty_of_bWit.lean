@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e7.Thm_GlobalTheory_Fam_PtRowsAt_seeEx_and_joinSI_nonempty_of_bWit
 -- name    : GlobalTheory.Fam.PtRowsAt.seeEx_and_joinSI_nonempty_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:43.459479+00:00
 -- url     : https://prove2.me/theorems/6ee7c44b-96a5-533c-a935-e4f361f441f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_cc.Thm_BoundedPrimeGap_bounded_prime_gap_246_v2
 -- name    : BoundedPrimeGap.bounded_prime_gap_246_v2
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-08T06:20:21.669248+00:00
 -- url     : https://prove2.me/theorems/1bcc1874-b732-5605-9a5c-880ec557a94a

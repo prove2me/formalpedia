@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_73.Thm_GlobalTheory_Fam_LinkedPins_realPins_wit
 -- name    : GlobalTheory.Fam.LinkedPins.realPins_wit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:01:45.68292+00:00
 -- url     : https://prove2.me/theorems/f873514d-e283-5b96-991b-8d9678196647

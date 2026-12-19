@@ -37989,11 +37989,11 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_SumLatticeWedgeComap", "child": "ReciprocityTheory_AnalyticForms_PlurisubharmonicFunctions_IsPshLocallyIntegrableStatement", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_SumLatticeWedgeComap", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_NineGeoU", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_SumLatticeWedgeComap", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FlatDegree", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep", "child": "GroundTheory_AutomorphicForms_FiniteLengthLeviJacquet", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep", "child": "GroundTheory_AutomorphicForms_FiniteLengthCuspidal", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep", "child": "GroundTheory_AutomorphicForms_FiniteLengthSeries", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep", "child": "GroundTheory_AutomorphicForms_FiniteLength", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep", "child": "GroundTheory.Automorphic.IsSubquotient.jacquetRep", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep", "child": "GroundTheory_AutomorphicForms_FiniteLengthLeviJacquet", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep", "child": "GroundTheory_AutomorphicForms_FiniteLengthCuspidal", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep", "child": "GroundTheory_AutomorphicForms_FiniteLengthSeries", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep", "child": "GroundTheory_AutomorphicForms_FiniteLength", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep", "child": "GroundTheory.Automorphic.IsSubquotient.jacquetRep", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.self_dual_lattice_congruence_subgroups", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SelfDualLatticeCongruenceSubgroupsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.self_dual_lattice_congruence_subgroups", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SelfDualLatticeCongruenceSubgroups", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.self_dual_lattice_congruence_subgroups", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InstMeasurableSpaceRealSU", "via": ["solution", "statement"]}
@@ -89698,11 +89698,11 @@
 {"parent": "GlobalTheory.CompanionTheory.PlaneSA.CptAdelic.qmap_psi_notMem", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HermitianPlaneStrongApprox", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.PlaneSA.CptAdelic.qmap_psi_notMem", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FinitePlaceNormOneCompactSupport", "via": ["solution", "statement"]}
 {"parent": "Hlawka320.advB0Span4p46", "child": "HlawkaSchatten_DiagonalCutoff4_Localization", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_parabolicInd_of_isCuspidal", "child": "GroundTheory_AutomorphicForms_FiniteLengthLeviJacquet", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_parabolicInd_of_isCuspidal", "child": "GroundTheory_AutomorphicForms_FiniteLengthCuspidal", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_parabolicInd_of_isCuspidal", "child": "GroundTheory_AutomorphicForms_FiniteLengthSeries", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_parabolicInd_of_isCuspidal", "child": "GroundTheory_AutomorphicForms_FiniteLength", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_parabolicInd_of_isCuspidal", "child": "GroundTheory.Automorphic.IsSubquotient.jacquetRep", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_parabolicInd_of_isCuspidal", "child": "GroundTheory_AutomorphicForms_FiniteLengthLeviJacquet", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_parabolicInd_of_isCuspidal", "child": "GroundTheory_AutomorphicForms_FiniteLengthCuspidal", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_parabolicInd_of_isCuspidal", "child": "GroundTheory_AutomorphicForms_FiniteLengthSeries", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_parabolicInd_of_isCuspidal", "child": "GroundTheory_AutomorphicForms_FiniteLength", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_parabolicInd_of_isCuspidal", "child": "GroundTheory.Automorphic.IsSubquotient.jacquetRep", "via": ["solution", "statement"]}
 {"parent": "DensityHalesJewett.exists_dense_firstFailurePiece_of_density_sums", "child": "DensityHalesJewett_DensityIncrement_CorrelatedFibers", "via": ["solution", "statement"]}
 {"parent": "DensityHalesJewett.exists_dense_firstFailurePiece_of_density_sums", "child": "DensityHalesJewett_DensityIncrement_StructuredCorrelation", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RiemannianMeasureLieAlgebraEqSmulMapChartLebesgu", "child": "Reformulated.AutPerF.AinfInv.liftFracWitt_algebraMap", "via": ["statement"]}

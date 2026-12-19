@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_0f.Thm_CompanionTheory_Groth_PhiLAux_class_product_irreducible_apply
 -- name    : CompanionTheory.Groth.PhiLAux.class_product_irreducible_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T11:00:43.219013+00:00
 -- url     : https://prove2.me/theorems/240fff93-a813-5498-adf7-166b86bd3f9a

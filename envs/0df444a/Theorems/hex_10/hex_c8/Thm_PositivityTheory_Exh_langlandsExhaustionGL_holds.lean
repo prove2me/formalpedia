@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_c8.Thm_PositivityTheory_Exh_langlandsExhaustionGL_holds
 -- name    : PositivityTheory.Exh.langlandsExhaustionGL_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:37:16.320851+00:00
 -- url     : https://prove2.me/theorems/10c8d498-c81e-50a6-915b-f9947baa872b

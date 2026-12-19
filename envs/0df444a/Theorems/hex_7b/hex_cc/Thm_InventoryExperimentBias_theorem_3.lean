@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_cc.Thm_InventoryExperimentBias_theorem_3
 -- name    : InventoryExperimentBias.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T18:06:49.019113+00:00
 -- url     : https://prove2.me/theorems/7bcc03c1-0a82-5ef2-b91f-9115e5356e57

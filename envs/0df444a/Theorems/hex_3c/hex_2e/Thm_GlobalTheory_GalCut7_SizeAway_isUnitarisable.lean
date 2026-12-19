@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_2e.Thm_GlobalTheory_GalCut7_SizeAway_isUnitarisable
 -- name    : GlobalTheory.GalCut7.SizeAway.isUnitarisable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:12:02.481958+00:00
 -- url     : https://prove2.me/theorems/3c2e4b7a-9aed-56e4-817b-bf1c423a8e6c

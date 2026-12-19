@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_12.Thm_PositivityTheory_Exh_product_append_iso
 -- name    : PositivityTheory.Exh.product_append_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:43:18.25874+00:00
 -- url     : https://prove2.me/theorems/9312ee8d-c8ff-5ff3-8ea8-f0a8ca24bcd4

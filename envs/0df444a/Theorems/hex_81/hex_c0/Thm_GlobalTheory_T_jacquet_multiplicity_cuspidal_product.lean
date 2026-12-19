@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c0.Thm_GlobalTheory_T_jacquet_multiplicity_cuspidal_product
 -- name    : GlobalTheory.T.jacquet_multiplicity_cuspidal_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:55:01.181599+00:00
 -- url     : https://prove2.me/theorems/81c0ee3a-8141-5520-90fc-d85dd96308e8

@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_5a.hex_a3.Thm_UpperTheory_ConvolutionTheory_RankTwoDescent_thetaConstantTerm_eq
+-- name    : UpperTheory.ConvolutionTheory.RankTwoDescent.thetaConstantTerm_eq
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-12-19T03:03:16.239763+00:00
+-- url     : https://prove2.me/theorems/5aa311d3-c4fa-5dfa-b960-8a2b296fd7a1
+-- title:
+--   Rank Two Descent: theta Constant Term eq
+-- statement:
+--   The Rank Two Descent construction uses the theta Constant Term eq property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/SplitEigenfunctions/RevTop.lean#L26-L26
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/SplitEigenfunctions/RevTop.lean#L26-L26
+
+import Definitions.hex_ea.hex_9c.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_SzLaws
+import Definitions.hex_98.hex_67.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_LatSum
+import Definitions.hex_78.hex_3a.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_UnitsCpt
+import Definitions.hex_9a.hex_39.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_WtNonneg
+import Definitions.hex_6b.hex_49.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_ThCont
+import Definitions.hex_a0.hex_bd.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_MeanZero
+import Definitions.hex_1e.hex_fd.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_HermitianMatrixBasisOne
+import Definitions.hex_12.hex_4f.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_HermitianStandardVector
+import Definitions.hex_3c.hex_b5.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_RatGl
+import Definitions.hex_8b.hex_37.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_ThetaLiftEqAnisotropicPartAlt
+import Definitions.hex_90.hex_fe.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_CharInt
+import Definitions.hex_83.hex_d8.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_ThetaLiftIsBoundedCuspidal
+import Definitions.hex_b2.hex_65.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_Dens
+import Definitions.hex_de.hex_2d.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_DMOne
+import Definitions.hex_e1.hex_09.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_MomKill
+import Definitions.hex_cb.hex_3f.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_OrbFn
+import Definitions.hex_36.hex_28.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_CoefPer
+import Definitions.hex_79.hex_bb.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_Rev
+import Definitions.hex_f6.hex_6f.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_RevTop
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.ConvolutionTheory UpperTheory.ConvolutionTheory.RankTwoDescent
+
+theorem UpperTheory.ConvolutionTheory.RankTwoDescent.thetaConstantTerm_eq : ThetaLiftEqAnisotropicPart := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_b8.Thm_GlobalTheory_StandardWeightCharacter_charW_seed_std
 -- name    : GlobalTheory.StandardWeightCharacter.charW_seed_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T06:21:10.152508+00:00
 -- url     : https://prove2.me/theorems/94b85852-fe96-508e-978a-9ce7cf1b1e07

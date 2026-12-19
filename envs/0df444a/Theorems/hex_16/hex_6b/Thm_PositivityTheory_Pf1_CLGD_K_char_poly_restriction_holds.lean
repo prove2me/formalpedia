@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_6b.Thm_PositivityTheory_Pf1_CLGD_K_char_poly_restriction_holds
 -- name    : PositivityTheory.Pf1.CLGD.K.char_poly_restriction_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:57.611994+00:00
 -- url     : https://prove2.me/theorems/166bfa1d-f684-5674-baa7-fc703dc1c469

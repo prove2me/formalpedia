@@ -1,0 +1,57 @@
+-- Prove2me | solution 2 for GlobalTheory.InterpolationClosed.kronHolPsi
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-19T06:35:29.763672+00:00
+-- url     : https://prove2.me/submissions/91b23a5d-171e-4388-83cb-8611cc27e5af
+
+import Mathlib
+import Definitions.hex_82.hex_4c.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames
+import Definitions.hex_6b.hex_52.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfB
+import Definitions.hex_e6.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_MeasureStatements
+import Definitions.hex_ac.hex_2b.Def_Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_UnfoldPoincareOnto
+import Definitions.hex_59.hex_75.Def_Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_DetFderivNeZeroOrbit
+import Definitions.hex_5f.hex_35.Def_Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_KronHolPsiOf
+import Definitions.hex_aa.hex_1d.Def_Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_ContinuousOnOfCharts
+import Definitions.hex_0a.hex_62.Def_Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_MeasurableIndicatorOfContOn
+import Definitions.hex_d3.hex_e1.Def_Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_LintegralLtTopOfCutoff
+import Definitions.hex_2c.hex_0d.Def_Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_WeightContDiffOn
+import Definitions.hex_d6.hex_3a.Def_Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_NormBcharMulNfacRmul
+import Definitions.hex_63.hex_b8.Def_Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_VanishOfSimpleZero
+import Definitions.hex_c3.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_StrictMargin
+import Definitions.hex_e0.hex_c2.Def_Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_KronHolPsiInterpInterpC
+import Theorems.hex_03.hex_af.Thm_GlobalTheory_FrameMeasureClosed_measure_statements
+import Theorems.hex_fe.hex_d4.Thm_GlobalTheory_KronAssembly_kronHolPsi_of
+import Theorems.hex_dd.hex_5f.Thm_GlobalTheory_KronMetric_kronMetric
+import Theorems.hex_63.hex_62.Thm_GlobalTheory_KronOff_vanish_off
+import Theorems.hex_56.hex_2a.Thm_GlobalTheory_KronValue_value_and_integrability
+import Theorems.hex_c4.hex_53.Thm_GlobalTheory_NormFactor_nfac_transform
+import Theorems.hex_21.hex_75.Thm_GlobalTheory_OrbitCoord_det_fderiv_ne_zero_orbit
+import Theorems.hex_87.hex_52.Thm_GlobalTheory_kronSolve
+import Theorems.hex_8e.hex_58.Thm_GlobalTheory_vanishAtS_holds
+import Theorems.hex_93.hex_ee.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_IW_kronHolPsi_of
+import Theorems.hex_11.hex_e1.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_vanishAtS_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField ReciprocityTheory.ChartRestriction.G.FD ReciprocityTheory.ChartRestriction.G.AR.Inst ReciprocityTheory.ChartRestriction.G.AR.Up ReciprocityTheory.L2DbarEstimates MeasureTheory Topology
+open scoped ContDiff ENNReal Matrix
+open GlobalTheory GlobalTheory.InterpolationClosed
+variable {E : Type} [Field E] [NumberField E] [IsCMField E]
+namespace GlobalTheory.InterpolationClosed
+theorem _root_.solution : KronHolPsiStatement (E := E) :=
+  GlobalTheory.KronAssembly.kronHolPsi_of
+    GlobalTheory.FrameMeasureClosed.measure_statements.2.2.2
+    (GlobalTheory.OrbitCoord.det_fderiv_ne_zero_orbit GlobalTheory.FrameMeasureClosed.measure_statements.1)
+    (GlobalTheory.KronMetric.kronMetric GlobalTheory.NormFactor.nfac_transform)
+    GlobalTheory.kronSolve
+    (GlobalTheory.KronOff.vanish_off GlobalTheory.FrameMeasureClosed.measure_statements.2.1
+      GlobalTheory.vanishAtS_holds GlobalTheory.NormFactor.nfac_transform)
+    (GlobalTheory.KronValue.value_and_integrability GlobalTheory.vanishAtS_holds)
+end GlobalTheory.InterpolationClosed

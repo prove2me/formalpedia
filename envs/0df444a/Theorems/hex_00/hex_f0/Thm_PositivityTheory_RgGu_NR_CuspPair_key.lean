@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f0.Thm_PositivityTheory_RgGu_NR_CuspPair_key
 -- name    : PositivityTheory.RgGu.NR.CuspPair.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:40:58.277882+00:00
 -- url     : https://prove2.me/theorems/00f08c68-7020-53e5-b133-ea812403cc33

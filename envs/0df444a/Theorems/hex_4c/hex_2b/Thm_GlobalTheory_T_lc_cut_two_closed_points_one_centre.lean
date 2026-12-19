@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_2b.Thm_GlobalTheory_T_lc_cut_two_closed_points_one_centre
 -- name    : GlobalTheory.T.lc_cut_two_closed_points_one_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T02:34:46.093985+00:00
 -- url     : https://prove2.me/theorems/4c2bdf72-05f7-5e5c-a227-562a22f6a816

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f1.Thm_GlobalTheory_ExpTie_numSt_alt
 -- name    : GlobalTheory.ExpTie.numSt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:46:07.541278+00:00
 -- url     : https://prove2.me/theorems/28f1418c-282f-5eaa-b733-3d3b7027b1ac

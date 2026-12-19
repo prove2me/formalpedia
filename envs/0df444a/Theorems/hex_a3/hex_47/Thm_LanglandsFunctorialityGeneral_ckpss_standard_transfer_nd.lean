@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_47.Thm_LanglandsFunctorialityGeneral_ckpss_standard_transfer_nd
 -- name    : LanglandsFunctorialityGeneral.ckpss_standard_transfer_nd
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-06T22:50:23.499669+00:00
 -- url     : https://prove2.me/theorems/a3472b70-8413-5300-9238-a8d958bfe3f1

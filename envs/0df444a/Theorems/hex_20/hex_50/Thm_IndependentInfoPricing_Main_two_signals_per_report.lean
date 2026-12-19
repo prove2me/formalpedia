@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_50.Thm_IndependentInfoPricing_Main_two_signals_per_report
 -- name    : IndependentInfoPricing.Main.two_signals_per_report
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:32:16.530866+00:00
 -- url     : https://prove2.me/theorems/205089a7-3192-4118-92ac-1c7fb5eaff06

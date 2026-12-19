@@ -83973,14 +83973,14 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBasicOpenInteriorContainingToricChartGenerStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HasDefect", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBasicOpenInteriorContainingToricChartGenerStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HasRigidChart", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBasicOpenInteriorContainingToricChartGenerStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBasicOpenInteriorContainingToricChartGener", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twisted_multiplicity_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MultiplicityEqualityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twisted_multiplicity_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MultiplicityEqualityStatementStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twisted_multiplicity_one", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TwistedMultiplicityOne", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twisted_multiplicity_one", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_UnitaryThetaCorrespondenceOfHyp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twisted_multiplicity_one", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twisted_multiplicity_one", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twisted_multiplicity_one", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_DiscreteSpectrumResidualClassification", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twisted_multiplicity_one", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_LocalLanglands_UnitaryThetaCorrespondenceOfHyp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.twisted_multiplicity_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MultiplicityEqualityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twisted_multiplicity_one", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MultiplicityEqualityStatementStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twisted_multiplicity_one", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TwistedMultiplicityOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twisted_multiplicity_one", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_UnitaryThetaCorrespondenceOfHyp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twisted_multiplicity_one", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twisted_multiplicity_one", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twisted_multiplicity_one", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_DiscreteSpectrumResidualClassification", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twisted_multiplicity_one", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_LocalLanglands_UnitaryThetaCorrespondenceOfHyp", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp02_k0153", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp02_k0126", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp02_k0179", "child": "GoldbachSieve", "via": ["solution", "statement"]}

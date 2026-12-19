@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_84.hex_0d.Thm_UpperTheory_V_Z_Tf_GlobalTraceComparison_Asm_ctEx
+-- name    : UpperTheory.V.Z.Tf.GlobalTraceComparison.Asm.ctEx
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-19T01:45:30.828199+00:00
+-- url     : https://prove2.me/theorems/840da3ac-d2ce-5843-b63f-0656f8458f4c
+-- title:
+--   Asm: ct Ex
+-- statement:
+--   The Asm construction uses the ct Ex property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/TraceFormula/GlobalTraceComparison/TraceAsymptotics/CtEx.lean#L11-L15
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/TraceFormula/GlobalTraceComparison/TraceAsymptotics/CtEx.lean#L11-L15
+
+import Definitions.hex_6e.hex_ac.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_TraceAsymptotics_HintConstMul
+import Definitions.hex_ee.hex_c4.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_TraceAsymptotics_HintMulEqConv
+import Definitions.hex_c0.hex_a8.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_TraceAsymptotics_IsHeckeConstMul
+import Definitions.hex_bd.hex_81.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_TraceAsymptotics_CtUnit
+import Definitions.hex_73.hex_92.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_TraceAsymptotics_GlZeroEqOne
+import Definitions.hex_2c.hex_1b.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_TraceAsymptotics_SupportTranslate
+import Definitions.hex_b3.hex_e9.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_TraceAsymptotics_SatSum
+import Definitions.hex_b7.hex_89.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_TraceAsymptotics_DetDiagJ
+import Definitions.hex_67.hex_3c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_TraceAsymptotics_HintSph
+import Definitions.hex_77.hex_6c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_TraceAsymptotics_CtEx
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+theorem UpperTheory.V.Z.Tf.GlobalTraceComparison.Asm.ctEx :
+    UpperTheory.V.Z.Tf.GlobalTraceComparison.Asm.CtEx := by sorry

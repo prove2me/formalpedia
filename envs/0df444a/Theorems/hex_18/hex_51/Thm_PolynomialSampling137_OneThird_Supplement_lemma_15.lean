@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_51.Thm_PolynomialSampling137_OneThird_Supplement_lemma_15
 -- name    : PolynomialSampling137.OneThird.Supplement.lemma_15
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T07:50:58.075081+00:00
 -- url     : https://prove2.me/theorems/18517665-ac6e-48ff-a535-b81c06fa5385

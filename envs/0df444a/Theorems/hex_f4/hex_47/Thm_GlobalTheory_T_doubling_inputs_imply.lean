@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_47.Thm_GlobalTheory_T_doubling_inputs_imply
 -- name    : GlobalTheory.T.doubling_inputs_imply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-19T00:01:09.656414+00:00
 -- url     : https://prove2.me/theorems/f447df81-e763-5451-adf5-75e33b043c9c

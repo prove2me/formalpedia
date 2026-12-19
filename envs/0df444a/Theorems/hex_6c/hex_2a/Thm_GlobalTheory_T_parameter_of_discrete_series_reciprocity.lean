@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_2a.Thm_GlobalTheory_T_parameter_of_discrete_series_reciprocity
 -- name    : GlobalTheory.T.parameter_of_discrete_series_reciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:03:08.228023+00:00
 -- url     : https://prove2.me/theorems/6c2a5eb2-fe52-59db-b361-f98426d4ebc9

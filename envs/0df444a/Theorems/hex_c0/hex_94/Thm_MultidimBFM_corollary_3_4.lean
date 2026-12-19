@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_94.Thm_MultidimBFM_corollary_3_4
 -- name    : MultidimBFM.corollary_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:24:11.38362+00:00
 -- url     : https://prove2.me/theorems/c094eb35-b18c-54d5-84c9-13dea5c092ff

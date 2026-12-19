@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_91.Thm_GlobalTheory_CompanionTheory_BZSwap_swapProd
 -- name    : GlobalTheory.CompanionTheory.BZSwap.swapProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:45:27.722089+00:00
 -- url     : https://prove2.me/theorems/4d913ba2-2d29-5e40-8793-202ac123de20

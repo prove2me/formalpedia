@@ -1,0 +1,1004 @@
+-- Prove2me | solution 1 for UpperTheory.V.Z.InvariantSubmoduleMonicPolynomial.KF.kfin
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-19T02:12:20.660342+00:00
+-- url     : https://prove2.me/submissions/d5bd26f8-0e29-4ad8-977e-ec745ff74588
+
+import Definitions.hex_5b.hex_93.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_InductionEstimates_UnipotentBlockMatrices_UnipotentBlockPairs
+import Definitions.hex_4f.hex_ba.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_InductionEstimates_UnipotentBlockMatrices_ClosureOrbits_FinClosure
+import Definitions.hex_0b.hex_26.Def_Development_AutomorphicArithmetic_Foundations_Convolution_CentreSplitting_FormsIrr
+import Definitions.hex_41.hex_01.Def_Development_AutomorphicArithmetic_Foundations_Convolution_CentreSplitting_ClsBasic
+import Definitions.hex_91.hex_40.Def_GroundTheory_AutomorphicForms_UnitaryAdmissible
+import Definitions.hex_c0.hex_fc.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_InductionEstimates_UnipotentBlockMatrices_ClosureOrbits_OrbitStable
+import Theorems.hex_a7.hex_94.Thm_UpperTheory_V_Z_InvariantSubmoduleMonicPolynomial_KF_rk_mul
+import Theorems.hex_df.hex_7f.Thm_Formalism_FrobeniusOrbits_galEquiv_apply
+import Theorems.hex_6d.hex_fb.Thm_Formalism_GaloisCohomology_scalRep_apply
+import Theorems.hex_05.hex_e2.Thm_Formalism_GradedWeylDivisibility_rowDivL_apply
+import Theorems.hex_56.hex_7a.Thm_Formalism_HC_Frame_iotaInv_iota
+import Theorems.hex_a9.hex_63.Thm_Formalism_HC_Frame_iota_iotaInv
+import Theorems.hex_ac.hex_5c.Thm_Formalism_HC_HostRaw_jOf_coe
+import Theorems.hex_4d.hex_4c.Thm_Formalism_HC_PChar_inv_inv
+import Theorems.hex_7a.hex_33.Thm_Formalism_H_dualEquiv_apply
+import Theorems.hex_c2.hex_30.Thm_Formalism_L2_Host_Frame_iso_coe
+import Theorems.hex_bc.hex_8a.Thm_Formalism_L2_Host_Frame_range
+import Theorems.hex_b9.hex_84.Thm_Formalism_L2_Host_HChar_IsUnitary_inv
+import Theorems.hex_6d.hex_1a.Thm_Formalism_L2_Host_HChar_LevelLe_inv
+import Theorems.hex_9d.hex_77.Thm_Formalism_L2_Host_HChar_TrivOn_inv
+import Theorems.hex_e5.hex_e8.Thm_Formalism_L2_Host_HChar_UnrAt_inv
+import Theorems.hex_a1.hex_e4.Thm_Formalism_L2_Host_algC_coe
+import Theorems.hex_27.hex_00.Thm_Formalism_L2_Host_jOf_coe
+import Theorems.hex_33.hex_e0.Thm_Formalism_L2_Host_restr_apply
+import Theorems.hex_b6.hex_0d.Thm_Formalism_MainNotions_Lnk_Mod_hf
+import Theorems.hex_1c.hex_18.Thm_Formalism_MainNotions_Lnk_Mod_hm
+import Theorems.hex_3e.hex_6d.Thm_Formalism_MainNotions_S_Loc_Pt_cast_blocks
+import Theorems.hex_a5.hex_de.Thm_Formalism_MainNotions_UnusedSlot33_HK_span_le
+import Theorems.hex_38.hex_69.Thm_GlobalTheory_AdelicU_IsModerate_comp
+import Theorems.hex_3c.hex_76.Thm_GlobalTheory_AdelicU_embOverOf_val
+import Theorems.hex_de.hex_5c.Thm_GlobalTheory_AdelicU_heightGL_one
+import Theorems.hex_f1.hex_3d.Thm_GlobalTheory_AdelicU_height_one
+import Theorems.hex_6d.hex_40.Thm_GlobalTheory_AdelicU_infEmb_tmul
+import Theorems.hex_b0.hex_b7.Thm_GlobalTheory_AdelicU_restrictedEquiv_apply
+import Theorems.hex_52.hex_c9.Thm_GlobalTheory_CMVal_coe_latticeSub
+import Theorems.hex_4a.hex_59.Thm_GlobalTheory_CoeffExt_funCoord_apply
+import Theorems.hex_86.hex_a1.Thm_GlobalTheory_CuspRep_CG_hasCentChar_mk
+import Theorems.hex_ee.hex_27.Thm_GlobalTheory_CuspRep_CG_hasSat_mk
+import Theorems.hex_cc.hex_49.Thm_GlobalTheory_CuspRep_CGu_equivChar_symm_val
+import Theorems.hex_ba.hex_59.Thm_GlobalTheory_CuspRep_CGu_equivChar_val
+import Theorems.hex_e2.hex_c2.Thm_GlobalTheory_CuspRep_lie_apply
+import Theorems.hex_38.hex_9f.Thm_GlobalTheory_Doubling_IsKFinite_translate
+import Theorems.hex_5f.hex_2f.Thm_GlobalTheory_Doubling_flatSec_self
+import Theorems.hex_c7.hex_f3.Thm_GlobalTheory_Doubling_unitFin_ideleAtInf
+import Theorems.hex_b6.hex_ae.Thm_GlobalTheory_Doubling_unitFin_ideleAt_self
+import Theorems.hex_34.hex_4b.Thm_GlobalTheory_Doubling_unitInf_ideleAt
+import Theorems.hex_f3.hex_2d.Thm_GlobalTheory_Doubling_unitInf_ideleAtInf_self
+import Theorems.hex_2e.hex_f6.Thm_GlobalTheory_Doubling_val_aOf
+import Theorems.hex_a2.hex_23.Thm_GlobalTheory_Doubling_val_leviOf
+import Theorems.hex_b6.hex_9e.Thm_GlobalTheory_FiniteGL_genericLine_apply
+import Theorems.hex_ac.hex_dd.Thm_GlobalTheory_FiniteGL_mirabInduced_apply
+import Theorems.hex_c5.hex_16.Thm_GlobalTheory_FiniteGL_restrictMirab_apply
+import Theorems.hex_f9.hex_ca.Thm_GlobalTheory_GalOfCusp_compNorm_apply
+import Theorems.hex_0f.hex_8f.Thm_GlobalTheory_Grow_ModGrowthExp_translate
+import Theorems.hex_58.hex_40.Thm_GlobalTheory_Grow_ModGrowth_translate
+import Theorems.hex_d1.hex_e7.Thm_GlobalTheory_HeckeGal_IsLAdicOf_inv
+import Theorems.hex_6f.hex_47.Thm_GlobalTheory_Idele_adelicMulEquiv_mk
+import Theorems.hex_d7.hex_9e.Thm_GlobalTheory_IndefiniteRowSideFullHecke_InvariantRadonFibre_fibreIntegral_mk
+import Theorems.hex_e0.hex_2e.Thm_GlobalTheory_LFun_IsSatVecU_map
+import Theorems.hex_2a.hex_e6.Thm_GlobalTheory_LFun_UnrAt_inv
+import Theorems.hex_9c.hex_35.Thm_GlobalTheory_LFun_val_inv
+import Theorems.hex_58.hex_cd.Thm_GlobalTheory_LFun_val_mul
+import Theorems.hex_c0.hex_3a.Thm_GlobalTheory_LFun_val_one
+import Theorems.hex_29.hex_89.Thm_GlobalTheory_LGrp_checkFun_apply
+import Theorems.hex_c8.hex_ac.Thm_GlobalTheory_LGrp_checkFun_checkFun
+import Theorems.hex_d1.hex_ea.Thm_GlobalTheory_LGrp_lFactor_singleton
+import Theorems.hex_66.hex_1f.Thm_GlobalTheory_LGrp_lFactor_zero
+import Theorems.hex_c1.hex_36.Thm_GlobalTheory_LocGL_msupp_add
+import Theorems.hex_26.hex_bd.Thm_GlobalTheory_LocGL_msupp_singleton
+import Theorems.hex_93.hex_37.Thm_GlobalTheory_LocalLattice_hermPairing_apply
+import Theorems.hex_59.hex_a6.Thm_GlobalTheory_MemLoc_FrobLaws_exists_level
+import Theorems.hex_ee.hex_9a.Thm_GlobalTheory_Mem_Chr_HChar_IsUnitary_inv
+import Theorems.hex_44.hex_2b.Thm_GlobalTheory_Mem_Chr_HChar_LevelLe_inv
+import Theorems.hex_c5.hex_c0.Thm_GlobalTheory_Mem_Chr_HChar_TrivOn_inv
+import Theorems.hex_fa.hex_0b.Thm_GlobalTheory_Mem_Chr_HChar_UnrAt_inv
+import Theorems.hex_2e.hex_ed.Thm_GlobalTheory_Pst_IsPst_finiteDimensional
+import Theorems.hex_94.hex_9f.Thm_GlobalTheory_Pst_actSt_C
+import Theorems.hex_85.hex_d2.Thm_GlobalTheory_Pst_actSt_X
+import Theorems.hex_6d.hex_f5.Thm_GlobalTheory_Pst_monSt_apply
+import Theorems.hex_de.hex_d6.Thm_GlobalTheory_Pst_phiSt_C
+import Theorems.hex_b7.hex_e2.Thm_GlobalTheory_Pst_phiSt_X
+import Theorems.hex_48.hex_68.Thm_GlobalTheory_QuadSymbol_NormIndex_Nm_symm
+import Theorems.hex_fc.hex_7d.Thm_GlobalTheory_RestrMeas_IsHaarProd_map
+import Theorems.hex_7b.hex_f0.Thm_GlobalTheory_RestrMeas_normHaar_self
+import Theorems.hex_97.hex_17.Thm_GlobalTheory_SmGL_IsSmoothChar_comp
+import Theorems.hex_b2.hex_34.Thm_GlobalTheory_SmGL_IsSmoothChar_inv
+import Theorems.hex_27.hex_5c.Thm_GlobalTheory_SmGL_Segment_Linked_symm
+import Theorems.hex_2e.hex_43.Thm_GlobalTheory_SplitHecke_GInt_inv
+import Theorems.hex_e8.hex_aa.Thm_GlobalTheory_WeilDeligne_WD_lpChar_mk
+import Theorems.hex_39.hex_25.Thm_GlobalTheory_WeilDeligne_WD_lpDim_lpSp
+import Theorems.hex_4c.hex_20.Thm_GlobalTheory_WeilDeligne_WD_lpDim_mk
+import Theorems.hex_3c.hex_d9.Thm_GlobalTheory_WeilDeligne_WD_lpDual_mk
+import Theorems.hex_e5.hex_23.Thm_GlobalTheory_WeilDeligne_WD_lpSum_mk
+import Theorems.hex_4e.hex_e9.Thm_GlobalTheory_WeilDeligne_WD_unr_mk
+import Theorems.hex_d3.hex_52.Thm_GlobalTheory_WeilDeligne_coe_qPow
+import Theorems.hex_35.hex_23.Thm_GlobalTheory_WeilDeligne_deg_ineIncl
+import Theorems.hex_d8.hex_27.Thm_GlobalTheory_WeilDeligne_qPow_zero
+import Theorems.hex_c7.hex_c3.Thm_GlobalTheory_WeilDeligne_unrChar_apply
+import Theorems.hex_93.hex_70.Thm_GroundTheory_Automorphic_AdelicGLn_diagonal_apply
+import Theorems.hex_6f.hex_db.Thm_GroundTheory_Automorphic_AdelicGLn_isCompact_integralFiniteGL
+import Theorems.hex_7b.hex_b3.Thm_GroundTheory_Automorphic_ArchWhittakerC_KT_coe_compr_apply
+import Theorems.hex_cf.hex_e5.Thm_GroundTheory_Automorphic_ArchWhittakerC_coe_lE
+import Theorems.hex_5e.hex_59.Thm_GroundTheory_Automorphic_ArchWhittakerC_coe_lEi
+import Theorems.hex_82.hex_e3.Thm_GroundTheory_Automorphic_ArchWhittakerC_coe_lF
+import Theorems.hex_9e.hex_18.Thm_GroundTheory_Automorphic_ArchWhittakerC_coe_lFi
+import Theorems.hex_f1.hex_e0.Thm_GroundTheory_Automorphic_ArchWhittakerC_coe_lH
+import Theorems.hex_d3.hex_36.Thm_GroundTheory_Automorphic_ArchWhittakerC_coe_lHi
+import Theorems.hex_4b.hex_57.Thm_GroundTheory_Automorphic_ArchWhittakerC_coe_lK0
+import Theorems.hex_41.hex_81.Thm_GroundTheory_Automorphic_ArchWhittakerC_coe_lK1
+import Theorems.hex_2c.hex_02.Thm_GroundTheory_Automorphic_ArchWhittakerC_coe_lZ
+import Theorems.hex_84.hex_2f.Thm_GroundTheory_Automorphic_ArchWhittakerC_coe_lZi
+import Theorems.hex_57.hex_46.Thm_GroundTheory_Automorphic_ArchWhittakerC_coe_tC
+import Theorems.hex_47.hex_04.Thm_GroundTheory_Automorphic_ArchWhittaker_coe_compr_apply
+import Theorems.hex_a6.hex_a0.Thm_GroundTheory_Automorphic_ArchWhittaker_wProjL_apply
+import Theorems.hex_eb.hex_91.Thm_GroundTheory_Automorphic_AutomorphicForm_CuspidalAutomorphicRepresentation_carrier_ofIrreducible
+import Theorems.hex_a3.hex_2a.Thm_GroundTheory_Automorphic_AutomorphicForm_CuspidalAutomorphicRepresentation_carrier_ofL2Summand
+import Theorems.hex_2f.hex_28.Thm_GroundTheory_Automorphic_AutomorphicForm_CuspidalAutomorphicRepresentation_carrier_ofSummand
+import Theorems.hex_80.hex_13.Thm_GroundTheory_Automorphic_AutomorphicForm_IsAutomorphicForm_rightTranslate_of_mem_maxCompact
+import Theorems.hex_3e.hex_b8.Thm_GroundTheory_Automorphic_AutomorphicForm_archQuad_zero
+import Theorems.hex_6c.hex_12.Thm_GroundTheory_Automorphic_AutomorphicForm_coe_parGL
+import Theorems.hex_10.hex_5e.Thm_GroundTheory_Automorphic_AutomorphicForm_complexCompM_apply
+import Theorems.hex_9b.hex_4d.Thm_GroundTheory_Automorphic_AutomorphicForm_complexCompM_archMatOfComps
+import Theorems.hex_7f.hex_59.Thm_GroundTheory_Automorphic_AutomorphicForm_complexComp_apply
+import Theorems.hex_78.hex_b6.Thm_GroundTheory_Automorphic_AutomorphicForm_exists_archCartanBasis
+import Theorems.hex_18.hex_fe.Thm_GroundTheory_Automorphic_AutomorphicForm_expG_mem_archCompact_of_skew
+import Theorems.hex_fc.hex_e5.Thm_GroundTheory_Automorphic_AutomorphicForm_finEmb_mem_maxCompact
+import Theorems.hex_79.hex_9c.Thm_GroundTheory_Automorphic_AutomorphicForm_isExpLieAlgebra
+import Theorems.hex_7e.hex_79.Thm_GroundTheory_Automorphic_AutomorphicForm_matHom_apply
+import Theorems.hex_c2.hex_17.Thm_GroundTheory_Automorphic_AutomorphicForm_mat_lieStar
+import Theorems.hex_5c.hex_03.Thm_GroundTheory_Automorphic_AutomorphicForm_mem_archSkew
+import Theorems.hex_ec.hex_33.Thm_GroundTheory_Automorphic_AutomorphicForm_realCompM_apply
+import Theorems.hex_bb.hex_50.Thm_GroundTheory_Automorphic_AutomorphicForm_realCompM_archMatOfComps
+import Theorems.hex_37.hex_21.Thm_GroundTheory_Automorphic_AutomorphicForm_realComp_apply
+import Theorems.hex_98.hex_e4.Thm_GroundTheory_Automorphic_BanachRep_comp_apply
+import Theorems.hex_8a.hex_d6.Thm_GroundTheory_Automorphic_BanachRep_exists_isOpen_forall_eq_of_finiteDimensional
+import Theorems.hex_a6.hex_ac.Thm_GroundTheory_Automorphic_Cartan_dominantEquivDoubleCoset_apply
+import Theorems.hex_08.hex_1d.Thm_GroundTheory_Automorphic_CuspidalProjection_ccStar_apply
+import Theorems.hex_2e.hex_a9.Thm_GroundTheory_Automorphic_CuspidalSpectrum_IsContRep_translate
+import Theorems.hex_9b.hex_3c.Thm_GroundTheory_Automorphic_CuspidalSpectrum_archConv_apply
+import Theorems.hex_79.hex_65.Thm_GroundTheory_Automorphic_CuspidalSpectrum_archGroupEquiv_apply
+import Theorems.hex_fd.hex_a6.Thm_GroundTheory_Automorphic_CuspidalSpectrum_archimedeanProjection_apply
+import Theorems.hex_51.hex_ec.Thm_GroundTheory_Automorphic_CuspidalSpectrum_continuous_finOne
+import Theorems.hex_52.hex_d1.Thm_GroundTheory_Automorphic_CuspidalSpectrum_finAvg_apply
+import Theorems.hex_12.hex_de.Thm_GroundTheory_Automorphic_CuspidalSpectrum_quotFun_mk
+import Theorems.hex_0b.hex_c4.Thm_GroundTheory_Automorphic_CuspidalSpectrum_retractOne_coe
+import Theorems.hex_1a.hex_7d.Thm_GroundTheory_Automorphic_CuspidalSpectrum_truncInfHom_apply
+import Theorems.hex_ac.hex_50.Thm_GroundTheory_Automorphic_FourierWhittaker_IsLastRowUnit_inv
+import Theorems.hex_95.hex_1e.Thm_GroundTheory_Automorphic_FourierWhittaker_coe_blockGL
+import Theorems.hex_aa.hex_be.Thm_GroundTheory_Automorphic_FourierWhittaker_matEquiv_apply
+import Theorems.hex_98.hex_e2.Thm_GroundTheory_Automorphic_GL2Classical_coe_borelGL
+import Theorems.hex_0a.hex_57.Thm_GroundTheory_Automorphic_GL2Classical_coe_heckeCusp
+import Theorems.hex_8b.hex_d5.Thm_GroundTheory_Automorphic_GL2Classical_coe_heckeModular
+import Theorems.hex_20.hex_42.Thm_GroundTheory_Automorphic_GL2Classical_liftEquiv_apply
+import Theorems.hex_7c.hex_cf.Thm_GroundTheory_Automorphic_GL2Classical_liftEquiv_symm_apply
+import Theorems.hex_95.hex_ea.Thm_GroundTheory_Automorphic_GLnLocal_quotientEquivLattice_mk
+import Theorems.hex_80.hex_af.Thm_GroundTheory_Automorphic_HarishChandra_canon_zero
+import Theorems.hex_42.hex_0c.Thm_GroundTheory_Automorphic_HarishChandra_diagExp_apply
+import Theorems.hex_90.hex_86.Thm_GroundTheory_Automorphic_HarishChandra_expand_zero
+import Theorems.hex_24.hex_2e.Thm_GroundTheory_Automorphic_HarishChandra_fischer_zero_left
+import Theorems.hex_4f.hex_4f.Thm_GroundTheory_Automorphic_HarishChandra_fischer_zero_right
+import Theorems.hex_08.hex_45.Thm_GroundTheory_Automorphic_HarishChandra_harishChandraEquiv_apply
+import Theorems.hex_1c.hex_4b.Thm_GroundTheory_Automorphic_HarishChandra_hcEmb_X
+import Theorems.hex_56.hex_36.Thm_GroundTheory_Automorphic_HarishChandra_hcProj0_apply
+import Theorems.hex_5c.hex_ab.Thm_GroundTheory_Automorphic_HarishChandra_iterPd_cons
+import Theorems.hex_e4.hex_c7.Thm_GroundTheory_Automorphic_HarishChandra_iterPd_nil
+import Theorems.hex_eb.hex_ae.Thm_GroundTheory_Automorphic_HarishChandra_pbw_apply
+import Theorems.hex_55.hex_96.Thm_GroundTheory_Automorphic_HarishChandra_word_append
+import Theorems.hex_b2.hex_31.Thm_GroundTheory_Automorphic_HarishChandra_word_cons
+import Theorems.hex_20.hex_57.Thm_GroundTheory_Automorphic_HarishChandra_word_nil
+import Theorems.hex_80.hex_04.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_AdL_apply
+import Theorems.hex_86.hex_49.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_Ad_one
+import Theorems.hex_61.hex_e2.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_coe_Ad
+import Theorems.hex_df.hex_e1.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_coe_bracket
+import Theorems.hex_53.hex_7d.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_coe_dualComp
+import Theorems.hex_0a.hex_b2.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_coe_rightDerivEnd
+import Theorems.hex_52.hex_ca.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_coe_rightTranslateEnd
+import Theorems.hex_ec.hex_67.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_coe_smoothMap
+import Theorems.hex_af.hex_4b.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_coeffLin_apply
+import Theorems.hex_b4.hex_f8.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_derivLie_apply
+import Theorems.hex_e6.hex_d9.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_lieEquiv_apply
+import Theorems.hex_07.hex_52.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_listOp_nil
+import Theorems.hex_af.hex_dc.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_wordSum_nil
+import Theorems.hex_01.hex_35.Thm_GroundTheory_Automorphic_Measures_adUnipotentHom_apply
+import Theorems.hex_8a.hex_3f.Thm_GroundTheory_Automorphic_MultiplicityOne_HasContRep_translate
+import Theorems.hex_e9.hex_a6.Thm_GroundTheory_Automorphic_MultiplicityOne_coe_finProj
+import Theorems.hex_e2.hex_5f.Thm_GroundTheory_Automorphic_MultiplicityOne_coe_levelRep_apply
+import Theorems.hex_9d.hex_eb.Thm_GroundTheory_Automorphic_MultiplicityOne_coe_uOne
+import Theorems.hex_3c.hex_59.Thm_GroundTheory_Automorphic_Reduction_chamberCoords_castSucc
+import Theorems.hex_04.hex_0b.Thm_GroundTheory_Automorphic_Reduction_chamberCoords_last
+import Theorems.hex_14.hex_cc.Thm_GroundTheory_Automorphic_Reduction_coe_blockOneHom
+import Theorems.hex_2d.hex_d9.Thm_GroundTheory_Automorphic_Reduction_coe_diagUnits
+import Theorems.hex_74.hex_aa.Thm_GroundTheory_Automorphic_Reduction_finAt_apply
+import Theorems.hex_a0.hex_32.Thm_GroundTheory_Automorphic_Reduction_finEval_apply
+import Theorems.hex_47.hex_cb.Thm_GroundTheory_Automorphic_Reduction_glNormOneSplitting_symm_apply
+import Theorems.hex_44.hex_41.Thm_GroundTheory_Automorphic_Reduction_infAt_apply
+import Theorems.hex_d1.hex_45.Thm_GroundTheory_Automorphic_Reduction_infEval_apply
+import Theorems.hex_71.hex_28.Thm_GroundTheory_Automorphic_Reduction_maxCompact_le_normOneGL
+import Theorems.hex_a5.hex_26.Thm_GroundTheory_Automorphic_RestrictedProduct_matrixUnitsEquiv_apply
+import Theorems.hex_a1.hex_00.Thm_GroundTheory_Automorphic_RightCosetSpace_quotientKernelC_apply
+import Theorems.hex_e8.hex_2a.Thm_GroundTheory_Automorphic_RightCosetSpace_quotientKernel_mk
+import Theorems.hex_f8.hex_c6.Thm_GroundTheory_Automorphic_RightCosetSpace_rconvCLM_apply
+import Theorems.hex_dc.hex_fb.Thm_GroundTheory_Automorphic_RightCosetSpace_rconvQ_mk
+import Theorems.hex_da.hex_3b.Thm_GroundTheory_Automorphic_RightCosetSpace_rightRegular_apply
+import Theorems.hex_55.hex_b0.Thm_GroundTheory_Automorphic_Sobolev_HasOrder_comp
+import Theorems.hex_9a.hex_48.Thm_GroundTheory_Automorphic_Sobolev_IsLocal_comp
+import Theorems.hex_a5.hex_9a.Thm_GroundTheory_Automorphic_Sobolev_OpBound_comp
+import Theorems.hex_34.hex_1f.Thm_GroundTheory_Automorphic_Sobolev_SobolevSpace_toDistribution_convolutionCLM
+import Theorems.hex_ae.hex_a7.Thm_GroundTheory_Automorphic_Sobolev_SobolevSpace_toDistribution_lineDerivCLM
+import Theorems.hex_ea.hex_2b.Thm_GroundTheory_Automorphic_Sobolev_SobolevSpace_toDistribution_sub
+import Theorems.hex_a4.hex_1b.Thm_GroundTheory_Automorphic_Sobolev_dualEquiv_apply
+import Theorems.hex_38.hex_74.Thm_GroundTheory_Automorphic_UnitaryAdmissible_aeval_laplacian_eq_zero
+import Theorems.hex_6d.hex_41.Thm_GroundTheory_Automorphic_UnitaryAdmissible_exists_casimir_eq_smul
+import Theorems.hex_aa.hex_64.Thm_GroundTheory_Automorphic_UnitaryAdmissible_finiteDimensional_of_eigen
+import Theorems.hex_8e.hex_a2.Thm_GroundTheory_Automorphic_UnitaryAdmissible_lapZ_mem
+import Theorems.hex_62.hex_9f.Thm_GroundTheory_Automorphic_UnitaryAdmissible_sumSq_mem_of_stable
+import Theorems.hex_2d.hex_b0.Thm_GroundTheory_Automorphic_UnitaryRep_IsEquivalent_isIrreducible_iff
+import Theorems.hex_30.hex_da.Thm_GroundTheory_Automorphic_UnitaryRep_IsEquivalent_symm
+import Theorems.hex_f7.hex_5f.Thm_GroundTheory_Automorphic_UnitaryRep_coe_restrict_apply
+import Theorems.hex_72.hex_ec.Thm_GroundTheory_Automorphic_UnitaryRep_directSum_apply
+import Theorems.hex_a7.hex_cc.Thm_GroundTheory_Automorphic_UnitaryRep_exists_isOpen_forall_eq_of_finiteDimensional
+import Theorems.hex_20.hex_43.Thm_GroundTheory_Automorphic_UnitaryRep_inner_map_left
+import Theorems.hex_aa.hex_96.Thm_GroundTheory_Automorphic_UnitaryRep_isIrreducible_iff
+import Theorems.hex_10.hex_8a.Thm_GroundTheory_Automorphic_Whittaker_BiEquivariantSigmaInvariant_inv
+import Theorems.hex_c9.hex_bd.Thm_GroundTheory_Automorphic_Whittaker_coe_pullL
+import Theorems.hex_25.hex_cf.Thm_GroundTheory_Automorphic_Whittaker_sigmaRes_apply
+import Theorems.hex_f1.hex_31.Thm_GroundTheory_Automorphic_Whittaker_transl_apply
+import Theorems.hex_37.hex_7b.Thm_GroundTheory_Automorphic_altSum_zero
+import Theorems.hex_ad.hex_41.Thm_GroundTheory_Automorphic_coe_diagConj
+import Theorems.hex_a2.hex_dd.Thm_GroundTheory_Automorphic_coe_diagonalGL
+import Theorems.hex_4d.hex_d9.Thm_GroundTheory_Automorphic_coe_iwasawaHomeomorph_apply
+import Theorems.hex_c8.hex_50.Thm_GroundTheory_Automorphic_coinvariantsTranslate_mk
+import Theorems.hex_e5.hex_41.Thm_GroundTheory_Automorphic_diagUnipotentHomeomorph_apply
+import Theorems.hex_25.hex_d4.Thm_GroundTheory_Automorphic_frobenius_apply
+import Theorems.hex_50.hex_e5.Thm_GroundTheory_Automorphic_frobenius_symm_apply
+import Theorems.hex_a4.hex_54.Thm_GroundTheory_Automorphic_iwasawaDelta_one
+import Theorems.hex_c5.hex_f3.Thm_GroundTheory_Global_HeckeCharacter_toIdele_diagonal
+import Theorems.hex_b7.hex_a6.Thm_GroundTheory_Global_IdeleClassGroup_ideleModule_mk
+import Theorems.hex_4c.hex_17.Thm_GroundTheory_Global_IdeleGroup_coe_finiteComponent
+import Theorems.hex_00.hex_9b.Thm_GroundTheory_Global_IdeleGroup_coe_finiteEmbedding
+import Theorems.hex_16.hex_4a.Thm_GroundTheory_Global_IdeleGroup_coe_finiteProj
+import Theorems.hex_04.hex_92.Thm_GroundTheory_Global_IdeleGroup_coe_finiteProj_diagonal
+import Theorems.hex_4e.hex_63.Thm_GroundTheory_Global_IdeleGroup_coe_infiniteEmbedding
+import Theorems.hex_f3.hex_08.Thm_GroundTheory_Global_IdeleGroup_coe_infiniteProj
+import Theorems.hex_cb.hex_99.Thm_GroundTheory_Global_IdeleGroup_coe_infiniteProj_diagonal
+import Theorems.hex_c7.hex_30.Thm_GroundTheory_Global_IdeleGroup_coe_standardOpenSubgroupEquiv_symm_apply
+import Theorems.hex_f7.hex_08.Thm_GroundTheory_Global_IdeleGroup_coe_unitsToUnits
+import Theorems.hex_a4.hex_30.Thm_GroundTheory_Global_IdeleGroup_finiteAdeleSingle_apply_self
+import Theorems.hex_68.hex_95.Thm_GroundTheory_Global_IdeleGroup_finiteComponent_finiteUnitsSingle
+import Theorems.hex_01.hex_52.Thm_GroundTheory_Global_IdeleGroup_finiteProj_finiteEmbedding
+import Theorems.hex_32.hex_dd.Thm_GroundTheory_Global_IdeleGroup_finiteProj_infiniteEmbedding
+import Theorems.hex_75.hex_53.Thm_GroundTheory_Global_IdeleGroup_finiteUnitsEquiv_apply
+import Theorems.hex_7d.hex_23.Thm_GroundTheory_Global_IdeleGroup_infiniteProj_finiteEmbedding
+import Theorems.hex_c6.hex_e8.Thm_GroundTheory_Global_IdeleGroup_infiniteProj_infiniteEmbedding
+import Theorems.hex_df.hex_db.Thm_GroundTheory_Global_IdeleGroup_prodRestrictedEquiv_apply_fst
+import Theorems.hex_13.hex_87.Thm_GroundTheory_Global_IdeleGroup_prodRestrictedEquiv_apply_snd
+import Theorems.hex_f4.hex_50.Thm_GroundTheory_Global_IdeleGroup_standardOpenSubgroupEquiv_apply_fst
+import Theorems.hex_00.hex_61.Thm_GroundTheory_Global_IdeleGroup_standardOpenSubgroupEquiv_apply_snd
+import Theorems.hex_2c.hex_27.Thm_GroundTheory_Global_IdeleGroup_toFinite_ofFinite
+import Theorems.hex_be.hex_54.Thm_GroundTheory_Global_IdeleGroup_toInfinite_ofFinite
+import Theorems.hex_d1.hex_8e.Thm_GroundTheory_Global_Modulus_quotientMapCongruenceEquiv_mk
+import Theorems.hex_9b.hex_99.Thm_GroundTheory_Global_Modulus_rayClassGroupEquiv_of_real_eq_univ_mk
+import Theorems.hex_58.hex_1c.Thm_GroundTheory_Global_RestrictedProduct_continuousUnitsEquiv_apply
+import Theorems.hex_f8.hex_84.Thm_GroundTheory_Global_adeleRing_mul_fst
+import Theorems.hex_18.hex_00.Thm_GroundTheory_Global_adeleRing_mul_snd
+import Theorems.hex_91.hex_74.Thm_GroundTheory_Global_coe_circleToUnits
+import Theorems.hex_0c.hex_34.Thm_GroundTheory_Global_coe_finiteSingleUnits
+import Theorems.hex_17.hex_07.Thm_GroundTheory_Global_coe_integerEquivAdicCompletionIntegers
+import Theorems.hex_0d.hex_5b.Thm_GroundTheory_Global_finiteAdeleEval_apply
+import Theorems.hex_e2.hex_48.Thm_GroundTheory_Global_finiteAdeleInr_fst
+import Theorems.hex_ad.hex_96.Thm_GroundTheory_Global_finiteAdeleInr_snd
+import Theorems.hex_05.hex_c8.Thm_GroundTheory_Global_finiteAdeleSingleAdd_apply_self
+import Theorems.hex_f4.hex_5f.Thm_GroundTheory_Global_infiniteAdeleInl_fst
+import Theorems.hex_d3.hex_d5.Thm_GroundTheory_Global_infiniteAdeleInl_snd
+import Theorems.hex_73.hex_db.Thm_GroundTheory_Global_infinitePlaceIncl_snd
+import Theorems.hex_62.hex_08.Thm_GroundTheory_Global_residueFieldEquiv_mk
+import Theorems.hex_d2.hex_83.Thm_GroundTheory_LocalField_coe_homeomorphOfIsAlgebraic
+import Theorems.hex_cd.hex_13.Thm_GroundTheory_LocalField_coe_normUnits
+import Theorems.hex_2d.hex_f7.Thm_GroundTheory_LocalField_modulus_eq_zero
+import Theorems.hex_d6.hex_85.Thm_GroundTheory_LocalField_modulus_one
+import Theorems.hex_b5.hex_fe.Thm_GroundTheory_LocalField_modulus_zero
+import Theorems.hex_70.hex_f9.Thm_GroundTheory_LocalField_ord_zero
+import Theorems.hex_32.hex_4f.Thm_GroundTheory_LocalField_residueAlgEquiv_residue
+import Theorems.hex_59.hex_4d.Thm_GroundTheory_LocalField_selfDual_apply
+import Theorems.hex_18.hex_0b.Thm_GroundTheory_LocalField_unitsEquivResidueProd_fst
+import Theorems.hex_35.hex_67.Thm_GroundTheory_LocalField_unitsEquivResidueProd_symm_apply
+import Theorems.hex_4a.hex_de.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_e_cd4c86133218
+import Theorems.hex_23.hex_10.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_f_95382bea84da
+import Theorems.hex_5e.hex_7e.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_k_8a59f7856bba
+import Theorems.hex_cd.hex_a5.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_m_92f5719d2794
+import Theorems.hex_b6.hex_ed.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_n_ddfb24727e1c
+import Theorems.hex_69.hex_0e.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_order_e93fa31b6760
+import Theorems.hex_71.hex_6c.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_r_6b0f69a7b59a
+import Theorems.hex_b7.hex_d0.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537
+import Theorems.hex_e9.hex_ef.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_t_ec1b9c4ed304
+import Theorems.hex_3c.hex_4d.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_vertexCount_b44560ac9584
+import Theorems.hex_a7.hex_79.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_wittIndex_e86ea14fff7c
+import Theorems.hex_01.hex_0f.Thm_P2M_GroundTheory_Automorphic_AutomorphicForm___centralZ_eq_zero_e7a4279b10fe
+import Theorems.hex_82.hex_4c.Thm_P2M_GroundTheory_Automorphic_AutomorphicForm_gkModuleAF___apply_0fa2faffbe47
+import Theorems.hex_0f.hex_e2.Thm_P2M_GroundTheory_Automorphic_AutomorphicForm_gkModuleAF___apply_16e664742fa4
+import Theorems.hex_90.hex_b7.Thm_P2M_GroundTheory_Automorphic_AutomorphicForm_gkModuleCusp___apply_c87066abd8e3
+import Theorems.hex_5a.hex_3a.Thm_P2M_GroundTheory_Automorphic_AutomorphicForm_gkModuleCusp___apply_e8d47a35f116
+import Theorems.hex_10.hex_f2.Thm_P2M_GroundTheory_Automorphic_AutomorphicForm_gkModule___apply_07c502f74a67
+import Theorems.hex_2f.hex_f6.Thm_P2M_GroundTheory_Automorphic_AutomorphicForm_gkModule___apply_8b9feb6314fb
+import Theorems.hex_4d.hex_36.Thm_P2M_GroundTheory_Automorphic_GL2Classical_gl2Complexify___ee27acbff811
+import Theorems.hex_22.hex_07.Thm_P2M_GroundTheory_Automorphic_IsExpLieAlgebra_gkModule___apply_5d0ada4687d5
+import Theorems.hex_44.hex_1d.Thm_P2M_GroundTheory_Automorphic_IsExpLieAlgebra_gkModule___apply_af7e43e2c7fe
+import Theorems.hex_4f.hex_fd.Thm_P2M_GroundTheory_Automorphic_IsExpLieAlgebra_rightUAction___d9062316eb7b
+import Theorems.hex_59.hex_ff.Thm_P2M_GroundTheory_Automorphic_IsExpLieAlgebra_uAction___195cbae0e32a
+import Theorems.hex_e4.hex_dd.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_add
+import Theorems.hex_42.hex_b8.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_cc
+import Theorems.hex_fd.hex_07.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_eq_zero
+import Theorems.hex_6f.hex_10.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_intCast
+import Theorems.hex_cb.hex_3e.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_inv
+import Theorems.hex_6c.hex_e1.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_mul
+import Theorems.hex_88.hex_d7.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_natCast
+import Theorems.hex_b2.hex_3f.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_neg
+import Theorems.hex_dd.hex_5b.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_one
+import Theorems.hex_c7.hex_78.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_sub
+import Theorems.hex_1d.hex_5e.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_zero
+import Theorems.hex_55.hex_af.Thm_ReciprocityTheory_L2DbarEstimates_CkR_comp
+import Theorems.hex_02.hex_ef.Thm_ReciprocityTheory_L2DbarEstimates_Ck_d
+import Theorems.hex_fd.hex_89.Thm_ReciprocityTheory_L2DbarEstimates_SmoothR_comp
+import Theorems.hex_17.hex_5b.Thm_Reformulated_AutPerF_AinfInv_liftFracWitt_algebraMap
+import Theorems.hex_6e.hex_fa.Thm_Reformulated_AutPerF_Ainf_ofWitt_teichmuller
+import Theorems.hex_cd.hex_fd.Thm_Reformulated_AutPerF_Ainf_theta_xi
+import Theorems.hex_30.hex_e8.Thm_Reformulated_AutPerF_BcrisPlus_liftFracWitt_algebraMap
+import Theorems.hex_aa.hex_eb.Thm_Reformulated_AutPerF_BcrisPlus_theta_algebraMap
+import Theorems.hex_a8.hex_6a.Thm_Reformulated_AutPerF_Bcris_logTeich_one
+import Theorems.hex_cc.hex_11.Thm_Reformulated_AutPerF_Bcris_toBdR_algebraMap_padic
+import Theorems.hex_b8.hex_3c.Thm_Reformulated_AutPerF_BdRPlus_mapEquiv_apply
+import Theorems.hex_ec.hex_21.Thm_Reformulated_AutPerF_BdRPlus_thetaC_wittSection
+import Theorems.hex_c9.hex_36.Thm_Reformulated_AutPerF_BdR_map_algebraMap
+import Theorems.hex_24.hex_3f.Thm_Reformulated_AutPerF_BdR_map_algebraMap_padic
+import Theorems.hex_66.hex_ea.Thm_Reformulated_AutPerF_BdR_map_refl
+import Theorems.hex_54.hex_a7.Thm_Reformulated_AutPerF_Bst_frob_algebraMap
+import Theorems.hex_4b.hex_33.Thm_Reformulated_AutPerF_Bst_frob_algebraMap_padic
+import Theorems.hex_a9.hex_03.Thm_Reformulated_AutPerF_Bst_frob_logFlat
+import Theorems.hex_b9.hex_38.Thm_Reformulated_AutPerF_Bst_map_algebraMap
+import Theorems.hex_b2.hex_9e.Thm_Reformulated_AutPerF_Bst_map_algebraMap_padic
+import Theorems.hex_7c.hex_95.Thm_Reformulated_AutPerF_Bst_map_id
+import Theorems.hex_00.hex_38.Thm_Reformulated_AutPerF_Bst_map_logFlat
+import Theorems.hex_51.hex_36.Thm_Reformulated_AutPerF_Bst_monodromy_algebraMap
+import Theorems.hex_32.hex_c0.Thm_Reformulated_AutPerF_Bst_monodromy_logFlat
+import Theorems.hex_81.hex_a5.Thm_Reformulated_AutPerF_Bst_monodromy_u
+import Theorems.hex_a7.hex_f0.Thm_Reformulated_AutPerF_Bst_polynomialEquiv_C
+import Theorems.hex_93.hex_32.Thm_Reformulated_AutPerF_Bst_polynomialEquiv_X
+import Theorems.hex_1c.hex_d6.Thm_Reformulated_AutPerF_Bst_toBdR_algebraMap
+import Theorems.hex_9e.hex_63.Thm_Reformulated_AutPerF_Bst_toBdR_algebraMap_padic
+import Theorems.hex_1b.hex_8b.Thm_Reformulated_AutPerF_Bst_toBdR_logFlat
+import Theorems.hex_2e.hex_0c.Thm_Reformulated_AutPerF_OCK_coe_ofInteger
+import Theorems.hex_b4.hex_18.Thm_Reformulated_AutPerF_PFlat_div_self
+import Theorems.hex_e4.hex_d8.Thm_Reformulated_AutPerF_PFlat_twist_div
+import Theorems.hex_e5.hex_ba.Thm_Reformulated_AutPerF_PFlat_twist_div_self
+import Theorems.hex_c4.hex_d8.Thm_Reformulated_AutPerF_awayMap_algebraMap
+import Theorems.hex_31.hex_43.Thm_Reformulated_AutPerF_fracWittLift_algebraMap
+import Theorems.hex_0e.hex_48.Thm_Reformulated_AutPerF_thetaC_algClToBdRPlus
+import Theorems.hex_b5.hex_a0.Thm_Reformulated_AutPerF_thetaC_padicAlgClToBdRPlus
+import Theorems.hex_a1.hex_9b.Thm_Reformulated_TransposeInverseTheory_coe_transposeInv
+import Theorems.hex_69.hex_6f.Thm_Reformulated_TransposeInverseTheory_transposeInv_symm
+import Theorems.hex_3a.hex_fb.Thm_Reformulated_TransposeInverseTheory_transposeInv_transposeInv
+import Theorems.hex_8b.hex_f8.Thm_UpperTheory_ConvolutionTheory_Dp_clsBasic
+import Theorems.hex_78.hex_75.Thm_UpperTheory_ConvolutionTheory_Dp_formsIrr
+import Theorems.hex_3d.hex_7a.Thm_UpperTheory_V_Cm_coe_grpEq
+import Theorems.hex_a6.hex_1a.Thm_UpperTheory_V_Cm_coe_lieEq
+import Theorems.hex_d5.hex_0c.Thm_UpperTheory_V_Cm_coe_smEq
+import Theorems.hex_79.hex_4b.Thm_UpperTheory_V_Cm_coe_smEq_symm
+import Theorems.hex_43.hex_77.Thm_UpperTheory_V_Fb_coe_grpEq
+import Theorems.hex_2e.hex_bc.Thm_UpperTheory_V_Fb_coe_lieEq
+import Theorems.hex_1b.hex_6f.Thm_UpperTheory_V_Fb_coe_smEq
+import Theorems.hex_2f.hex_12.Thm_UpperTheory_V_Fb_coe_smEq_symm
+import Theorems.hex_62.hex_43.Thm_UpperTheory_V_TR_expU_val
+import Theorems.hex_e5.hex_32.Thm_UpperTheory_V_ThmBab_a
+import Theorems.hex_00.hex_09.Thm_UpperTheory_V_ThmBab_b
+import Theorems.hex_70.hex_19.Thm_UpperTheory_V_Z_InvariantSubmoduleMonicPolynomial_exists_monic_aeval_mem
+import Theorems.hex_04.hex_2f.Thm_UpperTheory_V_Z_InvariantSubmoduleMonicPolynomial_mem_of_mem_closure_of_finite
+import Theorems.hex_d9.hex_f7.Thm_UpperTheory_V_Z_InvariantSubmoduleMonicPolynomial_orth_stable
+import Mathlib
+import Definitions.hex_7a.hex_7b.Def_GroundTheory_AutomorphicForms_CuspidalDiscreteness_CuspFormsSiegel
+import Definitions.hex_50.hex_76.Def_GroundTheory_AutomorphicForms_CuspidalDiscreteness_CuspCompact
+import Definitions.hex_d1.hex_25.Def_GroundTheory_AutomorphicForms_CuspidalDiscreteness_CuspFormsDecay
+import Theorems.hex_ad.hex_dc.Thm_GroundTheory_Automorphic_CuspidalSpectrum_coeFn_cuspToL2
+import Theorems.hex_f7.hex_35.Thm_GroundTheory_Automorphic_RightCosetSpace_coeFn_rightTranslate
+import Theorems.hex_b6.hex_62.Thm_GroundTheory_Automorphic_RightCosetSpace_measurePreserving_rightMul
+import Theorems.hex_dc.hex_76.Thm_GroundTheory_Automorphic_UnitaryRep_IsEquivalent_trans
+import Theorems.hex_14.hex_da.Thm_GroundTheory_Global_IdeleClassGroup_mk_surjective
+
+/- Private copy of GroundTheory.Automorphic.CuspidalSpectrum.coe_cuspRep_apply with its own proof. -/
+section
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Topology Filter Set MeasureTheory
+open scoped NumberField.AdeleRing ENNReal
+open GroundTheory GroundTheory.Automorphic
+noncomputable section
+open GroundTheory.Automorphic.CuspidalSpectrum
+open AutomorphicForm RightCosetSpace
+variable {K : Type*} [Field K] [NumberField K] {n : ℕ}
+local notation "Γ₁" => Reduction.rationalGLOne K n
+variable (μ : Measure (Reduction.normOneGL K n)) [μ.IsHaarMeasure]
+namespace GroundTheory.Automorphic.CuspidalSpectrum
+private theorem _root_.GroundTheory.Automorphic.CuspidalSpectrum.coe_cuspRep_apply (g : Reduction.normOneGL K n) (v : cuspidalL2 μ) :
+    ((cuspRep μ g v : cuspidalL2 μ) : Lp ℂ 2 (quotientMeasure Γ₁ μ)) =
+      RightCosetSpace.rightTranslate Γ₁ μ g (v : Lp ℂ 2 (quotientMeasure Γ₁ μ)) := rfl
+end GroundTheory.Automorphic.CuspidalSpectrum
+end
+end
+
+/- Private copy of GroundTheory.Automorphic.CuspidalSpectrum.cuspToL2_rightTranslate with its own proof. -/
+section
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Topology Filter Set MeasureTheory
+open scoped NumberField.AdeleRing ENNReal
+open GroundTheory GroundTheory.Automorphic
+noncomputable section
+open GroundTheory.Automorphic.CuspidalSpectrum
+open AutomorphicForm RightCosetSpace
+variable {K : Type*} [Field K] [NumberField K] {n : ℕ}
+local notation "Γ₁" => Reduction.rationalGLOne K n
+variable (μ : Measure (Reduction.normOneGL K n)) [μ.IsHaarMeasure]
+namespace GroundTheory.Automorphic.CuspidalSpectrum
+private theorem _root_.GroundTheory.Automorphic.CuspidalSpectrum.cuspToL2_rightTranslate (g : Reduction.normOneGL K n) (φ ψ : cuspForms K n)
+    (hψ : (ψ : AdelicGLn.AdelicGL K n → ℂ) =
+      Automorphic.rightTranslate (g : AdelicGLn.AdelicGL K n) (φ : AdelicGLn.AdelicGL K n → ℂ)) :
+    cuspToL2 μ ψ = cuspRep μ g (cuspToL2 μ φ) := by
+  refine Subtype.ext ?_
+  rw [coe_cuspRep_apply]
+  have h1 := (measurePreserving_rightMul μ g).quasiMeasurePreserving.ae_eq (coeFn_cuspToL2 μ φ)
+  have h2 : cuspQuot ψ.2.1.isLeftInvariant =
+      fun q => cuspQuot φ.2.1.isLeftInvariant (rightMul Γ₁ g q) := by
+    funext q
+    obtain ⟨y, rfl⟩ := mk_surjective Γ₁ q
+    rw [rightMul_mk, cuspQuot_mk, cuspQuot_mk, hψ]
+    rfl
+  refine Lp.ext ((coeFn_cuspToL2 μ ψ).trans ?_)
+  rw [h2]
+  exact h1.symm.trans (coeFn_rightTranslate Γ₁ μ g _).symm
+end GroundTheory.Automorphic.CuspidalSpectrum
+end
+end
+
+/- Private copy of GroundTheory.Automorphic.CuspidalSpectrum.finiteDimensional_span_cuspRep_maxCompact with its own proof. -/
+section
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Topology Filter Set MeasureTheory
+open scoped NumberField.AdeleRing ENNReal
+open GroundTheory GroundTheory.Automorphic
+noncomputable section
+open GroundTheory.Automorphic.CuspidalSpectrum
+open AutomorphicForm RightCosetSpace
+variable {K : Type*} [Field K] [NumberField K] {n : ℕ}
+local notation "Γ₁" => Reduction.rationalGLOne K n
+variable (μ : Measure (Reduction.normOneGL K n)) [μ.IsHaarMeasure]
+namespace GroundTheory.Automorphic.CuspidalSpectrum
+private theorem _root_.GroundTheory.Automorphic.CuspidalSpectrum.finiteDimensional_span_cuspRep_maxCompact (φ : cuspForms K n) :
+    FiniteDimensional ℂ (Submodule.span ℂ (Set.range fun k :
+      (Reduction.maxCompact : Subgroup (AdelicGLn.AdelicGL K n)) =>
+        cuspRep μ ⟨k, Reduction.maxCompact_le_normOneGL k.2⟩ (cuspToL2 μ φ))) := by
+  have hmem : ∀ k : (Reduction.maxCompact : Subgroup (AdelicGLn.AdelicGL K n)),
+      Automorphic.rightTranslate (k : AdelicGLn.AdelicGL K n) (φ : AdelicGLn.AdelicGL K n → ℂ) ∈
+        cuspForms K n :=
+    fun k => ⟨φ.2.1.rightTranslate_of_mem_maxCompact k.2, φ.2.2.translate _⟩
+  have hmap : (Submodule.span ℂ (Set.range fun k => (⟨_, hmem k⟩ : cuspForms K n))).map
+      (cuspForms K n).subtype =
+      Submodule.span ℂ (Set.range fun k : (Reduction.maxCompact : Subgroup (AdelicGLn.AdelicGL K n)) =>
+        Automorphic.rightTranslate (k : AdelicGLn.AdelicGL K n) (φ : AdelicGLn.AdelicGL K n → ℂ)) := by
+    rw [Submodule.map_span, ← Set.range_comp]
+    congr 1
+  have hfd : FiniteDimensional ℂ ((Submodule.span ℂ (Set.range fun k =>
+      (⟨_, hmem k⟩ : cuspForms K n))).map (cuspForms K n).subtype) := by
+    rw [hmap]
+    exact φ.2.1.isKFinite
+  have hW : FiniteDimensional ℂ (Submodule.span ℂ (Set.range fun k =>
+      (⟨_, hmem k⟩ : cuspForms K n))) :=
+    LinearEquiv.finiteDimensional
+      (Submodule.equivMapOfInjective _ (cuspForms K n).injective_subtype _).symm
+  have hle : Submodule.span ℂ (Set.range fun k :
+      (Reduction.maxCompact : Subgroup (AdelicGLn.AdelicGL K n)) =>
+        cuspRep μ ⟨k, Reduction.maxCompact_le_normOneGL k.2⟩ (cuspToL2 μ φ)) ≤
+      (Submodule.span ℂ (Set.range fun k => (⟨_, hmem k⟩ : cuspForms K n))).map (cuspToL2 μ) := by
+    refine Submodule.span_le.2 ?_
+    rintro _ ⟨k, rfl⟩
+    exact ⟨⟨_, hmem k⟩, Submodule.subset_span ⟨k, rfl⟩,
+      cuspToL2_rightTranslate μ ⟨k, Reduction.maxCompact_le_normOneGL k.2⟩ φ ⟨_, hmem k⟩ rfl⟩
+  exact Submodule.finiteDimensional_of_le hle
+end GroundTheory.Automorphic.CuspidalSpectrum
+end
+end
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] Formalism.FrobeniusOrbits.galEquiv_apply
+attribute [local simp] Formalism.GaloisCohomology.scalRep_apply
+attribute [local simp] Formalism.GradedWeylDivisibility.rowDivL_apply
+attribute [local simp] Formalism.H.dualEquiv_apply
+attribute [local simp] Formalism.HC.Frame.iotaInv_iota
+attribute [local simp] Formalism.HC.Frame.iota_iotaInv
+attribute [local simp] Formalism.HC.HostRaw.jOf_coe
+attribute [local simp] Formalism.L2.Host.Frame.iso_coe
+attribute [local simp] Formalism.L2.Host.algC_coe
+attribute [local simp] Formalism.L2.Host.jOf_coe
+attribute [local simp] Formalism.L2.Host.restr_apply
+attribute [local simp] Formalism.MainNotions.S.Loc.Pt.cast_blocks
+attribute [local simp] GlobalTheory.AdelicU.embOverOf_val
+attribute [local simp] GlobalTheory.AdelicU.heightGL_one
+attribute [local simp] GlobalTheory.AdelicU.height_one
+attribute [local simp] GlobalTheory.AdelicU.infEmb_tmul
+attribute [local simp] GlobalTheory.AdelicU.restrictedEquiv_apply
+attribute [local simp] GlobalTheory.CMVal.coe_latticeSub
+attribute [local simp] GlobalTheory.CoeffExt.funCoord_apply
+attribute [local simp] GlobalTheory.CuspRep.CG.hasCentChar_mk
+attribute [local simp] GlobalTheory.CuspRep.CG.hasSat_mk
+attribute [local simp] GlobalTheory.CuspRep.CGu.equivChar_symm_val
+attribute [local simp] GlobalTheory.CuspRep.CGu.equivChar_val
+attribute [local simp] GlobalTheory.CuspRep.lie_apply
+attribute [local simp] GlobalTheory.Doubling.flatSec_self
+attribute [local simp] GlobalTheory.Doubling.unitFin_ideleAtInf
+attribute [local simp] GlobalTheory.Doubling.unitFin_ideleAt_self
+attribute [local simp] GlobalTheory.Doubling.unitInf_ideleAt
+attribute [local simp] GlobalTheory.Doubling.unitInf_ideleAtInf_self
+attribute [local simp] GlobalTheory.Doubling.val_aOf
+attribute [local simp] GlobalTheory.Doubling.val_leviOf
+attribute [local simp] GlobalTheory.FiniteGL.genericLine_apply
+attribute [local simp] GlobalTheory.FiniteGL.mirabInduced_apply
+attribute [local simp] GlobalTheory.FiniteGL.restrictMirab_apply
+attribute [local simp] GlobalTheory.GalOfCusp.compNorm_apply
+attribute [local simp] GlobalTheory.Idele.adelicMulEquiv_mk
+attribute [local simp] GlobalTheory.IndefiniteRowSideFullHecke.InvariantRadonFibre.fibreIntegral_mk
+attribute [local simp] GlobalTheory.LFun.val_inv
+attribute [local simp] GlobalTheory.LFun.val_mul
+attribute [local simp] GlobalTheory.LFun.val_one
+attribute [local simp] GlobalTheory.LGrp.checkFun_apply
+attribute [local simp] GlobalTheory.LGrp.checkFun_checkFun
+attribute [local simp] GlobalTheory.LGrp.lFactor_singleton
+attribute [local simp] GlobalTheory.LGrp.lFactor_zero
+attribute [local simp] GlobalTheory.LocGL.msupp_add
+attribute [local simp] GlobalTheory.LocGL.msupp_singleton
+attribute [local simp] GlobalTheory.LocalLattice.hermPairing_apply
+attribute [local simp] GlobalTheory.Pst.actSt_C
+attribute [local simp] GlobalTheory.Pst.actSt_X
+attribute [local simp] GlobalTheory.Pst.monSt_apply
+attribute [local simp] GlobalTheory.Pst.phiSt_C
+attribute [local simp] GlobalTheory.Pst.phiSt_X
+attribute [local simp] GlobalTheory.RestrMeas.normHaar_self
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpChar_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpDim_lpSp
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpDim_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpDual_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpSum_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.unr_mk
+attribute [local simp] GlobalTheory.WeilDeligne.coe_qPow
+attribute [local simp] GlobalTheory.WeilDeligne.deg_ineIncl
+attribute [local simp] GlobalTheory.WeilDeligne.qPow_zero
+attribute [local simp] GlobalTheory.WeilDeligne.unrChar_apply
+attribute [local simp] GroundTheory.Automorphic.AdelicGLn.diagonal_apply
+attribute [local simp] GroundTheory.Automorphic.ArchWhittaker.coe_compr_apply
+attribute [local simp] GroundTheory.Automorphic.ArchWhittaker.wProjL_apply
+attribute [local simp] GroundTheory.Automorphic.ArchWhittakerC.KT.coe_compr_apply
+attribute [local simp] GroundTheory.Automorphic.ArchWhittakerC.coe_lE
+attribute [local simp] GroundTheory.Automorphic.ArchWhittakerC.coe_lEi
+attribute [local simp] GroundTheory.Automorphic.ArchWhittakerC.coe_lF
+attribute [local simp] GroundTheory.Automorphic.ArchWhittakerC.coe_lFi
+attribute [local simp] GroundTheory.Automorphic.ArchWhittakerC.coe_lH
+attribute [local simp] GroundTheory.Automorphic.ArchWhittakerC.coe_lHi
+attribute [local simp] GroundTheory.Automorphic.ArchWhittakerC.coe_lK0
+attribute [local simp] GroundTheory.Automorphic.ArchWhittakerC.coe_lK1
+attribute [local simp] GroundTheory.Automorphic.ArchWhittakerC.coe_lZ
+attribute [local simp] GroundTheory.Automorphic.ArchWhittakerC.coe_lZi
+attribute [local simp] GroundTheory.Automorphic.ArchWhittakerC.coe_tC
+attribute [local simp] GroundTheory.Automorphic.AutomorphicForm.CuspidalAutomorphicRepresentation.carrier_ofIrreducible
+attribute [local simp] GroundTheory.Automorphic.AutomorphicForm.CuspidalAutomorphicRepresentation.carrier_ofL2Summand
+attribute [local simp] GroundTheory.Automorphic.AutomorphicForm.CuspidalAutomorphicRepresentation.carrier_ofSummand
+attribute [local simp] GroundTheory.Automorphic.AutomorphicForm.archQuad_zero
+attribute [local simp] GroundTheory.Automorphic.AutomorphicForm.coe_parGL
+attribute [local simp] GroundTheory.Automorphic.AutomorphicForm.complexCompM_apply
+attribute [local simp] GroundTheory.Automorphic.AutomorphicForm.complexCompM_archMatOfComps
+attribute [local simp] GroundTheory.Automorphic.AutomorphicForm.complexComp_apply
+attribute [local simp] GroundTheory.Automorphic.AutomorphicForm.matHom_apply
+attribute [local simp] GroundTheory.Automorphic.AutomorphicForm.mat_lieStar
+attribute [local simp] GroundTheory.Automorphic.AutomorphicForm.realCompM_apply
+attribute [local simp] GroundTheory.Automorphic.AutomorphicForm.realCompM_archMatOfComps
+attribute [local simp] GroundTheory.Automorphic.AutomorphicForm.realComp_apply
+attribute [local simp] GroundTheory.Automorphic.BanachRep.comp_apply
+attribute [local simp] GroundTheory.Automorphic.Cartan.dominantEquivDoubleCoset_apply
+attribute [local simp] GroundTheory.Automorphic.CuspidalProjection.ccStar_apply
+attribute [local simp] GroundTheory.Automorphic.CuspidalSpectrum.archConv_apply
+attribute [local simp] GroundTheory.Automorphic.CuspidalSpectrum.archGroupEquiv_apply
+attribute [local simp] GroundTheory.Automorphic.CuspidalSpectrum.archimedeanProjection_apply
+attribute [local simp] GroundTheory.Automorphic.CuspidalSpectrum.finAvg_apply
+attribute [local simp] GroundTheory.Automorphic.CuspidalSpectrum.quotFun_mk
+attribute [local simp] GroundTheory.Automorphic.CuspidalSpectrum.truncInfHom_apply
+attribute [local simp] GroundTheory.Automorphic.FourierWhittaker.coe_blockGL
+attribute [local simp] GroundTheory.Automorphic.FourierWhittaker.matEquiv_apply
+attribute [local simp] GroundTheory.Automorphic.GL2Classical.coe_borelGL
+attribute [local simp] GroundTheory.Automorphic.GL2Classical.coe_heckeCusp
+attribute [local simp] GroundTheory.Automorphic.GL2Classical.coe_heckeModular
+attribute [local simp] GroundTheory.Automorphic.GL2Classical.liftEquiv_apply
+attribute [local simp] GroundTheory.Automorphic.GL2Classical.liftEquiv_symm_apply
+attribute [local simp] GroundTheory.Automorphic.GLnLocal.quotientEquivLattice_mk
+attribute [local simp] GroundTheory.Automorphic.HarishChandra.canon_zero
+attribute [local simp] GroundTheory.Automorphic.HarishChandra.diagExp_apply
+attribute [local simp] GroundTheory.Automorphic.HarishChandra.expand_zero
+attribute [local simp] GroundTheory.Automorphic.HarishChandra.fischer_zero_left
+attribute [local simp] GroundTheory.Automorphic.HarishChandra.fischer_zero_right
+attribute [local simp] GroundTheory.Automorphic.HarishChandra.harishChandraEquiv_apply
+attribute [local simp] GroundTheory.Automorphic.HarishChandra.hcEmb_X
+attribute [local simp] GroundTheory.Automorphic.HarishChandra.hcProj0_apply
+attribute [local simp] GroundTheory.Automorphic.HarishChandra.iterPd_cons
+attribute [local simp] GroundTheory.Automorphic.HarishChandra.iterPd_nil
+attribute [local simp] GroundTheory.Automorphic.HarishChandra.pbw_apply
+attribute [local simp] GroundTheory.Automorphic.HarishChandra.word_append
+attribute [local simp] GroundTheory.Automorphic.HarishChandra.word_cons
+attribute [local simp] GroundTheory.Automorphic.HarishChandra.word_nil
+attribute [local simp] GroundTheory.Automorphic.IsExpLieAlgebra.AdL_apply
+attribute [local simp] GroundTheory.Automorphic.IsExpLieAlgebra.Ad_one
+attribute [local simp] GroundTheory.Automorphic.IsExpLieAlgebra.coe_Ad
+attribute [local simp] GroundTheory.Automorphic.IsExpLieAlgebra.coe_bracket
+attribute [local simp] GroundTheory.Automorphic.IsExpLieAlgebra.coe_dualComp
+attribute [local simp] GroundTheory.Automorphic.IsExpLieAlgebra.coe_rightDerivEnd
+attribute [local simp] GroundTheory.Automorphic.IsExpLieAlgebra.coe_rightTranslateEnd
+attribute [local simp] GroundTheory.Automorphic.IsExpLieAlgebra.coe_smoothMap
+attribute [local simp] GroundTheory.Automorphic.IsExpLieAlgebra.coeffLin_apply
+attribute [local simp] GroundTheory.Automorphic.IsExpLieAlgebra.derivLie_apply
+attribute [local simp] GroundTheory.Automorphic.IsExpLieAlgebra.lieEquiv_apply
+attribute [local simp] GroundTheory.Automorphic.IsExpLieAlgebra.listOp_nil
+attribute [local simp] GroundTheory.Automorphic.IsExpLieAlgebra.wordSum_nil
+attribute [local simp] GroundTheory.Automorphic.Measures.adUnipotentHom_apply
+attribute [local simp] GroundTheory.Automorphic.MultiplicityOne.coe_finProj
+attribute [local simp] GroundTheory.Automorphic.MultiplicityOne.coe_levelRep_apply
+attribute [local simp] GroundTheory.Automorphic.MultiplicityOne.coe_uOne
+attribute [local simp] GroundTheory.Automorphic.Reduction.chamberCoords_castSucc
+attribute [local simp] GroundTheory.Automorphic.Reduction.chamberCoords_last
+attribute [local simp] GroundTheory.Automorphic.Reduction.coe_blockOneHom
+attribute [local simp] GroundTheory.Automorphic.Reduction.coe_diagUnits
+attribute [local simp] GroundTheory.Automorphic.Reduction.finAt_apply
+attribute [local simp] GroundTheory.Automorphic.Reduction.finEval_apply
+attribute [local simp] GroundTheory.Automorphic.Reduction.glNormOneSplitting_symm_apply
+attribute [local simp] GroundTheory.Automorphic.Reduction.infAt_apply
+attribute [local simp] GroundTheory.Automorphic.Reduction.infEval_apply
+attribute [local simp] GroundTheory.Automorphic.RestrictedProduct.matrixUnitsEquiv_apply
+attribute [local simp] GroundTheory.Automorphic.RightCosetSpace.quotientKernelC_apply
+attribute [local simp] GroundTheory.Automorphic.RightCosetSpace.quotientKernel_mk
+attribute [local simp] GroundTheory.Automorphic.RightCosetSpace.rconvCLM_apply
+attribute [local simp] GroundTheory.Automorphic.RightCosetSpace.rconvQ_mk
+attribute [local simp] GroundTheory.Automorphic.RightCosetSpace.rightRegular_apply
+attribute [local simp] GroundTheory.Automorphic.Sobolev.SobolevSpace.toDistribution_convolutionCLM
+attribute [local simp] GroundTheory.Automorphic.Sobolev.SobolevSpace.toDistribution_lineDerivCLM
+attribute [local simp] GroundTheory.Automorphic.Sobolev.SobolevSpace.toDistribution_sub
+attribute [local simp] GroundTheory.Automorphic.Sobolev.dualEquiv_apply
+attribute [local simp] GroundTheory.Automorphic.UnitaryRep.coe_restrict_apply
+attribute [local simp] GroundTheory.Automorphic.UnitaryRep.directSum_apply
+attribute [local simp] GroundTheory.Automorphic.Whittaker.coe_pullL
+attribute [local simp] GroundTheory.Automorphic.Whittaker.sigmaRes_apply
+attribute [local simp] GroundTheory.Automorphic.Whittaker.transl_apply
+attribute [local simp] GroundTheory.Automorphic.altSum_zero
+attribute [local simp] GroundTheory.Automorphic.coe_diagConj
+attribute [local simp] GroundTheory.Automorphic.coe_diagonalGL
+attribute [local simp] GroundTheory.Automorphic.coe_iwasawaHomeomorph_apply
+attribute [local simp] GroundTheory.Automorphic.coinvariantsTranslate_mk
+attribute [local simp] GroundTheory.Automorphic.diagUnipotentHomeomorph_apply
+attribute [local simp] GroundTheory.Automorphic.frobenius_apply
+attribute [local simp] GroundTheory.Automorphic.frobenius_symm_apply
+attribute [local simp] GroundTheory.Automorphic.iwasawaDelta_one
+attribute [local simp] GroundTheory.Global.HeckeCharacter.toIdele_diagonal
+attribute [local simp] GroundTheory.Global.IdeleClassGroup.ideleModule_mk
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_finiteComponent
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_finiteEmbedding
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_finiteProj
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_finiteProj_diagonal
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_infiniteEmbedding
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_infiniteProj
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_infiniteProj_diagonal
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_standardOpenSubgroupEquiv_symm_apply
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_unitsToUnits
+attribute [local simp] GroundTheory.Global.IdeleGroup.finiteAdeleSingle_apply_self
+attribute [local simp] GroundTheory.Global.IdeleGroup.finiteComponent_finiteUnitsSingle
+attribute [local simp] GroundTheory.Global.IdeleGroup.finiteProj_finiteEmbedding
+attribute [local simp] GroundTheory.Global.IdeleGroup.finiteProj_infiniteEmbedding
+attribute [local simp] GroundTheory.Global.IdeleGroup.finiteUnitsEquiv_apply
+attribute [local simp] GroundTheory.Global.IdeleGroup.infiniteProj_finiteEmbedding
+attribute [local simp] GroundTheory.Global.IdeleGroup.infiniteProj_infiniteEmbedding
+attribute [local simp] GroundTheory.Global.IdeleGroup.prodRestrictedEquiv_apply_fst
+attribute [local simp] GroundTheory.Global.IdeleGroup.prodRestrictedEquiv_apply_snd
+attribute [local simp] GroundTheory.Global.IdeleGroup.standardOpenSubgroupEquiv_apply_fst
+attribute [local simp] GroundTheory.Global.IdeleGroup.standardOpenSubgroupEquiv_apply_snd
+attribute [local simp] GroundTheory.Global.IdeleGroup.toFinite_ofFinite
+attribute [local simp] GroundTheory.Global.IdeleGroup.toInfinite_ofFinite
+attribute [local simp] GroundTheory.Global.Modulus.quotientMapCongruenceEquiv_mk
+attribute [local simp] GroundTheory.Global.Modulus.rayClassGroupEquiv_of_real_eq_univ_mk
+attribute [local simp] GroundTheory.Global.RestrictedProduct.continuousUnitsEquiv_apply
+attribute [local simp] GroundTheory.Global.adeleRing_mul_fst
+attribute [local simp] GroundTheory.Global.adeleRing_mul_snd
+attribute [local simp] GroundTheory.Global.coe_circleToUnits
+attribute [local simp] GroundTheory.Global.coe_finiteSingleUnits
+attribute [local simp] GroundTheory.Global.coe_integerEquivAdicCompletionIntegers
+attribute [local simp] GroundTheory.Global.finiteAdeleEval_apply
+attribute [local simp] GroundTheory.Global.finiteAdeleInr_fst
+attribute [local simp] GroundTheory.Global.finiteAdeleInr_snd
+attribute [local simp] GroundTheory.Global.finiteAdeleSingleAdd_apply_self
+attribute [local simp] GroundTheory.Global.infiniteAdeleInl_fst
+attribute [local simp] GroundTheory.Global.infiniteAdeleInl_snd
+attribute [local simp] GroundTheory.Global.infinitePlaceIncl_snd
+attribute [local simp] GroundTheory.Global.residueFieldEquiv_mk
+attribute [local simp] GroundTheory.LocalField.coe_homeomorphOfIsAlgebraic
+attribute [local simp] GroundTheory.LocalField.coe_normUnits
+attribute [local simp] GroundTheory.LocalField.modulus_eq_zero
+attribute [local simp] GroundTheory.LocalField.modulus_one
+attribute [local simp] GroundTheory.LocalField.modulus_zero
+attribute [local simp] GroundTheory.LocalField.ord_zero
+attribute [local simp] GroundTheory.LocalField.residueAlgEquiv_residue
+attribute [local simp] GroundTheory.LocalField.selfDual_apply
+attribute [local simp] GroundTheory.LocalField.unitsEquivResidueProd_fst
+attribute [local simp] GroundTheory.LocalField.unitsEquivResidueProd_symm_apply
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_e_cd4c86133218
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_f_95382bea84da
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_k_8a59f7856bba
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_m_92f5719d2794
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_n_ddfb24727e1c
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_order_e93fa31b6760
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_r_6b0f69a7b59a
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_t_ec1b9c4ed304
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_vertexCount_b44560ac9584
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_wittIndex_e86ea14fff7c
+attribute [local simp] P2M_GroundTheory_Automorphic_AutomorphicForm_gkModuleAF___apply_0fa2faffbe47
+attribute [local simp] P2M_GroundTheory_Automorphic_AutomorphicForm_gkModuleAF___apply_16e664742fa4
+attribute [local simp] P2M_GroundTheory_Automorphic_AutomorphicForm_gkModuleCusp___apply_c87066abd8e3
+attribute [local simp] P2M_GroundTheory_Automorphic_AutomorphicForm_gkModuleCusp___apply_e8d47a35f116
+attribute [local simp] P2M_GroundTheory_Automorphic_AutomorphicForm_gkModule___apply_07c502f74a67
+attribute [local simp] P2M_GroundTheory_Automorphic_AutomorphicForm_gkModule___apply_8b9feb6314fb
+attribute [local simp] P2M_GroundTheory_Automorphic_GL2Classical_gl2Complexify___ee27acbff811
+attribute [local simp] P2M_GroundTheory_Automorphic_IsExpLieAlgebra_gkModule___apply_5d0ada4687d5
+attribute [local simp] P2M_GroundTheory_Automorphic_IsExpLieAlgebra_gkModule___apply_af7e43e2c7fe
+attribute [local simp] P2M_GroundTheory_Automorphic_IsExpLieAlgebra_rightUAction___d9062316eb7b
+attribute [local simp] P2M_GroundTheory_Automorphic_IsExpLieAlgebra_uAction___195cbae0e32a
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_add
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_cc
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_eq_zero
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_intCast
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_inv
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_mul
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_natCast
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_neg
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_one
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_sub
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_zero
+attribute [local simp] Reformulated.AutPerF.Ainf.ofWitt_teichmuller
+attribute [local simp] Reformulated.AutPerF.Ainf.theta_xi
+attribute [local simp] Reformulated.AutPerF.AinfInv.liftFracWitt_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bcris.logTeich_one
+attribute [local simp] Reformulated.AutPerF.Bcris.toBdR_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.BcrisPlus.liftFracWitt_algebraMap
+attribute [local simp] Reformulated.AutPerF.BcrisPlus.theta_algebraMap
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.BdR.map_refl
+attribute [local simp] Reformulated.AutPerF.BdRPlus.mapEquiv_apply
+attribute [local simp] Reformulated.AutPerF.BdRPlus.thetaC_wittSection
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.frob_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.map_id
+attribute [local simp] Reformulated.AutPerF.Bst.map_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_u
+attribute [local simp] Reformulated.AutPerF.Bst.polynomialEquiv_C
+attribute [local simp] Reformulated.AutPerF.Bst.polynomialEquiv_X
+attribute [local simp] Reformulated.AutPerF.Bst.toBdR_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.toBdR_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.toBdR_logFlat
+attribute [local simp] Reformulated.AutPerF.OCK.coe_ofInteger
+attribute [local simp] Reformulated.AutPerF.PFlat.div_self
+attribute [local simp] Reformulated.AutPerF.PFlat.twist_div
+attribute [local simp] Reformulated.AutPerF.PFlat.twist_div_self
+attribute [local simp] Reformulated.AutPerF.awayMap_algebraMap
+attribute [local simp] Reformulated.AutPerF.fracWittLift_algebraMap
+attribute [local simp] Reformulated.AutPerF.thetaC_algClToBdRPlus
+attribute [local simp] Reformulated.AutPerF.thetaC_padicAlgClToBdRPlus
+attribute [local simp] Reformulated.TransposeInverseTheory.coe_transposeInv
+attribute [local simp] Reformulated.TransposeInverseTheory.transposeInv_symm
+attribute [local simp] Reformulated.TransposeInverseTheory.transposeInv_transposeInv
+attribute [local simp] UpperTheory.V.Cm.coe_grpEq
+attribute [local simp] UpperTheory.V.Cm.coe_lieEq
+attribute [local simp] UpperTheory.V.Cm.coe_smEq
+attribute [local simp] UpperTheory.V.Cm.coe_smEq_symm
+attribute [local simp] UpperTheory.V.Fb.coe_grpEq
+attribute [local simp] UpperTheory.V.Fb.coe_lieEq
+attribute [local simp] UpperTheory.V.Fb.coe_smEq
+attribute [local simp] UpperTheory.V.Fb.coe_smEq_symm
+attribute [local simp] UpperTheory.V.TR.expU_val
+
+
+section
+open MeasureTheory NumberField Set Filter Topology
+open GroundTheory.Automorphic GroundTheory.Automorphic.Reduction GroundTheory.Automorphic.RightCosetSpace
+open GroundTheory.Automorphic.AutomorphicForm GroundTheory.Automorphic.CuspidalSpectrum
+open PositivityTheory.Rg.Tf.Core PositivityTheory.Rg.Tf.Adel PositivityTheory.Rg.Tf.IntegralApplyAeEq
+open scoped ENNReal NumberField.AdeleRing InnerProductSpace ComplexConjugate
+open UpperTheory.V.Z.InvariantSubmoduleMonicPolynomial
+namespace UpperTheory.V.Z.InvariantSubmoduleMonicPolynomial.KF
+open UpperTheory.ConvolutionTheory.C UpperTheory.ConvolutionTheory.Dp UpperTheory.V GroundTheory.Automorphic.UnitaryAdmissible
+attribute [local instance 100] LieRing.ofAssociativeRing
+private theorem gen_orbit {Γ H : Type*} [Group Γ] [AddCommGroup H] [Module ℂ H] (ρ : Γ → H →ₗ[ℂ] H)
+    (hm : ∀ a b x, ρ (a * b) x = ρ a (ρ b x)) (v : H) (k : Γ) :
+    ∀ x ∈ Submodule.span ℂ (Set.range fun k => ρ k v), ρ k x ∈ Submodule.span ℂ (Set.range fun k => ρ k v) := by
+  have : Submodule.span ℂ (Set.range fun k => ρ k v) ≤ (Submodule.span ℂ (Set.range fun k => ρ k v)).comap (ρ k) := by
+    rw [Submodule.span_le]
+    rintro _ ⟨k', rfl⟩
+    exact Submodule.subset_span ⟨k * k', hm k k' v⟩
+  exact this
+section
+variable {K : Type} [Field K] [NumberField K] {n : ℕ} (μ : Measure (G1 K n)) [μ.IsHaarMeasure]
+private theorem rk_adj (k : KG K n) : ∃ k', ∀ x y, ⟪x, rk μ k y⟫_ℂ = ⟪rk μ k' x, y⟫_ℂ :=
+  ⟨k⁻¹, fun x y => by
+    have := (rightRegularRep (Gam K n) μ).inner_map_left ((k⁻¹ : KG K n) : G1 K n) x y
+    rw [← Subgroup.coe_inv, inv_inv] at this
+    exact this.symm⟩
+private theorem rk_one (x : L2 μ) : rk μ (1 : KG K n) x = x :=
+  (rightRegularRep (Gam K n) μ).map_one_apply x
+private theorem orbit_stable (v : L2 μ) (k : KG K n) :
+    ∀ x ∈ Submodule.span ℂ (Set.range fun k => rk μ k v), rk μ k x ∈ Submodule.span ℂ (Set.range fun k => rk μ k v) :=
+  gen_orbit (rk μ) (rk_mul μ) v k
+private theorem mem_orbit (v : L2 μ) : v ∈ Submodule.span ℂ (Set.range fun k => rk μ k v) :=
+  Submodule.subset_span ⟨1, rk_one μ v⟩
+private theorem cls_tr {φ : cuspForms K n} (hφ : φ ∈ centralCuspForms K n) (ψ : cuspForms K n) (k : KG K n)
+    (h : ∀ x, ψ.1 x = φ.1 (x * ((k : G1 K n) : AdelicGLn.AdelicGL K n))) : clsL μ ψ = rk μ k (clsL μ φ) := by
+  rw [(clsBasic K n μ).2.2.1 φ hφ ψ _ h, RG, retractOne_coe]
+  rfl
+private theorem exists_level (F : Submodule ℂ (L2 μ)) [FiniteDimensional ℂ F] (hF : ∀ k, ∀ x ∈ F, rk μ k x ∈ F) :
+    ∃ U : Subgroup (AdelicGLn.integralFiniteGL K n), IsOpen (U : Set (AdelicGLn.integralFiniteGL K n)) ∧
+      ∀ u ∈ U, ∀ x ∈ F, rightRegularRep (Gam K n) μ (finOne K n u) x = x := by
+  have : CompactSpace (AdelicGLn.integralFiniteGL K n) :=
+    isCompact_iff_compactSpace.1 (AdelicGLn.isCompact_integralFiniteGL K n)
+  have h1 : ∀ x ∈ F, ∃ U : Subgroup (AdelicGLn.integralFiniteGL K n), IsOpen (U : Set (AdelicGLn.integralFiniteGL K n)) ∧
+      ∀ u ∈ U, rightRegularRep (Gam K n) μ (finOne K n u) x = x := by
+    intro x hx
+    refine UnitaryRep.exists_isOpen_forall_eq_of_finiteDimensional
+      ((rightRegularRep (Gam K n) μ).comapHom (finOne K n) continuous_finOne) x
+      (Submodule.finiteDimensional_of_le (S₂ := F) (Submodule.span_le.2 ?_))
+    rintro _ ⟨u, rfl⟩
+    exact hF ⟨finOne K n u, finEmb_mem_maxCompact u.2⟩ x hx
+  set b := Module.finBasis ℂ F
+  choose U hU hUx using fun i => h1 (b i) (b i).2
+  refine ⟨⨅ i, U i, ?_, fun u hu x hx => ?_⟩
+  · rw [Subgroup.coe_iInf]
+    exact isOpen_iInter_of_finite hU
+  · have e : x = ∑ i, b.repr ⟨x, hx⟩ i • (b i : L2 μ) := by
+      have := congrArg Subtype.val (b.sum_repr ⟨x, hx⟩)
+      rw [Submodule.coe_sum] at this
+      exact this.symm
+    rw [e, map_sum]
+    refine Finset.sum_congr rfl fun i _ => ?_
+    rw [map_smul, hUx i u (Subgroup.mem_iInf.1 hu i)]
+private theorem loc_fin {V : Submodule ℂ (L2 μ)} (hV : IsSummand μ V) : ∀ w ∈ (formsIn μ V).map (clsL μ),
+    ∃ S ≤ (formsIn μ V).map (clsL μ), FiniteDimensional ℂ S ∧ w ∈ S ∧ ∀ g, ∀ x ∈ S, rk μ g x ∈ S := by
+  rintro _ ⟨φ, hφ, rfl⟩
+  refine ⟨_, Submodule.span_le.2 ?_, ?_, mem_orbit μ _, orbit_stable μ _⟩
+  · rintro _ ⟨k, rfl⟩
+    let ψ : cuspForms K n := ⟨_, φ.2.1.rightTranslate_of_mem_maxCompact k.2, φ.2.2.translate _⟩
+    have e : clsL μ ψ = rk μ k (clsL μ φ) := cls_tr μ hφ.1 ψ k fun _ => rfl
+    refine ⟨ψ, ⟨fun s x => ?_, ?_⟩, e⟩
+    · show φ.1 (_ * x * _) = φ.1 (x * _)
+      rw [mul_assoc]
+      exact hφ.1 s _
+    · show clsL μ ψ ∈ V
+      rw [e]
+      exact hV.inv _ _ hφ.2
+  · have := finiteDimensional_span_cuspRep_maxCompact μ φ
+    refine Submodule.finiteDimensional_of_le (S₂ := (Submodule.span ℂ (Set.range fun k :
+      (maxCompact : Subgroup (AdelicGLn.AdelicGL K n)) =>
+        cuspRep μ ⟨k, maxCompact_le_normOneGL k.2⟩ (cuspToL2 μ φ))).map (cuspidalL2 μ).subtype) (Submodule.span_le.2 ?_)
+    rintro _ ⟨k, rfl⟩
+    exact ⟨_, Submodule.subset_span ⟨⟨_, k.2⟩, rfl⟩, rfl⟩
+end
+end UpperTheory.V.Z.InvariantSubmoduleMonicPolynomial.KF
+end
+
+set_option autoImplicit false
+open MeasureTheory NumberField Set Filter Topology
+open GroundTheory.Automorphic GroundTheory.Automorphic.Reduction GroundTheory.Automorphic.RightCosetSpace
+open GroundTheory.Automorphic.AutomorphicForm GroundTheory.Automorphic.CuspidalSpectrum
+open PositivityTheory.Rg.Tf.Core PositivityTheory.Rg.Tf.Adel PositivityTheory.Rg.Tf.IntegralApplyAeEq
+open scoped ENNReal NumberField.AdeleRing InnerProductSpace ComplexConjugate
+open UpperTheory.V.Z.InvariantSubmoduleMonicPolynomial
+open UpperTheory UpperTheory.V UpperTheory.V.Z UpperTheory.V.Z.InvariantSubmoduleMonicPolynomial UpperTheory.V.Z.InvariantSubmoduleMonicPolynomial.KF
+open UpperTheory.ConvolutionTheory.C UpperTheory.ConvolutionTheory.Dp UpperTheory.V GroundTheory.Automorphic.UnitaryAdmissible
+attribute [local instance 100] LieRing.ofAssociativeRing
+variable {K : Type} [Field K] [NumberField K] {n : ℕ} (μ : Measure (G1 K n)) [μ.IsHaarMeasure]
+set_option maxHeartbeats 2000000
+namespace UpperTheory.V.Z.InvariantSubmoduleMonicPolynomial.KF
+theorem _root_.solution {V : Submodule ℂ (L2 μ)} (hV : IsSummand μ V) {v : L2 μ} (hv : v ∈ V)
+    (hfd : FiniteDimensional ℂ (Submodule.span ℂ (Set.range fun k => rk μ k v))) : v ∈ (formsIn μ V).map (clsL μ) := by
+  obtain ⟨hs, hne, hirr, hcl⟩ := formsIrr K n μ V hV
+  have hirr' := hs.isIrreducible_iff.2 ⟨hne, hirr⟩
+  set F := Submodule.span ℂ (Set.range fun k => rk μ k v) with hFdef
+  have hF : ∀ k, ∀ x ∈ F, rk μ k x ∈ F := orbit_stable μ v
+  obtain ⟨U₀, hU₀, hfix⟩ := exists_level μ F hF
+  set U := formsIn μ V with hU
+  have hUc : U ≤ centralCuspForms K n := inf_le_left
+  set Mx := cuspSubmodule K n U hs.ρ hs.σ hs.τ with hMx
+  obtain ⟨d, b, ε, hε, horth, hskew⟩ := exists_archCartanBasis (K := K) (n := n)
+  have hε2 : ∀ i, ε i * ε i = 1 := fun i => by rcases hε i with e | e <;> rw [e] <;> norm_num
+  have hK : ∀ i, ε i = -1 → ∀ t : ℝ,
+      (isExpLieAlgebra K n).expG (t • (isExpLieAlgebra K n).ofLie (b i)) ∈ archCompact K n := by
+    intro i hi t
+    refine expG_mem_archCompact_of_skew _ ?_
+    have h := hskew i hi
+    rw [mem_archSkew] at h
+    show Matrix.conjTranspose (t • mat (b i : ArchMatrix K n)) = -(t • mat (b i : ArchMatrix K n))
+    rw [Matrix.conjTranspose_smul, star_trivial, h, smul_neg]
+  obtain ⟨ω, hω⟩ := exists_casimir_eq_smul U hs.ρ hs.σ hs.τ hirr' b ε hε2 horth
+  set C : Module.End ℂ U := ∑ i, Mx.gk.ρ (lapZ b ε i) * Mx.gk.ρ (lapZ b ε i) with hC
+  set ι : U →ₗ[ℂ] L2 μ := clsL μ ∘ₗ U.subtype with hι
+  have hinj : ∀ φ : U, ι φ = 0 → φ = 0 := fun φ h => Subtype.ext ((clsBasic K n μ).1 φ.1 (hUc φ.2) h)
+  have hCS : ∀ S : Submodule ℂ (L2 μ), (∀ k, ∀ x ∈ S, rk μ k x ∈ S) → ∀ φ ∈ S.comap ι, C φ ∈ S.comap ι := by
+    intro S hS φ hφ
+    refine sumSq_mem_of_stable Mx.gk (lapZ b ε) (lapZ_mem b ε hε hK) (fun k ψ hψ => ?_) hφ
+    have e : ι (Mx.gk.σ k ψ) = rk μ ⟨⟨infEmb K n k, maxCompact_le_normOneGL k.2⟩, k.2⟩ (ι ψ) :=
+      cls_tr μ (hUc ψ.2) _ _ fun _ => rfl
+    rw [Submodule.mem_comap, e]
+    exact hS _ _ hψ
+  have hFo := orth_stable (rk μ) (rk_adj μ) hF
+  have hq : FiniteDimensional ℂ (U ⧸ Fᗮ.comap ι) := by
+    have e : Fᗮ.comap ι = LinearMap.ker ((F.orthogonalProjection : L2 μ →ₗ[ℂ] F) ∘ₗ ι) := by
+      ext x
+      simp [Submodule.orthogonalProjection_eq_zero_iff]
+    rw [e]
+    exact (LinearMap.quotKerEquivRange _).symm.finiteDimensional
+  obtain ⟨q, hqm, hqd, hqN⟩ := exists_monic_aeval_mem C (Fᗮ.comap ι) (hCS _ hFo)
+  set P := q.comp (Polynomial.X - Polynomial.C ω) with hP
+  have hPm : P.Monic := hqm.comp (Polynomial.monic_X_sub_C ω) (by rw [Polynomial.natDegree_X_sub_C]; exact one_ne_zero)
+  have hPd : 0 < P.natDegree := by rwa [hP, Polynomial.natDegree_comp, Polynomial.natDegree_X_sub_C, mul_one]
+  set E : Submodule ℂ (cuspForms K n) := U ⊓ LinearMap.ker (Polynomial.aeval (uActionCusp K n (laplacianU K n b)) P) ⊓
+    ⨅ u ∈ U₀, LinearMap.ker (finRepCusp K n (u : AdelicGLn.FiniteAdelicGL K n) - 1) with hE
+  have hEfd : FiniteDimensional ℂ E := by
+    refine finiteDimensional_of_eigen b P hPm hPd 0 U₀ hU₀ E fun φ hφ => ⟨hφ.1.2, ?_, fun u hu => ?_⟩
+    · rw [zero_smul]
+      exact ρ_centralZ_eq_zero (hUc hφ.1.1)
+    · have := LinearMap.mem_ker.1 ((Submodule.mem_iInf _).1 ((Submodule.mem_iInf _).1 hφ.2 u) hu)
+      rwa [LinearMap.sub_apply, Module.End.one_apply, sub_eq_zero] at this
+  refine mem_of_mem_closure_of_finite (rk μ) (rk_adj μ) _ F (E.map (clsL μ)) hF (loc_fin μ hV) ?_ (mem_orbit μ v)
+    (by rw [hcl]; exact hv)
+  intro S hSW hS hbot x hx
+  obtain ⟨φ, hφ, rfl⟩ := hSW hx
+  have hz : ∀ ψ : U, ι ψ ∈ S → ι ψ ∈ Fᗮ → ψ = 0 := fun ψ h1 h2 =>
+    hinj ψ ((Submodule.mem_bot ℂ).1 (hbot ▸ (⟨h1, h2⟩ : ι ψ ∈ S ⊓ Fᗮ)))
+  refine ⟨φ, ⟨⟨hφ, ?_⟩, (Submodule.mem_iInf _).2 fun u => (Submodule.mem_iInf _).2 fun hu => ?_⟩, rfl⟩
+  · exact aeval_laplacian_eq_zero U hs.ρ hs.σ hs.τ b ε hε ω hω q (φ := ⟨φ, hφ⟩)
+      (hz _ (Polynomial.aeval_apply_smul_mem_of_le_comap (q := S.comap ι) hx q C (hCS S hS)) (hqN _))
+  · set r := rk μ (⟨finOne K n u, finEmb_mem_maxCompact u.2⟩ : KG K n) with hr
+    have e : clsL μ (finRepCusp K n (u : AdelicGLn.FiniteAdelicGL K n) φ) = r (clsL μ φ) :=
+      cls_tr μ (hUc hφ) _ _ fun _ => rfl
+    set ψ : U := ⟨_, hs.τ u φ hφ⟩ - ⟨φ, hφ⟩ with hψ
+    have e2 : ι ψ = r (clsL μ φ) - clsL μ φ := by
+      rw [hψ, map_sub, ← e]
+      rfl
+    have h1 : ι ψ ∈ S := by
+      rw [e2]
+      exact S.sub_mem (hS _ _ hx) hx
+    have h2 : ι ψ ∈ Fᗮ := by
+      rw [e2, Submodule.mem_orthogonal]
+      intro f hf
+      have h3 : ⟪f, r (clsL μ φ)⟫_ℂ = ⟪f, clsL μ φ⟫_ℂ := by
+        have h4 := (rightRegularRep (Gam K n) μ).inner_map_map (finOne K n u) f (clsL μ φ)
+        rw [hfix u hu f hf] at h4
+        exact h4
+      rw [inner_sub_right, h3, sub_self]
+    have h0 := hz ψ h1 h2
+    rw [LinearMap.mem_ker, LinearMap.sub_apply, Module.End.one_apply]
+    exact congrArg Subtype.val h0
+end UpperTheory.V.Z.InvariantSubmoduleMonicPolynomial.KF

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_bb.Thm_PositivityTheory_Groth_phiZ_bijective
 -- name    : PositivityTheory.Groth.phiZ_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T11:01:15.469341+00:00
 -- url     : https://prove2.me/theorems/eebbea5c-e78e-5180-9e5a-089fe0167bbe

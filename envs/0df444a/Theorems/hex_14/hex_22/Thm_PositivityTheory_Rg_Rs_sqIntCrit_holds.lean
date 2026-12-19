@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_22.Thm_PositivityTheory_Rg_Rs_sqIntCrit_holds
 -- name    : PositivityTheory.Rg.Rs.sqIntCrit_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:07:39.159568+00:00
 -- url     : https://prove2.me/theorems/142226d8-bcbf-5989-8456-453cfb8c4bb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_1b.Thm_GlobalTheory_PrimBase_base_of_ties
 -- name    : GlobalTheory.PrimBase.base_of_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-17T23:42:12.936737+00:00
 -- url     : https://prove2.me/theorems/3d1bf7d4-76fe-5737-812e-ba3ed12e9ead

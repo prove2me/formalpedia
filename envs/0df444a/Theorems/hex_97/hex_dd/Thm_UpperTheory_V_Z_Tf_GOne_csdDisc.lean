@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_dd.Thm_UpperTheory_V_Z_Tf_GOne_csdDisc
 -- name    : UpperTheory.V.Z.Tf.GOne.csdDisc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:26:30.398487+00:00
 -- url     : https://prove2.me/theorems/97dd39de-bc28-52aa-8be1-d3d87404cea5

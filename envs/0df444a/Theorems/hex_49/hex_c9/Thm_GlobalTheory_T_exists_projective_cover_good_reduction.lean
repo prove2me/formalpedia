@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_c9.Thm_GlobalTheory_T_exists_projective_cover_good_reduction
 -- name    : GlobalTheory.T.exists_projective_cover_good_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:09:16.243494+00:00
 -- url     : https://prove2.me/theorems/49c9d70c-4610-5baa-841f-b30dba897151

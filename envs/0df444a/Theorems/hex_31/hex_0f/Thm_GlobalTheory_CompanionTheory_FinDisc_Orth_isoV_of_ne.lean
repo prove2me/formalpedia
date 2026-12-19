@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_0f.Thm_GlobalTheory_CompanionTheory_FinDisc_Orth_isoV_of_ne
 -- name    : GlobalTheory.CompanionTheory.FinDisc.Orth.isoV_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:45:25.445401+00:00
 -- url     : https://prove2.me/theorems/310fc25d-2118-5d35-9313-9f9e921f1d5a

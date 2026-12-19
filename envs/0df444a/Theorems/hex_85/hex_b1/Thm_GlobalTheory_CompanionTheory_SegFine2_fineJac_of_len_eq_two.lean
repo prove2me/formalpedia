@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b1.Thm_GlobalTheory_CompanionTheory_SegFine2_fineJac_of_len_eq_two
 -- name    : GlobalTheory.CompanionTheory.SegFine2.fineJac_of_len_eq_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:32.320571+00:00
 -- url     : https://prove2.me/theorems/85b1c6c8-e662-5361-8d98-030a60621c6e

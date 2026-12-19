@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_8c.Thm_CrystallineSemistableComparison_HT_h1_lift_naturality
 -- name    : CrystallineSemistableComparison.HT.h1_lift_naturality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:21:58.949629+00:00
 -- url     : https://prove2.me/theorems/7e8c6403-a077-5a41-8b4b-b27e330b0905

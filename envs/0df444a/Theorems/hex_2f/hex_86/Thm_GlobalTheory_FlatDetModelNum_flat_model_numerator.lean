@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_86.Thm_GlobalTheory_FlatDetModelNum_flat_model_numerator
 -- name    : GlobalTheory.FlatDetModelNum.flat_model_numerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T07:33:56.53306+00:00
 -- url     : https://prove2.me/theorems/2f86c7cc-65d0-5b68-8ad8-728cb18fb327

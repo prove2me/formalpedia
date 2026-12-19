@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_61.Thm_GlobalTheory_NLinkE_main_alt_alt
 -- name    : GlobalTheory.NLinkE.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:35:09.681201+00:00
 -- url     : https://prove2.me/theorems/2261efe0-6199-578e-b4c2-67b582f64cc7

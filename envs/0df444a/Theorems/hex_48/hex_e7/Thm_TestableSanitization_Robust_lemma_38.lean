@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e7.Thm_TestableSanitization_Robust_lemma_38
 -- name    : TestableSanitization.Robust.lemma_38
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:52:39.650359+00:00
 -- url     : https://prove2.me/theorems/48e77367-bc86-4496-81df-d1b092afb9fe

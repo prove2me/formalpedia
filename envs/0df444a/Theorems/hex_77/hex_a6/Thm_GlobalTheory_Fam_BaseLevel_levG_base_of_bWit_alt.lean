@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a6.Thm_GlobalTheory_Fam_BaseLevel_levG_base_of_bWit_alt
 -- name    : GlobalTheory.Fam.BaseLevel.levG_base_of_bWit_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:04.798759+00:00
 -- url     : https://prove2.me/theorems/77a6c764-967f-5106-8a0c-6d85bd0dd154

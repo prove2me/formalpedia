@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_48.Thm_IndependentInfoPricing_Main_distributing_minimum
 -- name    : IndependentInfoPricing.Main.distributing_minimum
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:34:17.556499+00:00
 -- url     : https://prove2.me/theorems/4b481d68-733b-4082-bca4-1295d1be5d2f

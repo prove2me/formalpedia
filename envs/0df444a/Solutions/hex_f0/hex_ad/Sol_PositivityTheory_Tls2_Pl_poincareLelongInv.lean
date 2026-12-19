@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for PositivityTheory.Tls2.Pl.poincareLelongInv
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-19T03:09:15.394291+00:00
+-- url     : https://prove2.me/submissions/abbb3ec8-dddf-470f-a0cb-395ffc7199bc
+
+import Mathlib
+import Definitions.hex_78.hex_b9.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_PoincareLelong_Development
+import Definitions.hex_e7.hex_eb.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegrableAbsFibreSumOfIsCxVar
+import Definitions.hex_94.hex_0a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SegreChartIntegralHolds
+import Definitions.hex_fb.hex_a4.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ChartDivisorCompare
+import Definitions.hex_f9.hex_d7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DivisorGeneralPointBranches
+import Definitions.hex_b9.hex_e8.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LelongLimitAtBranches
+import Definitions.hex_0e.hex_5a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SliceReducedAwayZariski
+import Definitions.hex_9b.hex_13.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SheetIdentityAll
+import Definitions.hex_65.hex_7f.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_PoincareLelong_PoincareLelongInv
+import Theorems.hex_fd.hex_d3.Thm_GlobalTheory_CompanionTheory_Ar_Lelong_lelongLimitAtBranches
+import Theorems.hex_f8.hex_c1.Thm_GlobalTheory_CompanionTheory_Ar_Pub_CxAbs_ptsAbsIntegrable
+import Theorems.hex_a8.hex_ac.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_SegreChartIntegral
+import Theorems.hex_3a.hex_8d.Thm_GlobalTheory_CompanionTheory_Ar_chartDivisorCompare
+import Theorems.hex_19.hex_14.Thm_GlobalTheory_CompanionTheory_ComplexSets_divisorGeneralPointBranches
+import Theorems.hex_64.hex_38.Thm_GlobalTheory_CompanionTheory_Heights_BranchOrder_localOrder
+import Theorems.hex_92.hex_76.Thm_GlobalTheory_CompanionTheory_VarLelong_regMassNearSmall
+import Theorems.hex_8a.hex_fd.Thm_PositivityTheory_Tls2_Pl_poincareLelongInv_of_leaves
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Tls2 PositivityTheory.Tls2.Pl
+namespace PositivityTheory.Tls2.Pl
+theorem _root_.solution : GlobalTheory.CompanionTheory.Hypotheses₂.PoincareLelongInv :=
+  poincareLelongInv_of_leaves GlobalTheory.CompanionTheory.Ar.Pub.CxAbs.ptsAbsIntegrable GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.SegreChartIntegral
+    GlobalTheory.CompanionTheory.Ar.chartDivisorCompare GlobalTheory.CompanionTheory.ComplexSets.divisorGeneralPointBranches
+    GlobalTheory.CompanionTheory.Ar.Lelong.lelongLimitAtBranches GlobalTheory.CompanionTheory.Heights.BranchOrder.localOrder
+    GlobalTheory.CompanionTheory.VarLelong.regMassNearSmall
+end PositivityTheory.Tls2.Pl

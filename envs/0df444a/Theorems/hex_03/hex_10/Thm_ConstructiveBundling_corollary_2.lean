@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_10.Thm_ConstructiveBundling_corollary_2
 -- name    : ConstructiveBundling.corollary_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:32:42.17069+00:00
 -- url     : https://prove2.me/theorems/0310716e-f462-5cd7-ac56-04b78f2fd44d

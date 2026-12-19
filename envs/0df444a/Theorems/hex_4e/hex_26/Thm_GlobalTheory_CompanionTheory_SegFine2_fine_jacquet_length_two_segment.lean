@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_26.Thm_GlobalTheory_CompanionTheory_SegFine2_fine_jacquet_length_two_segment
 -- name    : GlobalTheory.CompanionTheory.SegFine2.fine_jacquet_length_two_segment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:39.861273+00:00
 -- url     : https://prove2.me/theorems/4e26be13-b1ef-5749-9bbb-48dbcdab8422

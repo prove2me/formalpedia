@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_01.Thm_PositivityTheory_LocInh_reg_core
 -- name    : PositivityTheory.LocInh.reg_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:28:21.709288+00:00
 -- url     : https://prove2.me/theorems/810136e9-5dab-5862-a377-25f552d813df

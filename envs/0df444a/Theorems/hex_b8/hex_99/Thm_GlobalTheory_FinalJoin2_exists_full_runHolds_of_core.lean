@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_99.Thm_GlobalTheory_FinalJoin2_exists_full_runHolds_of_core
 -- name    : GlobalTheory.FinalJoin2.exists_full_runHolds_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:03:37.560948+00:00
 -- url     : https://prove2.me/theorems/b8992c3d-9151-594b-9977-6d308c08454f

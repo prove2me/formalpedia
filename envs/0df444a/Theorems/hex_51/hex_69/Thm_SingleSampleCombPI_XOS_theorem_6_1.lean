@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_69.Thm_SingleSampleCombPI_XOS_theorem_6_1
 -- name    : SingleSampleCombPI.XOS.theorem_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T09:11:23.969921+00:00
 -- url     : https://prove2.me/theorems/51697c1a-b72d-4916-afe0-f6fa4b541001

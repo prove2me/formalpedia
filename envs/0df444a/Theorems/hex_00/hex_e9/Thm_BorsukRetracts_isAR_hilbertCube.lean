@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e9.Thm_BorsukRetracts_isAR_hilbertCube
 -- name    : BorsukRetracts.isAR_hilbertCube
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-18T13:27:12.967745+00:00
 -- url     : https://prove2.me/theorems/00e9a1c7-3c02-5253-951e-400d32528500

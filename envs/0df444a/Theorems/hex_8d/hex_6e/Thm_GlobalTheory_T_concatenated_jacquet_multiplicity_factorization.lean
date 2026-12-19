@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_6e.Thm_GlobalTheory_T_concatenated_jacquet_multiplicity_factorization
 -- name    : GlobalTheory.T.concatenated_jacquet_multiplicity_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:13:39.220828+00:00
 -- url     : https://prove2.me/theorems/8d6ec9fc-88b9-5f62-80b8-3aef62cd13d9

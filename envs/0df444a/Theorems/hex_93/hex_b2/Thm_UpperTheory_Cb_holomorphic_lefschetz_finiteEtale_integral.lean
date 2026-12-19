@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b2.Thm_UpperTheory_Cb_holomorphic_lefschetz_finiteEtale_integral
 -- name    : UpperTheory.Cb.holomorphic_lefschetz_finiteEtale_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T03:18:31.014145+00:00
 -- url     : https://prove2.me/theorems/93b2c817-25c6-5028-981b-9a324935fe5f

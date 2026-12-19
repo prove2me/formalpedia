@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_21.Thm_GlobalTheory_LiftsOnly_holdsL_of_ties
 -- name    : GlobalTheory.LiftsOnly.holdsL_of_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T13:38:12.35658+00:00
 -- url     : https://prove2.me/theorems/9421d8f4-9244-585e-afe3-b8231141bd50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_dd.Thm_PositivityTheory_RgGu_SRC_segTwo_of
 -- name    : PositivityTheory.RgGu.SRC.segTwo_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:03:17.271883+00:00
 -- url     : https://prove2.me/theorems/61ddbbfb-45fa-5444-bd13-267579bd1d56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_f3.Thm_GlobalTheory_FPair_main
 -- name    : GlobalTheory.FPair.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:36:14.671782+00:00
 -- url     : https://prove2.me/theorems/c0f36e80-8a07-5792-b8c2-1c8a1891d272

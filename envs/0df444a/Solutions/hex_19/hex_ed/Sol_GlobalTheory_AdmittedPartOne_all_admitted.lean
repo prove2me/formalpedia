@@ -1,0 +1,115 @@
+-- Prove2me | solution 1 for GlobalTheory.AdmittedPartOne.all_admitted
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-19T08:18:31.847886+00:00
+-- url     : https://prove2.me/submissions/12beb829-de19-4a61-a7bc-08df5bdf0764
+
+import Mathlib
+import Definitions.hex_02.hex_95.Def_Formalism_SharpRestriction_LevelLetterCocycles_JointConditionsZpowers_ArchimedeanSignatureMatchingOfLiftingTheory
+import Definitions.hex_2c.hex_c9.Def_Formalism_SharpRestriction_LevelLetterCocycles_UsedConclusionOfUsedInputs
+import Definitions.hex_e2.hex_57.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__OneSubPhiOntoOfFilZero_780206c7eb754b4a
+import Definitions.hex_5b.hex_ec.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeIntegral_d879f240b77b1e29
+import Definitions.hex_60.hex_6f.Def_Formalism_GaloisCohomology_LocalTateDualityK
+import Definitions.hex_43.hex_ff.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__RationalDualityOfAllCoefficients_8c9efc4f333ec483
+import Definitions.hex_b6.hex_76.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_StrictAdm
+import Definitions.hex_e1.hex_98.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CrystallineRestrictFiniteExtensionJumpsStatement
+import Definitions.hex_72.hex_ff.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ElementDenominatorAdm7Statement
+import Definitions.hex_85.hex_03.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FontaineBounds
+import Definitions.hex_1e.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LiftingTheoremWachModuleLemmaHypothesesAdmittedStatement
+import Definitions.hex_c4.hex_52.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RestrictionCorestrictionH1fStatement
+import Definitions.hex_3e.hex_22.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalConstantsFromAdmittedLocalGaloisStatementsStatement
+import Definitions.hex_39.hex_48.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachModuleLocalConclusionsUsedFormsStatement
+import Definitions.hex_fe.hex_8a.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ImportsBisRest
+import Definitions.hex_91.hex_59.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalLiftingTheoremAHypothesesAdmitted
+import Theorems.hex_fc.hex_69.Thm_Bridge_TateSpanAlt_main
+import Theorems.hex_9f.hex_0b.Thm_CrisExtensionUnit_Bridge_CrisLoc_CrisExtensionUnitLemmas_main
+import Theorems.hex_6c.hex_75.Thm_CrisExtension_Bridge_CrisLoc_CrisExtensionLemmas_main
+import Theorems.hex_00.hex_47.Thm_Formalism_KernelCokernelLengths_KernelCokernelEqualityLemmas_main
+import Theorems.hex_b8.hex_9b.Thm_Formalism_KernelCokernelLengths_KernelCokernelLemmas_main
+import Theorems.hex_d5.hex_eb.Thm_Formalism_KernelCokernelLengths_LengthSplittingLemmas_main
+import Theorems.hex_4a.hex_c5.Thm_Formalism_LIFT_CocyclePolynomialSubmodules_main
+import Theorems.hex_df.hex_c6.Thm_Formalism_MainNotions_N_archimedean_signature_matching_of_liftingTheory
+import Theorems.hex_20.hex_08.Thm_Formalism_MainNotions_N_lifting_input_five_of_lifting
+import Theorems.hex_0f.hex_06.Thm_Formalism_MainNotions_N_lifting_input_six_of_lifting
+import Theorems.hex_c2.hex_07.Thm_Formalism_TruncatedSeriesCounting_TruncatedSeriesCountingBounds_ClusterCuts_main
+import Theorems.hex_01.hex_c2.Thm_GlobalTheory_AdmHerrLocal_main
+import Theorems.hex_62.hex_d7.Thm_GlobalTheory_ArtinSchreierWitt_main
+import Theorems.hex_b9.hex_9b.Thm_GlobalTheory_Cyc_FontW_main
+import Theorems.hex_c2.hex_80.Thm_GlobalTheory_Cyc_IoMap_main
+import Theorems.hex_3b.hex_8c.Thm_GlobalTheory_Cyc_TraceTilt_main
+import Theorems.hex_60.hex_68.Thm_GlobalTheory_Cyc_UnitGen_main
+import Theorems.hex_68.hex_1c.Thm_GlobalTheory_DeRhamSplit_main
+import Theorems.hex_11.hex_1a.Thm_GlobalTheory_DiscEval_main
+import Theorems.hex_ee.hex_b9.Thm_GlobalTheory_ExpansionsOdd_main
+import Theorems.hex_bf.hex_f5.Thm_GlobalTheory_HWL_Cmp_PerMap_main
+import Theorems.hex_8f.hex_c3.Thm_GlobalTheory_HWL_IoComm_main
+import Theorems.hex_6f.hex_90.Thm_GlobalTheory_HWL_IoLayer_main
+import Theorems.hex_33.hex_c0.Thm_GlobalTheory_HWL_TensorWitt_main
+import Theorems.hex_da.hex_84.Thm_GlobalTheory_HerrExtUnit_main
+import Theorems.hex_90.hex_51.Thm_GlobalTheory_HlCoc_main
+import Theorems.hex_ff.hex_f6.Thm_GlobalTheory_IsolatedTheoremThree_main
+import Theorems.hex_d0.hex_63.Thm_GlobalTheory_LevelClauseOdd_main
+import Theorems.hex_03.hex_2c.Thm_GlobalTheory_MemLoc_SecUniq_main
+import Theorems.hex_03.hex_88.Thm_GlobalTheory_NL_CocycleInj_main
+import Theorems.hex_22.hex_db.Thm_GlobalTheory_NL_DenomStep_main
+import Theorems.hex_d1.hex_78.Thm_GlobalTheory_NL_ExtClassKs_main
+import Theorems.hex_59.hex_25.Thm_GlobalTheory_NL_FrobDenom_main
+import Theorems.hex_cd.hex_cf.Thm_GlobalTheory_NL_FrobeniusMatrixUniqueness_main
+import Theorems.hex_7b.hex_2b.Thm_GlobalTheory_NL_IntComplex_main
+import Theorems.hex_dd.hex_bc.Thm_GlobalTheory_NL_InvX_main
+import Theorems.hex_b7.hex_40.Thm_GlobalTheory_NL_IoXQ_main
+import Theorems.hex_dd.hex_81.Thm_GlobalTheory_NL_NygaardExtension_main
+import Theorems.hex_f9.hex_df.Thm_GlobalTheory_NL_PhiFlat_main
+import Theorems.hex_5d.hex_bc.Thm_GlobalTheory_NL_PhiSpanKer_main
+import Theorems.hex_37.hex_e3.Thm_GlobalTheory_NL_PoleCrys_main
+import Theorems.hex_cb.hex_73.Thm_GlobalTheory_NL_SandJumps_main
+import Theorems.hex_d9.hex_05.Thm_GlobalTheory_NL_TransitionThirdCase_main
+import Theorems.hex_c5.hex_f3.Thm_GlobalTheory_NL_XNTransfer_main
+import Theorems.hex_bf.hex_3d.Thm_GlobalTheory_NormPowSubOne_main
+import Theorems.hex_b7.hex_88.Thm_GlobalTheory_PadicComplexHost_main
+import Theorems.hex_d4.hex_d2.Thm_GlobalTheory_Per_AinfComplete_main
+import Theorems.hex_dc.hex_9f.Thm_GlobalTheory_Per_FontaineAdm_fontaine_bounds
+import Theorems.hex_b4.hex_09.Thm_GlobalTheory_Per_FontaineAll_fontaine_bounds
+import Theorems.hex_1c.hex_26.Thm_GlobalTheory_Per_StrictAdm_strict_adm
+import Theorems.hex_7b.hex_ed.Thm_GlobalTheory_PermutationExistence_main
+import Theorems.hex_b5.hex_84.Thm_GlobalTheory_PowerScalarMembership_main
+import Theorems.hex_f1.hex_b5.Thm_GlobalTheory_ProofStatement_main
+import Theorems.hex_75.hex_f6.Thm_GlobalTheory_SimpStatement_main
+import Theorems.hex_6d.hex_df.Thm_GlobalTheory_SpanQuotientTensor_main
+import Theorems.hex_f6.hex_68.Thm_GlobalTheory_T_adm7_elementDenominator
+import Theorems.hex_2e.hex_f8.Thm_GlobalTheory_T_crystalline_restrict_finite_extension_jumps
+import Theorems.hex_19.hex_14.Thm_GlobalTheory_T_liftingTheorem_wachModuleLemma_hypotheses_admitted
+import Theorems.hex_e8.hex_52.Thm_GlobalTheory_T_localConstants_from_admitted_local_Galois_statements
+import Theorems.hex_3e.hex_5c.Thm_GlobalTheory_T_restriction_corestriction_H1f
+import Theorems.hex_69.hex_8f.Thm_GlobalTheory_T_wachModuleLocalConclusions_usedForms
+import Theorems.hex_1e.hex_da.Thm_GlobalTheory_UltrametricPowerBound_main
+import Theorems.hex_e6.hex_ac.Thm_GlobalTheory_WeakClosed_SmallW_main
+import Theorems.hex_d9.hex_56.Thm_GlobalTheory_WeakClosed_TiltUnif_main
+import Theorems.hex_6a.hex_22.Thm_GlobalTheory_WittTensorFixed_main
+import Theorems.hex_50.hex_8c.Thm_MulPowEq_Bridge_CrisLoc_MulPowEqLemmas_main
+import Theorems.hex_67.hex_26.Thm_PowMulEqZero_Bridge_CrisLoc_PowMulEqZeroLemmas_main
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.MainNotions Formalism.MainNotions.N Formalism.WeaklyAdmissibleFiltrations Module
+open GlobalTheory GlobalTheory.AdmittedPartOne
+namespace GlobalTheory.AdmittedPartOne
+theorem _root_.solution : GlobalTheory.Published.BlochKatoLocal → Formalism.GaloisCohomology.LocalTateDualityK → Formalism.GaloisCohomology.LocalEulerCharK →
+    ∀ (D : D7) (HW : HWOf D.loc) (F : FonOf D.loc D.locA HW) (Cm : CmpOf D.loc D.locA HW F),
+      ElementDenominator.Adm1 D HW F Cm 23 32 32 := by
+  intro hBK hTD hEC D HW F Cm
+  have hU := (GlobalTheory.T.wachModuleLocalConclusions_usedForms D HW F Cm).1
+  have h54 := GlobalTheory.T.localConstants_from_admitted_local_Galois_statements hBK hTD hEC D HW F Cm
+  have hA := (GlobalTheory.T.liftingTheorem_wachModuleLemma_hypotheses_admitted D HW F Cm).1
+  refine ⟨hU.1, hU.2.2.1, GlobalTheory.T.restriction_corestriction_H1f D HW F, hA.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1,
+    GlobalTheory.AdmHerrLocal.main D HW F, hU.2.2.2, archimedean_signature_matching_of_liftingTheory D HW F 23 32 32 10 h54,
+    lifting_input_five_of_lifting D HW F 10 23 32 32 h54, lifting_input_six_of_lifting D HW F 10 23 32 32 h54,
+    GlobalTheory.T.adm7_elementDenominator D, GlobalTheory.Per.FontaineAdm.fontaine_bounds D, GlobalTheory.Per.StrictAdm.strict_adm D, GlobalTheory.T.crystalline_restrict_finite_extension_jumps D⟩
+end GlobalTheory.AdmittedPartOne

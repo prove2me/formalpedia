@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_4f.Thm_CompanionTheory_RgGu_NR_someRed_of
 -- name    : CompanionTheory.RgGu.NR.someRed_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:51:34.499392+00:00
 -- url     : https://prove2.me/theorems/5b4f9c7c-339e-52ae-8e2b-b7acf15066a2

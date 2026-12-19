@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_fd.Thm_GlobalTheory_RowTriple_allTriples_atMem
 -- name    : GlobalTheory.RowTriple.allTriples_atMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T17:43:34.742085+00:00
 -- url     : https://prove2.me/theorems/11fdc659-32dd-5593-8c56-b68b7421af2c

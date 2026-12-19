@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_00.Thm_GlobalTheory_CompanionTheory_JacquetLeft_exists_embedding
 -- name    : GlobalTheory.CompanionTheory.JacquetLeft.exists_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:06:30.601944+00:00
 -- url     : https://prove2.me/theorems/8b00a2bb-b90c-5d97-88fd-a9967e52902f

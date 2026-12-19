@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_fe.Thm_GlobalTheory_BlockSplitProd_main
 -- name    : GlobalTheory.BlockSplitProd.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:04:46.199483+00:00
 -- url     : https://prove2.me/theorems/8dfe879a-f3d3-5c38-aa66-4d85ffcdb662

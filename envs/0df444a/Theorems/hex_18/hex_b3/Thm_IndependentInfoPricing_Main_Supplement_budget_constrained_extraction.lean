@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b3.Thm_IndependentInfoPricing_Main_Supplement_budget_constrained_extraction
 -- name    : IndependentInfoPricing.Main.Supplement.budget_constrained_extraction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T09:55:42.131198+00:00
 -- url     : https://prove2.me/theorems/18b3e77b-9b96-4ebd-b65d-92529c8d51da

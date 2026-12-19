@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_cb.Thm_GlobalTheory_Fc_StageOne_rowFun_at_gridA
 -- name    : GlobalTheory.Fc.StageOne.rowFun_at_gridA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-19T00:08:39.505492+00:00
 -- url     : https://prove2.me/theorems/2bcbed94-2ba0-53b5-bb5a-a0f61b163c5b

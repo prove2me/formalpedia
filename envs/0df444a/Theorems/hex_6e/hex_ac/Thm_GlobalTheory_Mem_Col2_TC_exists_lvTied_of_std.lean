@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ac.Thm_GlobalTheory_Mem_Col2_TC_exists_lvTied_of_std
 -- name    : GlobalTheory.Mem.Col2.TC.exists_lvTied_of_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:53:47.008778+00:00
 -- url     : https://prove2.me/theorems/6eacb8e6-0738-5243-9d7a-f0fa8de2e48c

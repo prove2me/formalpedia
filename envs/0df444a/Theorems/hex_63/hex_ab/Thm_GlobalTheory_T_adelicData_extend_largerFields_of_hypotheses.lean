@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ab.Thm_GlobalTheory_T_adelicData_extend_largerFields_of_hypotheses
 -- name    : GlobalTheory.T.adelicData_extend_largerFields_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-19T00:08:39.928261+00:00
 -- url     : https://prove2.me/theorems/63ab62c9-7e1a-5c17-b3e1-6c6777fe9702

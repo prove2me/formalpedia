@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_02.Thm_GlobalTheory_PlaceRead_SeriesAtState_ratRow_at_state
 -- name    : GlobalTheory.PlaceRead.SeriesAtState.ratRow_at_state
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T17:09:06.026678+00:00
 -- url     : https://prove2.me/theorems/b0024dba-0c40-58c0-8869-5e40517a73df

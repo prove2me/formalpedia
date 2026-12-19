@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_91.Thm_PositivityTheory_RgUd_Exp_Comm_prodIrr_swap_isIrreducible
 -- name    : PositivityTheory.RgUd.Exp.Comm.prodIrr_swap_isIrreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:43:52.599977+00:00
 -- url     : https://prove2.me/theorems/8c91db53-5232-55e1-9661-844b93361fb2

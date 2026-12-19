@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_2a.Thm_GlobalTheory_CompanionTheory_WhitFree_whit_eq_integral
 -- name    : GlobalTheory.CompanionTheory.WhitFree.whit_eq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:07:42.341045+00:00
 -- url     : https://prove2.me/theorems/402aa386-634c-55b3-93bc-053ef91e272a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_0f.Thm_GlobalTheory_Fc_KapLinked_row_kap_of_row_lam_alt_alt
 -- name    : GlobalTheory.Fc.KapLinked.row_kap_of_row_lam_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T01:52:59.453758+00:00
 -- url     : https://prove2.me/theorems/ba0f7f9a-0cd4-5807-a7b2-7e8c02a34ee4

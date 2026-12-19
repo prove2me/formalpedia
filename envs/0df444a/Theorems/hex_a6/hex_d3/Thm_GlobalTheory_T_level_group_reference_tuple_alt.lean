@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d3.Thm_GlobalTheory_T_level_group_reference_tuple_alt
 -- name    : GlobalTheory.T.level_group_reference_tuple_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:10:06.459566+00:00
 -- url     : https://prove2.me/theorems/a6d3d2ad-e32e-5388-95cc-f22df2f4b168

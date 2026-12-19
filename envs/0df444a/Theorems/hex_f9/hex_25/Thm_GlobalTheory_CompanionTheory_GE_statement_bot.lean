@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_25.Thm_GlobalTheory_CompanionTheory_GE_statement_bot
 -- name    : GlobalTheory.CompanionTheory.GE.statement_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:27:05.642721+00:00
 -- url     : https://prove2.me/theorems/f925dfaa-8f4e-51e6-ae8d-fa7586340d6c

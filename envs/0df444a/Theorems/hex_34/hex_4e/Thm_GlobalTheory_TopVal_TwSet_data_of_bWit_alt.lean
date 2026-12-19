@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_4e.Thm_GlobalTheory_TopVal_TwSet_data_of_bWit_alt
 -- name    : GlobalTheory.TopVal.TwSet.data_of_bWit_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:50:09.583483+00:00
 -- url     : https://prove2.me/theorems/344e876a-8c25-562f-8104-d8825c01bf22

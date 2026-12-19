@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_51.Thm_CompanionTheory_RgGu_SRC_StageC_emb_right
 -- name    : CompanionTheory.RgGu.SRC.StageC.emb_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:23:39.366534+00:00
 -- url     : https://prove2.me/theorems/1d51ce2e-53e0-5833-b6af-c4bfd847d961

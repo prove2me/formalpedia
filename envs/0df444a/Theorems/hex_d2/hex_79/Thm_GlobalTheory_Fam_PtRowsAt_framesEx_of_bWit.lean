@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_79.Thm_GlobalTheory_Fam_PtRowsAt_framesEx_of_bWit
 -- name    : GlobalTheory.Fam.PtRowsAt.framesEx_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:20.819478+00:00
 -- url     : https://prove2.me/theorems/d279043b-0022-5d00-9b52-915bb5758ed4

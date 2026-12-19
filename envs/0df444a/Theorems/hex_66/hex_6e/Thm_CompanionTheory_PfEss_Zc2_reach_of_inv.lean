@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_6e.Thm_CompanionTheory_PfEss_Zc2_reach_of_inv
 -- name    : CompanionTheory.PfEss.Zc2.reach_of_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:16:20.126154+00:00
 -- url     : https://prove2.me/theorems/666e60a0-faeb-588f-9fc0-c57695f92fa3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_fd.Thm_GlobalTheory_HeightCounting_Up_TripFin_triplesGood
 -- name    : GlobalTheory.HeightCounting.Up.TripFin.triplesGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T17:55:20.623487+00:00
 -- url     : https://prove2.me/theorems/55fdbc8d-1335-5e04-97ea-5378839ac714

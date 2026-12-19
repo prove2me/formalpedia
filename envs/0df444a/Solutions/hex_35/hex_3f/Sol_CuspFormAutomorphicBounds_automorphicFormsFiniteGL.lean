@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for CuspFormAutomorphicBounds.automorphicFormsFiniteGL
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-19T00:31:48.703734+00:00
+-- url     : https://prove2.me/submissions/ac5144b4-bd1e-410d-b866-28c12e1dc662
+
+import Definitions.hex_71.hex_7e.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_TopEig
+import Definitions.hex_f6.hex_eb.Def_Development_WeilBound_CoreStatements_PublishedTheorems_FiniteGLInvariants_AffineLieInvariants_InvariantOfLieOneLEqZero
+import Definitions.hex_83.hex_2d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GenericFiniteByInductionStatement
+import Definitions.hex_e5.hex_38.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConstantTermFiniteOfSmallerStatement
+import Definitions.hex_74.hex_58.Def_Development_WeilBound_CoreStatements_PublishedTheorems_FiniteGLInvariants_AffineLieInvariants_Imports
+import Theorems.hex_9c.hex_55.Thm_CuspFormAutomorphicBounds_cuspFin
+import Theorems.hex_e8.hex_61.Thm_Formalism_FourierDecayAlt_P_Mx3_top
+import Theorems.hex_82.hex_00.Thm_Formalism_FourierDecayAlt_P_Mx4_top
+import Theorems.hex_7f.hex_a4.Thm_GlobalTheory_HeckeParts_CentralRel_top
+import Theorems.hex_3a.hex_ac.Thm_GlobalTheory_T_constant_term_finite_of_smaller
+import Theorems.hex_00.hex_d2.Thm_GlobalTheory_T_generic_finite_by_induction
+import Theorems.hex_dc.hex_2c.Thm_PositivityTheory_Affgl_TopEig_top
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+namespace CuspFormAutomorphicBounds
+theorem _root_.solution : GlobalTheory.Published.AutomorphicFormsFiniteGL :=
+  PositivityTheory.Affgl.TopEig.top (GlobalTheory.T.generic_finite_by_induction CuspFormAutomorphicBounds.cuspFin GlobalTheory.T.constant_term_finite_of_smaller)
+end CuspFormAutomorphicBounds

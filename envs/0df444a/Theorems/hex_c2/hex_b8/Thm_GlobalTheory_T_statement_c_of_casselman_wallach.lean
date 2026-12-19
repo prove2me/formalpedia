@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b8.Thm_GlobalTheory_T_statement_c_of_casselman_wallach
 -- name    : GlobalTheory.T.statement_c_of_casselman_wallach
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T18:49:00.762397+00:00
 -- url     : https://prove2.me/theorems/c2b80a46-aab9-5658-979f-8ec6d508ccd2

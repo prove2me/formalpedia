@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_df.Thm_RfCs_cuspidalSpectrumGL
 -- name    : RfCs.cuspidalSpectrumGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T10:42:28.738578+00:00
 -- url     : https://prove2.me/theorems/16dfa407-906a-54d6-a58e-cd7a0a2b796a

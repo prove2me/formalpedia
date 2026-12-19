@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_0b.Thm_PositivityTheory_Rg_BcB_F_F5_Bo_FinIso_holds
 -- name    : PositivityTheory.Rg.BcB.F.F5.Bo.FinIso_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:19:25.786487+00:00
 -- url     : https://prove2.me/theorems/5d0b7bf1-9e0f-56ef-8866-fe7f88c21bc8

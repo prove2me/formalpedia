@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_88.Thm_InventoryExperimentBias_proposition_1
 -- name    : InventoryExperimentBias.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T16:33:00.830824+00:00
 -- url     : https://prove2.me/theorems/c488c55d-afe0-5232-9e11-3c7c7eb0ab41

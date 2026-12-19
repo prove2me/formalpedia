@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_24.Thm_GlobalTheory_Mem_R3_Rw_ExtBuild_exists_ext_build
 -- name    : GlobalTheory.Mem.R3.Rw.ExtBuild.exists_ext_build
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-19T00:00:42.248489+00:00
 -- url     : https://prove2.me/theorems/26248cc2-5bb4-5984-b857-fef66842235d

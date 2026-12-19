@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_26.Thm_PlaceboDiscontinuity_theorem_2_score_array_clt
 -- name    : PlaceboDiscontinuity.theorem_2_score_array_clt
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T23:41:12.401032+00:00
 -- url     : https://prove2.me/theorems/7626f641-4f72-527b-b796-be9c9a2b5953

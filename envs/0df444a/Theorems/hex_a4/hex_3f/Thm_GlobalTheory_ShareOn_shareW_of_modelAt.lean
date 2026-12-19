@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_3f.Thm_GlobalTheory_ShareOn_shareW_of_modelAt
 -- name    : GlobalTheory.ShareOn.shareW_of_modelAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:22:33.025359+00:00
 -- url     : https://prove2.me/theorems/a43fb80c-0e15-50ac-b5e5-5992cefb4cd2

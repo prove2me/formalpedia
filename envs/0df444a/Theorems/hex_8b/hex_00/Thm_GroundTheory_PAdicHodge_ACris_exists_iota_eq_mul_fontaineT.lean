@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_00.Thm_GroundTheory_PAdicHodge_ACris_exists_iota_eq_mul_fontaineT
 -- name    : GroundTheory.PAdicHodge.ACris.exists_iota_eq_mul_fontaineT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:22:08.578489+00:00
 -- url     : https://prove2.me/theorems/8b002481-b82b-5740-adce-cc3640995fd0

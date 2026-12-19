@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_27.Thm_GlobalTheory_CompanionTheory_LkSegUniq_eq_dec_of_one_le_jm
 -- name    : GlobalTheory.CompanionTheory.LkSegUniq.eq_dec_of_one_le_jm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T10:26:52.482816+00:00
 -- url     : https://prove2.me/theorems/57273209-0933-5e54-a96a-79dfe48cd430

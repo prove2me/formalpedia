@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_5f.Thm_PositivityTheory_Rg_Rs_PrAdm_finiteDimensional_admissible_isotypic
 -- name    : PositivityTheory.Rg.Rs.PrAdm.finiteDimensional_admissible_isotypic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:12:10.794308+00:00
 -- url     : https://prove2.me/theorems/b55f7e48-f42a-5909-9b9c-4d87bfe87daf

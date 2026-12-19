@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_db.Thm_IndependentInfoPricing_Main_conditional_smaller_side
 -- name    : IndependentInfoPricing.Main.conditional_smaller_side
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:34:26.608592+00:00
 -- url     : https://prove2.me/theorems/42db13b9-d4d4-4696-9fb0-f80afb0d4bac

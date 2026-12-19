@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_18.Thm_GalTw_GlobalTheory_RoadU_toralGal_of_holds
 -- name    : GalTw.GlobalTheory.RoadU.toralGal_of_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T15:28:05.095473+00:00
 -- url     : https://prove2.me/theorems/2718f6b9-c579-5cbd-966d-5d0ab14486b3

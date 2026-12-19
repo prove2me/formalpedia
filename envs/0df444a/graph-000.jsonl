@@ -9089,10 +9089,10 @@
 {"parent": "ARGFContract_Hardness_RankConstruction", "child": "ARGFContract_Hardness_IndependentGain", "via": ["statement"]}
 {"parent": "ARGFContract_Hardness_Supplement_OracleMachine", "child": "SmaleNinth_RealRAM", "via": ["statement"]}
 {"parent": "ARGFContract_Hardness_Supplement_Prefixes", "child": "ARGFContract_Hardness_Supplement_RealNetUtility", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_12", "child": "ARTreeCover_IsPairwiseCover", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_12", "child": "ARTreeCover_Supplement_DoublingDimLE", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_12", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_12", "child": "ARTreeCover_logL", "via": ["statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_12", "child": "ARTreeCover_IsPairwiseCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_12", "child": "ARTreeCover_Supplement_DoublingDimLE", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_12", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_12", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
 {"parent": "ARTreeCover.Supplement.theorem_14", "child": "ARTreeCover_IsPairwiseCover", "via": ["statement"]}
 {"parent": "ARTreeCover.Supplement.theorem_14", "child": "ARTreeCover_Supplement_KrMinorFree", "via": ["statement"]}
 {"parent": "ARTreeCover.Supplement.theorem_14", "child": "ARTreeCover_WGraph", "via": ["statement"]}
@@ -9100,23 +9100,23 @@
 {"parent": "ARTreeCover.Supplement.theorem_15", "child": "ARTreeCover_IsProbabilisticDecomp", "via": ["statement"]}
 {"parent": "ARTreeCover.Supplement.theorem_15", "child": "ARTreeCover_Supplement_KrMinorFree", "via": ["statement"]}
 {"parent": "ARTreeCover.Supplement.theorem_15", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_16", "child": "ARTreeCover_IsPairwiseCover", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_16", "child": "ARTreeCover_Supplement_HasPathSep", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_16", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_16", "child": "ARTreeCover_logL", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_18", "child": "ARTreeCover_IsPairwiseCover", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_18", "child": "ARTreeCover_Supplement_HasPathSep", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_18", "child": "ARTreeCover_Supplement_IsVertexSeparable", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_18", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_18", "child": "ARTreeCover_logL", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_21", "child": "ARTreeCover_HST", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_21", "child": "ARTreeCover_IsForestCover", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_21", "child": "ARTreeCover_IsHSTCover", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_21", "child": "ARTreeCover_Supplement_HasPathSep", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_21", "child": "ARTreeCover_WForest", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_21", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_21", "child": "ARTreeCover_WMinor", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_21", "child": "ARTreeCover_logL", "via": ["statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_16", "child": "ARTreeCover_IsPairwiseCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_16", "child": "ARTreeCover_Supplement_HasPathSep", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_16", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_16", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_18", "child": "ARTreeCover_IsPairwiseCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_18", "child": "ARTreeCover_Supplement_HasPathSep", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_18", "child": "ARTreeCover_Supplement_IsVertexSeparable", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_18", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_18", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_21", "child": "ARTreeCover_HST", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_21", "child": "ARTreeCover_IsForestCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_21", "child": "ARTreeCover_IsHSTCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_21", "child": "ARTreeCover_Supplement_HasPathSep", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_21", "child": "ARTreeCover_WForest", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_21", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_21", "child": "ARTreeCover_WMinor", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_21", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
 {"parent": "ARTreeCover.Supplement.theorem_22", "child": "ARTreeCover_HST", "via": ["statement"]}
 {"parent": "ARTreeCover.Supplement.theorem_22", "child": "ARTreeCover_IsForestCover", "via": ["statement"]}
 {"parent": "ARTreeCover.Supplement.theorem_22", "child": "ARTreeCover_IsHSTCover", "via": ["statement"]}
@@ -9124,122 +9124,122 @@
 {"parent": "ARTreeCover.Supplement.theorem_22", "child": "ARTreeCover_WForest", "via": ["statement"]}
 {"parent": "ARTreeCover.Supplement.theorem_22", "child": "ARTreeCover_WGraph", "via": ["statement"]}
 {"parent": "ARTreeCover.Supplement.theorem_22", "child": "ARTreeCover_logL", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_23", "child": "ARTreeCover_HST", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_23", "child": "ARTreeCover_IsForestCover", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_23", "child": "ARTreeCover_IsHSTCover", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_23", "child": "ARTreeCover_Supplement_DoublingDimLE", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_23", "child": "ARTreeCover_Supplement_HighwayDimLE", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_23", "child": "ARTreeCover_WForest", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_23", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_23", "child": "ARTreeCover_logL", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_24", "child": "ARTreeCover_HST", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_24", "child": "ARTreeCover_Supplement_IsAlmostRamseyTree", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_24", "child": "ARTreeCover_WForest", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_24", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_25", "child": "ARTreeCover_HST", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_25", "child": "ARTreeCover_Supplement_HasPathSep", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_25", "child": "ARTreeCover_Supplement_IsAlmostRamseyTree", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_25", "child": "ARTreeCover_WForest", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_25", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_25", "child": "ARTreeCover_logL", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_26", "child": "ARTreeCover_HST", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_26", "child": "ARTreeCover_Supplement_HasPathSep", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_26", "child": "ARTreeCover_Supplement_IsAlmostRamseyTree", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_26", "child": "ARTreeCover_Supplement_IsVertexSeparable", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_26", "child": "ARTreeCover_WForest", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_26", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_26", "child": "ARTreeCover_logL", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_27", "child": "ARTreeCover_HST", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_27", "child": "ARTreeCover_Supplement_IsAlmostRamseyTree", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_27", "child": "ARTreeCover_Supplement_KrMinorFree", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_27", "child": "ARTreeCover_WForest", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_27", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_27", "child": "ARTreeCover_logL", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_28", "child": "ARTreeCover_HST", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_28", "child": "ARTreeCover_Supplement_DoublingDimLE", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_28", "child": "ARTreeCover_Supplement_HighwayDimLE", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_28", "child": "ARTreeCover_Supplement_IsAlmostRamseyTree", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_28", "child": "ARTreeCover_WForest", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_28", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_28", "child": "ARTreeCover_logL", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_38", "child": "ARTreeCover_Supplement_IsAlmostRamseyEmbedding", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_38", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_38", "child": "ARTreeCover_logL", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_39", "child": "ARTreeCover_Supplement_HasPathSep", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_39", "child": "ARTreeCover_Supplement_IsAlmostRamseyEmbedding", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_39", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_39", "child": "ARTreeCover_logL", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_40", "child": "ARTreeCover_Supplement_HasPathSep", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_40", "child": "ARTreeCover_Supplement_IsAlmostRamseyEmbedding", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_40", "child": "ARTreeCover_Supplement_IsVertexSeparable", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_40", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_40", "child": "ARTreeCover_logL", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_41", "child": "ARTreeCover_Supplement_IsAlmostRamseyEmbedding", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_41", "child": "ARTreeCover_Supplement_KrMinorFree", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_41", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_41", "child": "ARTreeCover_logL", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_42", "child": "ARTreeCover_Supplement_DoublingDimLE", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_42", "child": "ARTreeCover_Supplement_HighwayDimLE", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_42", "child": "ARTreeCover_Supplement_IsAlmostRamseyEmbedding", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_42", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.Supplement.theorem_42", "child": "ARTreeCover_logL", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_12", "child": "ARTreeCover_HST", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_12", "child": "ARTreeCover_IsForestCover", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_12", "child": "ARTreeCover_IsHSTCover", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_12", "child": "ARTreeCover_WForest", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_12", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_12", "child": "ARTreeCover_WMinor", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_12", "child": "ARTreeCover_logL", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_13", "child": "ARTreeCover_HST", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_13", "child": "ARTreeCover_IsForestCover", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_13", "child": "ARTreeCover_IsHSTCover", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_13", "child": "ARTreeCover_IsPairwiseCover", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_13", "child": "ARTreeCover_WForest", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_13", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_14", "child": "ARTreeCover_HST", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_14", "child": "ARTreeCover_IsForestCover", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_14", "child": "ARTreeCover_IsHSTCover", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_14", "child": "ARTreeCover_IsPairwiseCover", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_14", "child": "ARTreeCover_WForest", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_14", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_14", "child": "ARTreeCover_WMinor", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_14", "child": "ARTreeCover_logL", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_2", "child": "ARTreeCover_IsPairwiseCover", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_2", "child": "ARTreeCover_IsProbabilisticDecomp", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_2", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_2", "child": "ARTreeCover_logL", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_27", "child": "ARTreeCover_HST", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_27", "child": "ARTreeCover_IsForestCover", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_27", "child": "ARTreeCover_IsHSTCover", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_27", "child": "ARTreeCover_WForest", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_27", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_27", "child": "ARTreeCover_WMinor", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_27", "child": "ARTreeCover_logL", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_28", "child": "ARTreeCover_HST", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_28", "child": "ARTreeCover_IsForestCover", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_28", "child": "ARTreeCover_IsHSTCover", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_28", "child": "ARTreeCover_WForest", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_28", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_28", "child": "ARTreeCover_WMinor", "via": ["statement"]}
-{"parent": "ARTreeCover.lemma_28", "child": "ARTreeCover_logL", "via": ["statement"]}
-{"parent": "ARTreeCover.observation_1", "child": "ARTreeCover_IsForestCover", "via": ["statement"]}
-{"parent": "ARTreeCover.observation_1", "child": "ARTreeCover_WForest", "via": ["statement"]}
-{"parent": "ARTreeCover.observation_1", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.theorem_10", "child": "ARTreeCover_IsProbabilisticDecomp", "via": ["statement"]}
-{"parent": "ARTreeCover.theorem_10", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.theorem_11_item_1", "child": "ARTreeCover_IsPairwiseCover", "via": ["statement"]}
-{"parent": "ARTreeCover.theorem_11_item_1", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.theorem_13", "child": "ARTreeCover_IsPairwiseCover", "via": ["statement"]}
-{"parent": "ARTreeCover.theorem_13", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.theorem_13", "child": "ARTreeCover_logL", "via": ["statement"]}
-{"parent": "ARTreeCover.theorem_17", "child": "ARTreeCover_IsNetworkDecomp", "via": ["statement"]}
-{"parent": "ARTreeCover.theorem_19", "child": "ARTreeCover_HST", "via": ["statement"]}
-{"parent": "ARTreeCover.theorem_19", "child": "ARTreeCover_IsForestCover", "via": ["statement"]}
-{"parent": "ARTreeCover.theorem_19", "child": "ARTreeCover_IsHSTCover", "via": ["statement"]}
-{"parent": "ARTreeCover.theorem_19", "child": "ARTreeCover_WForest", "via": ["statement"]}
-{"parent": "ARTreeCover.theorem_19", "child": "ARTreeCover_WGraph", "via": ["statement"]}
-{"parent": "ARTreeCover.theorem_19", "child": "ARTreeCover_WMinor", "via": ["statement"]}
-{"parent": "ARTreeCover.theorem_19", "child": "ARTreeCover_logL", "via": ["statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_23", "child": "ARTreeCover_HST", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_23", "child": "ARTreeCover_IsForestCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_23", "child": "ARTreeCover_IsHSTCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_23", "child": "ARTreeCover_Supplement_DoublingDimLE", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_23", "child": "ARTreeCover_Supplement_HighwayDimLE", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_23", "child": "ARTreeCover_WForest", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_23", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_23", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_24", "child": "ARTreeCover_HST", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_24", "child": "ARTreeCover_Supplement_IsAlmostRamseyTree", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_24", "child": "ARTreeCover_WForest", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_24", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_25", "child": "ARTreeCover_HST", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_25", "child": "ARTreeCover_Supplement_HasPathSep", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_25", "child": "ARTreeCover_Supplement_IsAlmostRamseyTree", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_25", "child": "ARTreeCover_WForest", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_25", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_25", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_26", "child": "ARTreeCover_HST", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_26", "child": "ARTreeCover_Supplement_HasPathSep", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_26", "child": "ARTreeCover_Supplement_IsAlmostRamseyTree", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_26", "child": "ARTreeCover_Supplement_IsVertexSeparable", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_26", "child": "ARTreeCover_WForest", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_26", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_26", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_27", "child": "ARTreeCover_HST", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_27", "child": "ARTreeCover_Supplement_IsAlmostRamseyTree", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_27", "child": "ARTreeCover_Supplement_KrMinorFree", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_27", "child": "ARTreeCover_WForest", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_27", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_27", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_28", "child": "ARTreeCover_HST", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_28", "child": "ARTreeCover_Supplement_DoublingDimLE", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_28", "child": "ARTreeCover_Supplement_HighwayDimLE", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_28", "child": "ARTreeCover_Supplement_IsAlmostRamseyTree", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_28", "child": "ARTreeCover_WForest", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_28", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_28", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_38", "child": "ARTreeCover_Supplement_IsAlmostRamseyEmbedding", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_38", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_38", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_39", "child": "ARTreeCover_Supplement_HasPathSep", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_39", "child": "ARTreeCover_Supplement_IsAlmostRamseyEmbedding", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_39", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_39", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_40", "child": "ARTreeCover_Supplement_HasPathSep", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_40", "child": "ARTreeCover_Supplement_IsAlmostRamseyEmbedding", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_40", "child": "ARTreeCover_Supplement_IsVertexSeparable", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_40", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_40", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_41", "child": "ARTreeCover_Supplement_IsAlmostRamseyEmbedding", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_41", "child": "ARTreeCover_Supplement_KrMinorFree", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_41", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_41", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_42", "child": "ARTreeCover_Supplement_DoublingDimLE", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_42", "child": "ARTreeCover_Supplement_HighwayDimLE", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_42", "child": "ARTreeCover_Supplement_IsAlmostRamseyEmbedding", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_42", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.Supplement.theorem_42", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_12", "child": "ARTreeCover_HST", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_12", "child": "ARTreeCover_IsForestCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_12", "child": "ARTreeCover_IsHSTCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_12", "child": "ARTreeCover_WForest", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_12", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_12", "child": "ARTreeCover_WMinor", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_12", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_13", "child": "ARTreeCover_HST", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_13", "child": "ARTreeCover_IsForestCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_13", "child": "ARTreeCover_IsHSTCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_13", "child": "ARTreeCover_IsPairwiseCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_13", "child": "ARTreeCover_WForest", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_13", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_14", "child": "ARTreeCover_HST", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_14", "child": "ARTreeCover_IsForestCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_14", "child": "ARTreeCover_IsHSTCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_14", "child": "ARTreeCover_IsPairwiseCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_14", "child": "ARTreeCover_WForest", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_14", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_14", "child": "ARTreeCover_WMinor", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_14", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_2", "child": "ARTreeCover_IsPairwiseCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_2", "child": "ARTreeCover_IsProbabilisticDecomp", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_2", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_2", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_27", "child": "ARTreeCover_HST", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_27", "child": "ARTreeCover_IsForestCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_27", "child": "ARTreeCover_IsHSTCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_27", "child": "ARTreeCover_WForest", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_27", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_27", "child": "ARTreeCover_WMinor", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_27", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_28", "child": "ARTreeCover_HST", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_28", "child": "ARTreeCover_IsForestCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_28", "child": "ARTreeCover_IsHSTCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_28", "child": "ARTreeCover_WForest", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_28", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_28", "child": "ARTreeCover_WMinor", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.lemma_28", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.observation_1", "child": "ARTreeCover_IsForestCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.observation_1", "child": "ARTreeCover_WForest", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.observation_1", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.theorem_10", "child": "ARTreeCover_IsProbabilisticDecomp", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.theorem_10", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.theorem_11_item_1", "child": "ARTreeCover_IsPairwiseCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.theorem_11_item_1", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.theorem_13", "child": "ARTreeCover_IsPairwiseCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.theorem_13", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.theorem_13", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.theorem_17", "child": "ARTreeCover_IsNetworkDecomp", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.theorem_19", "child": "ARTreeCover_HST", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.theorem_19", "child": "ARTreeCover_IsForestCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.theorem_19", "child": "ARTreeCover_IsHSTCover", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.theorem_19", "child": "ARTreeCover_WForest", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.theorem_19", "child": "ARTreeCover_WGraph", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.theorem_19", "child": "ARTreeCover_WMinor", "via": ["solution", "statement"]}
+{"parent": "ARTreeCover.theorem_19", "child": "ARTreeCover_logL", "via": ["solution", "statement"]}
 {"parent": "ARTreeCover_IsForestCover", "child": "ARTreeCover_WForest", "via": ["statement"]}
 {"parent": "ARTreeCover_IsForestCover", "child": "ARTreeCover_WGraph", "via": ["statement"]}
 {"parent": "ARTreeCover_IsHSTCover", "child": "ARTreeCover_HST", "via": ["statement"]}

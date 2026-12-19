@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_28.Thm_GlobalTheory_ExpTie_Asm_jexpU_le_jrec7
 -- name    : GlobalTheory.ExpTie.Asm.jexpU_le_jrec7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:40:38.234935+00:00
 -- url     : https://prove2.me/theorems/4128fd9a-482b-561d-91d6-783b3c942154

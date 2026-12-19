@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_31.Thm_GlobalTheory_ShareOn_modelSt
 -- name    : GlobalTheory.ShareOn.modelSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:35:21.263044+00:00
 -- url     : https://prove2.me/theorems/7d31bab6-4407-5177-9513-3e9a9470a564

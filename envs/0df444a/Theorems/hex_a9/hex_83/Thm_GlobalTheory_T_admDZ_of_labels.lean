@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_83.Thm_GlobalTheory_T_admDZ_of_labels
 -- name    : GlobalTheory.T.admDZ_of_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T09:42:54.06323+00:00
 -- url     : https://prove2.me/theorems/a983f1db-1abb-5849-9947-0ada0ff3d291

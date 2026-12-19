@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_b3.Thm_GlobalTheory_BlockTypeSplit_split_local
 -- name    : GlobalTheory.BlockTypeSplit.split_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T00:22:01.155483+00:00
 -- url     : https://prove2.me/theorems/11b3d778-18c5-5995-8b12-0356ef0a76ff

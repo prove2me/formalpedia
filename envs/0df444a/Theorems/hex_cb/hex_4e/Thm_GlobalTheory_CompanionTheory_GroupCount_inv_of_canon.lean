@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4e.Thm_GlobalTheory_CompanionTheory_GroupCount_inv_of_canon
 -- name    : GlobalTheory.CompanionTheory.GroupCount.inv_of_canon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:46.968846+00:00
 -- url     : https://prove2.me/theorems/cb4e19a3-cd82-5f96-90f3-3c6da94e200b

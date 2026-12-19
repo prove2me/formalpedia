@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_2c.Thm_PositivityTheory_RgUd_Exp_Comm_comm2Irr
 -- name    : PositivityTheory.RgUd.Exp.Comm.comm2Irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:42:22.98829+00:00
 -- url     : https://prove2.me/theorems/652c6c71-dd7b-5880-8049-3bceb61b1bd7

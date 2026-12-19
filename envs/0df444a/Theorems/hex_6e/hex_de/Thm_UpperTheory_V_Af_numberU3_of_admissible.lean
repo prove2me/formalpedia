@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_de.Thm_UpperTheory_V_Af_numberU3_of_admissible
 -- name    : UpperTheory.V.Af.numberU3_of_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T19:07:50.807482+00:00
 -- url     : https://prove2.me/theorems/6edea99d-85ba-5ced-bd2a-e060daf236f4

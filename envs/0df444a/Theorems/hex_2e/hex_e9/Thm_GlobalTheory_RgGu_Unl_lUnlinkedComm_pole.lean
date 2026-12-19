@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_e9.Thm_GlobalTheory_RgGu_Unl_lUnlinkedComm_pole
 -- name    : GlobalTheory.RgGu.Unl.lUnlinkedComm_pole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:12:54.160648+00:00
 -- url     : https://prove2.me/theorems/2ee93fb4-b6b0-5809-ae35-00cff25be8b9

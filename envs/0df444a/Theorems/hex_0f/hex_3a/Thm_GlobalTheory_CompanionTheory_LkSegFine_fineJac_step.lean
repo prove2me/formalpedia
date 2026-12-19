@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_3a.Thm_GlobalTheory_CompanionTheory_LkSegFine_fineJac_step
 -- name    : GlobalTheory.CompanionTheory.LkSegFine.fineJac_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:16:45.826734+00:00
 -- url     : https://prove2.me/theorems/0f3ac08b-0873-555e-bf6a-4d2e61a68b23

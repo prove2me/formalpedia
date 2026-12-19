@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_1a.Thm_GlobalTheory_CompanionTheory_AdjQuot_hasNGQuot_right
 -- name    : GlobalTheory.CompanionTheory.AdjQuot.hasNGQuot_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:04:56.56384+00:00
 -- url     : https://prove2.me/theorems/3f1a0cf8-1374-53ae-b681-64ff91382d8c

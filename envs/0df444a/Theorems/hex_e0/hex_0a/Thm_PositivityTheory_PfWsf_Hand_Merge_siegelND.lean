@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_0a.Thm_PositivityTheory_PfWsf_Hand_Merge_siegelND
 -- name    : PositivityTheory.PfWsf.Hand.Merge.siegelND
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:08:35.289188+00:00
 -- url     : https://prove2.me/theorems/e00a9ab9-2d5f-5e25-bd32-d8a26bccb63e

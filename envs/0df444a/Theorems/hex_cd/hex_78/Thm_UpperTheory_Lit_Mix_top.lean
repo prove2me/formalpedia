@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_78.Thm_UpperTheory_Lit_Mix_top
 -- name    : UpperTheory.Lit.Mix.top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T18:47:51.482551+00:00
 -- url     : https://prove2.me/theorems/cd78dd6c-55db-5bce-bb2b-c0faa2152837

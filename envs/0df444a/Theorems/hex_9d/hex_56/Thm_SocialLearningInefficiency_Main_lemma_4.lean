@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_56.Thm_SocialLearningInefficiency_Main_lemma_4
 -- name    : SocialLearningInefficiency.Main.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T18:08:49.31287+00:00
 -- url     : https://prove2.me/theorems/9d56cfd8-bba8-51ad-99a4-59a63a30105d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_fb.Thm_GroundTheory_PAdicHodge_ACris_isUnit_of_galB_fixed
 -- name    : GroundTheory.PAdicHodge.ACris.isUnit_of_galB_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:17:29.95158+00:00
 -- url     : https://prove2.me/theorems/5ffb3321-7456-52a2-90f1-e0749bb59664

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_71.Thm_GalTw_GlobalTheory_T_frobenius_charpoly_eq_satake_of_place_above
 -- name    : GalTw.GlobalTheory.T.frobenius_charpoly_eq_satake_of_place_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T11:58:05.083599+00:00
 -- url     : https://prove2.me/theorems/fa71f06d-9279-5bfb-ab54-06b9ab674a3b

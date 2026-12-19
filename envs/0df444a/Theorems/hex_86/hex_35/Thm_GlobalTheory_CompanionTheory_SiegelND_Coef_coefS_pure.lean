@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_35.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_coefS_pure
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.coefS_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:31:54.43437+00:00
 -- url     : https://prove2.me/theorems/86356096-13f6-5996-b572-c7cb4e913551

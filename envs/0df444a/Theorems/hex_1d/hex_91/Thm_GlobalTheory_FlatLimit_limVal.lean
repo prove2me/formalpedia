@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_91.Thm_GlobalTheory_FlatLimit_limVal
 -- name    : GlobalTheory.FlatLimit.limVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T08:53:46.340808+00:00
 -- url     : https://prove2.me/theorems/1d91380e-56cb-5fee-adae-b0268488e88b

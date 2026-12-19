@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_59.Thm_GlobalTheory_T_h0_column_length_bound_of_setup
 -- name    : GlobalTheory.T.h0_column_length_bound_of_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:24:09.510197+00:00
 -- url     : https://prove2.me/theorems/20590d6e-74c4-51da-90eb-49f82fe50bae

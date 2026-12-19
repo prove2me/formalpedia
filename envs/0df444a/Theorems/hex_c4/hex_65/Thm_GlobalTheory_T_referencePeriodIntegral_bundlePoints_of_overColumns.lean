@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_65.Thm_GlobalTheory_T_referencePeriodIntegral_bundlePoints_of_overColumns
 -- name    : GlobalTheory.T.referencePeriodIntegral_bundlePoints_of_overColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:27:04.970531+00:00
 -- url     : https://prove2.me/theorems/c465d703-6e56-53f7-9071-efbb7acc3de0

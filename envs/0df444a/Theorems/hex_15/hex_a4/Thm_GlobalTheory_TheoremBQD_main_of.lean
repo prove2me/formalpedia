@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a4.Thm_GlobalTheory_TheoremBQD_main_of
 -- name    : GlobalTheory.TheoremBQD.main_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:30:10.342119+00:00
 -- url     : https://prove2.me/theorems/15a4896a-fa9a-5fd3-8444-e73a7be77819

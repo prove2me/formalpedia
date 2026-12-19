@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b1.Thm_GlobalTheory_T_cuspidal_convolution_compact
 -- name    : GlobalTheory.T.cuspidal_convolution_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:46:47.480331+00:00
 -- url     : https://prove2.me/theorems/3ab1f047-6b2d-5c9d-a9ab-939165c99b6d

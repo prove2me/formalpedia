@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ec.Thm_GroundTheory_PAdicHodge_ACris_isUnit_of_twist
 -- name    : GroundTheory.PAdicHodge.ACris.isUnit_of_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:37:29.531499+00:00
 -- url     : https://prove2.me/theorems/57ecd35a-5d22-5af8-8d5a-58dd9a94746f

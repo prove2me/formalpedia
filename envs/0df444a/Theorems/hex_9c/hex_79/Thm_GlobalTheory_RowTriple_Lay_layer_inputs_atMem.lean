@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_79.Thm_GlobalTheory_RowTriple_Lay_layer_inputs_atMem
 -- name    : GlobalTheory.RowTriple.Lay.layer_inputs_atMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T17:22:47.200496+00:00
 -- url     : https://prove2.me/theorems/9c79b582-98a6-50c7-a495-dc3d28652606

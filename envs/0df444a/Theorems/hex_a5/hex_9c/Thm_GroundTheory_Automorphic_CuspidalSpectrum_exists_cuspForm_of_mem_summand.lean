@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_9c.Thm_GroundTheory_Automorphic_CuspidalSpectrum_exists_cuspForm_of_mem_summand
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspForm_of_mem_summand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:22:22.06256+00:00
 -- url     : https://prove2.me/theorems/a59c019c-63eb-5248-a406-66f2e9280821

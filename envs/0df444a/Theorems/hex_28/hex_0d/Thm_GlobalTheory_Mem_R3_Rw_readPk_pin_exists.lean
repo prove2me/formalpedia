@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_0d.Thm_GlobalTheory_Mem_R3_Rw_readPk_pin_exists
 -- name    : GlobalTheory.Mem.R3.Rw.readPk_pin_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T12:42:14.389631+00:00
 -- url     : https://prove2.me/theorems/280dc8c9-1ff5-5c26-a5c4-c4941b597350

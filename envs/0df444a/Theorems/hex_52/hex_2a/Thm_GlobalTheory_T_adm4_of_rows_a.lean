@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_2a.Thm_GlobalTheory_T_adm4_of_rows_a
 -- name    : GlobalTheory.T.adm4_of_rows_a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T23:02:02.832487+00:00
 -- url     : https://prove2.me/theorems/522aca11-7810-5400-8447-fa21f7dbd386

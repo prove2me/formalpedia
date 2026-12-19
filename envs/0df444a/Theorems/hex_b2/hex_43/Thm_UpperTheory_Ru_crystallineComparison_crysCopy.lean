@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_43.Thm_UpperTheory_Ru_crystallineComparison_crysCopy
 -- name    : UpperTheory.Ru.crystallineComparison.crysCopy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:13:29.103791+00:00
 -- url     : https://prove2.me/theorems/b2437f91-8fb4-5e18-ad88-9fa1d88c0546

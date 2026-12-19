@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_99.Thm_GlobalTheory_T_segment_product_jacquet_shuffle_count
 -- name    : GlobalTheory.T.segment_product_jacquet_shuffle_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:56:27.332217+00:00
 -- url     : https://prove2.me/theorems/359910ec-990c-5a11-a002-05dcf9ea44e3

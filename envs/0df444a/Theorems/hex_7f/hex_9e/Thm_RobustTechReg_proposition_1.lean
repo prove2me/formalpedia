@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_9e.Thm_RobustTechReg_proposition_1
 -- name    : RobustTechReg.proposition_1
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:49:10.62499+00:00
 -- url     : https://prove2.me/theorems/7f9e1781-e1ec-5e2c-95d5-0dfaf6dad2a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e6.Thm_P2M_GlobalTheory_CompanionTheory_JacquetLeft_exists_quotient_jac__c84af1945ea7
 -- name    : P2M_GlobalTheory_CompanionTheory_JacquetLeft_exists_quotient_jac__c84af1945ea7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:08:38.018742+00:00
 -- url     : https://prove2.me/theorems/c8e6aeed-9c95-550f-a95d-50dea8108a8e

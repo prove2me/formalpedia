@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ae.Thm_AlgoMonoculture_remark_pure_nash_equilibria
 -- name    : AlgoMonoculture.remark_pure_nash_equilibria
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:06:40.842691+00:00
 -- url     : https://prove2.me/theorems/92ae2067-4cb2-5fc2-b159-16eefe942e3e

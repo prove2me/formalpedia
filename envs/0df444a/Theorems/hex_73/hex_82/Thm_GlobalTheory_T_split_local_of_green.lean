@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_82.Thm_GlobalTheory_T_split_local_of_green
 -- name    : GlobalTheory.T.split_local_of_green
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T01:02:29.254481+00:00
 -- url     : https://prove2.me/theorems/7382226b-8d86-5086-b1dc-4a712ab49fbc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_fa.Thm_UpperTheory_N_boundAtTwoThree_family_of_prints
 -- name    : UpperTheory.N.boundAtTwoThree_family_of_prints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T00:54:42.565892+00:00
 -- url     : https://prove2.me/theorems/d1fa4d52-acbd-5927-97b8-71ed493b2ee6

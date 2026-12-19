@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_8f.Thm_GlobalTheory_T_wachModuleLocalConclusions_usedForms
 -- name    : GlobalTheory.T.wachModuleLocalConclusions_usedForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:40:14.776386+00:00
 -- url     : https://prove2.me/theorems/698f0678-b3f1-5a8d-b38b-34ee6da15c02

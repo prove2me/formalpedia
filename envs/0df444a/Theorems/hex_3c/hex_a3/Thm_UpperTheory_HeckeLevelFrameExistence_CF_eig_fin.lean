@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a3.Thm_UpperTheory_HeckeLevelFrameExistence_CF_eig_fin
 -- name    : UpperTheory.HeckeLevelFrameExistence.CF.eig_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T01:23:36.260959+00:00
 -- url     : https://prove2.me/theorems/3ca3afd2-fb8b-51b4-9449-78921d291146

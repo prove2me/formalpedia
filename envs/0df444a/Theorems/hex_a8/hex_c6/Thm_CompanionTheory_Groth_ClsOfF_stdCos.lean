@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_c6.Thm_CompanionTheory_Groth_ClsOfF_stdCos
 -- name    : CompanionTheory.Groth.ClsOfF.stdCos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:57:16.716114+00:00
 -- url     : https://prove2.me/theorems/a8c65369-ba52-5654-b516-b08b6f26290c

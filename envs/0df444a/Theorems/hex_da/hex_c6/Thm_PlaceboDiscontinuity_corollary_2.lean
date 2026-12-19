@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_c6.Thm_PlaceboDiscontinuity_corollary_2
 -- name    : PlaceboDiscontinuity.corollary_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:58:49.30767+00:00
 -- url     : https://prove2.me/theorems/dac69827-2bde-51c9-ac1b-ab059fadbad9

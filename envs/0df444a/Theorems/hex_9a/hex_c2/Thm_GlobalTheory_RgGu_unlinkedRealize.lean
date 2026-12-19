@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_c2.Thm_GlobalTheory_RgGu_unlinkedRealize
 -- name    : GlobalTheory.RgGu.unlinkedRealize
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:26:59.814715+00:00
 -- url     : https://prove2.me/theorems/9ac2431e-5c54-5b2b-8c1d-551e1efcd8b8

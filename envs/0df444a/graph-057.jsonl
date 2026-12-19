@@ -12506,8 +12506,8 @@
 {"parent": "PI.UnitaryGroupMassFormula.ScalEquivGen.orthAntiQ", "child": "Formalism_PeriodIntegrals_ScalPairs", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.ScalEquivGen.orthAntiQ", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarEquivalenceGeneral_ScalarFactorEqOneOfLe", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.ScalEquivGen.orthAntiQ", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_BetaUniqueness_GramNondeg", "via": ["solution", "statement"]}
-{"parent": "PinwheelDensity.ExactRange.Cover.coverB_m5PB7", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["statement"]}
-{"parent": "PinwheelDensity.ExactRange.Cover.coverB_m5PB7", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["statement"]}
+{"parent": "PinwheelDensity.ExactRange.Cover.coverB_m5PB7", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["solution", "statement"]}
+{"parent": "PinwheelDensity.ExactRange.Cover.coverB_m5PB7", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.RayNo.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIntegralOfMemRayI", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.RayNo.exists_integral", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_RayPrimes", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.RayNo.exists_integral", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_NormOneSevenOneTwo", "via": ["solution", "statement"]}

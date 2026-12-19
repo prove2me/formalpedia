@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_52.Thm_GlobalTheory_T_model_statement_of_crystalline_chebotarev_frame_gal
 -- name    : GlobalTheory.T.model_statement_of_crystalline_chebotarev_frame_gal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:07:35.560981+00:00
 -- url     : https://prove2.me/theorems/7a5228ad-2f0f-5f9b-8a22-52143889a953

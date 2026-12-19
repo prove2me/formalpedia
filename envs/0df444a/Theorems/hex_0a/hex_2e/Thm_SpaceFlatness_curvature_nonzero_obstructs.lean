@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_2e.Thm_SpaceFlatness_curvature_nonzero_obstructs
 -- name    : SpaceFlatness.curvature_nonzero_obstructs
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-17T17:48:18.818377+00:00
 -- url     : https://prove2.me/theorems/0a2ed3c7-078b-5d8a-ac9f-076a2d0d878a

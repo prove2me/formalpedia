@@ -1,0 +1,42 @@
+-- Prove2me | Theorems.hex_9c.hex_45.Thm_UpperTheory_Lit_real_functionals_separate_of_hypothesis
+-- name    : UpperTheory.Lit.real_functionals_separate_of_hypothesis
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-12-19T01:33:14.089418+00:00
+-- url     : https://prove2.me/theorems/9c457092-f3af-54a5-9a6c-6dd298a8c3ef
+-- title:
+--   Lit: real functionals separate of hypothesis
+-- statement:
+--   The Lit construction uses the real functionals separate of hypothesis property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/RealFunctionalsSeparateOfHypothesis.lean#L15-L30
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/RealFunctionalsSeparateOfHypothesis.lean#L15-L30
+
+import Definitions.hex_53.hex_bf.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_DiscreteSpectrumResidualClassification
+import Definitions.hex_b1.hex_53.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_RealBands_FunctionalsSeparateFromRealInput
+import Definitions.hex_cb.hex_fc.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_BernsteinUnitaryProductIrreducible
+import Definitions.hex_02.hex_1b.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_SeparatingModelsOfSeparatingData
+import Definitions.hex_28.hex_06.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_SeparatingFamilyExtendsByTwistedRow
+import Definitions.hex_98.hex_02.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_ExistsSeesawPairOfThetaData
+import Definitions.hex_9c.hex_df.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_ConvergenceOfSeparatingFamily
+import Definitions.hex_6e.hex_a6.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TwistCoreSurjectiveOfLocalComponents
+import Definitions.hex_a0.hex_35.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_SeparatingFamilyHasModels
+import Definitions.hex_94.hex_35.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_RapidDecayOfSeparatingFamily
+import Definitions.hex_43.hex_e3.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_BesselSeparate
+import Definitions.hex_80.hex_8c.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_RealFunctionalsSeparateOfHypothesis
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.Lit
+
+theorem UpperTheory.Lit.real_functionals_separate_of_hypothesis
+    (P : _root_.GlobalTheory.FunPr.ThetaLocalInputs) (hHowe : GlobalTheory.Hk3.HoweUnram)
+    (hSW : GlobalTheory.Published.SiegelWeilUnitaryConvergent)
+    (realIn : Branch.RealInputE) :
+    GlobalTheory.IndefiniteRowSideFullHecke.LevelPlusSubgroup.FunctionalsSeparate := by sorry

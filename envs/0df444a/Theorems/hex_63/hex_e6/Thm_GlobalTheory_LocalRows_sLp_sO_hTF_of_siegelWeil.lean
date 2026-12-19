@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e6.Thm_GlobalTheory_LocalRows_sLp_sO_hTF_of_siegelWeil
 -- name    : GlobalTheory.LocalRows.sLp_sO_hTF_of_siegelWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-19T00:09:09.806417+00:00
 -- url     : https://prove2.me/theorems/63e6311c-3a2d-5ea3-9427-964d392282c5

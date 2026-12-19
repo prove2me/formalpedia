@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_40.Thm_GlobalTheory_T_flat_theorem_of_parts
 -- name    : GlobalTheory.T.flat_theorem_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:58:54.053494+00:00
 -- url     : https://prove2.me/theorems/6d40c2e7-98f7-5cfb-9d73-371bb468f0fe

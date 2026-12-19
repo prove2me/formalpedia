@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_76.Thm_LogUtilityMarketMaker_proposition_2_1
 -- name    : LogUtilityMarketMaker.proposition_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:30:58.333491+00:00
 -- url     : https://prove2.me/theorems/ba76f775-1b2e-59a0-b896-5f5cc094047c

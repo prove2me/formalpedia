@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_63.Thm_GlobalTheory_Fc_PeriodEntriesOverColumns_referenceChainEvaluation_bundlePoints_overColumns
 -- name    : GlobalTheory.Fc.PeriodEntriesOverColumns.referenceChainEvaluation_bundlePoints_overColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:22:06.331855+00:00
 -- url     : https://prove2.me/theorems/5063f361-1d50-5acb-b2e3-0b02a3837a38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_47.Thm_GlobalTheory_Cyc_ExpScalar_exists_expStar_zero_near
 -- name    : GlobalTheory.Cyc.ExpScalar.exists_expStar_zero_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:55.310485+00:00
 -- url     : https://prove2.me/theorems/8b47cf86-d1bb-5119-9aa8-2ffc1b6bd1b1

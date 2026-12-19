@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_22.Thm_PositivityTheory_Rg_BcB_E_E3_frobenius_uniformizer_identity
 -- name    : PositivityTheory.Rg.BcB.E.E3.frobenius_uniformizer_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:18:59.966932+00:00
 -- url     : https://prove2.me/theorems/6122b49d-048d-51ec-82be-5b6c1e6a4f14

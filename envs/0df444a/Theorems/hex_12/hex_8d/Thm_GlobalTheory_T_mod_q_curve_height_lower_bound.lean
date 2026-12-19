@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_8d.Thm_GlobalTheory_T_mod_q_curve_height_lower_bound
 -- name    : GlobalTheory.T.mod_q_curve_height_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T01:20:37.080323+00:00
 -- url     : https://prove2.me/theorems/128d79ef-371a-5df8-ac0a-0a6c1073aa4f

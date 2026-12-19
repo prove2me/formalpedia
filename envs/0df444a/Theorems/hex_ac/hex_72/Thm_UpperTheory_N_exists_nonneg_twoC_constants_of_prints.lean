@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_72.Thm_UpperTheory_N_exists_nonneg_twoC_constants_of_prints
 -- name    : UpperTheory.N.exists_nonneg_twoC_constants_of_prints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:36:16.577922+00:00
 -- url     : https://prove2.me/theorems/ac72f822-cd00-593e-983a-0813e2d9ef61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c9.Thm_GlobalTheory_UCanon_exists_taut_through
 -- name    : GlobalTheory.UCanon.exists_taut_through
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T05:16:40.844554+00:00
 -- url     : https://prove2.me/theorems/b8c924cc-4a3c-58e4-bd28-140e9252b641

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_23.Thm_GlobalTheory_SphHyp_isSpherical_of_hypOutside
 -- name    : GlobalTheory.SphHyp.isSpherical_of_hypOutside
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T09:04:11.295517+00:00
 -- url     : https://prove2.me/theorems/02233522-decd-57f4-a551-6d439bc2d528

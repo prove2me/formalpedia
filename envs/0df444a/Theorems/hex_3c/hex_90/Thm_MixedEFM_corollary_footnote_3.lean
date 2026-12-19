@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_90.Thm_MixedEFM_corollary_footnote_3
 -- name    : MixedEFM.corollary_footnote_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T16:25:18.501856+00:00
 -- url     : https://prove2.me/theorems/3c90bbbf-89c2-5f51-86cc-b7888767961b

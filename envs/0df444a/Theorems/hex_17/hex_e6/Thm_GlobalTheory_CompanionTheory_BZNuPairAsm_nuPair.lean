@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e6.Thm_GlobalTheory_CompanionTheory_BZNuPairAsm_nuPair
 -- name    : GlobalTheory.CompanionTheory.BZNuPairAsm.nuPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:36:17.300595+00:00
 -- url     : https://prove2.me/theorems/17e66a7e-3164-5f3f-98e0-9672ccdca0c7

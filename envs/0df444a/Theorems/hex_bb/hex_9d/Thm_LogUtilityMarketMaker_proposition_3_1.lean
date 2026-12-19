@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_9d.Thm_LogUtilityMarketMaker_proposition_3_1
 -- name    : LogUtilityMarketMaker.proposition_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:30:01.965938+00:00
 -- url     : https://prove2.me/theorems/bb9d0b7c-e702-59e4-9a44-1df0e3c03463

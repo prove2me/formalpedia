@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_26.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_U4_flat_hermitian_fibre_signature
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.U4.flat_hermitian_fibre_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:29:25.281248+00:00
 -- url     : https://prove2.me/theorems/602691d7-cfe4-5daf-a41d-626aba060568

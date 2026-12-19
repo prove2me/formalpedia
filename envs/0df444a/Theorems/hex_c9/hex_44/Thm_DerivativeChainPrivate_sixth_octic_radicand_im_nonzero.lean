@@ -9,7 +9,7 @@
 -- statement:
 --   If complex $|u|\le3/10$ and $\Im u\ne0$, then $\Im R_8(u)\ne0$.
 -- source:
---   Preserved formal source snapshot /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/sixth_power/join78/SixthOcticSlit.lean, lines 23-65, SHA-256 67aa5d06279bc377e130819f0739f653fc81e4fafeb8c7801b850a9493fb8e62.
+--   Preserved formal source snapshot submission_sync/new_formal/sixth_power/join78/SixthOcticSlit.lean, lines 23-65, SHA-256 67aa5d06279bc377e130819f0739f653fc81e4fafeb8c7801b850a9493fb8e62.
 
 import Mathlib
 import Definitions.hex_26.hex_8a.Def_DerivativeChainPrivate_SixthOcticAlgebra

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_e2.Thm_CompanionTheory_Groth_multOne
 -- name    : CompanionTheory.Groth.multOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:58:20.396091+00:00
 -- url     : https://prove2.me/theorems/8be2682f-6f18-5262-9284-32a77b49b534

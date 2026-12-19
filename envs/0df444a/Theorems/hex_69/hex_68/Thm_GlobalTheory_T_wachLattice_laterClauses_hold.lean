@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_68.Thm_GlobalTheory_T_wachLattice_laterClauses_hold
 -- name    : GlobalTheory.T.wachLattice_laterClauses_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:57:27.90202+00:00
 -- url     : https://prove2.me/theorems/69685104-8ef3-547a-abc9-cbf34728f131

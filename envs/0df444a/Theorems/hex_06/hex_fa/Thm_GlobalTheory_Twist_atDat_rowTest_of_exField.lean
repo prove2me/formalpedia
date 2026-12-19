@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_fa.Thm_GlobalTheory_Twist_atDat_rowTest_of_exField
 -- name    : GlobalTheory.Twist.atDat_rowTest_of_exField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T23:58:58.068709+00:00
 -- url     : https://prove2.me/theorems/06fa88cb-851a-5b0d-ae17-0b80ca877979

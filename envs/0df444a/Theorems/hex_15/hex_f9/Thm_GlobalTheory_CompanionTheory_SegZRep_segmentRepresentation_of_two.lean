@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f9.Thm_GlobalTheory_CompanionTheory_SegZRep_segmentRepresentation_of_two
 -- name    : GlobalTheory.CompanionTheory.SegZRep.segmentRepresentation_of_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:33:22.291738+00:00
 -- url     : https://prove2.me/theorems/15f9de0d-ca7f-5609-8245-3c81f1d1f448

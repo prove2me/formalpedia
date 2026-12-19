@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_00.Thm_GlobalTheory_FlagLines_main
 -- name    : GlobalTheory.FlagLines.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:27:46.985497+00:00
 -- url     : https://prove2.me/theorems/b500f71a-3278-5266-95d8-e1b6f5facc64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_0a.Thm_GlobalTheory_Mem_R3_Rw_WeilExt_charW_keep
 -- name    : GlobalTheory.Mem.R3.Rw.WeilExt.charW_keep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T23:41:59.211012+00:00
 -- url     : https://prove2.me/theorems/240a6b69-1421-505a-be2d-5f9848d48a7c

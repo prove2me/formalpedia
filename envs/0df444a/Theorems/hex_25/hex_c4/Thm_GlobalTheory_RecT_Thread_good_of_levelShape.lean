@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_c4.Thm_GlobalTheory_RecT_Thread_good_of_levelShape
 -- name    : GlobalTheory.RecT.Thread.good_of_levelShape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T09:35:17.548131+00:00
 -- url     : https://prove2.me/theorems/25c425a3-742c-5e6b-a00c-ff1f3207ada4

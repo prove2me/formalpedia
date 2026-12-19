@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_41.Thm_GlobalTheory_T_exists_nonzero_boundedSection_shiftedWeight
 -- name    : GlobalTheory.T.exists_nonzero_boundedSection_shiftedWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:44:36.699005+00:00
 -- url     : https://prove2.me/theorems/4b41b2f5-55d7-51f4-aa20-45e804edf89a

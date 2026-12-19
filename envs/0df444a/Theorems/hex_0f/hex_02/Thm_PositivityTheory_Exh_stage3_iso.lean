@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_02.Thm_PositivityTheory_Exh_stage3_iso
 -- name    : PositivityTheory.Exh.stage3_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:22:26.280965+00:00
 -- url     : https://prove2.me/theorems/0f021e2f-c6ea-5a45-a7ca-75ff06e9c414

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_1d.Thm_GlobalTheory_T_tendsto_arithmetic_degree_flag_homogeneous
 -- name    : GlobalTheory.T.tendsto_arithmetic_degree_flag_homogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T08:56:51.065155+00:00
 -- url     : https://prove2.me/theorems/ac1da95b-74a1-5b71-80fc-6d94534f8a5d

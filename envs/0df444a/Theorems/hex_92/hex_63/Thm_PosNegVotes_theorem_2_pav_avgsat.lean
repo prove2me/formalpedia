@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_63.Thm_PosNegVotes_theorem_2_pav_avgsat
 -- name    : PosNegVotes.theorem_2_pav_avgsat
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:35:23.83961+00:00
 -- url     : https://prove2.me/theorems/9263e55e-d62e-5724-8504-3afe8be91853

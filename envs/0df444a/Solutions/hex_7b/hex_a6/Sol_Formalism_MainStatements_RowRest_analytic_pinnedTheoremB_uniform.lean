@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for Formalism.MainStatements.RowRest.analytic_pinnedTheoremB_uniform
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-19T00:26:33.576386+00:00
+-- url     : https://prove2.me/submissions/ac08e3bd-4488-48d4-ab6a-2da0805836a6
+
+import Definitions.hex_81.hex_c5.Def_CompanionTheory_AutomorphicTheory_UniformLocalFormulas_UniformRestrictionOfFiniteEnergy
+import Definitions.hex_7d.hex_6c.Def_CompanionTheory_AutomorphicTheory_LocalBesselUniqueness_BesselModels_RealObjInInfinityXJsz
+import Definitions.hex_88.hex_a9.Def_CompanionTheory_AutomorphicTheory_LocalBesselUniqueness_BesselModels_MultiplicityOneUnitaryBranchingOfGapHyp
+import Definitions.hex_d6.hex_41.Def_CompanionTheory_AutomorphicTheory_LocalBesselUniqueness_BesselModels_DoubleCosetBesselBoundOfGapConstantLe
+import Definitions.hex_27.hex_90.Def_CompanionTheory_AutomorphicTheory_UniformLocalFormulas_StepThmBPinnedCOfN
+import Definitions.hex_cb.hex_82.Def_CompanionTheory_AutomorphicTheory_BesselWaveGrids_ThmBFinal
+import Definitions.hex_e3.hex_13.Def_CompanionTheory_AutomorphicTheory_UniformLocalFormulas_Closed
+import Theorems.hex_2f.hex_eb.Thm_Formalism_MainStatements_RowRest_uniform_restriction_bound
+import Theorems.hex_28.hex_23.Thm_CompanionTheory_Lime_BM_ampUnif_holds
+import Theorems.hex_e2.hex_9f.Thm_CompanionTheory_WaveGrid_weighted_bound_rotated_uniform
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_65.hex_25.Thm_Formalism_L2_SG_Pf_ThmBChain_theoremB_uniform_rotated
+import Theorems.hex_a1.hex_d9.Thm_Formalism_MainNotions_BridgeCS3dBOW_besselOfW_holds
+import Theorems.hex_6d.hex_63.Thm_Formalism_MainStatements_RowRest_rowDataUnifN_of_6
+import Theorems.hex_a9.hex_3f.Thm_Formalism_MainStatements_RowRest_stepThmBPinnedC_ofN
+import Theorems.hex_05.hex_3a.Thm_P2M_Formalism_L2_SG_PointUniformity_ptUnif__8a5406417e8a
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.L2.SG Formalism.L2.SG.RealObj Formalism.L2.SG.Pf
+open Formalism Formalism.MainStatements Formalism.MainStatements.RowRest
+namespace Formalism.MainStatements.RowRest
+theorem _root_.solution : NGAnalytic.StepThmBPinnedC :=
+  stepThmBPinnedC_ofN (ThmBChain.theoremB_uniform_rotated CompanionTheory.WaveGrid.weighted_bound_rotated_uniform) CompanionTheory.Lime.BM.ampUnif_holds
+    PointUniformity.ptUnif' (rowDataUnifN_of_6 Formalism.MainNotions.BridgeCS3dBOW.besselOfW_holds uniform_restriction_bound)
+end Formalism.MainStatements.RowRest

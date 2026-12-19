@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7f.Thm_GlobalTheory_T_real_phase_smooth_unit_bound
 -- name    : GlobalTheory.T.real_phase_smooth_unit_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T07:31:07.655729+00:00
 -- url     : https://prove2.me/theorems/537f846f-155c-5768-b4dc-3f8b3601be4f

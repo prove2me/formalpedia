@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d9.Thm_GlobalTheory_T_selected_realization_side
 -- name    : GlobalTheory.T.selected_realization_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T10:28:06.103462+00:00
 -- url     : https://prove2.me/theorems/1ad900b4-126d-57b2-95b1-e7791f489771

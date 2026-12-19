@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_10.Thm_RobustTechReg_example_1
 -- name    : RobustTechReg.example_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:50:34.376412+00:00
 -- url     : https://prove2.me/theorems/a9100d2f-1c69-5c2a-ac07-7e04f805a911

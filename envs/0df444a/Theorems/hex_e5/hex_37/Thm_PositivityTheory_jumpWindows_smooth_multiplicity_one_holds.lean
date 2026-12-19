@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_37.Thm_PositivityTheory_jumpWindows_smooth_multiplicity_one_holds
 -- name    : PositivityTheory.jumpWindows.smooth_multiplicity_one_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:16.720244+00:00
 -- url     : https://prove2.me/theorems/e5371b73-f6a9-5081-aab1-d096495d3472

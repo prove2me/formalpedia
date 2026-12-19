@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f3.Thm_GlobalTheory_CompanionTheory_CuspPairSub_exists_equiv_of_jm_ne_zero
 -- name    : GlobalTheory.CompanionTheory.CuspPairSub.exists_equiv_of_jm_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:25:58.457107+00:00
 -- url     : https://prove2.me/theorems/d3f33e89-aff7-5725-802f-c44301261427

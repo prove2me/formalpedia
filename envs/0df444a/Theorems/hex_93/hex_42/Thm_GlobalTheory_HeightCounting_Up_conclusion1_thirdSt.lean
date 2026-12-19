@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_42.Thm_GlobalTheory_HeightCounting_Up_conclusion1_thirdSt
 -- name    : GlobalTheory.HeightCounting.Up.conclusion1_thirdSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T09:10:08.575483+00:00
 -- url     : https://prove2.me/theorems/9342b28e-eefb-5a1a-b6c7-1c94053a5f12

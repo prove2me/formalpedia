@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_cc.Thm_PositivityTheory_AdelicQuotientData_QORTX_same_satake_of_projection
 -- name    : PositivityTheory.AdelicQuotientData.QORTX.same_satake_of_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:17:06.580595+00:00
 -- url     : https://prove2.me/theorems/adcca963-a9c1-5178-9c9c-71764e27f084

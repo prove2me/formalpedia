@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_0e.Thm_GroundTheory_Automorphic_CuspidalSpectrum_isZKFinite_subset_range_cuspToL2
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.isZKFinite_subset_range_cuspToL2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:22:29.283614+00:00
 -- url     : https://prove2.me/theorems/b70e0d9a-4191-5d2a-b96a-ac2a5a34cb78

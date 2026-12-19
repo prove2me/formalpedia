@@ -1,0 +1,45 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.Ar.Num.CutClosed.verticalPush
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-19T02:22:23.265485+00:00
+-- url     : https://prove2.me/submissions/d89ad147-d6ae-4f89-8e12-2243699cf81d
+
+import Mathlib
+import Definitions.hex_0b.hex_fc.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_HilbertSamuelIrreducibleBasicOpenConnected
+import Definitions.hex_07.hex_4a.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PBlowUpVerticalPush
+import Definitions.hex_4e.hex_57.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PBlowUpVerticalFibre
+import Definitions.hex_77.hex_1e.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PBlowUpFibreDegree
+import Definitions.hex_35.hex_1f.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PFiniteBirationalLength
+import Definitions.hex_42.hex_26.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PBlowUpDivisorPush
+import Definitions.hex_50.hex_8c.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_AevalChartSubstMemOfMemBlowUpOf
+import Definitions.hex_d1.hex_cd.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PHorizontalComponentModel
+import Definitions.hex_33.hex_61.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_AssemblyDimensionInequality
+import Definitions.hex_05.hex_82.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_BlowUpFibreSemilocalStatement
+import Definitions.hex_46.hex_76.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_ProjectionFormulaDegreeStatement
+import Definitions.hex_52.hex_81.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_CutEffectiveDivisor
+import Theorems.hex_bc.hex_56.Thm_GlobalTheory_T_blow_up_fibre_semilocal
+import Theorems.hex_41.hex_bf.Thm_GlobalTheory_T_projection_formula_degree
+import Theorems.hex_b5.hex_ee.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_BlowUpFibreDegree_proof_58fbd29bad38
+import Theorems.hex_2c.hex_87.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_BlowUpModel_full_8b291331d559
+import Theorems.hex_f4.hex_33.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_BlowUpVerticalFibre_proof_8d7c9a4ec65f
+import Theorems.hex_30.hex_5e.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_BlowUpVerticalPush_proof_08af805c6b28
+import Theorems.hex_4f.hex_d8.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_FiniteBirationalLength_full_29edf3635405
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Num GlobalTheory.CompanionTheory.Ar.Num.CutClosed
+open GroundTheory.Heights₂.Heights.NumbersDVR GroundTheory.Heights₂.Heights.AutoClose
+namespace GlobalTheory.CompanionTheory.Ar.Num.CutClosed
+theorem _root_.solution : BlowUpVerticalPush.Statement.{0} :=
+  BlowUpVerticalPush.proof (BlowUpVerticalFibre.proof BlowUpModel.full
+    (BlowUpFibreDegree.proof NumbersDVR_HomLocRingLocal NumbersDVR_DivCycleHomLoc
+      FiniteBirationalLength.full GlobalTheory.T.blow_up_fibre_semilocal) GlobalTheory.T.projection_formula_degree)
+end GlobalTheory.CompanionTheory.Ar.Num.CutClosed

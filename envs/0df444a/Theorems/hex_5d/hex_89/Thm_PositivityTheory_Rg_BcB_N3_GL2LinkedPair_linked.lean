@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_89.Thm_PositivityTheory_Rg_BcB_N3_GL2LinkedPair_linked
 -- name    : PositivityTheory.Rg.BcB.N3.GL2LinkedPair.linked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:32:05.360963+00:00
 -- url     : https://prove2.me/theorems/5d89a195-58a0-5b39-87c6-0f121e388889

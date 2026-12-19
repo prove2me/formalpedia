@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_50.Thm_GlobalTheory_Mem_R3_Rw_StateChecks_Pre2_vStd
 -- name    : GlobalTheory.Mem.R3.Rw.StateChecks.Pre2.vStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:35:11.039926+00:00
 -- url     : https://prove2.me/theorems/c950f630-511f-536f-bc03-26ce9f3bfaca

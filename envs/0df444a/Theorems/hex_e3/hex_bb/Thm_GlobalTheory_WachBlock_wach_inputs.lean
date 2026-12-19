@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_bb.Thm_GlobalTheory_WachBlock_wach_inputs
 -- name    : GlobalTheory.WachBlock.wach_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:57.955883+00:00
 -- url     : https://prove2.me/theorems/e3bbffa5-6cea-5efa-912b-7eba60501dfa

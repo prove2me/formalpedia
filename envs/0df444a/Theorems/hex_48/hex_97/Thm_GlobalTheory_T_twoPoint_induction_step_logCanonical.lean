@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_97.Thm_GlobalTheory_T_twoPoint_induction_step_logCanonical
 -- name    : GlobalTheory.T.twoPoint_induction_step_logCanonical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T03:04:13.515272+00:00
 -- url     : https://prove2.me/theorems/4897f8c0-197b-5e01-92a7-a013710eff50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_4e.Thm_GlobalTheory_T_segment_product_word_in_shuffle
 -- name    : GlobalTheory.T.segment_product_word_in_shuffle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:35:40.483149+00:00
 -- url     : https://prove2.me/theorems/9f4e27a1-a025-581e-bd89-d5de18aedcde

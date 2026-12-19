@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_6d.Thm_GlobalTheory_SumSize_Join_fin_away_inf
 -- name    : GlobalTheory.SumSize.Join.fin_away_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T04:36:12.242063+00:00
 -- url     : https://prove2.me/theorems/3c6d2c84-41fa-5e0d-a30d-1329d1604f89

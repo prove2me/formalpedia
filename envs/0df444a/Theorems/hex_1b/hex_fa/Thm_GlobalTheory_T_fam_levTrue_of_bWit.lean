@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_fa.Thm_GlobalTheory_T_fam_levTrue_of_bWit
 -- name    : GlobalTheory.T.fam_levTrue_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:49:21.577815+00:00
 -- url     : https://prove2.me/theorems/1bfac8c1-67c1-5c13-8d88-f3794332feb4

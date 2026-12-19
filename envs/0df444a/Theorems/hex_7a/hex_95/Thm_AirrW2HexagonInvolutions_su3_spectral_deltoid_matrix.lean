@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_95.Thm_AirrW2HexagonInvolutions_su3_spectral_deltoid_matrix
 -- name    : AirrW2HexagonInvolutions.su3_spectral_deltoid_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-18T18:29:42.033074+00:00
 -- url     : https://prove2.me/theorems/7a95c3b3-fe00-5f6c-b446-f3eae6fba3c1

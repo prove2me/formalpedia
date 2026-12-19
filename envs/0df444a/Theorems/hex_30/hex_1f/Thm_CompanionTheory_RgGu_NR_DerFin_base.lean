@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_1f.Thm_CompanionTheory_RgGu_NR_DerFin_base
 -- name    : CompanionTheory.RgGu.NR.DerFin.base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:54:13.140119+00:00
 -- url     : https://prove2.me/theorems/301f976e-b173-5cff-9ce4-8f6a44d63f22

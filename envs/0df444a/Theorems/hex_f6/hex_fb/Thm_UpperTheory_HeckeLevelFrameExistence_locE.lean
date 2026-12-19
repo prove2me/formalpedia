@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_fb.Thm_UpperTheory_HeckeLevelFrameExistence_locE
 -- name    : UpperTheory.HeckeLevelFrameExistence.locE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:25:30.939143+00:00
 -- url     : https://prove2.me/theorems/f6fb5771-f002-587d-8258-af4371b8b73e

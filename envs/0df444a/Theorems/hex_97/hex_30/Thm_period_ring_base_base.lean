@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_30.Thm_period_ring_base_base
 -- name    : period_ring_base.base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:14:51.135481+00:00
 -- url     : https://prove2.me/theorems/9730cdcb-e741-5bf5-9629-9084905ff383

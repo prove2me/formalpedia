@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_1f.Thm_GlobalTheory_Fam_PtRowsAt_frames_of_wit
 -- name    : GlobalTheory.Fam.PtRowsAt.frames_of_wit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:04:36.617538+00:00
 -- url     : https://prove2.me/theorems/dd1fd3a3-1d91-58ba-834b-2fcc44cadd56

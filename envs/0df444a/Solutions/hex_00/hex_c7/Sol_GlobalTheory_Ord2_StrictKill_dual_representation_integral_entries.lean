@@ -1,0 +1,88 @@
+-- Prove2me | solution 1 for GlobalTheory.Ord2.StrictKill.dual_representation_integral_entries
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-19T06:51:51.500435+00:00
+-- url     : https://prove2.me/submissions/c05da1b6-49bf-44db-aab4-09893da6f52b
+
+import Mathlib
+import Definitions.hex_cf.hex_7f.Def_Development_AbelianVarietyTheory_Definitions_Foundations_FinalTheorems
+import Definitions.hex_82.hex_ff.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_LocalCochainsGlueGlobalStatement
+import Definitions.hex_fb.hex_28.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_CupProductUnramifiedClassesVanishesStatement
+import Definitions.hex_65.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_CupProductCoboundaryModStatement
+import Definitions.hex_63.hex_8b.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_GaloisCocycleIntegralAfterScalingStatement
+import Definitions.hex_6b.hex_9e.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_CupProductDualTwistIsTwoCocycleUnramifiedStatement
+import Definitions.hex_48.hex_a9.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_TateDualCocycleCoboundaryOfVanishOnFixingStatement
+import Definitions.hex_39.hex_23.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_GreenbergOrdinaryOfVanishingOnCycloKernelStatement
+import Definitions.hex_8d.hex_bf.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_HeightCommutatorInvarianceStatement
+import Definitions.hex_dc.hex_5c.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsCommutatorDetNonzeroStatement
+import Definitions.hex_71.hex_33.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_CohomologyUnramifiedLiftStatement
+import Definitions.hex_a2.hex_0b.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_CocyclePairAlternatingNeOnCycloKernelStatement
+import Definitions.hex_49.hex_8e.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_EulerSystemTameClassScaleEnlargeCoefficientsStatement
+import Definitions.hex_55.hex_63.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_ImportsFurtherRest
+import Definitions.hex_c0.hex_5e.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_IdealEqComap
+import Definitions.hex_9e.hex_93.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_StrictVanishingDualOfLiterature
+import Theorems.hex_8c.hex_ee.Thm_GlobalTheory_Ord2_StrictKill_det_mem
+import Theorems.hex_4a.hex_d9.Thm_GlobalTheory_Ord2_StrictKill_mat_dual1
+import Theorems.hex_dd.hex_ce.Thm_GlobalTheory_Ord2_StrictKill_dt_inv
+import Theorems.hex_9b.hex_0c.Thm_GlobalTheory_Ord2_StrictKill_val_dt
+import Theorems.hex_fd.hex_b4.Thm_GlobalTheory_Ord2_StrictKill_eps_mem
+import Theorems.hex_03.hex_8a.Thm_Formalism_FourierDecayAlt_P_A5x6_det_mem
+import Theorems.hex_bd.hex_5c.Thm_Formalism_FourierDecayAlt_P_EtaleIntegralityFacts_Lim_det_mem
+import Theorems.hex_3b.hex_81.Thm_Formalism_FourierDecayAlt_P_OrbitalIntegralReduction_Bd_mul_mem
+import Theorems.hex_40.hex_31.Thm_Formalism_FourierDecayAlt_P_OrbitalIntegralReduction_Sm_mul_mem
+import Theorems.hex_4b.hex_6a.Thm_Formalism_IndefR_Cx_CxCore_h2
+import Theorems.hex_09.hex_37.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_FieldEq_s
+import Theorems.hex_fa.hex_d9.Thm_Formalism_L2_LamCM_A2_det_mem
+import Theorems.hex_a0.hex_73.Thm_Formalism_L2_Pj_FJ_FnVia_smul_apply
+import Theorems.hex_6a.hex_33.Thm_Formalism_L2_SG_NGCut_LeadingMinorIntegrality_det_mem
+import Theorems.hex_b2.hex_d1.Thm_Formalism_L2_SG_Pf_G1_det_mem
+import Theorems.hex_b4.hex_66.Thm_Formalism_L2_SG_Pf_NcVal_TrW_mul_mem
+import Theorems.hex_41.hex_26.Thm_Formalism_L2_SG_Pf_NcVal_VolUTr_TrW_mul_mem
+import Theorems.hex_68.hex_c8.Thm_Formalism_L2_Th1_D_TranslateJetMomentLawAnyIdempotentLevel_dual1
+import Theorems.hex_e2.hex_94.Thm_Formalism_MainNotions_ColumnSystems_Pf_Col_PH_dual1
+import Theorems.hex_13.hex_10.Thm_Formalism_NormUnitaryCountingLemmas_Final_h2
+import Theorems.hex_eb.hex_87.Thm_GlobalTheory_Fc_Built_intro
+import Theorems.hex_63.hex_cc.Thm_GlobalTheory_FrameCmp_TraitCmp_det_mem
+import Theorems.hex_47.hex_5e.Thm_GlobalTheory_HolEval_det_mem
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_0a.hex_99.Thm_GlobalTheory_NormSum_VacInt_det_mem
+import Theorems.hex_66.hex_40.Thm_GlobalTheory_NormSum_VacInt_eps_mem
+import Theorems.hex_13.hex_5f.Thm_GlobalTheory_OneBasis_Places_det_mem
+import Theorems.hex_7b.hex_b7.Thm_GlobalTheory_Ord2_CupCob_eps_mem
+import Theorems.hex_21.hex_16.Thm_GlobalTheory_Ord2_CupCob_mat_dual1
+import Theorems.hex_fe.hex_ff.Thm_GlobalTheory_Ord2_XiCoc_dt_inv
+import Theorems.hex_13.hex_f3.Thm_GlobalTheory_Ord2_XiCoc_eps_mem
+import Theorems.hex_3a.hex_07.Thm_GlobalTheory_Ord2_eps_mem
+import Theorems.hex_be.hex_19.Thm_GlobalTheory_Ord2_val_dt
+import Theorems.hex_95.hex_f1.Thm_GlobalTheory_SS_Ord_det_mem
+import Theorems.hex_10.hex_d7.Thm_GlobalTheory_Svd_StdTie_intro
+import Theorems.hex_60.hex_43.Thm_GlobalTheory_ZH_MinorBundle_det_mem
+import Theorems.hex_98.hex_66.Thm_PI_PolynomialProperness_GN_mul_mem
+import Theorems.hex_f9.hex_a9.Thm_PI_UnitaryApproxFinWork_det_mem
+import Theorems.hex_f7.hex_d8.Thm_PI_VolStabS_TopoMuInv_smul_apply
+import Theorems.hex_03.hex_9f.Thm_PI_VolStabW_TopoMuInv_smul_apply
+import Theorems.hex_e1.hex_43.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_ExtFPf_mul_mem
+import Theorems.hex_b5.hex_f6.Thm_ReciprocityTheory_PGsh_L2_h2
+import Theorems.hex_ef.hex_df.Thm_WlocSk_Grp_mul_mem
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.MainNotions.N GlobalTheory.GalOfCusp UpperTheory.V UpperTheory.V.Af UpperTheory.V.HV GlobalTheory.Ord2
+open scoped Matrix
+open GlobalTheory GlobalTheory.Ord2 GlobalTheory.Ord2.StrictKill
+variable {l : ℕ} [Fact l.Prime] {Ω : Type} [Field Ω] [Algebra ℚ Ω]
+namespace GlobalTheory.Ord2.StrictKill
+theorem _root_.solution (c : Coef l) (W : R2 Ω l) (hW : ∀ s i j, mat W s i j ∈ c.O) (h2 : dt W ^ 2 = 1) :
+    ∀ s i j, mat (dual1 W) s i j ∈ c.O := by
+  intro s i j
+  rw [mat_dual1, dt_inv W h2, Matrix.smul_apply, smul_eq_mul, val_dt]
+  exact mul_mem (mul_mem (eps_mem c s) (det_mem c (hW s))) (hW s i j)
+end GlobalTheory.Ord2.StrictKill

@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.BcB.F.CandPlug.readLev
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-19T01:43:03.589262+00:00
+-- url     : https://prove2.me/submissions/45dbeb95-9817-4f0c-8f21-558309e8e8c5
+
+import Definitions.hex_10.hex_af.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_PCandLh
+import Definitions.hex_0b.hex_59.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_PairDoubleCosetFiniteSupport
+import Definitions.hex_2b.hex_ff.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_RExpReadOf
+import Definitions.hex_62.hex_20.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_IsOpenChiMu
+import Definitions.hex_c3.hex_ed.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_RReadLev
+import Definitions.hex_d4.hex_3a.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_SphericalEmbeddings_Imports
+import Definitions.hex_61.hex_94.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_CandPlug
+import Theorems.hex_44.hex_fb.Thm_GlobalTheory_T_real_read_levi
+import Theorems.hex_57.hex_8c.Thm_PositivityTheory_Rg_BcB_F_RS_join_module_holds
+import Theorems.hex_55.hex_75.Thm_PositivityTheory_Rg_BcB_F_RS_reading_module_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.F PositivityTheory.Rg.BcB.F.CandPlug
+open PositivityTheory.Rg.BcB.F
+namespace PositivityTheory.Rg.BcB.F.CandPlug
+theorem _root_.solution : Tail.ReadLev := GlobalTheory.T.real_read_levi RS.reading_module_holds RS.join_module_holds
+end PositivityTheory.Rg.BcB.F.CandPlug

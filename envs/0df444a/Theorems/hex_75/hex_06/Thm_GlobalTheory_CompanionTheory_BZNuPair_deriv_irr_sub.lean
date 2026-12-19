@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_06.Thm_GlobalTheory_CompanionTheory_BZNuPair_deriv_irr_sub
 -- name    : GlobalTheory.CompanionTheory.BZNuPair.deriv_irr_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:26:21.643059+00:00
 -- url     : https://prove2.me/theorems/75060196-2898-56d5-bdcc-485f6d72e217

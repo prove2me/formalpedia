@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_73.Thm_PositivityTheory_Pf1_LocalLanglands_LDual_lExists_of_cosocle
 -- name    : PositivityTheory.Pf1.LocalLanglands.LDual.lExists_of_cosocle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T13:13:35.322592+00:00
 -- url     : https://prove2.me/theorems/9a73a258-6d35-5f3c-8a74-462d94c355bb

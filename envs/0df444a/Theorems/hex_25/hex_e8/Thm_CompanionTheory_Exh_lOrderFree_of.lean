@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_e8.Thm_CompanionTheory_Exh_lOrderFree_of
 -- name    : CompanionTheory.Exh.lOrderFree_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:56:33.786003+00:00
 -- url     : https://prove2.me/theorems/25e83a2b-d116-56d7-8685-68d9d3c97e45

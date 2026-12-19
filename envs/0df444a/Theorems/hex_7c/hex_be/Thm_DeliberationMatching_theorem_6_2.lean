@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_be.Thm_DeliberationMatching_theorem_6_2
 -- name    : DeliberationMatching.theorem_6_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T18:03:04.675382+00:00
 -- url     : https://prove2.me/theorems/7cbea511-9761-59f4-90c1-f449245e365e

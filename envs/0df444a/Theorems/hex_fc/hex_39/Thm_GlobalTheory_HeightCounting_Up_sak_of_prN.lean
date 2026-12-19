@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_39.Thm_GlobalTheory_HeightCounting_Up_sak_of_prN
 -- name    : GlobalTheory.HeightCounting.Up.sak_of_prN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T23:56:17.802469+00:00
 -- url     : https://prove2.me/theorems/fc3963a3-04ba-55f2-aa80-35e6abc0b91a

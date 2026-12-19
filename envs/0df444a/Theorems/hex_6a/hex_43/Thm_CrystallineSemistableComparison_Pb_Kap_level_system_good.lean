@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_43.Thm_CrystallineSemistableComparison_Pb_Kap_level_system_good
 -- name    : CrystallineSemistableComparison.Pb.Kap.level_system_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:37:31.762634+00:00
 -- url     : https://prove2.me/theorems/6a43fa41-ad20-5512-9411-7b10f7cf8be3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_03.Thm_PositivityTheory_PfEss_Zc2_reach_step
 -- name    : PositivityTheory.PfEss.Zc2.reach_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:44:31.854653+00:00
 -- url     : https://prove2.me/theorems/fc03b752-6a80-5ae7-9682-1185ffe17bc5

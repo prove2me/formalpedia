@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_3f.Thm_GlobalTheory_BigTop_Fun_Close_desHLeaf
 -- name    : GlobalTheory.BigTop.Fun.Close.desHLeaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T05:14:49.689815+00:00
 -- url     : https://prove2.me/theorems/a93f578d-2133-5a9e-9b90-0ce1da6443b2

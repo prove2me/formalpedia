@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a3.Thm_AirrW2AperiodicEnergy_newman_fourth_moment_ge_3_2
 -- name    : AirrW2AperiodicEnergy.newman_fourth_moment_ge_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-18T18:20:57.738631+00:00
 -- url     : https://prove2.me/theorems/bca3a3db-3024-5f0b-b101-f8cdc8a508e6

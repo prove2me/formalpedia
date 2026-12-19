@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c4.Thm_UpperTheory_V_Z_Tf_GOne_oneSat
 -- name    : UpperTheory.V.Z.Tf.GOne.oneSat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:27:25.032066+00:00
 -- url     : https://prove2.me/theorems/acc4e2c9-f119-5ac0-91b9-987f84982356

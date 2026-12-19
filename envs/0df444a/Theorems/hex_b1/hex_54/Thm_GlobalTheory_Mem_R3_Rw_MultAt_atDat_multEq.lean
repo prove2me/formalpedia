@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_54.Thm_GlobalTheory_Mem_R3_Rw_MultAt_atDat_multEq
 -- name    : GlobalTheory.Mem.R3.Rw.MultAt.atDat_multEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T23:56:01.139979+00:00
 -- url     : https://prove2.me/theorems/b154086c-5e23-5c25-bec2-b0436510d239

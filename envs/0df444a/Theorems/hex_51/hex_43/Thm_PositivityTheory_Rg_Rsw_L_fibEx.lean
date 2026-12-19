@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_43.Thm_PositivityTheory_Rg_Rsw_L_fibEx
 -- name    : PositivityTheory.Rg.Rsw.L.fibEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T00:45:42.178899+00:00
 -- url     : https://prove2.me/theorems/51435223-c736-5208-bc71-c0866483bbdf

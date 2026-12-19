@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_58.Thm_Aird2026_cor_proj_unit_rank_odd
 -- name    : Aird2026.cor_proj_unit_rank_odd
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T20:18:20.93163+00:00
 -- url     : https://prove2.me/theorems/5658d9d4-4394-557d-8d8b-fe641b826230

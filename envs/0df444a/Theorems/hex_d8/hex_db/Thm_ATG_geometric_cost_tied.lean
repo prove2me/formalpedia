@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_db.Thm_ATG_geometric_cost_tied
 -- name    : ATG.geometric_cost_tied
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-14T16:26:00.510582+00:00
 -- url     : https://prove2.me/theorems/d8dbb500-7355-57dd-a339-9eab28f5a27d

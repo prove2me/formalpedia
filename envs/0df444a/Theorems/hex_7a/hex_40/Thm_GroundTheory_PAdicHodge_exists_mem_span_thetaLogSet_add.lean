@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_40.Thm_GroundTheory_PAdicHodge_exists_mem_span_thetaLogSet_add
 -- name    : GroundTheory.PAdicHodge.exists_mem_span_thetaLogSet_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:58:49.696657+00:00
 -- url     : https://prove2.me/theorems/7a40fffb-30f1-5e8a-8fbf-5ef82489af7f

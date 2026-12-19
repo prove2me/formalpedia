@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_67.Thm_GlobalTheory_CompanionTheory_LkSegExists_hasFiniteLength_prodIrr
 -- name    : GlobalTheory.CompanionTheory.LkSegExists.hasFiniteLength_prodIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:11:28.58448+00:00
 -- url     : https://prove2.me/theorems/fe67cdde-798b-5011-b129-b31bc11102ca

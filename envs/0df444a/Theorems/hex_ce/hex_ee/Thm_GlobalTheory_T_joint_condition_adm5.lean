@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ee.Thm_GlobalTheory_T_joint_condition_adm5
 -- name    : GlobalTheory.T.joint_condition_adm5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:54:33.545417+00:00
 -- url     : https://prove2.me/theorems/ceeefc27-4196-5e1a-a7b3-5c521e3bc630

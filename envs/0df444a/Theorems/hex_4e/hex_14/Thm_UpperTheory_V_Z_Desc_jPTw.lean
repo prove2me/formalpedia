@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_14.Thm_UpperTheory_V_Z_Desc_jPTw
 -- name    : UpperTheory.V.Z.Desc.jPTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T18:10:09.189633+00:00
 -- url     : https://prove2.me/theorems/4e1491c9-f96a-5717-ae2c-e065ccad9cb3

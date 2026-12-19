@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_82.Thm_GlobalTheory_NefAtObj_nefAt_onObj
 -- name    : GlobalTheory.NefAtObj.nefAt_onObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T07:34:02.272998+00:00
 -- url     : https://prove2.me/theorems/4782667b-7910-513d-9083-951b60a41c48

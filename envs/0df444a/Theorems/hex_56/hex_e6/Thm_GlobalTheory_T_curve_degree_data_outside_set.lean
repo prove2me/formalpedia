@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e6.Thm_GlobalTheory_T_curve_degree_data_outside_set
 -- name    : GlobalTheory.T.curve_degree_data_outside_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T02:07:54.147272+00:00
 -- url     : https://prove2.me/theorems/56e658ae-683d-544d-939f-da14ecaab21b

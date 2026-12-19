@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_d5.Thm_CompanionTheory_Exh_langlandsExhaustionGL_of_seg
 -- name    : CompanionTheory.Exh.langlandsExhaustionGL_of_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:31:45.814775+00:00
 -- url     : https://prove2.me/theorems/9ad534f9-f7e7-57b3-bec4-1b705ac55dac

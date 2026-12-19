@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ec.Thm_GlobalTheory_Fam_level_character_matches_witness
 -- name    : GlobalTheory.Fam.level_character_matches_witness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:03:57.509482+00:00
 -- url     : https://prove2.me/theorems/f3ec6498-703b-58f1-861f-95cc4f69c93f

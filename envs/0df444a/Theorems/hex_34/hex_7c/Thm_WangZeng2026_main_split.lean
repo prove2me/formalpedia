@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_7c.Thm_WangZeng2026_main_split
 -- name    : WangZeng2026.main_split
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T22:55:53.326576+00:00
 -- url     : https://prove2.me/theorems/347c7467-5141-54ed-a41c-43bd66cd44c0

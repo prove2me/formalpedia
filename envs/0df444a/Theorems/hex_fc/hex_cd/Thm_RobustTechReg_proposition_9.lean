@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_cd.Thm_RobustTechReg_proposition_9
 -- name    : RobustTechReg.proposition_9
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:51:40.101665+00:00
 -- url     : https://prove2.me/theorems/fccd4502-8117-515f-94f8-7fcb1a310595

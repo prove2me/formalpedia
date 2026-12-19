@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_8c.Thm_MultidimBFM_lemma_4_13
 -- name    : MultidimBFM.lemma_4_13
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:27:19.922602+00:00
 -- url     : https://prove2.me/theorems/fe8c6d5c-df82-57aa-a522-9a16f91c1f83

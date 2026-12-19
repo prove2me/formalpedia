@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_aa.Thm_GlobalTheory_HeightCounting_Up_PendLayer_at_pin
 -- name    : GlobalTheory.HeightCounting.Up.PendLayer.at_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T14:58:07.879888+00:00
 -- url     : https://prove2.me/theorems/a9aa42a7-4d53-558a-ac34-240c871e3a3a

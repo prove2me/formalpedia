@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d8.Thm_PositivityTheory_Xgn_zero_set_special_fibre_connected
 -- name    : PositivityTheory.Xgn.zero_set_special_fibre_connected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:43:41.794181+00:00
 -- url     : https://prove2.me/theorems/9ed88cc0-0a94-5422-9831-d3d4ec7b3940

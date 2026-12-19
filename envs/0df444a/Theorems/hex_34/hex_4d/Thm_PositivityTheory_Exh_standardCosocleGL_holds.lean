@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_4d.Thm_PositivityTheory_Exh_standardCosocleGL_holds
 -- name    : PositivityTheory.Exh.standardCosocleGL_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:35:02.325634+00:00
 -- url     : https://prove2.me/theorems/344d0bb9-9e0d-541d-8c12-a8d4c95786c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_00.Thm_GlobalTheory_CompanionTheory_CuspFinGL_Split_cuspFin
 -- name    : GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:05:06.597743+00:00
 -- url     : https://prove2.me/theorems/6300c511-292d-5e0d-9901-e255d02581c4

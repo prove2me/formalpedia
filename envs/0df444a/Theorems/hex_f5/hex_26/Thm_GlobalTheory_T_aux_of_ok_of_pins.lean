@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_26.Thm_GlobalTheory_T_aux_of_ok_of_pins
 -- name    : GlobalTheory.T.aux_of_ok_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:34:26.393015+00:00
 -- url     : https://prove2.me/theorems/f5265826-e859-572d-8d6b-27d8c539ff93

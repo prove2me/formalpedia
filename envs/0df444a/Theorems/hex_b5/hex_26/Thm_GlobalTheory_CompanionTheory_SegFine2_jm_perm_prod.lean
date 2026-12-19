@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_26.Thm_GlobalTheory_CompanionTheory_SegFine2_jm_perm_prod
 -- name    : GlobalTheory.CompanionTheory.SegFine2.jm_perm_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:48:12.645483+00:00
 -- url     : https://prove2.me/theorems/b526fdbe-d42b-5b45-9bdf-90b0994c8956

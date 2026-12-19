@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ef.Thm_IndependentInfoPricing_Main_diagonal_revenue
 -- name    : IndependentInfoPricing.Main.diagonal_revenue
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:33:41.742131+00:00
 -- url     : https://prove2.me/theorems/36ef9fed-9f6f-4cfd-821d-3b6be60b3b68

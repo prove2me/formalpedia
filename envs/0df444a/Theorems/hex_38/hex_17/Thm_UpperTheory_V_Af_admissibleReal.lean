@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_17.Thm_UpperTheory_V_Af_admissibleReal
 -- name    : UpperTheory.V.Af.admissibleReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:36:07.529368+00:00
 -- url     : https://prove2.me/theorems/38175568-b4b7-5c1a-b853-fa9827d7b31a

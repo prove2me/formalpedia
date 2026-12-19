@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_3a.Thm_RunIntersect_Tight_lemma_4
 -- name    : RunIntersect.Tight.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T15:35:44.223644+00:00
 -- url     : https://prove2.me/theorems/d73a7dcf-4717-4440-9d14-84dfce3df6de

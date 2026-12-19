@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c4.Thm_GlobalTheory_T_flat_theorem_of_resolution_gaga
 -- name    : GlobalTheory.T.flat_theorem_of_resolution_gaga
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:49:28.469697+00:00
 -- url     : https://prove2.me/theorems/89c45f07-0dce-5ce5-9a73-88019fa75419

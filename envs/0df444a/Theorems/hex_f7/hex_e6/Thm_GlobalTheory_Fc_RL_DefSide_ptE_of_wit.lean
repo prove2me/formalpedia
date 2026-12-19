@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e6.Thm_GlobalTheory_Fc_RL_DefSide_ptE_of_wit
 -- name    : GlobalTheory.Fc.RL.DefSide.ptE_of_wit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T00:31:37.284179+00:00
 -- url     : https://prove2.me/theorems/f7e6121e-d50c-529d-96e3-549532da09b4

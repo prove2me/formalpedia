@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f2.Thm_GlobalTheory_T_lift_data_of_multiplicity_one
 -- name    : GlobalTheory.T.lift_data_of_multiplicity_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T00:57:55.983712+00:00
 -- url     : https://prove2.me/theorems/fdf20bfe-676a-5009-bed9-f2cc9c7fed6c

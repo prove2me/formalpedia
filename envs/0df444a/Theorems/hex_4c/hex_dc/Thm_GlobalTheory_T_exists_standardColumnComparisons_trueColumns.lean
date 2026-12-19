@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_dc.Thm_GlobalTheory_T_exists_standardColumnComparisons_trueColumns
 -- name    : GlobalTheory.T.exists_standardColumnComparisons_trueColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:08:33.335407+00:00
 -- url     : https://prove2.me/theorems/4cdcad68-64bd-5408-b593-f34abb7741d3

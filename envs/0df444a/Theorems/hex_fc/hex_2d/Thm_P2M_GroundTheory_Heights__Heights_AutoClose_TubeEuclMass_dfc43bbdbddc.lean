@@ -1,0 +1,51 @@
+-- Prove2me | Theorems.hex_fc.hex_2d.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_TubeEuclMass_dfc43bbdbddc
+-- name    : P2M_GroundTheory_Heights__Heights_AutoClose_TubeEuclMass_dfc43bbdbddc
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-12-19T01:51:09.521481+00:00
+-- url     : https://prove2.me/theorems/fc2d429d-d274-51f0-959c-c3907160cfbd
+-- title:
+--   P2 M Ground Theory Heights  Heights Auto Close Tube Eucl Mass dfc43bbdbddc: P2 M Ground Theory Heights  Heights Auto Close Tube Eucl Mass dfc43bbdbddc
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Auto Close Tube Eucl Mass dfc43bbdbddc construction uses the P2 M Ground Theory Heights  Heights Auto Close Tube Eucl Mass dfc43bbdbddc property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/LocalFiniteness/HilbertSamuelUnbranchedPartConnected.lean#L40-L41
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/LocalFiniteness/HilbertSamuelUnbranchedPartConnected.lean#L40-L41
+
+import Definitions.hex_67.hex_9c.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_HilbertSamuelGrowthOffHypersurfacePolynomial
+import Definitions.hex_29.hex_0c.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_NumbersDVRC3ResidualContractionComponent
+import Definitions.hex_a4.hex_7b.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_FieldNumbersLocalIntegralClosureFinite
+import Definitions.hex_fd.hex_44.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_POrbitDegreeRatio
+import Definitions.hex_7c.hex_97.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_POrbitFiniteSum
+import Definitions.hex_72.hex_ba.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PTubeEuclMass
+import Definitions.hex_76.hex_94.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_Assembly
+import Definitions.hex_ff.hex_06.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PConeLocalFlat
+import Definitions.hex_fa.hex_2d.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PSemilocalFinite
+import Definitions.hex_e5.hex_b4.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase
+import Definitions.hex_0a.hex_8c.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_IrreducibleConnected_PClopenPieceSheetCount
+import Definitions.hex_b2.hex_bd.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_IrreducibleConnected_PUnbranchedPartConnected
+import Definitions.hex_a4.hex_12.Def_GroundTheory_HeightsAndTheta_Heights_IntegralModels_PSpreadIsoLoc
+import Definitions.hex_82.hex_b7.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_ImportsFurther
+import Definitions.hex_c4.hex_c9.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_ImportsRest
+import Definitions.hex_9b.hex_a8.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PDivCycleHomLoc
+import Definitions.hex_34.hex_10.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PFlagBundleCut
+import Definitions.hex_b2.hex_cb.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PFlagBundleSectionForms
+import Definitions.hex_40.hex_bb.Def_GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_Assembly
+import Definitions.hex_38.hex_cc.Def_GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PParAlgIndep
+import Definitions.hex_05.hex_60.Def_GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PSecBGeneric
+import Definitions.hex_38.hex_a8.Def_GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PSecBLinInj
+import Definitions.hex_78.hex_fa.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_HilbertSamuelUnbranchedPartConnected
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+
+theorem P2M_GroundTheory_Heights__Heights_AutoClose_TubeEuclMass_dfc43bbdbddc : GroundTheory.Heights₂.Heights.TubeEuclMass.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«AutoClose».«TubeEuclMass» := P2M_GroundTheory_Heights__Heights_AutoClose_TubeEuclMass_dfc43bbdbddc

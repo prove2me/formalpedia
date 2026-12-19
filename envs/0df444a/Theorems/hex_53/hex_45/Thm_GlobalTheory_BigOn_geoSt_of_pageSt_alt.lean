@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_45.Thm_GlobalTheory_BigOn_geoSt_of_pageSt_alt
 -- name    : GlobalTheory.BigOn.geoSt_of_pageSt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:01:12.083829+00:00
 -- url     : https://prove2.me/theorems/53452a5e-ce08-5185-a5dd-e5c6e8537b3e

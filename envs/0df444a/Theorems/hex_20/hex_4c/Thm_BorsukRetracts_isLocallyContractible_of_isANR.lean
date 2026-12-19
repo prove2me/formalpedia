@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_4c.Thm_BorsukRetracts_isLocallyContractible_of_isANR
 -- name    : BorsukRetracts.isLocallyContractible_of_isANR
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-18T14:38:51.819351+00:00
 -- url     : https://prove2.me/theorems/204ca34a-73d8-5aa7-af75-6692796cf033

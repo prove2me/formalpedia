@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_4f.Thm_GroundTheory_Arith_SchemeCoh_formalFunctions_mem_range
 -- name    : GroundTheory.Arith.SchemeCoh.formalFunctions_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:21:20.618484+00:00
 -- url     : https://prove2.me/theorems/624f4eb0-acbc-51b5-9be0-a841f61ed125

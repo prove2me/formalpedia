@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d7.Thm_MultidimBFM_lemma_4_11
 -- name    : MultidimBFM.lemma_4_11
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:23:32.004578+00:00
 -- url     : https://prove2.me/theorems/97d7c32f-2ddc-51cb-9f02-c43b30d3ddd0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_de.Thm_P2M_GlobalTheory_CompanionTheory_BZShell_SwapPair_ind__contra_of_equiv_3feef8f7ba85
 -- name    : P2M_GlobalTheory_CompanionTheory_BZShell_SwapPair_ind__contra_of_equiv_3feef8f7ba85
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:41:59.164393+00:00
 -- url     : https://prove2.me/theorems/58de948b-d577-5c9d-9f17-1b1672cae1c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d8.Thm_PositivityTheory_LocInh_bcris_regular
 -- name    : PositivityTheory.LocInh.bcris_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:28:55.440507+00:00
 -- url     : https://prove2.me/theorems/38d8ba93-fdfd-56f1-8696-6c64feeee5ae

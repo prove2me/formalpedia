@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d1.Thm_GlobalTheory_AVGood_members_good
 -- name    : GlobalTheory.AVGood.members_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T09:30:15.571734+00:00
 -- url     : https://prove2.me/theorems/84d15161-29c6-5850-a8d6-fbd3cfa24c1a

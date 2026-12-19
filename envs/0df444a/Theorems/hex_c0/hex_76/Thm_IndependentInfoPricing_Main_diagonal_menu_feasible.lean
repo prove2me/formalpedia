@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_76.Thm_IndependentInfoPricing_Main_diagonal_menu_feasible
 -- name    : IndependentInfoPricing.Main.diagonal_menu_feasible
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:34:13.727191+00:00
 -- url     : https://prove2.me/theorems/c076e49d-eba1-4983-9a02-13c9debfc10f

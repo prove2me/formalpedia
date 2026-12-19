@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_40.Thm_CompanionTheory_RgGu_NR_cuspPairIrr_of
 -- name    : CompanionTheory.RgGu.NR.cuspPairIrr_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:45:14.916478+00:00
 -- url     : https://prove2.me/theorems/9f401da4-cd03-5b48-993d-cbeed0b9a4d1

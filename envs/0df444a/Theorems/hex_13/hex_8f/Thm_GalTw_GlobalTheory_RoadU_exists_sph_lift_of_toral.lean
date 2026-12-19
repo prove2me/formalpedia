@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_8f.Thm_GalTw_GlobalTheory_RoadU_exists_sph_lift_of_toral
 -- name    : GalTw.GlobalTheory.RoadU.exists_sph_lift_of_toral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T15:02:24.916216+00:00
 -- url     : https://prove2.me/theorems/138fdcac-32e8-5298-948a-0baf2e19c1e9

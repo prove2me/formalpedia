@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e6.Thm_PositivityTheory_Exh_exists_class_isLSeg
 -- name    : PositivityTheory.Exh.exists_class_isLSeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:32:07.03702+00:00
 -- url     : https://prove2.me/theorems/70e62c44-7266-5ed0-9aa6-bd0a9868faf5

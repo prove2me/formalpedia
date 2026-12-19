@@ -1,0 +1,52 @@
+-- Prove2me | solution 1 for CrystallineSemistableComparison.HT.half2
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-19T07:55:11.746249+00:00
+-- url     : https://prove2.me/submissions/07e9d0f0-6edb-4983-9310-42fa6c90deee
+
+import Mathlib
+import Definitions.hex_66.hex_e6.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_FirstChernCocycleAllLevels
+import Definitions.hex_0b.hex_a5.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_EpsTA
+import Definitions.hex_ee.hex_6c.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_Half1
+import Definitions.hex_25.hex_3b.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_GTSmul
+import Definitions.hex_c1.hex_11.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_SumCoord
+import Definitions.hex_52.hex_68.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_TfBaseField
+import Definitions.hex_2d.hex_82.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_SmulAbs
+import Definitions.hex_fe.hex_31.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_DiffMem
+import Definitions.hex_a5.hex_3e.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_NmAMem
+import Definitions.hex_c4.hex_3c.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_PowZeroSmul
+import Definitions.hex_2f.hex_0d.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_FirstChernHodgeTateCompat
+import Definitions.hex_c1.hex_7d.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_HalfGaloisOfCompatible
+import Definitions.hex_60.hex_69.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_CrisSurj
+import Definitions.hex_40.hex_30.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_CstSmoothOfEtSide
+import Definitions.hex_67.hex_52.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_HtOf
+import Theorems.hex_c4.hex_87.Thm_CrystallineSemistableComparison_HT_coEx
+import Theorems.hex_34.hex_35.Thm_CrystallineSemistableComparison_HT_crisSurj
+import Theorems.hex_a6.hex_44.Thm_CrystallineSemistableComparison_HT_firstChern_hodgeTate_rho
+import Theorems.hex_3e.hex_5c.Thm_CrystallineSemistableComparison_HT_half2Of
+import Theorems.hex_06.hex_7f.Thm_CrystallineSemistableComparison_HT_homMu
+import Theorems.hex_48.hex_c1.Thm_CrystallineSemistableComparison_HT_homRho
+import Theorems.hex_86.hex_55.Thm_CrystallineSemistableComparison_HT_kForm
+import Theorems.hex_95.hex_16.Thm_CrystallineSemistableComparison_HT_mulRho
+import Theorems.hex_4e.hex_64.Thm_CrystallineSemistableComparison_HT_rhoEx
+import Theorems.hex_f4.hex_e2.Thm_CrystallineSemistableComparison_HT_tFil
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry
+open CrystallineSemistableComparison CrystallineSemistableComparison.HT
+namespace CrystallineSemistableComparison.HT
+theorem _root_.solution (l : ℕ) [Fact l.Prime] (K : IntermediateField ℚ_[l] (PadicAlgCl l)) [FiniteDimensional ℚ_[l] K] (hL : LvEx l K)
+    (hF : KFin) : ∃ γ, Half2 (K := K) (tFil l) γ :=
+  half2Of l K (tFil l) (crisSurj l) hL rhoEx (coEx l K) homRho homMu (mulRho l K) (firstChern_hodgeTate_rho l K) kForm hF
+end CrystallineSemistableComparison.HT

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_bc.Thm_GlobalTheory_T_exists_geometric_height_constants
 -- name    : GlobalTheory.T.exists_geometric_height_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:09:00.671264+00:00
 -- url     : https://prove2.me/theorems/79bcb000-eda2-5e4d-8418-15ca071204dd

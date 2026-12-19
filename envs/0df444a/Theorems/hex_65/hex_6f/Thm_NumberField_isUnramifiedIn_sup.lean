@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_6f.Thm_NumberField_isUnramifiedIn_sup
 -- name    : NumberField.isUnramifiedIn_sup
--- status  : Open
+-- status  : Proved
 -- author  : @ebayuser
 -- created : 2026-10-04T10:10:41.30065+00:00
 -- url     : https://prove2.me/theorems/656f45c5-201d-443f-be07-4e080fdc56de

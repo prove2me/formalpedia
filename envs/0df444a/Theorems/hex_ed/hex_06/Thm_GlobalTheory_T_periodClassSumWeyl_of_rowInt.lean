@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_06.Thm_GlobalTheory_T_periodClassSumWeyl_of_rowInt
 -- name    : GlobalTheory.T.periodClassSumWeyl_of_rowInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:09:27.042213+00:00
 -- url     : https://prove2.me/theorems/ed06f569-eaac-54af-b231-32d8a1ad0df0

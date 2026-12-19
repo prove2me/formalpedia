@@ -9,7 +9,7 @@
 -- statement:
 --   For every list a of n+1 complex root slots, there is a uniform polynomial-root tower whose top row is exactly a and whose degree-one row is the source centroid. At every h≤n, its variance about that centroid is at most (h/n) times the source variance, with Lean’s total division at n=0.
 -- source:
---   New frozen formal source /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/prefix_laws/RowVarianceAdapters.lean, lines 27-37, SHA-256 6b87d4c1da11fa2c9ccefccb13f22e2e861a44d071ac3464a6bbc9ff36817f3d. The source manifest pins the author receipts and analytic provenance. This new code is not attributed to the older public checkpoint. Shared variance prerequisite; the exact owner-frozen formal proof and compiler receipts are the source.
+--   New frozen formal source submission_sync/new_formal/prefix_laws/RowVarianceAdapters.lean, lines 27-37, SHA-256 6b87d4c1da11fa2c9ccefccb13f22e2e861a44d071ac3464a6bbc9ff36817f3d. The source manifest pins the author receipts and analytic provenance. This new code is not attributed to the older public checkpoint. Shared variance prerequisite; the exact owner-frozen formal proof and compiler receipts are the source.
 
 import Mathlib
 import Definitions.hex_0f.hex_97.Def_DerivativeChainContinuation_CollinearTransport

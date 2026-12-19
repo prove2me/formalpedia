@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c6.Thm_GlobalTheory_T_cusp_finite_vectors_holds
 -- name    : GlobalTheory.T.cusp_finite_vectors_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:47:14.826121+00:00
 -- url     : https://prove2.me/theorems/e4c6646f-8384-5f5c-8d3e-2c927a0e3fef

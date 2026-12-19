@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_3d.Thm_GlobalTheory_CompanionTheory_LkShuffle2_exists_row
 -- name    : GlobalTheory.CompanionTheory.LkShuffle2.exists_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:50.411219+00:00
 -- url     : https://prove2.me/theorems/c83d0a4d-972a-5099-937a-54d0a4caaa9d

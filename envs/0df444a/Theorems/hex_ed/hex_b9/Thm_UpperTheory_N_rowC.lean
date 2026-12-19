@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b9.Thm_UpperTheory_N_rowC
 -- name    : UpperTheory.N.rowC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:19:35.046489+00:00
 -- url     : https://prove2.me/theorems/edb97340-789c-5d40-86b2-ad38b7f167a0

@@ -1,0 +1,198 @@
+-- Prove2me | solution 1 for UpperTheory.V.Af.strongMultOneReal
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-19T01:25:37.235031+00:00
+-- url     : https://prove2.me/submissions/bdaf6880-0df7-4886-ae66-e3950eabf0e2
+
+import Definitions.hex_65.hex_54.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PublishedTheorems_GelfandKazhdanReal
+import Definitions.hex_e7.hex_50.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HeckeAdjoints_UnitTwist
+import Definitions.hex_45.hex_09.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_ColConj
+import Definitions.hex_14.hex_d7.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_RowStep
+import Definitions.hex_c3.hex_40.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_SchOfClosed
+import Definitions.hex_5d.hex_6f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_SchTensor
+import Definitions.hex_5c.hex_d3.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_HalfBound
+import Definitions.hex_98.hex_c5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_PftDeriv
+import Definitions.hex_c4.hex_02.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_PftMul
+import Definitions.hex_56.hex_21.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_BetaSch
+import Definitions.hex_9a.hex_04.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_BetaInt
+import Definitions.hex_2b.hex_d7.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_ArchStep
+import Definitions.hex_25.hex_10.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_LinChange
+import Definitions.hex_d0.hex_17.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_ArchKir
+import Definitions.hex_be.hex_c0.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_AvgChar
+import Definitions.hex_fb.hex_31.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_LocDual
+import Definitions.hex_cc.hex_d5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_LocStep
+import Definitions.hex_56.hex_72.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_LocKir
+import Definitions.hex_a6.hex_85.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_PsiLoc
+import Definitions.hex_c8.hex_4d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_PsiInf
+import Definitions.hex_89.hex_29.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_CornerIsY
+import Definitions.hex_3e.hex_34.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_FinKir
+import Definitions.hex_9e.hex_1b.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_SphDict
+import Definitions.hex_b6.hex_5f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_MemIffLocal
+import Definitions.hex_8d.hex_b8.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_SphZero
+import Definitions.hex_3c.hex_2f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_AwayInd
+import Definitions.hex_94.hex_5b.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_LevelS
+import Definitions.hex_91.hex_78.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_DenseAway
+import Definitions.hex_50.hex_a4.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_WhBasic
+import Definitions.hex_9c.hex_d1.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_WlNiceZero
+import Definitions.hex_f5.hex_81.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_ChartCont
+import Definitions.hex_6e.hex_49.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_ConvCont
+import Definitions.hex_04.hex_37.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_ConvFub
+import Definitions.hex_09.hex_87.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_ConvNice
+import Definitions.hex_71.hex_69.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_SeedConv
+import Definitions.hex_84.hex_e4.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_IsYBlockGL
+import Definitions.hex_8c.hex_e1.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_EigOfSat
+import Definitions.hex_33.hex_e1.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_EigMap
+import Definitions.hex_16.hex_dc.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_ChartSmul
+import Definitions.hex_44.hex_00.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_SphAll
+import Definitions.hex_5d.hex_a5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_Vanish
+import Definitions.hex_09.hex_b3.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_Seed
+import Definitions.hex_3b.hex_08.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_InKSMono
+import Definitions.hex_19.hex_ac.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_PrSLocNe
+import Definitions.hex_13.hex_13.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_InnerZero
+import Definitions.hex_91.hex_ee.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_OrthTr
+import Definitions.hex_47.hex_03.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_OrthStep
+import Definitions.hex_f9.hex_43.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_OrthConv
+import Definitions.hex_30.hex_cb.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_CentLoc
+import Definitions.hex_56.hex_ec.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_CentEq
+import Definitions.hex_87.hex_83.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_CenSame
+import Definitions.hex_96.hex_6f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SmoothRepresentationsGL_TwistRed
+import Definitions.hex_83.hex_65.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_TemperedLocalComponents_StrongMultOneReal
+import Theorems.hex_df.hex_59.Thm_Formalism_ELL_CubeThreeAlt_pair
+import Theorems.hex_16.hex_45.Thm_Formalism_FourierDecayAlt_P_Qx8_vanish
+import Theorems.hex_39.hex_fe.Thm_Formalism_GM_M_FB_vanish
+import Theorems.hex_19.hex_f1.Thm_Formalism_HermitianLatticesTheory_locDual
+import Theorems.hex_24.hex_91.Thm_Formalism_HermitianLattices_Ext_L3_LIOrb_pair
+import Theorems.hex_e7.hex_cc.Thm_Formalism_L2_SG_Pf_NormUnitsOrthogonality_NU_pair
+import Theorems.hex_d2.hex_b2.Thm_Formalism_MainNotions_PrimeDegreeVariant_adm1_alt_levelS
+import Theorems.hex_e3.hex_17.Thm_GlobalTheory_Cut_ShaBound_LocTriv_vanish
+import Theorems.hex_63.hex_4d.Thm_GlobalTheory_GLq_Opp_vanish
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_13.hex_44.Thm_GlobalTheory_NewPrimeUnr_vanish
+import Theorems.hex_e1.hex_33.Thm_GlobalTheory_SelInfl_vanish
+import Theorems.hex_3f.hex_ba.Thm_GlobalTheory_SerSys_Prod_vanish
+import Theorems.hex_66.hex_b4.Thm_GlobalTheory_UnitarySwap_SelfDual_pair
+import Theorems.hex_63.hex_8e.Thm_PI_ScPiBuildW_Loc_LocFrame_pair
+import Theorems.hex_e3.hex_3a.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_pair
+import Theorems.hex_fe.hex_de.Thm_ReciprocityTheory_L2DbarEstimates_E_pair
+import Theorems.hex_47.hex_40.Thm_ReciprocityTheory_L2DbarEstimates_I_vanish
+import Theorems.hex_96.hex_2b.Thm_UpperTheory_V_Af_Gk_unitTwist
+import Theorems.hex_d3.hex_2b.Thm_UpperTheory_V_Af_Smo_archKir
+import Theorems.hex_a6.hex_e3.Thm_UpperTheory_V_Af_Smo_archStep
+import Theorems.hex_cb.hex_b5.Thm_UpperTheory_V_Af_Smo_avgChar
+import Theorems.hex_5c.hex_68.Thm_UpperTheory_V_Af_Smo_awayInd
+import Theorems.hex_85.hex_a1.Thm_UpperTheory_V_Af_Smo_betaInt
+import Theorems.hex_22.hex_99.Thm_UpperTheory_V_Af_Smo_betaSch
+import Theorems.hex_c7.hex_e2.Thm_UpperTheory_V_Af_Smo_cenSame
+import Theorems.hex_72.hex_dc.Thm_UpperTheory_V_Af_Smo_centEq
+import Theorems.hex_0e.hex_bb.Thm_UpperTheory_V_Af_Smo_centLoc
+import Theorems.hex_de.hex_77.Thm_UpperTheory_V_Af_Smo_chartCont
+import Theorems.hex_9e.hex_92.Thm_UpperTheory_V_Af_Smo_colConj
+import Theorems.hex_dc.hex_aa.Thm_UpperTheory_V_Af_Smo_convCont
+import Theorems.hex_8a.hex_75.Thm_UpperTheory_V_Af_Smo_convFub
+import Theorems.hex_e4.hex_cf.Thm_UpperTheory_V_Af_Smo_convNice
+import Theorems.hex_d1.hex_b2.Thm_UpperTheory_V_Af_Smo_denseAway
+import Theorems.hex_ed.hex_8d.Thm_UpperTheory_V_Af_Smo_eigMap
+import Theorems.hex_c1.hex_33.Thm_UpperTheory_V_Af_Smo_eigOfSat
+import Theorems.hex_cc.hex_0f.Thm_UpperTheory_V_Af_Smo_embY
+import Theorems.hex_8b.hex_48.Thm_UpperTheory_V_Af_Smo_finKir
+import Theorems.hex_41.hex_4f.Thm_UpperTheory_V_Af_Smo_injP
+import Theorems.hex_b5.hex_7f.Thm_UpperTheory_V_Af_Smo_innerZero
+import Theorems.hex_a1.hex_31.Thm_UpperTheory_V_Af_Smo_killP
+import Theorems.hex_19.hex_7e.Thm_UpperTheory_V_Af_Smo_levelS
+import Theorems.hex_1f.hex_e4.Thm_UpperTheory_V_Af_Smo_linChange
+import Theorems.hex_3b.hex_85.Thm_UpperTheory_V_Af_Smo_locDual
+import Theorems.hex_eb.hex_cc.Thm_UpperTheory_V_Af_Smo_locKir
+import Theorems.hex_8c.hex_83.Thm_UpperTheory_V_Af_Smo_locStep
+import Theorems.hex_fb.hex_86.Thm_UpperTheory_V_Af_Smo_orthConv
+import Theorems.hex_32.hex_e0.Thm_UpperTheory_V_Af_Smo_orthStep
+import Theorems.hex_73.hex_f5.Thm_UpperTheory_V_Af_Smo_orthTr
+import Theorems.hex_ed.hex_d6.Thm_UpperTheory_V_Af_Smo_pair
+import Theorems.hex_16.hex_0e.Thm_UpperTheory_V_Af_Smo_pftDeriv
+import Theorems.hex_36.hex_ac.Thm_UpperTheory_V_Af_Smo_pftMul
+import Theorems.hex_7e.hex_d1.Thm_UpperTheory_V_Af_Smo_pftSch_of
+import Theorems.hex_e8.hex_2d.Thm_UpperTheory_V_Af_Smo_psiInf
+import Theorems.hex_0e.hex_8a.Thm_UpperTheory_V_Af_Smo_psiLoc
+import Theorems.hex_aa.hex_71.Thm_UpperTheory_V_Af_Smo_rowStep
+import Theorems.hex_7a.hex_17.Thm_UpperTheory_V_Af_Smo_schOfClosed
+import Theorems.hex_64.hex_45.Thm_UpperTheory_V_Af_Smo_schTensor
+import Theorems.hex_08.hex_5a.Thm_UpperTheory_V_Af_Smo_schTw
+import Theorems.hex_f5.hex_50.Thm_UpperTheory_V_Af_Smo_seed
+import Theorems.hex_7f.hex_01.Thm_UpperTheory_V_Af_Smo_seedConv
+import Theorems.hex_43.hex_15.Thm_UpperTheory_V_Af_Smo_setUp
+import Theorems.hex_bb.hex_a2.Thm_UpperTheory_V_Af_Smo_smo_of
+import Theorems.hex_46.hex_f5.Thm_UpperTheory_V_Af_Smo_sphAll
+import Theorems.hex_6f.hex_ee.Thm_UpperTheory_V_Af_Smo_sphDict
+import Theorems.hex_c7.hex_6d.Thm_UpperTheory_V_Af_Smo_sphZero
+import Theorems.hex_fa.hex_0e.Thm_UpperTheory_V_Af_Smo_tjSet
+import Theorems.hex_72.hex_d2.Thm_UpperTheory_V_Af_Smo_twistRed
+import Theorems.hex_23.hex_0d.Thm_UpperTheory_V_Af_Smo_vanish
+import Theorems.hex_cf.hex_5c.Thm_UpperTheory_V_Af_Smo_whBasic
+import Theorems.hex_d5.hex_87.Thm_UpperTheory_V_Af_Smo_whLin
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+open UpperTheory.V.Af.Smo
+namespace UpperTheory.V.Af
+theorem _root_.solution :
+    UpperTheory.V.Published.StrongMultOneReal := by
+  have hTwistRed : TwistRed := twistRed
+  have hCentLoc : CentLoc := centLoc
+  have hAwayInd : AwayInd := awayInd
+  have hDenseAway : DenseAway := denseAway
+  have hCentEq : CentEq := centEq hCentLoc hAwayInd hDenseAway
+  have hPsiLoc : PsiLoc := psiLoc
+  have hLevelS : LevelS := levelS
+  have hSetUp : SetUp := setUp hPsiLoc hLevelS
+  have hEigOfSat : EigOfSat := eigOfSat
+  have hCenSame : CenSame := cenSame hCentEq hSetUp hEigOfSat
+  have hWhBasic : WhBasic := whBasic
+  have hChartCont : ChartCont := chartCont
+  have hSeedConv : SeedConv := seedConv hChartCont
+  have hSeed : Seed := seed hWhBasic hSeedConv
+  have hColConj : ColConj := colConj
+  have hRowStep : RowStep := rowStep
+  have hSchOfClosed : SchOfClosed := schOfClosed
+  have hSchTensor : SchTensor := schTensor hSchOfClosed
+  have hSchTw : SchTw := schTw hSchTensor
+  have hPftDeriv : PftDeriv := pftDeriv
+  have hPftMul : PftMul := pftMul
+  have hPftSch : PftSch := pftSch_of hSchOfClosed hPftDeriv hPftMul
+  have hBetaSch : BetaSch := betaSch hPftSch
+  have hBetaInt : BetaInt := betaInt
+  have hArchStep : ArchStep := archStep hSchTw hPftSch hBetaSch hBetaInt
+  have hLinChange : LinChange := linChange
+  have hArchKir : ArchKir := archKir hColConj hRowStep hArchStep hLinChange
+  have hAvgChar : AvgChar := avgChar
+  have hLocDual : LocDual := locDual
+  have hLocStep : LocStep := locStep hAvgChar hLocDual
+  have hLocKir : LocKir := locKir hColConj hRowStep hLocStep
+  have hEmbY : EmbY := embY
+  have hFinKir : FinKir := finKir hLocKir hPsiLoc hEmbY
+  have hPsiInf : PsiInf := psiInf
+  have hKillP : KillP := killP hArchKir hFinKir hEmbY hPsiInf hChartCont
+  have hSphDict : SphDict := sphDict
+  have hTjSet : TjSet := tjSet hSphDict
+  have hSphZero : SphZero := sphZero hSphDict hTjSet hCentLoc
+  have hSphAll : SphAll := sphAll hAwayInd hSphZero hEmbY
+  have hInjP : InjP := injP
+  have hEigMap : EigMap := eigMap hChartCont
+  have hVanish : Vanish := vanish hSphAll hInjP hDenseAway hWhBasic hEigMap
+  have hWhLin : WhLin := whLin
+  have hConvCont : ConvCont := convCont hChartCont
+  have hConvFub : ConvFub := convFub hChartCont
+  have hConvNice : ConvNice := convNice hConvCont hConvFub
+  have hPair : Pair := pair hSeed hSetUp hKillP hVanish hWhBasic hWhLin hConvNice hEigOfSat hEigMap
+  have hInnerZero : InnerZero := innerZero
+  have hOrthTr : OrthTr := orthTr
+  have hOrthStep : OrthStep := orthStep hChartCont
+  have hOrthConv : OrthConv := orthConv hOrthStep hConvCont
+  exact smo_of UpperTheory.V.Af.Gk.unitTwist hTwistRed hCenSame hPair hInnerZero hOrthTr hOrthConv
+end UpperTheory.V.Af

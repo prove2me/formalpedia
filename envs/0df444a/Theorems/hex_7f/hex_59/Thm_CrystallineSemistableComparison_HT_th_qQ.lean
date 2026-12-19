@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_59.Thm_CrystallineSemistableComparison_HT_th_qQ
 -- name    : CrystallineSemistableComparison.HT.th_qQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:27:18.31146+00:00
 -- url     : https://prove2.me/theorems/7f597c20-0a73-580a-bb39-8f9258c4c573

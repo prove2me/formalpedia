@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_e6.hex_4e.Thm_UpperTheory_ConvolutionTheory_RankTwoDescent_maj_holds
+-- name    : UpperTheory.ConvolutionTheory.RankTwoDescent.maj_holds
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-12-19T02:58:29.290323+00:00
+-- url     : https://prove2.me/theorems/e64e5be2-3f90-5271-b24e-9b2e3fdfd21f
+-- title:
+--   Rank Two Descent: maj holds
+-- statement:
+--   The Rank Two Descent construction uses the maj holds property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/SplitEigenfunctions/RevTop.lean#L22-L22
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/SplitEigenfunctions/RevTop.lean#L22-L22
+
+import Definitions.hex_ea.hex_9c.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_SzLaws
+import Definitions.hex_98.hex_67.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_LatSum
+import Definitions.hex_78.hex_3a.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_UnitsCpt
+import Definitions.hex_9a.hex_39.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_WtNonneg
+import Definitions.hex_6b.hex_49.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_ThCont
+import Definitions.hex_a0.hex_bd.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_MeanZero
+import Definitions.hex_1e.hex_fd.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_HermitianMatrixBasisOne
+import Definitions.hex_12.hex_4f.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_HermitianStandardVector
+import Definitions.hex_3c.hex_b5.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_RatGl
+import Definitions.hex_8b.hex_37.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_ThetaLiftEqAnisotropicPartAlt
+import Definitions.hex_90.hex_fe.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_CharInt
+import Definitions.hex_83.hex_d8.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_ThetaLiftIsBoundedCuspidal
+import Definitions.hex_b2.hex_65.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_Dens
+import Definitions.hex_de.hex_2d.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_DMOne
+import Definitions.hex_e1.hex_09.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_MomKill
+import Definitions.hex_cb.hex_3f.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_OrbFn
+import Definitions.hex_36.hex_28.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_CoefPer
+import Definitions.hex_79.hex_bb.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_Rev
+import Definitions.hex_f6.hex_6f.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_RevTop
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.ConvolutionTheory UpperTheory.ConvolutionTheory.RankTwoDescent
+
+theorem UpperTheory.ConvolutionTheory.RankTwoDescent.maj_holds : Maj := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_4b.Thm_GlobalTheory_Mem_Col2_TC_tw_lv_tied_and_same
 -- name    : GlobalTheory.Mem.Col2.TC.tw_lv_tied_and_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:01:45.796743+00:00
 -- url     : https://prove2.me/theorems/504b7173-f8ff-59b6-8f99-3f60e29b33ea

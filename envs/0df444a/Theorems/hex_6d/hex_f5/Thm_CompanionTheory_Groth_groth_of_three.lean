@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_f5.Thm_CompanionTheory_Groth_groth_of_three
 -- name    : CompanionTheory.Groth.groth_of_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:15:38.518755+00:00
 -- url     : https://prove2.me/theorems/6df5c58d-f8ac-5029-add9-bd9d5d2632ad

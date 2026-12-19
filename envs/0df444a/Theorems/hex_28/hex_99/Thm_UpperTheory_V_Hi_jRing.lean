@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_99.Thm_UpperTheory_V_Hi_jRing
 -- name    : UpperTheory.V.Hi.jRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T17:19:29.759266+00:00
 -- url     : https://prove2.me/theorems/28998bf4-33df-5eb5-9bd0-c869de57e98a

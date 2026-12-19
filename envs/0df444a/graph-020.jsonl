@@ -17135,71 +17135,71 @@
 {"parent": "LipBernoulli.MultiUtility.theorem_4_6", "child": "LipBernoulli_MultiUtility_Setting", "via": ["solution", "statement"]}
 {"parent": "LipBernoulli_MultiUtility_KR", "child": "LipBernoulli_MultiUtility_Setting", "via": ["statement"]}
 {"parent": "LipBernoulli_MultiUtility_Setting", "child": "RWPI_SqrtLasso_transportCost", "via": ["statement"]}
-{"parent": "LipStableCA.claim_3_4_part_1", "child": "LipStableCA_weightedVCG", "via": ["statement"]}
-{"parent": "LipStableCA.claim_4_10", "child": "LipStableCA_discountIndex", "via": ["statement"]}
+{"parent": "LipStableCA.claim_3_4_part_1", "child": "LipStableCA_weightedVCG", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.claim_4_10", "child": "LipStableCA_discountIndex", "via": ["solution", "statement"]}
 {"parent": "LipStableCA.claim_4_13", "child": "LipStableCA_hardProfile", "via": ["solution", "statement"]}
 {"parent": "LipStableCA.claim_4_14", "child": "LipStableCA_hardProfile", "via": ["solution", "statement"]}
-{"parent": "LipStableCA.claim_4_16", "child": "LipStableCA_hardProfile", "via": ["statement"]}
-{"parent": "LipStableCA.claim_4_16", "child": "LipStableCA_profileDist", "via": ["statement"]}
-{"parent": "LipStableCA.claim_4_18", "child": "LipStableCA_IsLipschitz", "via": ["statement"]}
-{"parent": "LipStableCA.claim_4_18", "child": "LipStableCA_hardProfile", "via": ["statement"]}
-{"parent": "LipStableCA.claim_4_19", "child": "LipStableCA_IsLipschitz", "via": ["statement"]}
-{"parent": "LipStableCA.claim_4_19", "child": "LipStableCA_hardProfile", "via": ["statement"]}
-{"parent": "LipStableCA.claim_4_20", "child": "LipStableCA_IsLipschitz", "via": ["statement"]}
-{"parent": "LipStableCA.claim_4_20", "child": "LipStableCA_hardProfile", "via": ["statement"]}
-{"parent": "LipStableCA.claim_4_21", "child": "LipStableCA_IsLipschitz", "via": ["statement"]}
-{"parent": "LipStableCA.claim_4_21", "child": "LipStableCA_hardProfile", "via": ["statement"]}
-{"parent": "LipStableCA.claim_4_6", "child": "LipStableCA_emd", "via": ["statement"]}
-{"parent": "LipStableCA.claim_4_6", "child": "LipStableCA_randomDiscount", "via": ["statement"]}
-{"parent": "LipStableCA.claim_4_9", "child": "LipStableCA_randomDiscount", "via": ["statement"]}
-{"parent": "LipStableCA.claim_5_11", "child": "LipStableCA_randomBlock", "via": ["statement"]}
-{"parent": "LipStableCA.fact_2_10", "child": "LipStableCA_IsMIDR", "via": ["statement"]}
-{"parent": "LipStableCA.fact_2_10", "child": "LipStableCA_Mechanism", "via": ["statement"]}
+{"parent": "LipStableCA.claim_4_16", "child": "LipStableCA_hardProfile", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.claim_4_16", "child": "LipStableCA_profileDist", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.claim_4_18", "child": "LipStableCA_IsLipschitz", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.claim_4_18", "child": "LipStableCA_hardProfile", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.claim_4_19", "child": "LipStableCA_IsLipschitz", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.claim_4_19", "child": "LipStableCA_hardProfile", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.claim_4_20", "child": "LipStableCA_IsLipschitz", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.claim_4_20", "child": "LipStableCA_hardProfile", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.claim_4_21", "child": "LipStableCA_IsLipschitz", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.claim_4_21", "child": "LipStableCA_hardProfile", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.claim_4_6", "child": "LipStableCA_emd", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.claim_4_6", "child": "LipStableCA_randomDiscount", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.claim_4_9", "child": "LipStableCA_randomDiscount", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.claim_5_11", "child": "LipStableCA_randomBlock", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.fact_2_10", "child": "LipStableCA_IsMIDR", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.fact_2_10", "child": "LipStableCA_Mechanism", "via": ["solution", "statement"]}
 {"parent": "LipStableCA.lemma_2_8_part_1", "child": "LipStableCA_emd", "via": ["solution", "statement"]}
-{"parent": "LipStableCA.lemma_2_8_part_2", "child": "LipStableCA_emd", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_2_8_part_3", "child": "LipStableCA_IsLipschitz", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_3_2", "child": "LipStableCA_weightedVCG", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_3_3", "child": "LipStableCA_weightedVCG", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_4_3", "child": "LipStableCA_randomDiscount", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_4_4", "child": "LipStableCA_randomDiscount", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_4_5", "child": "LipStableCA_IsLipschitz", "via": ["statement"]}
+{"parent": "LipStableCA.lemma_2_8_part_2", "child": "LipStableCA_emd", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lemma_2_8_part_3", "child": "LipStableCA_IsLipschitz", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lemma_3_2", "child": "LipStableCA_weightedVCG", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lemma_3_3", "child": "LipStableCA_weightedVCG", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lemma_4_3", "child": "LipStableCA_randomDiscount", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lemma_4_4", "child": "LipStableCA_randomDiscount", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lemma_4_5", "child": "LipStableCA_IsLipschitz", "via": ["solution", "statement"]}
 {"parent": "LipStableCA.lemma_4_5", "child": "LipStableCA_randomDiscount", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_4_8", "child": "LipStableCA_discountIndex", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_4_8", "child": "LipStableCA_profileDist", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_5_3", "child": "LipStableCA_Mechanism", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_5_3", "child": "LipStableCA_offerBundle", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_5_4", "child": "LipStableCA_IsLipschitz", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_5_4", "child": "LipStableCA_Mechanism", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_5_4", "child": "LipStableCA_offerBundle", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_5_6", "child": "LipStableCA_IsLipschitz", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_5_6", "child": "LipStableCA_targetProfile", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_5_7", "child": "LipStableCA_randomBlock", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_5_8", "child": "LipStableCA_IsLipschitz", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_5_8", "child": "LipStableCA_randomBlock", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_5_9", "child": "LipStableCA_IsLipschitz", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_5_9", "child": "LipStableCA_randomBlock", "via": ["statement"]}
-{"parent": "LipStableCA.lower_bound_every_n", "child": "LipStableCA_IsLipschitz", "via": ["statement"]}
-{"parent": "LipStableCA.lower_bound_every_n", "child": "LipStableCA_hardProfile", "via": ["statement"]}
-{"parent": "LipStableCA.main_separation", "child": "LipStableCA_IsLipschitz", "via": ["statement"]}
+{"parent": "LipStableCA.lemma_4_8", "child": "LipStableCA_discountIndex", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lemma_4_8", "child": "LipStableCA_profileDist", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lemma_5_3", "child": "LipStableCA_Mechanism", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lemma_5_3", "child": "LipStableCA_offerBundle", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lemma_5_4", "child": "LipStableCA_IsLipschitz", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lemma_5_4", "child": "LipStableCA_Mechanism", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lemma_5_4", "child": "LipStableCA_offerBundle", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lemma_5_6", "child": "LipStableCA_IsLipschitz", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lemma_5_6", "child": "LipStableCA_targetProfile", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lemma_5_7", "child": "LipStableCA_randomBlock", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lemma_5_8", "child": "LipStableCA_IsLipschitz", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lemma_5_8", "child": "LipStableCA_randomBlock", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lemma_5_9", "child": "LipStableCA_IsLipschitz", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lemma_5_9", "child": "LipStableCA_randomBlock", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lower_bound_every_n", "child": "LipStableCA_IsLipschitz", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.lower_bound_every_n", "child": "LipStableCA_hardProfile", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.main_separation", "child": "LipStableCA_IsLipschitz", "via": ["solution", "statement"]}
 {"parent": "LipStableCA.main_separation", "child": "LipStableCA_Mechanism", "via": ["statement"]}
-{"parent": "LipStableCA.main_separation", "child": "LipStableCA_hardProfile", "via": ["statement"]}
-{"parent": "LipStableCA.observation_2_11", "child": "LipStableCA_Mechanism", "via": ["statement"]}
-{"parent": "LipStableCA.observation_4_1", "child": "LipStableCA_randomDiscount", "via": ["statement"]}
+{"parent": "LipStableCA.main_separation", "child": "LipStableCA_hardProfile", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.observation_2_11", "child": "LipStableCA_Mechanism", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.observation_4_1", "child": "LipStableCA_randomDiscount", "via": ["solution", "statement"]}
 {"parent": "LipStableCA.observation_4_15", "child": "LipStableCA_hardProfile", "via": ["solution", "statement"]}
-{"parent": "LipStableCA.observation_4_17", "child": "LipStableCA_hardProfile", "via": ["statement"]}
+{"parent": "LipStableCA.observation_4_17", "child": "LipStableCA_hardProfile", "via": ["solution", "statement"]}
 {"parent": "LipStableCA.observation_4_2", "child": "LipStableCA_randomDiscount", "via": ["solution", "statement"]}
-{"parent": "LipStableCA.observation_4_7", "child": "LipStableCA_discountIndex", "via": ["statement"]}
-{"parent": "LipStableCA.observation_5_10", "child": "LipStableCA_randomBlock", "via": ["statement"]}
-{"parent": "LipStableCA.observation_5_5", "child": "LipStableCA_Mechanism", "via": ["statement"]}
-{"parent": "LipStableCA.observation_5_5", "child": "LipStableCA_targetProfile", "via": ["statement"]}
-{"parent": "LipStableCA.theorem_3_5", "child": "LipStableCA_weightedVCG", "via": ["statement"]}
-{"parent": "LipStableCA.theorem_4_11", "child": "LipStableCA_IsLipschitz", "via": ["statement"]}
+{"parent": "LipStableCA.observation_4_7", "child": "LipStableCA_discountIndex", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.observation_5_10", "child": "LipStableCA_randomBlock", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.observation_5_5", "child": "LipStableCA_Mechanism", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.observation_5_5", "child": "LipStableCA_targetProfile", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.theorem_3_5", "child": "LipStableCA_weightedVCG", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.theorem_4_11", "child": "LipStableCA_IsLipschitz", "via": ["solution", "statement"]}
 {"parent": "LipStableCA.theorem_4_11", "child": "LipStableCA_Mechanism", "via": ["statement"]}
-{"parent": "LipStableCA.theorem_4_12", "child": "LipStableCA_IsLipschitz", "via": ["statement"]}
-{"parent": "LipStableCA.theorem_4_12", "child": "LipStableCA_hardProfile", "via": ["statement"]}
-{"parent": "LipStableCA.theorem_5_1", "child": "LipStableCA_IsLipschitz", "via": ["statement"]}
-{"parent": "LipStableCA.theorem_5_1", "child": "LipStableCA_Mechanism", "via": ["statement"]}
-{"parent": "LipStableCA.theorem_5_2", "child": "LipStableCA_IsLipschitz", "via": ["statement"]}
+{"parent": "LipStableCA.theorem_4_12", "child": "LipStableCA_IsLipschitz", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.theorem_4_12", "child": "LipStableCA_hardProfile", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.theorem_5_1", "child": "LipStableCA_IsLipschitz", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.theorem_5_1", "child": "LipStableCA_Mechanism", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.theorem_5_2", "child": "LipStableCA_IsLipschitz", "via": ["solution", "statement"]}
 {"parent": "LipStableCA.theorem_5_2", "child": "LipStableCA_Mechanism", "via": ["statement"]}
 {"parent": "LipStableCA_Alloc", "child": "ComplementFreeCA_CFRounding_Auction", "via": ["statement"]}
 {"parent": "LipStableCA_IsLipschitz", "child": "LipStableCA_emd", "via": ["statement"]}
@@ -17740,7 +17740,7 @@
 {"parent": "LoanInsurance.Liquid.eq_37_muTildeI", "child": "LoanInsurance_Liquid_Model", "via": ["statement"]}
 {"parent": "LoanInsurance.Liquid.eq_38_price_increasing", "child": "LoanInsurance_Liquid_Model", "via": ["solution", "statement"]}
 {"parent": "LoanInsurance.Liquid.eq_5_threshold", "child": "LoanInsurance_Liquid_Model", "via": ["statement"]}
-{"parent": "LoanInsurance.Liquid.eq_8_indifference", "child": "LoanInsurance_Liquid_Model", "via": ["statement"]}
+{"parent": "LoanInsurance.Liquid.eq_8_indifference", "child": "LoanInsurance_Liquid_Model", "via": ["solution", "statement"]}
 {"parent": "LoanInsurance.Liquid.lemma_1", "child": "LoanInsurance_Liquid_Model", "via": ["statement"]}
 {"parent": "LoanInsurance.Liquid.proposition_1", "child": "LoanInsurance_Liquid_Model", "via": ["statement"]}
 {"parent": "LocBasisPlaceWork.core", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalBasisAtPrime_SpanClear", "via": ["solution", "statement"]}

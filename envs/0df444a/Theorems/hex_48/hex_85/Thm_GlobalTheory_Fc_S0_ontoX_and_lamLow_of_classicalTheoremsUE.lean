@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_85.Thm_GlobalTheory_Fc_S0_ontoX_and_lamLow_of_classicalTheoremsUE
 -- name    : GlobalTheory.Fc.S0.ontoX_and_lamLow_of_classicalTheoremsUE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T13:44:30.335397+00:00
 -- url     : https://prove2.me/theorems/4885458c-e264-5757-b015-41e3ad51bf90

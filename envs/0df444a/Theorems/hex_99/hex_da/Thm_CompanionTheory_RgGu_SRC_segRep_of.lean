@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_da.Thm_CompanionTheory_RgGu_SRC_segRep_of
 -- name    : CompanionTheory.RgGu.SRC.segRep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:02:18.226433+00:00
 -- url     : https://prove2.me/theorems/99da818f-9847-54a3-9b50-c18b901bc17e

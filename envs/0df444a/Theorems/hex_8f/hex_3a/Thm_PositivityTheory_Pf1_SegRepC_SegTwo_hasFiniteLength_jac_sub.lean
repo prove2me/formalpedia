@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_3a.Thm_PositivityTheory_Pf1_SegRepC_SegTwo_hasFiniteLength_jac_sub
 -- name    : PositivityTheory.Pf1.SegRepC.SegTwo.hasFiniteLength_jac_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:10:24.330034+00:00
 -- url     : https://prove2.me/theorems/8f3aeaad-673b-5453-a62e-007cb2c9a062

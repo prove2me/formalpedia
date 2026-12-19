@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c2.Thm_GlobalTheory_Mem_R3_Rw_datExt_rest
 -- name    : GlobalTheory.Mem.R3.Rw.datExt_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T23:56:18.716471+00:00
 -- url     : https://prove2.me/theorems/2ec2f86f-6250-587b-bf58-0bf6d01dc246

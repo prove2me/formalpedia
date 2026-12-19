@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_4b.Thm_CrystallineSemistableComparison_Pb_Kap_chain_good
 -- name    : CrystallineSemistableComparison.Pb.Kap.chain_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:39:15.193251+00:00
 -- url     : https://prove2.me/theorems/634b4187-1c3a-5b17-afdc-b8c56b1e1da9

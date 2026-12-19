@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_98.Thm_GlobalTheory_CompanionTheory_SegNcjm_exists_perm_one_le_jm
 -- name    : GlobalTheory.CompanionTheory.SegNcjm.exists_perm_one_le_jm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:06:20.756025+00:00
 -- url     : https://prove2.me/theorems/db988fce-ff6b-50b3-bd6e-870ec3c791ab

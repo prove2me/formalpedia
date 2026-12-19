@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_11.Thm_GlobalTheory_T_smooth_function_green_bound_second
 -- name    : GlobalTheory.T.smooth_function_green_bound_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T07:13:07.224645+00:00
 -- url     : https://prove2.me/theorems/7811de4d-f8b1-539c-a15b-5eee4b8c60ac

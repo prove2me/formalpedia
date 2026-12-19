@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_90.Thm_GlobalTheory_Fc_RL_DefSide_pointEvaluationSide_of_bWit
 -- name    : GlobalTheory.Fc.RL.DefSide.pointEvaluationSide_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T01:04:27.943136+00:00
 -- url     : https://prove2.me/theorems/66907041-ca73-5a7d-b882-3035e85bb887

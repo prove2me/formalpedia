@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for GroundTheory.Automorphic.GJStandardLCuspidal.fre_self
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-19T00:32:10.598829+00:00
+-- url     : https://prove2.me/submissions/160f4f2e-1b83-44a6-bf27-b36973435b78
+
+import Mathlib
+import Definitions.hex_4a.hex_ee.Def_GroundTheory_AutomorphicForms_GL2_GJStandardL
+import Definitions.hex_52.hex_48.Def_GroundTheory_AutomorphicForms_TensorProductTheorem_CuspidalRepBasic
+import Definitions.hex_f2.hex_d5.Def_GroundTheory_AutomorphicForms_GL2Classical_HeckeSatakeRep
+import Definitions.hex_d1.hex_0b.Def_GroundTheory_AutomorphicForms_GL2_GJStandardLCuspidalGen
+import Theorems.hex_c4.hex_7a.Thm_GroundTheory_Automorphic_GJStandardLCuspidal_fre_pi
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Set Filter NumberField IsDedekindDomain
+open GroundTheory.Automorphic GroundTheory.Automorphic.HeckeAlgebra
+open GroundTheory GroundTheory.Automorphic GroundTheory.Automorphic.GJStandardLCuspidal
+noncomputable section
+set_option maxHeartbeats 1000000
+set_option linter.unusedSectionVars false
+open AutomorphicForm AdelicGLn GLnLocal
+variable {K : Type} [Field K] [NumberField K] {n : ℕ}
+open Classical
+namespace GroundTheory.Automorphic.GJStandardLCuspidal
+theorem _root_.solution (v : HeightOneSpectrum (𝓞 K)) (x : GL (Fin n) (v.adicCompletion K)) :
+    finiteRestrictedEquiv K n (localEmbedding v x) v = x := by
+  rw [fre_pi, Pi.mulSingle_eq_same]
+end GroundTheory.Automorphic.GJStandardLCuspidal

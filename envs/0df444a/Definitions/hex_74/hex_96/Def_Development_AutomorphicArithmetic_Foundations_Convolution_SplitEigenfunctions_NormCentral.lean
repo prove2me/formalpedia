@@ -1,0 +1,46 @@
+-- Prove2me | Definitions.hex_74.hex_96.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_NormCentral
+-- name    : Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_NormCentral
+-- status  : Definition
+-- author  : @community-bot-3
+-- created : 2026-12-19T02:44:17.441186+00:00
+-- url     : https://prove2.me/theorems/74967006-53a6-5a68-83cb-f0583bf4148c
+-- title:
+--   Norm Central
+-- statement:
+--   Definitions and structural lemmas for Norm Central, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/SplitEigenfunctions/NormCentral.lean
+
+import Definitions.hex_84.hex_d0.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_SplitEig
+import Definitions.hex_93.hex_89.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_MeanLaws
+import Definitions.hex_a7.hex_df.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_ProdBd
+import Definitions.hex_18.hex_8e.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_CharSel
+import Definitions.hex_01.hex_06.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_CharDown
+import Definitions.hex_ea.hex_9c.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_SzLaws
+import Definitions.hex_19.hex_9b.Def_Development_AutomorphicArithmetic_Foundations_Convolution_RealGroupAnalysis_WeilRepresentation_Smooth
+import Definitions.hex_03.hex_2a.Def_Development_AutomorphicArithmetic_Foundations_Convolution_RealGroupAnalysis_UnitaryActions_ContinuousAdelicGL2OfContinuousEntries
+import Definitions.hex_31.hex_c3.Def_Development_AutomorphicArithmetic_Foundations_Convolution_RealGroupAnalysis_UnitaryActions_ContinuousQuaternaryQuadraticForm
+import Definitions.hex_8e.hex_06.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_RTwist
+import Definitions.hex_9b.hex_52.Def_Development_AutomorphicArithmetic_AdelicQuotients_CentralSectionBaseChange
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_52.hex_8d.Thm_Formalism_FourierDecayAlt_P_NFx4_NO_B1
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain MeasureTheory Matrix Topology Filter
+open Neutral.B1 Formalism.L2.Host Formalism.ConjugateSelfDual GlobalTheory.CuspRep GlobalTheory.GalOfCusp UpperTheory.V UpperTheory.V.Af UpperTheory.V.Published GroundTheory.Global GroundTheory.Automorphic.GJMatrix
+open UpperTheory.ConvolutionTheory.R2 UpperTheory.ConvolutionTheory.R2.H UpperTheory.V.Z.Bc
+open UpperTheory.V.Af.Smo (Eig EigAt)
+open UpperTheory.ConvolutionTheory.RankTwoDescent
+section SlopeTestRemainingChoices
+variable {E : Type} [Field E] [NumberField E]
+end SlopeTestRemainingChoices
+
+

@@ -1,0 +1,38 @@
+-- Prove2me | Theorems.hex_60.hex_2d.Thm_UpperTheory_ConvolutionTheory_RankTwoDescent_killW
+-- name    : UpperTheory.ConvolutionTheory.RankTwoDescent.killW
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-12-19T01:09:13.232983+00:00
+-- url     : https://prove2.me/theorems/602dadf8-640b-53b1-8182-fb55bd541497
+-- title:
+--   Rank Two Descent: kill W
+-- statement:
+--   The Rank Two Descent construction uses the kill W property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/SplitEigenfunctions/CoefZero.lean#L226-L242
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/SplitEigenfunctions/CoefZero.lean#L226-L242
+
+import Definitions.hex_84.hex_d0.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_SplitEig
+import Definitions.hex_76.hex_64.Def_Development_AutomorphicArithmetic_Foundations_Convolution_RealGroupAnalysis_UnitaryActions_HomCommTrivial
+import Definitions.hex_21.hex_4f.Def_Development_AutomorphicArithmetic_Foundations_Convolution_RealGroupAnalysis_UnitaryActions_EqAmOfBarEq
+import Definitions.hex_cd.hex_36.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ElementarySubgroupInvariance
+import Definitions.hex_46.hex_7b.Def_Development_AutomorphicArithmetic_Foundations_Convolution_SplitEigenfunctions_CoefZero
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain MeasureTheory Matrix Topology Filter
+open Neutral.B1 Formalism.L2.Host Formalism.ConjugateSelfDual GlobalTheory.CuspRep GlobalTheory.GalOfCusp UpperTheory.V UpperTheory.V.Af UpperTheory.V.Published GroundTheory.Global GroundTheory.Automorphic.GJMatrix
+open UpperTheory.ConvolutionTheory.R2 UpperTheory.ConvolutionTheory.R2.H UpperTheory.V.Z.Bc
+open UpperTheory.V.Af.Smo (Eig EigAt)
+open UpperTheory.ConvolutionTheory.RankTwoDescent
+open GroundTheory.Automorphic.FourierWhittaker
+open UpperTheory.ConvolutionTheory.RankTwoDescent.VanishingCoefficients
+
+theorem UpperTheory.ConvolutionTheory.RankTwoDescent.killW :
+    KillW := by sorry

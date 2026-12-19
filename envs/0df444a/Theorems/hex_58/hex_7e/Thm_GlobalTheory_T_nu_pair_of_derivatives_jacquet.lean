@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_7e.Thm_GlobalTheory_T_nu_pair_of_derivatives_jacquet
 -- name    : GlobalTheory.T.nu_pair_of_derivatives_jacquet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:37:23.713616+00:00
 -- url     : https://prove2.me/theorems/587eb4b0-5f49-55c1-8ae7-4837eca54abe

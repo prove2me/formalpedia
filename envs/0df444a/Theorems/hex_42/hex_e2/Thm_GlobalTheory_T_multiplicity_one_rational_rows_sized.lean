@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e2.Thm_GlobalTheory_T_multiplicity_one_rational_rows_sized
 -- name    : GlobalTheory.T.multiplicity_one_rational_rows_sized
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T02:53:47.591149+00:00
 -- url     : https://prove2.me/theorems/42e2e1f8-4d52-5c04-973f-48bf969af208

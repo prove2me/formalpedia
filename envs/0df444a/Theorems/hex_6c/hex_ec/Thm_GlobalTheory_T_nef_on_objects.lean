@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ec.Thm_GlobalTheory_T_nef_on_objects
 -- name    : GlobalTheory.T.nef_on_objects
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T07:36:13.250646+00:00
 -- url     : https://prove2.me/theorems/6cec3e7d-cdbe-5878-b1ea-f51b86930181

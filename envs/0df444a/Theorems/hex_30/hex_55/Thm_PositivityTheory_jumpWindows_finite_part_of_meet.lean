@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_55.Thm_PositivityTheory_jumpWindows_finite_part_of_meet
 -- name    : PositivityTheory.jumpWindows.finite_part_of_meet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:59.486106+00:00
 -- url     : https://prove2.me/theorems/30553f1f-8321-5a3a-a74b-3978d73cb0eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_61.Thm_RootFieldNumerics_RF_core
 -- name    : RootFieldNumerics.RF.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:49.428001+00:00
 -- url     : https://prove2.me/theorems/6e614fc9-7c5d-52f8-90e6-dd402d75099b

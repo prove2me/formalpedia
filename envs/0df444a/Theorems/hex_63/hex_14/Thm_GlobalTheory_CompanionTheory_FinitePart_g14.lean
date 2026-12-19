@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_14.Thm_GlobalTheory_CompanionTheory_FinitePart_g14
 -- name    : GlobalTheory.CompanionTheory.FinitePart.g14
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:29:03.517478+00:00
 -- url     : https://prove2.me/theorems/631452b1-dc21-5be3-a4df-56cbb8444215

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_8a.Thm_PositivityTheory_Rg_BcB_F_Tail_rReadS_c
 -- name    : PositivityTheory.Rg.BcB.F.Tail.rReadS_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:27:05.965301+00:00
 -- url     : https://prove2.me/theorems/1a8a2fc2-e79a-53b0-a38d-41f42c7c2797

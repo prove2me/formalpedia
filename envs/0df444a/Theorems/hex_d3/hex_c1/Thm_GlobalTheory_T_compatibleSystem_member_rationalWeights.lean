@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_c1.Thm_GlobalTheory_T_compatibleSystem_member_rationalWeights
 -- name    : GlobalTheory.T.compatibleSystem_member_rationalWeights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-19T00:03:22.523033+00:00
 -- url     : https://prove2.me/theorems/d3c17764-b1f3-569f-bb1a-1947f0ca4675

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d9.Thm_GlobalTheory_CompanionTheory_BZNuPair_nuPair
 -- name    : GlobalTheory.CompanionTheory.BZNuPair.nuPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:26:29.200676+00:00
 -- url     : https://prove2.me/theorems/dfd90898-0777-5a65-abd6-5e9654439089

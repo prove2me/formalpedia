@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_56.Thm_WilliamsonShmoys_planarDrawingOn_glue_bridge__p2m_bde12a09_c3ff_49b5_827a_2421e10fc278_a1
 -- name    : WilliamsonShmoys.planarDrawingOn_glue_bridge__p2m_bde12a09_c3ff_49b5_827a_2421e10fc278_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T02:44:30.826209+00:00
 -- url     : https://prove2.me/theorems/0b563259-ebc2-4b95-bb4e-e52d7b772925

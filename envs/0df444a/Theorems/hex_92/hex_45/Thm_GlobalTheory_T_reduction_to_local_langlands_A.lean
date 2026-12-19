@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_45.Thm_GlobalTheory_T_reduction_to_local_langlands_A
 -- name    : GlobalTheory.T.reduction_to_local_langlands_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T23:55:47.08827+00:00
 -- url     : https://prove2.me/theorems/9245029e-dde4-5127-be74-d6ac61443996

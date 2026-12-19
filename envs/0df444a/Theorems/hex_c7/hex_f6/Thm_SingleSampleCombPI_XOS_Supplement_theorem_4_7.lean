@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f6.Thm_SingleSampleCombPI_XOS_Supplement_theorem_4_7
 -- name    : SingleSampleCombPI.XOS.Supplement.theorem_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T17:46:57.039892+00:00
 -- url     : https://prove2.me/theorems/c7f68dc1-88cb-4ef8-aefc-ef12582b0e8a

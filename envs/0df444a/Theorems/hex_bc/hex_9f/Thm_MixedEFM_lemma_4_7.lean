@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_9f.Thm_MixedEFM_lemma_4_7
 -- name    : MixedEFM.lemma_4_7
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:04:56.063678+00:00
 -- url     : https://prove2.me/theorems/bc9f5c59-8251-5dd3-9d86-f5e0ec3815d6

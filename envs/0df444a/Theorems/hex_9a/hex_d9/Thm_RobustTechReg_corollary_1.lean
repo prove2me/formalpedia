@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_d9.Thm_RobustTechReg_corollary_1
 -- name    : RobustTechReg.corollary_1
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:48:55.419957+00:00
 -- url     : https://prove2.me/theorems/9ad9ef66-7126-5bc0-b9ae-780b68c745a6

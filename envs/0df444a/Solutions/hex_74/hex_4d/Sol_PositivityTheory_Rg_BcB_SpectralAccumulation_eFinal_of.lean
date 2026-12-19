@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.BcB.SpectralAccumulation.eFinal_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-19T01:48:39.58562+00:00
+-- url     : https://prove2.me/submissions/5bee89d9-d422-48e0-a13e-af1eef9538e1
+
+import Definitions.hex_a6.hex_c4.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_PairSpaceGluing_PairSpaceEqTens2
+import Definitions.hex_ad.hex_8f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_E45FinalGluingStatement
+import Definitions.hex_0a.hex_6f.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_EigenvalueSeparation_StableEigenspaces_EtaleBaseChangeOfDuality
+import Definitions.hex_75.hex_ec.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_TwistLimitStatement_Lim5
+import Definitions.hex_ee.hex_86.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_TensorOperatorTrees_TreeLemmas
+import Definitions.hex_8e.hex_d4.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_ContinuousAdmissibleReps_AdmissibleDiscreteSpaces
+import Definitions.hex_b2.hex_eb.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_UntwistedCharacters_HasInfCharGLTopZero
+import Definitions.hex_47.hex_0d.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_EFinalOf
+import Theorems.hex_73.hex_e7.Thm_GlobalTheory_T_e45_final_gluing
+import Theorems.hex_5a.hex_af.Thm_PositivityTheory_Rg_BcB_E_E3_etale_base_change_of_duality
+import Theorems.hex_57.hex_84.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_LimG_lim5
+import Theorems.hex_5a.hex_13.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Trees_treeLemmas
+import Theorems.hex_d3.hex_7c.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Untw_untwOfReal_holds
+import Theorems.hex_f0.hex_bf.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_admissible_discrete_spaces
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.SpectralAccumulation
+namespace PositivityTheory.Rg.BcB.SpectralAccumulation
+theorem _root_.solution (hS : Sep4) (hF : FinDisc) (hL : LimVec) : EFinal :=
+  (GlobalTheory.T.e45_final_gluing : InfinitesimalCharacterGlue) PositivityTheory.Rg.BcB.E.E3.etale_base_change_of_duality hS (LimG.lim5 hF) Trees.treeLemmas.2.2.1 Trees.treeLemmas.2.1
+    Trees.treeLemmas.1 hL admissible_discrete_spaces Untw.untwOfReal_holds Trees.treeLemmas.2.2.2
+end PositivityTheory.Rg.BcB.SpectralAccumulation

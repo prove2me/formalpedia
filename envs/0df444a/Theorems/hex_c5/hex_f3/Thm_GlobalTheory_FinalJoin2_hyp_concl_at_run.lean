@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f3.Thm_GlobalTheory_FinalJoin2_hyp_concl_at_run
 -- name    : GlobalTheory.FinalJoin2.hyp_concl_at_run
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:11:46.769486+00:00
 -- url     : https://prove2.me/theorems/c5f3121e-13bb-5cff-9b8b-e720a590ea75

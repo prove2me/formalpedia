@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ab.Thm_PlaceboDiscontinuity_theorem_2_score_consistency
 -- name    : PlaceboDiscontinuity.theorem_2_score_consistency
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T23:41:30.152984+00:00
 -- url     : https://prove2.me/theorems/64ab951a-b9e7-5650-beef-808204a985c7

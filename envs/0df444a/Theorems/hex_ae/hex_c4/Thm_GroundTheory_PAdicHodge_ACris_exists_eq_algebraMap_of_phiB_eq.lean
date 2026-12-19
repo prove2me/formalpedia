@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_c4.Thm_GroundTheory_PAdicHodge_ACris_exists_eq_algebraMap_of_phiB_eq
 -- name    : GroundTheory.PAdicHodge.ACris.exists_eq_algebraMap_of_phiB_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:14:29.537258+00:00
 -- url     : https://prove2.me/theorems/aec4f3a2-01bc-5779-884b-9a1c010ca42b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_51.Thm_GlobalTheory_BadWOn_badWSt_of
 -- name    : GlobalTheory.BadWOn.badWSt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:03:48.446973+00:00
 -- url     : https://prove2.me/theorems/8f519519-a68e-56cf-beba-c1966109733a

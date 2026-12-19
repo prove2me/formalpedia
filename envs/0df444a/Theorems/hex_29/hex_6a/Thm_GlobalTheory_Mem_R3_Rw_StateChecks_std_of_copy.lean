@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_6a.Thm_GlobalTheory_Mem_R3_Rw_StateChecks_std_of_copy
 -- name    : GlobalTheory.Mem.R3.Rw.StateChecks.std_of_copy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T12:31:31.749137+00:00
 -- url     : https://prove2.me/theorems/296a0d78-5cc2-50ab-8a52-1db831a179ad

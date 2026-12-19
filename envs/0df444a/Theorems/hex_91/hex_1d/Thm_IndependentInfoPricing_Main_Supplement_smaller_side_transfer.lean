@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_1d.Thm_IndependentInfoPricing_Main_Supplement_smaller_side_transfer
 -- name    : IndependentInfoPricing.Main.Supplement.smaller_side_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T09:56:14.587589+00:00
 -- url     : https://prove2.me/theorems/911d6510-5ede-4201-86e3-b233e0f1390e

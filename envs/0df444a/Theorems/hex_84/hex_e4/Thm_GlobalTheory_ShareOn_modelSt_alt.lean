@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e4.Thm_GlobalTheory_ShareOn_modelSt_alt
 -- name    : GlobalTheory.ShareOn.modelSt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:04:40.931512+00:00
 -- url     : https://prove2.me/theorems/84e4f693-be08-585a-b231-952fb8a3c1d0

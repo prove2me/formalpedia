@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_3e.Thm_GlobalTheory_Fam_LinkedPins_realisation_normalisation_of_bundle_witness
 -- name    : GlobalTheory.Fam.LinkedPins.realisation_normalisation_of_bundle_witness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:42:35.391546+00:00
 -- url     : https://prove2.me/theorems/853e80a3-1541-5452-aa02-4fcd469a49d5

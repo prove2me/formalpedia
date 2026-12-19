@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_9c.Thm_PositivityTheory_Groth_multOne
 -- name    : PositivityTheory.Groth.multOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:32:14.734092+00:00
 -- url     : https://prove2.me/theorems/f49c34bc-aefd-5d31-8ea1-088eae211aeb

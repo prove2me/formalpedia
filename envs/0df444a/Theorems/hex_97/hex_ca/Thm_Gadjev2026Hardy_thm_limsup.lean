@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ca.Thm_Gadjev2026Hardy_thm_limsup
 -- name    : Gadjev2026Hardy.thm_limsup
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:01:56.835077+00:00
 -- url     : https://prove2.me/theorems/97ca57fe-149a-5e51-81b1-520f337e2f43

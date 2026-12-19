@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ac.Thm_GlobalTheory_CompanionTheory_SegTwo_segment_two
 -- name    : GlobalTheory.CompanionTheory.SegTwo.segment_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:17:40.2432+00:00
 -- url     : https://prove2.me/theorems/32ac2ef6-c877-5776-80dc-20c55819aca8

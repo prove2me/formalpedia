@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f6.Thm_InventoryExperimentBias_theorem_1
 -- name    : InventoryExperimentBias.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T18:06:58.822689+00:00
 -- url     : https://prove2.me/theorems/c9f6ac60-cd22-5af3-a807-dcef77272b8b

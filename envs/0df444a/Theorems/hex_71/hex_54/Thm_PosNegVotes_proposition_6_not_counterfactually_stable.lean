@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_54.Thm_PosNegVotes_proposition_6_not_counterfactually_stable
 -- name    : PosNegVotes.proposition_6_not_counterfactually_stable
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:37:06.042979+00:00
 -- url     : https://prove2.me/theorems/71542d6b-4d1c-538d-bbbb-b07f42c331e5

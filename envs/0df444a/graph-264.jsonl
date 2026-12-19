@@ -3441,14 +3441,14 @@
 {"parent": "GRHPackT359", "child": "GRHPackT347", "via": ["statement"]}
 {"parent": "GRHPackT359", "child": "GRHPackT341", "via": ["statement"]}
 {"parent": "GRHPackT359", "child": "GRHPackT344", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.HullExp.mem_bdSub", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_EigenvalueSeparation_StableEigenspaces_InterpolationL2Bound", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.HullExp.mem_bdSub", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PExpFin", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.HullExp.mem_bdSub", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_DiagonalInfinityValues_InfGLValDiag", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.HullExp.mem_bdSub", "child": "ReciprocityTheory.L2DbarEstimates.Ck.re", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.HullExp.mem_bdSub", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_NormalisedExistence_ExistsNormed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.HullExp.mem_bdSub", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_ContinuousAT", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.HullExp.mem_bdSub", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsStableBdSub", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.HullExp.mem_bdSub", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_CommonEigenvectors_KillPoly", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.HullExp.mem_bdSub", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_EigenvalueSeparation_StableEigenspaces_InterpolationL2Bound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.HullExp.mem_bdSub", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PExpFin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.HullExp.mem_bdSub", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_DiagonalInfinityValues_InfGLValDiag", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.HullExp.mem_bdSub", "child": "ReciprocityTheory.L2DbarEstimates.Ck.re", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.HullExp.mem_bdSub", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_NormalisedExistence_ExistsNormed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.HullExp.mem_bdSub", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_ContinuousAT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.HullExp.mem_bdSub", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsStableBdSub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.HullExp.mem_bdSub", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_CommonEigenvectors_KillPoly", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovTop.WtShape.entR_step", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EntRCloudSub", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovTop.WtShape.entR_step", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovTop.WtShape.entR_step", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ParameterPrecisionLeLengthAndRank", "via": ["solution", "statement"]}
@@ -7395,13 +7395,13 @@
 {"parent": "GRHPackT310", "child": "GRHPackT291", "via": ["statement"]}
 {"parent": "GRHPackT310", "child": "GRHPackT294", "via": ["statement"]}
 {"parent": "GRHPackT310", "child": "GRHPackT290", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.PrIrr.exists_irr", "child": "GlobalTheory.SplitCentral.hinj", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.PrIrr.exists_irr", "child": "Formalism.HermitianLattices.CumulantEstimateDefs.CumulantEstimates.inner", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.PrIrr.exists_irr", "child": "GlobalTheory.Harm.IsPerp.act", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.PrIrr.exists_irr", "child": "GroundTheory_PAdicHodge_NormalizedTrace", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.PrIrr.exists_irr", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PPrIrr", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.PrIrr.exists_irr", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PPrAdm", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.PrIrr.exists_irr", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Rs.PrIrr.exists_irr", "child": "GlobalTheory.SplitCentral.hinj", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.PrIrr.exists_irr", "child": "Formalism.HermitianLattices.CumulantEstimateDefs.CumulantEstimates.inner", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.PrIrr.exists_irr", "child": "GlobalTheory.Harm.IsPerp.act", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.PrIrr.exists_irr", "child": "GroundTheory_PAdicHodge_NormalizedTrace", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.PrIrr.exists_irr", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PPrIrr", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.PrIrr.exists_irr", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PPrAdm", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.PrIrr.exists_irr", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.ChEx.lamExp_of_princ", "child": "Formalism_LocalToGlobal_Columns_ChainTwFin", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.ChEx.lamExp_of_princ", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalLevelCharacterFiniteOrder", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.ChEx.lamExp_of_princ", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MemCutQGrp", "via": ["solution", "statement"]}
@@ -12684,10 +12684,10 @@
 {"parent": "GlobalTheory.T.pathCoreConditions_of_intrinsicConditions", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "GRHPack.Data.IsGoodDatum.gaugeLe_chain", "child": "GRHPackT338", "via": ["solution", "statement"]}
 {"parent": "GRHPack.Data.IsGoodDatum.gaugeLe_chain", "child": "GRHPackT347", "via": ["statement"]}
-{"parent": "UpperTheory.V.Z.GSp4Splitting.rlFin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsLocCompAndIsLocLoc", "via": ["statement"]}
-{"parent": "UpperTheory.V.Z.GSp4Splitting.rlFin", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GL4GeometricSide_EqZeroOfGrid", "via": ["statement"]}
-{"parent": "UpperTheory.V.Z.GSp4Splitting.rlFin", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GL4GeometricSide_InnerEq", "via": ["statement"]}
-{"parent": "UpperTheory.V.Z.GSp4Splitting.rlFin", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_EigenvalueSeparation_StableEigenspaces_FiniteTypes_FintypeHolds", "via": ["statement"]}
+{"parent": "UpperTheory.V.Z.GSp4Splitting.rlFin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsLocCompAndIsLocLoc", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Z.GSp4Splitting.rlFin", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GL4GeometricSide_EqZeroOfGrid", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Z.GSp4Splitting.rlFin", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GL4GeometricSide_InnerEq", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Z.GSp4Splitting.rlFin", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_EigenvalueSeparation_StableEigenspaces_FiniteTypes_FintypeHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InertCofinite.intG_of_entries", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteAdelicPointUnitaryGroupGramOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InertCofinite.intG_of_entries", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormPeriodSq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InertCofinite.intG_of_entries", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicUnitaryCharacterTrivialAtNonsplitPlace", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_4b.Thm_GlobalTheory_CompanionTheory_GroupCount_groupCount
 -- name    : GlobalTheory.CompanionTheory.GroupCount.groupCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:23:23.975427+00:00
 -- url     : https://prove2.me/theorems/da4be72e-5383-5273-ace9-c99a7db65a7a

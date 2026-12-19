@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_6c.Thm_GlobalTheory_BigTop_Fun_Close_fun0Fit_of_join
 -- name    : GlobalTheory.BigTop.Fun.Close.fun0Fit_of_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T13:06:49.203952+00:00
 -- url     : https://prove2.me/theorems/406caf4e-f045-5d58-8aab-9333f9a8cca3

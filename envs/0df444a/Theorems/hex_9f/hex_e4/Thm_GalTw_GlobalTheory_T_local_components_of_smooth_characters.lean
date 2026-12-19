@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_e4.Thm_GalTw_GlobalTheory_T_local_components_of_smooth_characters
 -- name    : GalTw.GlobalTheory.T.local_components_of_smooth_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:52.326062+00:00
 -- url     : https://prove2.me/theorems/9fe47566-96f9-5511-a68a-c1475e9db033

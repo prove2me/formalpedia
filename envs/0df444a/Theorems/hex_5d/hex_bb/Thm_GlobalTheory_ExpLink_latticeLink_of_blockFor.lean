@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_bb.Thm_GlobalTheory_ExpLink_latticeLink_of_blockFor
 -- name    : GlobalTheory.ExpLink.latticeLink_of_blockFor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T08:55:47.842323+00:00
 -- url     : https://prove2.me/theorems/5dbbc5e3-898b-52be-87d9-16a11faa2a70

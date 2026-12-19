@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_4a.Thm_DynThreshRD_variance_discount_bound
 -- name    : DynThreshRD.variance_discount_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:45:41.739502+00:00
 -- url     : https://prove2.me/theorems/f54ac69c-ca08-5aaf-b187-ae7d3374e061

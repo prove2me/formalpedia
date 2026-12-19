@@ -9,7 +9,7 @@
 -- statement:
 --   Write $S_8(\beta,z)=(5440/13)\beta^2z^2-(92480/429)\beta^2-56\beta z^5+(680/3)\beta z^3-(5780/39)\beta z+z^8-(28/3)z^6+(595/24)z^4-(1445/78)z^2+24565/13728$, $\alpha_8=(91-3\sqrt{429})/1360$, $b_8=13/55-27\sqrt{429}/4840$. If $\Re\beta,\Im\beta\ge0$, $\Re z>0$, $(\Re z)^2\ge4$ and $S_8(\beta,z)=0$, then $\Im z\ge0$ and $\Im\beta=0$ if and only if $\Im z=0$.
 -- source:
---   Preserved formal source snapshot /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/sixth_power/join78/SixthOcticPhase.lean, lines 5-57, SHA-256 000e18acae938f7f57432fb209a945f002bdbd8e4943c3337c057bd7eefb8e78.
+--   Preserved formal source snapshot submission_sync/new_formal/sixth_power/join78/SixthOcticPhase.lean, lines 5-57, SHA-256 000e18acae938f7f57432fb209a945f002bdbd8e4943c3337c057bd7eefb8e78.
 
 import Mathlib
 import Definitions.hex_68.hex_b9.Def_DerivativeChainPrivate_foundations

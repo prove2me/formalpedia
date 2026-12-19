@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_1f.Thm_GlobalTheory_BigOn_Exp_exportSt_of_hypotheses
 -- name    : GlobalTheory.BigOn.Exp.exportSt_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T11:48:48.748562+00:00
 -- url     : https://prove2.me/theorems/061f7df1-4b85-5833-b645-c32ab35a7733

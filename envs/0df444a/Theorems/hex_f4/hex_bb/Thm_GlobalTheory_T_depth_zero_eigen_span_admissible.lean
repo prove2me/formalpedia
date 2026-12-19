@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_bb.Thm_GlobalTheory_T_depth_zero_eigen_span_admissible
 -- name    : GlobalTheory.T.depth_zero_eigen_span_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T14:51:07.672462+00:00
 -- url     : https://prove2.me/theorems/f4bb6e03-382a-5c00-bfbe-2f8ead948fec

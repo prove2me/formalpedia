@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_6b.Thm_LogUtilityMarketMaker_lemma_A_2
 -- name    : LogUtilityMarketMaker.lemma_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:30:08.42891+00:00
 -- url     : https://prove2.me/theorems/d46b6110-5517-5de8-aa9b-9867d2aa509e

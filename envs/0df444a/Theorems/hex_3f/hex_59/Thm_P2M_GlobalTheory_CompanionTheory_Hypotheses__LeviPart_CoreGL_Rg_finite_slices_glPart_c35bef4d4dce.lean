@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_59.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_CoreGL_Rg_finite_slices_glPart_c35bef4d4dce
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_CoreGL_Rg_finite_slices_glPart_c35bef4d4dce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T19:34:50.716414+00:00
 -- url     : https://prove2.me/theorems/3f594fbe-3f0f-5007-8076-9bd627d3d558

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9a.Thm_BorsukRetracts_contractibleSpace_of_isAR
 -- name    : BorsukRetracts.contractibleSpace_of_isAR
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-18T13:52:59.405212+00:00
 -- url     : https://prove2.me/theorems/979a1a63-aaef-51ae-a88f-35ed3fa0034a

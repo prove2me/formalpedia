@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b0.Thm_FiniteEnergyPlane_exists_isGraphChart_of_hasExpAsymptoticsEnd
 -- name    : FiniteEnergyPlane.exists_isGraphChart_of_hasExpAsymptoticsEnd
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-15T22:54:43.237685+00:00
 -- url     : https://prove2.me/theorems/dfb002d5-1379-5643-95d4-278411986789

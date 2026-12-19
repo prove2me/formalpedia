@@ -1,0 +1,210 @@
+-- Prove2me | solution 1 for GlobalTheory.ArithmeticHeightTower.FormZc.formZ_direct
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-19T02:30:41.608989+00:00
+-- url     : https://prove2.me/submissions/98fb2aae-0f5e-400f-94a8-266406db7b41
+
+import Definitions.hex_ed.hex_ee.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_ArakelovCycleHeights_HeightsOfFormMix
+import Definitions.hex_75.hex_05.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_ArithIntersectionSystemOfPoincareLelongStatement
+import Definitions.hex_5f.hex_1e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithIntersectionCalculusOfFormMixedProjectionStatement
+import Definitions.hex_7f.hex_2c.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_RationalityOfResolutionStatementStatement
+import Definitions.hex_0c.hex_37.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_ArakelovCycleHeights_CycleHeightFormulas_CombLineSingle
+import Definitions.hex_fa.hex_0c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsSmoothHermCombLine
+import Definitions.hex_48.hex_8b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DimClosureGenericPt
+import Definitions.hex_45.hex_19.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DimOfIsArithVar
+import Definitions.hex_6e.hex_9c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchimedeanIntegralEq
+import Definitions.hex_a1.hex_5d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_VertEq
+import Definitions.hex_6c.hex_b6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MixedCycleReadExistsStatement
+import Definitions.hex_b1.hex_81.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MixedCycleReadCombinationStatement
+import Definitions.hex_8b.hex_eb.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MixedCyclePointDictionaryStatement
+import Definitions.hex_45.hex_7e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MixedCycleCodimensionOneStatement
+import Definitions.hex_4f.hex_61.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MixedCycleRationalExistsStatement
+import Definitions.hex_7b.hex_84.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MixedCycleOfRationalStatement
+import Definitions.hex_27.hex_ff.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchimedeanIntegrableOnStatement
+import Definitions.hex_95.hex_1e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ImportsFurther
+import Definitions.hex_a5.hex_98.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MixedPointLengthFormulaStatement
+import Definitions.hex_2b.hex_03.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MixedCurveIntersectionFormulaStatement
+import Definitions.hex_c4.hex_11.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HeightEqOfFullIntersectionSystemStatement
+import Definitions.hex_17.hex_50.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MixedPolarizationIdentityStatement
+import Definitions.hex_99.hex_8a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HermitianLineBundleSmoothStatement
+import Definitions.hex_a0.hex_96.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_ArakelovCycleHeights_CycleHeightFormulas_CycleHeightsDirect
+import Theorems.hex_03.hex_1a.Thm_Formalism_BaseCaseIdentities_OrdGE_X
+import Theorems.hex_14.hex_28.Thm_Formalism_L2_Col_GSD_Iso_dim_eq
+import Theorems.hex_88.hex_1e.Thm_Formalism_L2_FormalSeriesBounds_Cart_Good_comb
+import Theorems.hex_e1.hex_30.Thm_Formalism_L2_Pj_IsCoreIso_trans
+import Theorems.hex_aa.hex_29.Thm_GlobalTheory_AHWeil_dim_eq
+import Theorems.hex_d8.hex_ff.Thm_GlobalTheory_AbLaw_SecKernel_Computes_refine
+import Theorems.hex_b4.hex_77.Thm_GlobalTheory_AddLaw_Proportional_symm
+import Theorems.hex_d0.hex_b7.Thm_GlobalTheory_AnArc_exists_form
+import Theorems.hex_29.hex_58.Thm_GlobalTheory_ArInt_Model_IsConst_isArithHeight
+import Theorems.hex_34.hex_5a.Thm_GlobalTheory_ArInt_isometric_comb_pull
+import Theorems.hex_e5.hex_41.Thm_GlobalTheory_ArcIdentity_exists_form
+import Theorems.hex_22.hex_b5.Thm_GlobalTheory_ArcQ_ThMul_trans
+import Theorems.hex_2c.hex_48.Thm_GlobalTheory_ArithmeticHeightTower_FormZc_exists_height
+import Theorems.hex_d4.hex_0f.Thm_GlobalTheory_ArithmeticHeightTower_FormZc_expand_comb
+import Theorems.hex_20.hex_97.Thm_GlobalTheory_ArithmeticHeightTower_FormZc_htFn_eq
+import Theorems.hex_b6.hex_36.Thm_GlobalTheory_CM_SelfDualDatum_exists_form
+import Theorems.hex_31.hex_1f.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_SncRes_Dict_exists_form
+import Theorems.hex_70.hex_06.Thm_GlobalTheory_CompanionTheory_Ar_Giv_ratR_of_resK
+import Theorems.hex_de.hex_c4.Thm_GlobalTheory_CompanionTheory_Ar_PB_VertClose_symm
+import Theorems.hex_aa.hex_c9.Thm_GlobalTheory_CompanionTheory_Ar_SncRes_exists_form
+import Theorems.hex_40.hex_ed.Thm_GlobalTheory_CompanionTheory_MPDict_Spec_exists_form
+import Theorems.hex_12.hex_d6.Thm_GlobalTheory_CompanionTheory_MixZ_PtLenProof_ptLen
+import Theorems.hex_22.hex_75.Thm_GlobalTheory_CompanionTheory_MixZ_Vert_vertEq
+import Theorems.hex_e6.hex_ca.Thm_GlobalTheory_CompanionTheory_MixZ_archIntEq_of_integrable
+import Theorems.hex_48.hex_48.Thm_GlobalTheory_CompanionTheory_MixZ_codimOne_holds
+import Theorems.hex_33.hex_85.Thm_GlobalTheory_CompanionTheory_MixZ_curveInt
+import Theorems.hex_d6.hex_9f.Thm_GlobalTheory_CompanionTheory_MixZ_dim_of_generic
+import Theorems.hex_78.hex_28.Thm_GlobalTheory_CompanionTheory_MixZ_existsRead
+import Theorems.hex_77.hex_a4.Thm_GlobalTheory_CompanionTheory_MixZ_isSmoothHerm_combLine
+import Theorems.hex_03.hex_09.Thm_GlobalTheory_CompanionTheory_MixZ_mp_var
+import Theorems.hex_b0.hex_ed.Thm_GlobalTheory_CompanionTheory_MixZ_ptDict
+import Theorems.hex_fe.hex_7f.Thm_GlobalTheory_CompanionTheory_MixZ_readComb
+import Theorems.hex_fe.hex_cf.Thm_GlobalTheory_CompanionTheory_Polarisation_exists_form
+import Theorems.hex_b7.hex_10.Thm_GlobalTheory_Ex_ArcF_charZero
+import Theorems.hex_6e.hex_e3.Thm_GlobalTheory_Ex_Full_charZero
+import Theorems.hex_c1.hex_ed.Thm_GlobalTheory_FlagTan_IsWedgeVal_comb
+import Theorems.hex_2b.hex_6e.Thm_GlobalTheory_FlagZ_charZero
+import Theorems.hex_64.hex_dd.Thm_GlobalTheory_FlatNorm_Generates_restrict
+import Theorems.hex_c4.hex_97.Thm_GlobalTheory_FrameBiextId_hX
+import Theorems.hex_af.hex_16.Thm_GlobalTheory_FrameCmp_Cmp_symm
+import Theorems.hex_2e.hex_5f.Thm_GlobalTheory_FrameCmp_TraitCmp_symm
+import Theorems.hex_a7.hex_33.Thm_GlobalTheory_FrameGen_Rel_trans
+import Theorems.hex_ab.hex_c7.Thm_GlobalTheory_FramedBaseChange_trans
+import Theorems.hex_10.hex_54.Thm_GlobalTheory_GenericFreeness_HasBasisAway_trans
+import Theorems.hex_f2.hex_81.Thm_GlobalTheory_GradedPieces_Diag_symm
+import Theorems.hex_7b.hex_34.Thm_GlobalTheory_GradedPieces_Diag_trans
+import Theorems.hex_8a.hex_16.Thm_GlobalTheory_HermLB_Isometric_isArithHeight
+import Theorems.hex_a6.hex_8d.Thm_GlobalTheory_IsoDesc_IsQuot_trans
+import Theorems.hex_f0.hex_e0.Thm_GlobalTheory_KerPow_HasGen_comb
+import Theorems.hex_82.hex_66.Thm_GlobalTheory_KerPow_LocGen_comb
+import Theorems.hex_ea.hex_20.Thm_GlobalTheory_KeyVia_Via_comb
+import Theorems.hex_e1.hex_03.Thm_GlobalTheory_LocLift_dim_eq
+import Theorems.hex_8c.hex_e6.Thm_GlobalTheory_LocM_NatCorr_trans
+import Theorems.hex_83.hex_0a.Thm_GlobalTheory_LocM_SameFlag_trans
+import Theorems.hex_29.hex_ca.Thm_GlobalTheory_LocalQuad_HermClass_Congr_symm
+import Theorems.hex_60.hex_54.Thm_GlobalTheory_LocalQuad_HermClass_Congr_trans
+import Theorems.hex_76.hex_22.Thm_GlobalTheory_OpenBaseDim_dim_eq
+import Theorems.hex_5b.hex_aa.Thm_GlobalTheory_PelCoordPull_dim_eq
+import Theorems.hex_a1.hex_c2.Thm_GlobalTheory_PeriodPoint_exists_form
+import Theorems.hex_b7.hex_a5.Thm_GlobalTheory_PolFan_Subordinate_trans
+import Theorems.hex_62.hex_52.Thm_GlobalTheory_PosBaseChange_dim_eq
+import Theorems.hex_19.hex_7b.Thm_GlobalTheory_PowerAdjoint_exists_form
+import Theorems.hex_b8.hex_52.Thm_GlobalTheory_PullbackValuation_exists_form
+import Theorems.hex_2f.hex_dd.Thm_GlobalTheory_QCoh_IsFlatOver_restrict
+import Theorems.hex_31.hex_a5.Thm_GlobalTheory_Reg_Reframe_trans
+import Theorems.hex_13.hex_6f.Thm_GlobalTheory_RepUniq_Same_symm
+import Theorems.hex_72.hex_b1.Thm_GlobalTheory_RigidGeneric_Agr_comb
+import Theorems.hex_8c.hex_d8.Thm_GlobalTheory_RigidGeneric_Agr_symm
+import Theorems.hex_72.hex_70.Thm_GlobalTheory_RigidGeneric_Pulls_comb
+import Theorems.hex_ab.hex_8b.Thm_GlobalTheory_SS_ArcInf_Rel_symm
+import Theorems.hex_86.hex_fb.Thm_GlobalTheory_SS_ArcInf_Rel_trans
+import Theorems.hex_35.hex_8f.Thm_GlobalTheory_SS_Smoothening_Cov_trans
+import Theorems.hex_ff.hex_58.Thm_GlobalTheory_SS_exists_height
+import Theorems.hex_45.hex_f2.Thm_GlobalTheory_SecRingIso_Corresp_symm
+import Theorems.hex_d5.hex_1b.Thm_GlobalTheory_SemiAbTorsionCount_dim_eq
+import Theorems.hex_5c.hex_2d.Thm_GlobalTheory_SepPoints_SameGerms_symm
+import Theorems.hex_89.hex_6c.Thm_GlobalTheory_ShFam_FinalTheorems_trans
+import Theorems.hex_f7.hex_8d.Thm_GlobalTheory_ShFam_Hor_Mark_Marks_trans
+import Theorems.hex_bb.hex_88.Thm_GlobalTheory_SharpObj_exists_form
+import Theorems.hex_01.hex_9c.Thm_GlobalTheory_SubspaceHeight_exists_height
+import Theorems.hex_73.hex_34.Thm_GlobalTheory_TUniq_GeoGood_symm
+import Theorems.hex_2f.hex_41.Thm_GlobalTheory_T_archimedean_integrable_on
+import Theorems.hex_dc.hex_7c.Thm_GlobalTheory_T_mixed_cycle_of_rational
+import Theorems.hex_7c.hex_89.Thm_GlobalTheory_T_mixed_cycle_rational_exists
+import Theorems.hex_e4.hex_51.Thm_GlobalTheory_ThetaComplement_exists_form
+import Theorems.hex_ff.hex_60.Thm_GlobalTheory_TorusConst_Glue_symm
+import Theorems.hex_5a.hex_24.Thm_GlobalTheory_TripleGlue_DensePart_restrict
+import Theorems.hex_bb.hex_6a.Thm_GlobalTheory_TwistTop_Refines_isArithHeight
+import Theorems.hex_00.hex_00.Thm_GlobalTheory_UU_PreU_dim_eq
+import Theorems.hex_6a.hex_cf.Thm_GlobalTheory_UU_TorusCompat_trans
+import Theorems.hex_ba.hex_13.Thm_GlobalTheory_VB_IsVB_restrict
+import Theorems.hex_6b.hex_d5.Thm_GlobalTheory_WeilMul_CommV_restrict
+import Theorems.hex_9d.hex_02.Thm_GlobalTheory_ZH_FormCount_dim_eq
+import Theorems.hex_df.hex_c3.Thm_GlobalTheory_ZH_PerpTorus_exists_form
+import Theorems.hex_3a.hex_5e.Thm_GlobalTheory_ZH_TestVal_charZero
+import Theorems.hex_29.hex_3e.Thm_GlobalTheory_ZH_TwSec_Cob_refine
+import Theorems.hex_a8.hex_d2.Thm_GlobalTheory_ZH_WeightZeroUnit_charZero
+import Theorems.hex_59.hex_4c.Thm_GlobalTheory_ZJ_Core_Test_charZero
+import Theorems.hex_45.hex_60.Thm_GroundTheory_Arith_SchemeCoh_IsBasisOn_restrict
+import Theorems.hex_e5.hex_19.Thm_GroundTheory_Automorphic_HermitianForm_Isometric_trans
+import Theorems.hex_79.hex_78.Thm_GroundTheory_Automorphic_IsCongr_symm
+import Theorems.hex_13.hex_95.Thm_GroundTheory_Automorphic_IsCongr_trans
+import Theorems.hex_fd.hex_c2.Thm_GroundTheory_Automorphic_LocCongr_symm
+import Theorems.hex_1e.hex_d7.Thm_GroundTheory_Automorphic_LocCongr_trans
+import Theorems.hex_e4.hex_42.Thm_GroundTheory_Automorphic_SqNorm_symm
+import Theorems.hex_2c.hex_00.Thm_GroundTheory_LocalField_IsUnramified_trans
+import Theorems.hex_4e.hex_c0.Thm_P2M_GlobalTheory_ShFam_Descent_Comparison__comb_d2b71234ad24
+import Theorems.hex_d3.hex_00.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_CoordArithOfFnField_dim_eq_7bf3efebc1dc
+import Theorems.hex_f6.hex_84.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_HeightsSet_isSmoothHerm_constLine_57fa38cec3e1
+import Theorems.hex_4c.hex_c6.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_HeightsSet_isSmoothHerm_powLine_0fa680ec5448
+import Theorems.hex_e0.hex_0f.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_HeightsSet_powLine_a_f9bfe1b1482d
+import Theorems.hex_59.hex_e4.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Inter_exists_form_a0e783e68924
+import Theorems.hex_e7.hex_bd.Thm_P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionHorizontal_dim_eq_a8c8db789c89
+import Theorems.hex_14.hex_81.Thm_P2M_GroundTheory_Heights__Heights_Inter_DiagonalForms_exists_form_ab789fb00c5d
+import Theorems.hex_94.hex_4f.Thm_P2M_GroundTheory_Heights__Heights_Inter_ThmIExists_exists_form_7820841f3e38
+import Theorems.hex_da.hex_6c.Thm_P2M_GroundTheory_Heights__Heights_Model_IsVectorBundle_restrict_8f205dd7fca6
+import Theorems.hex_36.hex_a9.Thm_P2M_GroundTheory_Heights__Heights_Targets_FibreCurve_charZero_5d26261f436b
+import Theorems.hex_d3.hex_07.Thm_ReciprocityTheory_AnForm_R_WData_trans
+import Theorems.hex_dc.hex_0a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_symm
+import Theorems.hex_1b.hex_8a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_trans
+import Theorems.hex_02.hex_44.Thm_ReciprocityTheory_ChartRestriction_G_Sh_PTAgree_symm
+import Theorems.hex_ca.hex_71.Thm_ReciprocityTheory_ChartRestriction_G_Sh_PTAgree_trans
+import Theorems.hex_a1.hex_e4.Thm_ReciprocityTheory_Gal_LocalEulerCharAt_restrict
+import Theorems.hex_5c.hex_0c.Thm_ReciprocityTheory_Gal_LocalEulerChar_restrict
+import Theorems.hex_a4.hex_3e.Thm_ReciprocityTheory_Gal_LocalFinitenessAt_restrict
+import Theorems.hex_0f.hex_e4.Thm_ReciprocityTheory_Gal_LocalFiniteness_restrict
+import Theorems.hex_90.hex_48.Thm_ReciprocityTheory_Gal_LocalTateDualityAt_restrict
+import Theorems.hex_e9.hex_4c.Thm_ReciprocityTheory_Gal_LocalTateDuality_restrict
+import Theorems.hex_5d.hex_e8.Thm_ReciprocityTheory_Gal_UnramifiedOrthogonalityAt_restrict
+import Theorems.hex_16.hex_c8.Thm_ReciprocityTheory_Gal_UnramifiedOrthogonality_restrict
+import Theorems.hex_8d.hex_8d.Thm_ReciprocityTheory_MultiplicativeHeights_BlockPoly_restrict
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory AlgebraicGeometry Limits TopologicalSpace MvPolynomial
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.AbLaw GlobalTheory.CechPic GlobalTheory.ProjSpace GlobalTheory.CxPts GlobalTheory.Cartier GlobalTheory.ArInt
+open GroundTheory.Arith.SchemeCoh GroundTheory.Arith.SchemeCoh.ProjSpace
+open ReciprocityTheory.ChartRestriction.G.Geo (MRing IsMultiHomog HermLine IsSmoothHerm IsHorizontal divSupp multAt geoNum charOf ptsIntegral
+  IsIntersectionFamily IntersectionSystem IsFullIntersectionSystem)
+open ReciprocityTheory.ChartRestriction.G.AI.I2 (IsRatSectionOn logNormRat RatRStatement)
+open GroundTheory.Heights₂.Heights.IndefiniteRowSideFullHecke.HeightsSet (powLine powLine_a constLine isSmoothHerm_powLine isSmoothHerm_constLine)
+open GlobalTheory.CompanionTheory.MPDict GlobalTheory.CompanionTheory.MixZ
+open GlobalTheory GlobalTheory.ArithmeticHeightTower GlobalTheory.ArithmeticHeightTower.FormZc
+open ReciprocityTheory.ChartRestriction.G.Geo.ResK (ResKStatement)
+namespace GlobalTheory.ArithmeticHeightTower.FormZc
+theorem _root_.solution :
+    Geo.ArithIntersectionSystemStatement → ResKStatement → GlobalTheory.ArithmeticHeightTower.FormZ := by
+  rintro ⟨II, hII⟩ hK m n X _ i _ D hX ι _ M tM
+  have h₈ := GlobalTheory.T.archimedean_integrable_on hK
+  have h₇ := GlobalTheory.CompanionTheory.MixZ.archIntEq_of_integrable h₈
+  have hR := GlobalTheory.CompanionTheory.Ar.Giv.ratR_of_resK hK
+  have h₃ := GlobalTheory.CompanionTheory.MixZ.ptDict
+  choose A sA RA cA using fun j => GlobalTheory.CompanionTheory.MixZ.existsRead m n (M j) (tM j)
+  have hc := hX.charZero
+  obtain ⟨-, hp₃, hp₄, -⟩ := h₃ m n X i (D + 1) hX.dim_eq
+  have hhor : IsHorizontal (ptIdeal (i (genericPoint X))) := hp₃.2 hc
+  have hP := hp₄ hhor
+  obtain ⟨Φ, hΦ, h0⟩ := GlobalTheory.CompanionTheory.Polarisation.exists_form ι D
+    (fun f => II (Fin (m + 1)) (Bk n) (ptIdeal (i (genericPoint X))) (D + 1) (A ∘ f))
+    (fun f s => (hII.1 _ _).1 _ _ (A ∘ f) s hP fun _ => sA _)
+  refine ⟨Φ, fun a => ?_, h0⟩
+  have Rc := GlobalTheory.CompanionTheory.MixZ.readComb m n ι M A RA a
+  have sC := isSmoothHerm_combLine sA a
+  have H := exists_height h₃ codimOne_holds GlobalTheory.T.mixed_cycle_rational_exists GlobalTheory.T.mixed_cycle_of_rational h₇ h₈ GlobalTheory.CompanionTheory.MixZ.Vert.vertEq GlobalTheory.CompanionTheory.MixZ.PtLenProof.ptLen curveInt hR II hII
+    (comb M a) (combLine A a) Rc sC
+  refine ⟨_, (isometric_comb_pull M a i rfl).symm.isArithHeight hX (H.restrict (mp_var m n) i rfl), ?_⟩
+  rw [htFn_eq II _ ((dim_of_generic i).trans hX.dim_eq), cycVal, if_pos hhor, hΦ]
+  refine (expand_comb A sA cA (D + 1) (II (Fin (m + 1)) (Bk n) (ptIdeal (i (genericPoint X))) (D + 1))
+    (fun L j B C hL hB hC => hII.2.1 _ _ _ _ L j B C hP hL hB hC) a)
+end GlobalTheory.ArithmeticHeightTower.FormZc

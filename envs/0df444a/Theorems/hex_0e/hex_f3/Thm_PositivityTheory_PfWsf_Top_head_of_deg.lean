@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f3.Thm_PositivityTheory_PfWsf_Top_head_of_deg
 -- name    : PositivityTheory.PfWsf.Top.head_of_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:06:24.98948+00:00
 -- url     : https://prove2.me/theorems/0ef3a159-e278-5603-8fce-c9560d2aac5b

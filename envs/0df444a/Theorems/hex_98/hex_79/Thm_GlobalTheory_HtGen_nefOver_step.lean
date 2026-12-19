@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_79.Thm_GlobalTheory_HtGen_nefOver_step
 -- name    : GlobalTheory.HtGen.nefOver_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T07:06:02.676817+00:00
 -- url     : https://prove2.me/theorems/98799cb6-d853-51f2-bb5e-8ae1d4fd6150

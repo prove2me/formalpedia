@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_0a.Thm_GroundTheory_PAdicHodge_ACris_fixed_bCris_eq_image
 -- name    : GroundTheory.PAdicHodge.ACris.fixed_bCris_eq_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:31:59.794761+00:00
 -- url     : https://prove2.me/theorems/d40a8200-d18e-511f-9821-576e18e0ce24

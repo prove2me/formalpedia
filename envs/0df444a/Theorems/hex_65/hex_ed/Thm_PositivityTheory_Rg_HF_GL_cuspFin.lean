@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ed.Thm_PositivityTheory_Rg_HF_GL_cuspFin
 -- name    : PositivityTheory.Rg.HF.GL.cuspFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:38:39.684912+00:00
 -- url     : https://prove2.me/theorems/65ed36a5-b4f8-52a0-9597-f2088bf76fb5

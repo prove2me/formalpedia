@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e3.Thm_GlobalTheory_NL_PoleCrys_main
 -- name    : GlobalTheory.NL.PoleCrys.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:08:37.606012+00:00
 -- url     : https://prove2.me/theorems/37e34b1f-1ef1-5496-bc74-c81520f88782

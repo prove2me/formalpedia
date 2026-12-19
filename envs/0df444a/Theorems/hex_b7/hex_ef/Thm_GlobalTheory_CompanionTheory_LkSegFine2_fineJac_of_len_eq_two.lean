@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ef.Thm_GlobalTheory_CompanionTheory_LkSegFine2_fineJac_of_len_eq_two
 -- name    : GlobalTheory.CompanionTheory.LkSegFine2.fineJac_of_len_eq_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:25.361886+00:00
 -- url     : https://prove2.me/theorems/b7efb46c-c01f-5864-b38a-1daa099da736

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f3.Thm_GlobalTheory_CompanionTheory_SegTwo_concl_of_classes
 -- name    : GlobalTheory.CompanionTheory.SegTwo.concl_of_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:19:31.758722+00:00
 -- url     : https://prove2.me/theorems/17f38c86-b236-5df9-bd5a-87b9d1b19e55

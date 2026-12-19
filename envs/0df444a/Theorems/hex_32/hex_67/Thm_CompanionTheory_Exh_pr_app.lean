@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_67.Thm_CompanionTheory_Exh_pr_app
 -- name    : CompanionTheory.Exh.pr_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:27:37.10976+00:00
 -- url     : https://prove2.me/theorems/32678339-6442-5398-96cf-b48845c3864d

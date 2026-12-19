@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_d4.Thm_GlobalTheory_Mem_R3_DatCopy_holds_of_copy
 -- name    : GlobalTheory.Mem.R3.DatCopy.holds_of_copy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T23:48:27.196122+00:00
 -- url     : https://prove2.me/theorems/3ad4e6ce-a37c-5f3d-9256-aeb5f2da43a4

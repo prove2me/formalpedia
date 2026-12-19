@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_81.Thm_GalTw_GlobalTheory_RoadU_away_eq_of_plainTor
 -- name    : GalTw.GlobalTheory.RoadU.away_eq_of_plainTor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T11:38:24.545516+00:00
 -- url     : https://prove2.me/theorems/17814db9-5733-50ec-91a8-9e8213d5fd88

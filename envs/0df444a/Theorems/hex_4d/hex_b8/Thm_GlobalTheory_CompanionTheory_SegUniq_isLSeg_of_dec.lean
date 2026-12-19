@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b8.Thm_GlobalTheory_CompanionTheory_SegUniq_isLSeg_of_dec
 -- name    : GlobalTheory.CompanionTheory.SegUniq.isLSeg_of_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T08:38:25.960704+00:00
 -- url     : https://prove2.me/theorems/4db8cbf7-60b1-5cc2-b421-4a87093d160e

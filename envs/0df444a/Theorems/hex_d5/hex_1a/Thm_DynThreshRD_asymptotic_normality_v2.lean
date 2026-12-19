@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_1a.Thm_DynThreshRD_asymptotic_normality_v2
 -- name    : DynThreshRD.asymptotic_normality_v2
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T19:43:49.140878+00:00
 -- url     : https://prove2.me/theorems/d51ad159-5f32-5847-87e9-a93ece49b936

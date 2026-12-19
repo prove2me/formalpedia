@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a1.Thm_UpperTheory_Lit_Full_top
 -- name    : UpperTheory.Lit.Full.top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:57:05.885409+00:00
 -- url     : https://prove2.me/theorems/53a120d1-7408-5a16-9011-98e6bc98bd24

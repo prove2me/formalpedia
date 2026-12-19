@@ -2196,9 +2196,9 @@
 {"parent": "GlobalTheory.StabLaw.xiCpl1_stab", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StabLaw.xiCpl1_stab", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_XiCpl1Stab", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StabLaw.xiCpl1_stab", "child": "Formalism_LocalToGlobal_Columns_FiniteSumNonzeroLargeDepth", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.exists_iterate_phiB_eq", "child": "GroundTheory_PAdicHodge_FontaineLemmaInvariants", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.exists_iterate_phiB_eq", "child": "GroundTheory_PAdicHodge_BCrisRegular", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.exists_iterate_phiB_eq", "child": "GroundTheory_PAdicHodge_FontaineLemma", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.exists_iterate_phiB_eq", "child": "GroundTheory_PAdicHodge_FontaineLemmaInvariants", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.exists_iterate_phiB_eq", "child": "GroundTheory_PAdicHodge_BCrisRegular", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.exists_iterate_phiB_eq", "child": "GroundTheory_PAdicHodge_FontaineLemma", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsPartialFourierColumnBlockSchwartzBruhatStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsLocIsoRefl", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsPartialFourierColumnBlockSchwartzBruhatStatement", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsPartialFourierColumnBlockSchwartzBruhatStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsPartialFourierColumnBlockSchwartzBruhat", "via": ["statement"]}
@@ -5407,11 +5407,11 @@
 {"parent": "GlobalTheory.PureMatch.Transport.PrimFrameTr.rank_map_equiv", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PureMatch.Transport.PrimFrameTr.rank_map_equiv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsPrimitiveFrameMatrixTransportIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PureMatch.Transport.PrimFrameTr.rank_map_equiv", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.gal_smul_logTeich_eq", "child": "GroundTheory_PAdicHodge_WAKummerLog", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.gal_smul_logTeich_eq", "child": "GroundTheory_PAdicHodge_WAKummerEps", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.gal_smul_logTeich_eq", "child": "GroundTheory_PAdicHodge_FundamentalSeqBCris", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.gal_smul_logTeich_eq", "child": "GroundTheory_PAdicHodge_ACrisFrobFixed", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.gal_smul_logTeich_eq", "child": "GroundTheory_PAdicHodge_FundamentalSeqLog", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.gal_smul_logTeich_eq", "child": "GroundTheory_PAdicHodge_WAKummerLog", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.gal_smul_logTeich_eq", "child": "GroundTheory_PAdicHodge_WAKummerEps", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.gal_smul_logTeich_eq", "child": "GroundTheory_PAdicHodge_FundamentalSeqBCris", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.gal_smul_logTeich_eq", "child": "GroundTheory_PAdicHodge_ACrisFrobFixed", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.gal_smul_logTeich_eq", "child": "GroundTheory_PAdicHodge_FundamentalSeqLog", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.CovDict.dict_coords", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_AtBase", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.CovDict.dict_coords", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_BlkOfOfPtEntry", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.CovDict.dict_coords", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MatEqOfIndep", "via": ["solution", "statement"]}
@@ -9595,7 +9595,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TopDegreeFormCoeffProdBlockSymbolDetPowStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BlockSymApply", "via": ["statement"]}
 {"parent": "GlobalTheory.T.factorizable_schwartz_orbital_integral", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.factorizable_schwartz_orbital_integral", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FactorizableSchwartzOrbitalIntegral", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.factorizable_schwartz_orbital_integral", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
+{"parent": "GlobalTheory.T.factorizable_schwartz_orbital_integral", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.factorizable_schwartz_orbital_integral", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FactorizableSchwartzOrbitalIntegralStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.factorizable_schwartz_orbital_integral", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsUnitHermOfDet", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KAway.eInf_fst_mul", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_CayleyTransform_CompFinFinOne", "via": ["solution", "statement"]}
@@ -15127,8 +15127,8 @@
 {"parent": "GlobalTheory.CongReps.inc_sub_mem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjSmulNeBot", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CongReps.inc_sub_mem", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_UnitaryHeckeCharacterValues", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CongReps.inc_sub_mem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CongOneInvMulIff", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.isUnit_of_galB_eigen", "child": "GroundTheory_PAdicHodge_BCrisRegularSenTate", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.isUnit_of_galB_eigen", "child": "GroundTheory_PAdicHodge_BCrisRegularFinal", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.isUnit_of_galB_eigen", "child": "GroundTheory_PAdicHodge_BCrisRegularSenTate", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.isUnit_of_galB_eigen", "child": "GroundTheory_PAdicHodge_BCrisRegularFinal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DefRank.rank_le_bigN", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HBdNonneg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DefRank.rank_le_bigN", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DefiniteKernelNodeRankLeTotalRank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.TorsionDegree.exists_torsion_param_lattice", "child": "Development_AbelianVarietyTheory_PublishedTheorems_PublishedFoundations_NonemptyAlgHomOfIsRayOfDvd", "via": ["solution", "statement"]}
@@ -21691,7 +21691,7 @@
 {"parent": "GlobalTheory.T.factorizable_siegel_weil_finite_set", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FactorizableSiegelWeilFiniteSetStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.factorizable_siegel_weil_finite_set", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FactorizableSiegelWeilFiniteSet", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.factorizable_siegel_weil_finite_set", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GramNear", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.factorizable_siegel_weil_finite_set", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
+{"parent": "GlobalTheory.T.factorizable_siegel_weil_finite_set", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_k1372", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.MarkedBlowupSequenceData.length_eq_of_strictPullbackBlowupSeq", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_BlowupSequenceData", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.MarkedBlowupSequenceData.length_eq_of_strictPullbackBlowupSeq", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_ControlledTransform", "via": ["solution", "statement"]}
@@ -24517,12 +24517,12 @@
 {"parent": "PositivityTheory.SiegelWeilFormula.KWhit.frame_form", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_ParabolicLowerBlockZero", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KWhit.frame_form", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KWhit.frame_form", "child": "GlobalTheory.Doubling.IsMaj.dbl", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.isRegular_bCris", "child": "GroundTheory_PAdicHodge_BCrisEigenMaps", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.isRegular_bCris", "child": "GroundTheory_PAdicHodge_BCrisEigenChar", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.isRegular_bCris", "child": "GroundTheory_PAdicHodge_BCrisEigenFixed", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.isRegular_bCris", "child": "GroundTheory.PAdicHodge.ACris.smulCommClass_galBAction", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.isRegular_bCris", "child": "GroundTheory.PAdicHodge.ACris.isDomain_bCris", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.isRegular_bCris", "child": "GroundTheory_PAdicHodge_BCrisEigen", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.isRegular_bCris", "child": "GroundTheory_PAdicHodge_BCrisEigenMaps", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.isRegular_bCris", "child": "GroundTheory_PAdicHodge_BCrisEigenChar", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.isRegular_bCris", "child": "GroundTheory_PAdicHodge_BCrisEigenFixed", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.isRegular_bCris", "child": "GroundTheory.PAdicHodge.ACris.smulCommClass_galBAction", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.isRegular_bCris", "child": "GroundTheory.PAdicHodge.ACris.isDomain_bCris", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.isRegular_bCris", "child": "GroundTheory_PAdicHodge_BCrisEigen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.AdmGL.blk_coe_mem", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitaryKTypeFinite", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.AdmGL.blk_coe_mem", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__NotIsFinitePartOfBot_411f8648bdf7f9f3", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.AdmGL.blk_coe_mem", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdmissibleUnitaryIrreducibleRep", "via": ["solution", "statement"]}
@@ -33527,11 +33527,11 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsAddEquivSymplecticCoordsOrientedModelStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsAddEquivSymplecticCoordsOrientedModel", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsAddEquivSymplecticCoordsOrientedModelStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsAddEquivSymplecticCoordsOrientedModelStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaEqB", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.exists_iota_eq_mul_fontaineT", "child": "GroundTheory_PAdicHodge_WAKummerLog", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.exists_iota_eq_mul_fontaineT", "child": "GroundTheory_PAdicHodge_WAKummerEps", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.exists_iota_eq_mul_fontaineT", "child": "GroundTheory_PAdicHodge_FundamentalSeqBCris", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.exists_iota_eq_mul_fontaineT", "child": "GroundTheory_PAdicHodge_ACrisFrobFixed", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.exists_iota_eq_mul_fontaineT", "child": "GroundTheory_PAdicHodge_FundamentalSeqLog", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.exists_iota_eq_mul_fontaineT", "child": "GroundTheory_PAdicHodge_WAKummerLog", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.exists_iota_eq_mul_fontaineT", "child": "GroundTheory_PAdicHodge_WAKummerEps", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.exists_iota_eq_mul_fontaineT", "child": "GroundTheory_PAdicHodge_FundamentalSeqBCris", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.exists_iota_eq_mul_fontaineT", "child": "GroundTheory_PAdicHodge_ACrisFrobFixed", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.exists_iota_eq_mul_fontaineT", "child": "GroundTheory_PAdicHodge_FundamentalSeqLog", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.periodT_epsPow", "child": "GroundTheory_PAdicHodge_WAKummerLog", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.periodT_epsPow", "child": "GroundTheory_PAdicHodge_WAKummerEps", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.periodT_epsPow", "child": "GroundTheory_PAdicHodge_FundamentalSeqBCris", "via": ["solution", "statement"]}
@@ -36080,8 +36080,8 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ValuationDetStageVariablesEmbedGLEqOne", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_StepLin", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ValuationDetStageVariablesEmbedGLEqOne", "child": "GlobalTheory.UpqTopology.left_inv", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_k0961", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.iotaB_mem_range_iff", "child": "GroundTheory_PAdicHodge_FundamentalSeqBCris", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.iotaB_mem_range_iff", "child": "GroundTheory_PAdicHodge_FundamentalSeqFixed", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.iotaB_mem_range_iff", "child": "GroundTheory_PAdicHodge_FundamentalSeqBCris", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.iotaB_mem_range_iff", "child": "GroundTheory_PAdicHodge_FundamentalSeqFixed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowTest.isSBHalf_of_dvd", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_MemHalfCosetSelf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowTest.isSBHalf_of_dvd", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowTest.isSBHalf_of_dvd", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_AddNsmulResidueAssoc", "via": ["solution", "statement"]}
@@ -41723,9 +41723,9 @@
 {"parent": "GlobalTheory.CompanionTheory.WeilSiegel.HypStage.StabInv.stageInt_eq_of_e0", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicUnitaryGroupLocallyCompactStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WeilSiegel.HypStage.StabInv.stageInt_eq_of_e0", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WeilSiegel.HypStage.StabInv.stageInt_eq_of_e0", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FreeCell", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.bCris_fixed_mem_maxUnramified", "child": "GroundTheory_PAdicHodge_FontaineLemmaInvariants", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.bCris_fixed_mem_maxUnramified", "child": "GroundTheory_PAdicHodge_BCrisRegular", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.bCris_fixed_mem_maxUnramified", "child": "GroundTheory_PAdicHodge_FontaineLemma", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.bCris_fixed_mem_maxUnramified", "child": "GroundTheory_PAdicHodge_FontaineLemmaInvariants", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.bCris_fixed_mem_maxUnramified", "child": "GroundTheory_PAdicHodge_BCrisRegular", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.bCris_fixed_mem_maxUnramified", "child": "GroundTheory_PAdicHodge_FontaineLemma", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.dvd_lcmUpTo", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_IdealSheafOrder", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.dvd_lcmUpTo", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_DerivativeIdealSheaf", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.dvd_lcmUpTo", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_MaximalContactHypersurfaces_TunedIdealSheaf", "via": ["solution", "statement"]}
@@ -45090,8 +45090,8 @@
 {"parent": "GlobalTheory.OffOp.exists_offOp", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ExponentSeparation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OffOp.exists_offOp", "child": "GlobalTheory.SmGL.IsSmoothChar.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OffOp.exists_offOp", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.exists_eq_algebraMap_of_phiB_eq", "child": "GroundTheory_PAdicHodge_FundamentalSeqBCris", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.exists_eq_algebraMap_of_phiB_eq", "child": "GroundTheory_PAdicHodge_FundamentalSeqFixed", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.exists_eq_algebraMap_of_phiB_eq", "child": "GroundTheory_PAdicHodge_FundamentalSeqBCris", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.exists_eq_algebraMap_of_phiB_eq", "child": "GroundTheory_PAdicHodge_FundamentalSeqFixed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.lift_mul", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.lift_mul", "child": "P2M_UpperTheory_Reformulated_B_DYla1_main__4c524b73bdcb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Sl.Sup.lift_mul", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ExistsThetaSupBoundLogMean", "via": ["solution", "statement"]}
@@ -55832,7 +55832,7 @@
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjScheme.exists_relativeSerre", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_RelSerreSections", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjScheme.exists_relativeSerre", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_AcyclicLeray", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjScheme.exists_relativeSerre", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ChowProduct", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjScheme.exists_relativeSerre", "child": "GroundTheory.Arith.SchemeCoh.Scheme.Modules.SupportedIn.pushforward", "via": ["statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjScheme.exists_relativeSerre", "child": "GroundTheory.Arith.SchemeCoh.Scheme.Modules.SupportedIn.pushforward", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.BlowupSeqLevelIso.hom_comp_blowupMorphism_eq_comp_iso_hom", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IteratedBlowups_BlowupSequenceBasic", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.BlowupSeqLevelIso.hom_comp_blowupMorphism_eq_comp_iso_hom", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_PullbackBlowupSequenceComposition", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.BlowupSeqLevelIso.hom_comp_blowupMorphism_eq_comp_iso_hom", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_BlowupBasic", "via": ["solution", "statement"]}
@@ -57914,8 +57914,8 @@
 {"parent": "GlobalTheory.RealLift.PolRangePf.heisOp_twist_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FockPolynomialSpaceEqFockImageOfArchLaws", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealLift.PolRangePf.heisOp_twist_one", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealLift.PolRangePf.heisOp_twist_one", "child": "GlobalTheory.RealLift.heisOp_twist_one", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.exists_iotaB_eq_iff", "child": "GroundTheory_PAdicHodge_FontaineLemmaInvariants", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.exists_iotaB_eq_iff", "child": "GroundTheory_PAdicHodge_GalSmulAlgebraMapPadicPlus", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.exists_iotaB_eq_iff", "child": "GroundTheory_PAdicHodge_FontaineLemmaInvariants", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.exists_iotaB_eq_iff", "child": "GroundTheory_PAdicHodge_GalSmulAlgebraMapPadicPlus", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Rsw.L.LFixW.den_int", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_SingularNullSets_WeakApproximationFinitePlace", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Rsw.L.LFixW.den_int", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_SingularNullSets_LFixWB", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.heckeChar_infinity_eq_coeff_mul_halfNorm_pow", "child": "GlobalTheory.AdTh.CcIs.norm", "via": ["solution", "statement"]}
@@ -57991,9 +57991,9 @@
 {"parent": "Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.omega_part_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FStarOmDetPf", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.omega_part_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FStarOmRepPf", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.omega_part_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FStarOmPartPf", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.fixed_bCris_eq_image", "child": "GroundTheory_PAdicHodge_FontaineLemmaInvariants", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.fixed_bCris_eq_image", "child": "GroundTheory_PAdicHodge_BCrisRegular", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.fixed_bCris_eq_image", "child": "GroundTheory_PAdicHodge_FontaineLemma", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.fixed_bCris_eq_image", "child": "GroundTheory_PAdicHodge_FontaineLemmaInvariants", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.fixed_bCris_eq_image", "child": "GroundTheory_PAdicHodge_BCrisRegular", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.fixed_bCris_eq_image", "child": "GroundTheory_PAdicHodge_FontaineLemma", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Krd.DM.inFrame_mul", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_CayleyTransform_UnitaryGroupInverseFormula", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Krd.DM.inFrame_mul", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_CayleyTransform_DenseW", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NL.Approx.combine", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NBasisLoc", "via": ["solution", "statement"]}
@@ -63962,7 +63962,7 @@
 {"parent": "GlobalTheory.OneMapRef.Term.modN_of_both", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_HostElementIdempotentModTwo", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OneMapRef.Term.modN_of_both", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SplitFinitePointMovesVacuumToProjectionStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WhitFree.pureN_isSchwartzBruhat", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FactorizableSiegelWeilFiniteSet", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.pureN_isSchwartzBruhat", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.pureN_isSchwartzBruhat", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WhitFree.pureN_isSchwartzBruhat", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GramNear", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WhitFree.pureN_isSchwartzBruhat", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_PureCIsSchwartzBruhat", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Carrier.CarPinTor.emb_g", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}
@@ -70834,9 +70834,9 @@
 {"parent": "GlobalTheory.PairCoords.eq_zero_of_pairBil", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_QuadraticExtensionSymplecticCoordinates", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PairCoords.eq_zero_of_pairBil", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRationalDarbouxHermitianTensorAdeles", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PairCoords.eq_zero_of_pairBil", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.exists_bCrisPlus_fixed_eq", "child": "GroundTheory_PAdicHodge_FontaineLemmaInvariants", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.exists_bCrisPlus_fixed_eq", "child": "GroundTheory_PAdicHodge_BCrisRegular", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.exists_bCrisPlus_fixed_eq", "child": "GroundTheory_PAdicHodge_FontaineLemma", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.exists_bCrisPlus_fixed_eq", "child": "GroundTheory_PAdicHodge_FontaineLemmaInvariants", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.exists_bCrisPlus_fixed_eq", "child": "GroundTheory_PAdicHodge_BCrisRegular", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.exists_bCrisPlus_fixed_eq", "child": "GroundTheory_PAdicHodge_FontaineLemma", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClassRegroup.finG_finPt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GamOrdNeZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClassRegroup.finG_finPt", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ClassSumIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClassRegroup.finG_finPt", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryGroupAdelicClassesViaFiniteAdelicPart", "via": ["solution", "statement"]}
@@ -78108,8 +78108,8 @@
 {"parent": "CompanionTheory.NFCpt.topForm_cut", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LimitOfModuleForms", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.NFCpt.topForm_cut", "child": "CompanionTheory_AutomorphicTheory_DiscreteGroupWaves_NFTopCpt", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.NFCpt.topForm_cut", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutFpmDecay", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.exists_eq_algebraMap_mul_pow_of_phiPlus_eq", "child": "GroundTheory_PAdicHodge_FundamentalSeqSurj", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.exists_eq_algebraMap_mul_pow_of_phiPlus_eq", "child": "GroundTheory_PAdicHodge_FundamentalSeqFixed", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.exists_eq_algebraMap_mul_pow_of_phiPlus_eq", "child": "GroundTheory_PAdicHodge_FundamentalSeqSurj", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.exists_eq_algebraMap_mul_pow_of_phiPlus_eq", "child": "GroundTheory_PAdicHodge_FundamentalSeqFixed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.exists_veryAmpleBy_basis_of_dvr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBasisLineBundleSectionsProjectiveOverDvrStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.exists_veryAmpleBy_basis_of_dvr", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_TwistingSheafOneChartEqPreimageStandardChart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.exists_veryAmpleBy_basis_of_dvr", "child": "Development_AbelianVarietyTheory_Definitions_AbelianSchemeLaws_FirstCohomologyVanishesSpecOfIsLocalRing", "via": ["solution", "statement"]}

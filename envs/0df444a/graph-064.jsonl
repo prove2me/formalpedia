@@ -19457,7 +19457,7 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_PowerSumMixedExpansionStatement", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_StatementsFlagIndependence", "via": ["statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.IW.coord_step", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfK", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.IW.coord_step", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfM", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.IW.coord_step", "child": "ReciprocityTheory.L2DbarEstimates.CkR.ofReal", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.IW.coord_step", "child": "ReciprocityTheory.L2DbarEstimates.CkR.ofReal", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.IW.coord_step", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExhaustFStatementPf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.IW.coord_step", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfL", "via": ["solution", "statement"]}
 {"parent": "CyclicForrelation.Even.cartesian_mean_square_error", "child": "CyclicForrelation_Even_sampling", "via": ["statement"]}
@@ -53786,8 +53786,8 @@
 {"parent": "Formalism.L2.FormalSeriesBounds.SelfConjCharts.coeffIdentity_plainChart_of_three", "child": "Formalism_SharpRestriction_GrowthBounds_MixedCoefficientClosed", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.FormalSeriesBounds.SelfConjCharts.coeffIdentity_plainChart_of_three", "child": "Formalism_SharpRestriction_GrowthBounds_CoeffIdentityPlainChartOfThree", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.FormalSeriesBounds.SelfConjCharts.coeffIdentity_plainChart_of_three", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["solution", "statement"]}
-{"parent": "PinwheelDensity.ExactRange.Cover.coverF_m5F9I2", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["statement"]}
-{"parent": "PinwheelDensity.ExactRange.Cover.coverF_m5F9I2", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["statement"]}
+{"parent": "PinwheelDensity.ExactRange.Cover.coverF_m5F9I2", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["solution", "statement"]}
+{"parent": "PinwheelDensity.ExactRange.Cover.coverF_m5F9I2", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.FrameUnit.isEigFrame_of_isUnit_det", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsLieModel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.FrameUnit.isEigFrame_of_isUnit_det", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LieModelEigenvectorsActionStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.FrameUnit.isEigFrame_of_isUnit_det", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_StableEig", "via": ["solution", "statement"]}

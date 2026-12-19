@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_9b.Thm_P2M_PositivityTheory_Pf1_SegRepC_PiLocalization__exists_irred_le_e82cdbf41069
 -- name    : P2M_PositivityTheory_Pf1_SegRepC_PiLocalization__exists_irred_le_e82cdbf41069
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:10:19.108899+00:00
 -- url     : https://prove2.me/theorems/ec9b56e7-aa0c-53d5-aae4-2bc9181d5204

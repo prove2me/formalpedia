@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_6a.Thm_PosNegVotes_theorem_8_tax_rules
 -- name    : PosNegVotes.theorem_8_tax_rules
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:35:23.820036+00:00
 -- url     : https://prove2.me/theorems/7c6ac367-ca4d-5642-9d12-e07c8e8c0c98

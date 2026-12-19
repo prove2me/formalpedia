@@ -36179,26 +36179,26 @@
 {"parent": "GlobalTheory.CuspRep.GASplit.exists_split", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsMulRightInvariantOfFundamentalDomain", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CuspRep.GASplit.exists_split", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_DefClassNum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CuspRep.GASplit.exists_split", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_IdeleClassFiniteness_LatticeIdealNonzero", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsUnitHermOfDet", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GramNear", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FubiniFourierHermitianIntegralStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchimedeanSiegelWeilMeasureStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeil_ArchimedeanSiegelWeil_PlaceIntegrals_HermitianLatticeMemIffEntries", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LatticeGramIntegralAlmostAllStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_InfiniteAdelesLocalRingTotallyReal", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalSiegelWeilUnramifiedMeasureStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_TensorLocallyCompactRing", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FactorizableSiegelWeilFiniteSetStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "ReciprocityTheory.L2DbarEstimates.Ck.db", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EulerProductAlmostAllStandardStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SchwartzBruhatIntegrableAnyHaarStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SiegelWeilProductOverPlacesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SiegelWeilConvergentRangeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeil_ArchimedeanSiegelWeil_PlaceIntegrals_AdelicSiegelWeilCoefficientEq", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelesLocallyCompactSecondCountable", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HermitianEulerProductStandardStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsUnitHermOfDet", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GramNear", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FubiniFourierHermitianIntegralStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchimedeanSiegelWeilMeasureStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeil_ArchimedeanSiegelWeil_PlaceIntegrals_HermitianLatticeMemIffEntries", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LatticeGramIntegralAlmostAllStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_InfiniteAdelesLocalRingTotallyReal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalSiegelWeilUnramifiedMeasureStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_TensorLocallyCompactRing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FactorizableSiegelWeilFiniteSetStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "ReciprocityTheory.L2DbarEstimates.Ck.db", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EulerProductAlmostAllStandardStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SchwartzBruhatIntegrableAnyHaarStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SiegelWeilProductOverPlacesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SiegelWeilConvergentRangeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeil_ArchimedeanSiegelWeil_PlaceIntegrals_AdelicSiegelWeilCoefficientEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelesLocallyCompactSecondCountable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.WhitFree.Coefs.coefS_pure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HermitianEulerProductStandardStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Layers.null_shear", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WittFlagUnipotentFixerFundamentalDomainLayers", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Layers.null_shear", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Layers.null_shear", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_KerBF", "via": ["solution", "statement"]}

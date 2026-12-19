@@ -9,7 +9,7 @@
 -- statement:
 --   Let V be any real-valued sequence and h≤n natural numbers. If (k+1)V_k≤kV_(k+1) for every k<n, then nV_h≤hV_n. No nonnegativity hypothesis on V is added.
 -- source:
---   New frozen formal source /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/prefix_laws/RowVariance.lean, lines 87-114, SHA-256 ec1d46d038da9ff7bd8572a9828bbeb2339b62869c766598078d99d8fb79fde6. The source manifest pins the author receipts and analytic provenance. This new code is not attributed to the older public checkpoint. Shared variance prerequisite; the exact owner-frozen formal proof and compiler receipts are the source.
+--   New frozen formal source submission_sync/new_formal/prefix_laws/RowVariance.lean, lines 87-114, SHA-256 ec1d46d038da9ff7bd8572a9828bbeb2339b62869c766598078d99d8fb79fde6. The source manifest pins the author receipts and analytic provenance. This new code is not attributed to the older public checkpoint. Shared variance prerequisite; the exact owner-frozen formal proof and compiler receipts are the source.
 
 import Mathlib
 set_option autoImplicit false

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_9f.Thm_GlobalTheory_T_cusp_height_upper
 -- name    : GlobalTheory.T.cusp_height_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:56.613489+00:00
 -- url     : https://prove2.me/theorems/1a9f08dd-485d-5b4f-8da7-a13389428cdf

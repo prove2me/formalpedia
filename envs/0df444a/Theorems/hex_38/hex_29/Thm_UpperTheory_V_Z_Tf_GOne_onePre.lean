@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_29.Thm_UpperTheory_V_Z_Tf_GOne_onePre
 -- name    : UpperTheory.V.Z.Tf.GOne.onePre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:42:08.643747+00:00
 -- url     : https://prove2.me/theorems/3829c076-c690-54a4-b6a6-1d2532b3df24

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_b9.Thm_CrystallineSemistableComparison_HT_half1
 -- name    : CrystallineSemistableComparison.HT.half1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:43:46.237826+00:00
 -- url     : https://prove2.me/theorems/dcb9dcd6-32c3-5dae-a29b-6c9130b351d9

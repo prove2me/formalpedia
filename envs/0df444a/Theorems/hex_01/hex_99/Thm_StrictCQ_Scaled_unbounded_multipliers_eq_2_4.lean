@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_99.Thm_StrictCQ_Scaled_unbounded_multipliers_eq_2_4
 -- name    : StrictCQ.Scaled.unbounded_multipliers_eq_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T20:57:35.167529+00:00
 -- url     : https://prove2.me/theorems/0199fb63-41f3-4f34-924f-1ef29a75c802

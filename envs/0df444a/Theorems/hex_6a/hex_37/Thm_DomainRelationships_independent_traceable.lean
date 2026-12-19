@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_37.Thm_DomainRelationships_independent_traceable
 -- name    : DomainRelationships.independent_traceable
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-16T18:42:11.171132+00:00
 -- url     : https://prove2.me/theorems/6a37bd33-f012-5369-8784-ee7ebad55265

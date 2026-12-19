@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_2e.Thm_PositivityTheory_AdelicQuotientData_QORTX_memL2_of_normalised_alt
 -- name    : PositivityTheory.AdelicQuotientData.QORTX.memL2_of_normalised_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:21:42.526633+00:00
 -- url     : https://prove2.me/theorems/102e5223-22c2-5986-81c6-1662ccf54333

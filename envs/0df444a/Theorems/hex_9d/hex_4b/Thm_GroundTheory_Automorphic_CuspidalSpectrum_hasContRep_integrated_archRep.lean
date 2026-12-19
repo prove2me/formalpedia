@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_4b.Thm_GroundTheory_Automorphic_CuspidalSpectrum_hasContRep_integrated_archRep
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.hasContRep_integrated_archRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T08:25:19.109948+00:00
 -- url     : https://prove2.me/theorems/9d4becea-50a8-52e9-b0f2-b0e0793678ac

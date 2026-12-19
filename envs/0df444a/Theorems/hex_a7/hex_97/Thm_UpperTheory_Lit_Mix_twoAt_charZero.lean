@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_97.Thm_UpperTheory_Lit_Mix_twoAt_charZero
 -- name    : UpperTheory.Lit.Mix.twoAt_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:37.9453+00:00
 -- url     : https://prove2.me/theorems/a7971f1d-8487-5733-8e83-9b8548f129c3

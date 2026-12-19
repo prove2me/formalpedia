@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_b6.Thm_GlobalTheory_CompanionTheory_SegZRep_concl_all
 -- name    : GlobalTheory.CompanionTheory.SegZRep.concl_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T08:33:20.103485+00:00
 -- url     : https://prove2.me/theorems/4bb6be12-c92c-555b-85bc-8b91e721674a

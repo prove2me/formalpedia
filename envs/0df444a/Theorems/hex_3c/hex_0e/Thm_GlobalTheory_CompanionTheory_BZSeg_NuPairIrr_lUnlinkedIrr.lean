@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_0e.Thm_GlobalTheory_CompanionTheory_BZSeg_NuPairIrr_lUnlinkedIrr
 -- name    : GlobalTheory.CompanionTheory.BZSeg.NuPairIrr.lUnlinkedIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:59:39.830482+00:00
 -- url     : https://prove2.me/theorems/3c0ea55d-ab17-5fda-9aa1-393390d13eb9

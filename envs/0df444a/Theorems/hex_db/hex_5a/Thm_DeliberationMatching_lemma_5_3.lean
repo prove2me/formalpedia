@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_5a.Thm_DeliberationMatching_lemma_5_3
 -- name    : DeliberationMatching.lemma_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:32:05.592203+00:00
 -- url     : https://prove2.me/theorems/db5a5706-c292-5154-a1a4-588d7f77a418

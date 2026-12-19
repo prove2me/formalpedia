@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a6.Thm_GlobalTheory_Fam_twistedAdelicData_characters_eq_frame
 -- name    : GlobalTheory.Fam.twistedAdelicData_characters_eq_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:59:58.233046+00:00
 -- url     : https://prove2.me/theorems/a8a60927-311b-56a3-a198-34da8f7e39b2

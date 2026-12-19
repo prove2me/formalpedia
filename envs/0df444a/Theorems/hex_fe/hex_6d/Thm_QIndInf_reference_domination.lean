@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_6d.Thm_QIndInf_reference_domination
 -- name    : QIndInf.reference_domination
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T08:27:42.488051+00:00
 -- url     : https://prove2.me/theorems/fe6d149c-588c-4790-84cf-dffb73f6b6f3

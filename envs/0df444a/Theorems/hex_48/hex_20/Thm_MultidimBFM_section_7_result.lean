@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_20.Thm_MultidimBFM_section_7_result
 -- name    : MultidimBFM.section_7_result
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:32:17.752732+00:00
 -- url     : https://prove2.me/theorems/482031c1-80b3-5037-b818-203215c3e9fa

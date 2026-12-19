@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d0.Thm_GlobalTheory_CompanionTheory_IrredMod_mem_of_toL2_mem
 -- name    : GlobalTheory.CompanionTheory.IrredMod.mem_of_toL2_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:15.98959+00:00
 -- url     : https://prove2.me/theorems/a3d042db-704f-5939-80c4-099608fa223c

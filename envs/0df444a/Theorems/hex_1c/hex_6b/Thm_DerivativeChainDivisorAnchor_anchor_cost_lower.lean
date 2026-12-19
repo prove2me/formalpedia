@@ -9,7 +9,7 @@
 -- statement:
 --   Let $n\in\mathbb N$, $k\ge3$, $0<a\le1$, and real $b\ne0$. For the defined unequal-orbit polynomials $P=P_{n,k,a}$ and $Q=Q_{n,k,b}$, $$(n+1)a\le(d_P-1)W(P,Q).$$ The separate power relation making Q the normalized derivative is not a hypothesis of this supporting estimate.
 -- source:
---   New formal source /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/gini/DivisorRootTransport.lean, lines 113-133, SHA-256 a89578b569d7880522341af1db3f795dacf9eb5b54dd27008909bb5cbbe53319. This new Lean code is not present in commit 21d2a2ac5cd4b4e6263cbc715dd5f925427fc976. Mathematical source: private analytic checkpoint d69f598e254dee1915468fa93b3e33b8e1b5b7d6, /Users/amal/.codex/worktrees/q1-q2-unified-20261025/derivative-chain-prize/research-results/unified-20261025/proofs/TRANSPORT_NO_GO.md, Sections 1-5, SHA-256 65bd4415daa590832808ea570d591ae862689459fcd4ec90f9b1b278fa8104e2.
+--   New formal source submission_sync/new_formal/gini/DivisorRootTransport.lean, lines 113-133, SHA-256 a89578b569d7880522341af1db3f795dacf9eb5b54dd27008909bb5cbbe53319. This new Lean code is not present in commit 21d2a2ac5cd4b4e6263cbc715dd5f925427fc976. Mathematical source: private analytic checkpoint d69f598e254dee1915468fa93b3e33b8e1b5b7d6, research-results/unified-20261025/proofs/TRANSPORT_NO_GO.md, Sections 1-5, SHA-256 65bd4415daa590832808ea570d591ae862689459fcd4ec90f9b1b278fa8104e2.
 
 import Mathlib
 import Definitions.hex_38.hex_c6.Def_DerivativeChainGini_DivisorActualFamily

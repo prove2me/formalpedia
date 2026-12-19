@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e3.Thm_PositivityTheory_Rg_BcB_E_E3_hullaut_holds
 -- name    : PositivityTheory.Rg.BcB.E.E3.hullaut_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:20:46.625586+00:00
 -- url     : https://prove2.me/theorems/99e37538-8a64-55c4-9319-e65591e0d2cd

@@ -1,0 +1,85 @@
+-- Prove2me | solution 1 for UpperTheory.BaseChangeIdentities.ascComp
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-19T08:57:44.267666+00:00
+-- url     : https://prove2.me/submissions/a2ec628c-0145-447f-8583-db140e75448b
+
+import Definitions.hex_97.hex_1d.Def_Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_Narrow
+import Definitions.hex_ea.hex_5d.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_DiscreteSpectrumUnitarity_UsedAsc
+import Definitions.hex_fb.hex_43.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_AscSeedHolds2
+import Definitions.hex_97.hex_e7.Def_Development_WeilBound_RepresentationTheoryGL_ConstantTermFiniteness_LieInvariants_InvariantOfLieOneLEqZero
+import Definitions.hex_97.hex_d3.Def_Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_NarrowAsc
+import Theorems.hex_fa.hex_92.Thm_CompanionTheory_LimBd_URep_UnitaryRep_IsEquivalent_refl
+import Theorems.hex_35.hex_3f.Thm_CuspFormAutomorphicBounds_automorphicFormsFiniteGL
+import Theorems.hex_5e.hex_6f.Thm_Formalism_FourierDecayAlt_P_LEx1_L1
+import Theorems.hex_ff.hex_81.Thm_Formalism_FourierDecayAlt_P_LEx2_L1
+import Theorems.hex_2c.hex_d8.Thm_Formalism_L2_Col_SameAt_refl
+import Theorems.hex_96.hex_c9.Thm_Formalism_L2_NG_AlgWt_Iso_refl
+import Theorems.hex_75.hex_82.Thm_Formalism_L2_NG_IsoRep_refl
+import Theorems.hex_23.hex_e8.Thm_Formalism_L2_Th1_C_Clo_CoeffCont_subst
+import Theorems.hex_b3.hex_f3.Thm_Formalism_MainNotions_LeviCoordinates_BData_subst
+import Theorems.hex_34.hex_d5.Thm_Formalism_MainNotions_PlaneGram_TwistData_SameBlockAlt_refl
+import Theorems.hex_d8.hex_ff.Thm_GlobalTheory_AbLaw_SecKernel_Computes_refine
+import Theorems.hex_91.hex_c3.Thm_GlobalTheory_ArcQ_ThMul_refl
+import Theorems.hex_65.hex_48.Thm_GlobalTheory_AutMult_IsIsotypicAlg_refl
+import Theorems.hex_12.hex_e2.Thm_GlobalTheory_ChartCmp_JEq_refl
+import Theorems.hex_16.hex_c7.Thm_GlobalTheory_CompanionTheory_FinHeis_Implements_refl
+import Theorems.hex_54.hex_6c.Thm_GlobalTheory_CuspMult_IsFinIso_refl
+import Theorems.hex_dd.hex_8e.Thm_GlobalTheory_DiscSpec_Model_isUnitary_of_isNormalised
+import Theorems.hex_32.hex_1a.Thm_GlobalTheory_EX_Pt_Same_refl
+import Theorems.hex_eb.hex_87.Thm_GlobalTheory_Fc_Built_intro
+import Theorems.hex_df.hex_e6.Thm_GlobalTheory_FrameGen_Rel_refl
+import Theorems.hex_d1.hex_18.Thm_GlobalTheory_FramedBaseChange_refl
+import Theorems.hex_9c.hex_3a.Thm_GlobalTheory_GeoGraft_Keeps_refl
+import Theorems.hex_dd.hex_74.Thm_GlobalTheory_GradedPieces_Diag_refl
+import Theorems.hex_7a.hex_d4.Thm_GlobalTheory_HermLB_Isometric_refl
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_80.hex_28.Thm_GlobalTheory_JetSer_Related_refl
+import Theorems.hex_13.hex_26.Thm_GlobalTheory_LocLanglands_PlaceIso_refl
+import Theorems.hex_92.hex_61.Thm_GlobalTheory_LocalQuad_HermClass_Congr_refl
+import Theorems.hex_7e.hex_6b.Thm_GlobalTheory_LvT_Shared_refl
+import Theorems.hex_e5.hex_27.Thm_GlobalTheory_Mem_SRe_SameCar_refl
+import Theorems.hex_1e.hex_71.Thm_GlobalTheory_OneFunctional_Iso_refl
+import Theorems.hex_b6.hex_e3.Thm_GlobalTheory_PairLift_ModelTr_refl
+import Theorems.hex_ba.hex_90.Thm_GlobalTheory_PolFibre_refl
+import Theorems.hex_ad.hex_8d.Thm_GlobalTheory_RowPar_Spec_Sub_refl
+import Theorems.hex_51.hex_79.Thm_GlobalTheory_SmGL_IsSubquotient_refl
+import Theorems.hex_80.hex_4e.Thm_GlobalTheory_SpehPair_isUnitary_of_isNormalised
+import Theorems.hex_10.hex_d7.Thm_GlobalTheory_Svd_StdTie_intro
+import Theorems.hex_e5.hex_65.Thm_GlobalTheory_TwistChoice_SameExport_refl
+import Theorems.hex_f3.hex_bb.Thm_GlobalTheory_TwistChoice_SameField_refl
+import Theorems.hex_61.hex_cb.Thm_GlobalTheory_UU_PullB_refl
+import Theorems.hex_7d.hex_23.Thm_GlobalTheory_Vert_VertDiv_IsIsom_refl
+import Theorems.hex_29.hex_3e.Thm_GlobalTheory_ZH_TwSec_Cob_refine
+import Theorems.hex_30.hex_56.Thm_GlobalTheory_ZM_TMap_refl
+import Theorems.hex_84.hex_48.Thm_GroundTheory_Automorphic_Parabolic_Refines_refl
+import Theorems.hex_20.hex_87.Thm_GroundTheory_Automorphic_Spherical_DomLE_refl
+import Theorems.hex_3d.hex_41.Thm_GroundTheory_Automorphic_UnitaryRep_IsEquivalent_refl
+import Theorems.hex_58.hex_23.Thm_PI_SmithWork_Eqv_refl
+import Theorems.hex_0c.hex_2a.Thm_PositivityTheory_RSHS_L1_cuspDiscrete
+import Theorems.hex_bf.hex_bf.Thm_PositivityTheory_Rg_HF_GL_automorphicFormsFiniteGL
+import Theorems.hex_9a.hex_4b.Thm_PositivityTheory_Rg_Rs_PDich_ascEmb_one
+import Theorems.hex_2f.hex_cf.Thm_PositivityTheory_Rg_Rs_Re_Asc_hasSpehComp
+import Theorems.hex_c1.hex_4f.Thm_PositivityTheory_Rg_Rs_ascSeed_holds2
+import Theorems.hex_02.hex_ef.Thm_ReciprocityTheory_L2DbarEstimates_Ck_d
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+open PositivityTheory.Rg.Rs
+namespace UpperTheory.BaseChangeIdentities
+theorem _root_.solution : UpperTheory.BaseChangeIdentities.AscComp := by
+  intro E _ _ _ N hN
+  refine ⟨fun a π ha hn => ?_, fun V hV a d π hn e =>
+    Re.Asc.hasSpehComp ascSeed_holds2.2 PositivityTheory.Rg.HF.GL.automorphicFormsFiniteGL hN hV hn e⟩
+  subst ha
+  exact ⟨π.V, PositivityTheory.RSHS.L1.cuspDiscrete E _ hN π (GlobalTheory.SpehPair.isUnitary_of_isNormalised hn) hn,
+    PDich.ascEmb_one (Setoid.refl π)⟩
+end UpperTheory.BaseChangeIdentities

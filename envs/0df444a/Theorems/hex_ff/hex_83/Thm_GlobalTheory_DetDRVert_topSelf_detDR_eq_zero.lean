@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_83.Thm_GlobalTheory_DetDRVert_topSelf_detDR_eq_zero
 -- name    : GlobalTheory.DetDRVert.topSelf_detDR_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T02:29:02.191684+00:00
 -- url     : https://prove2.me/theorems/ff8381fb-8356-55e2-a162-c88a60570c8b

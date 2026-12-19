@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_28.Thm_GlobalTheory_HtNef_nefOver_comb_root
 -- name    : GlobalTheory.HtNef.nefOver_comb_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T07:13:58.663316+00:00
 -- url     : https://prove2.me/theorems/2128bfe1-5d0a-5a60-b412-ba7e199e8f2d

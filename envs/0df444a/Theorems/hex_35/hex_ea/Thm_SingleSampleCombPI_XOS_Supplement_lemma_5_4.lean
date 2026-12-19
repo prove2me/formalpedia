@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_ea.Thm_SingleSampleCombPI_XOS_Supplement_lemma_5_4
 -- name    : SingleSampleCombPI.XOS.Supplement.lemma_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T17:48:11.121196+00:00
 -- url     : https://prove2.me/theorems/35ea0de6-b3f2-479c-b466-a542de9ad568

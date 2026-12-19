@@ -1,0 +1,50 @@
+-- Prove2me | Definitions.hex_20.hex_6c.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_IsXTranslate
+-- name    : Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_IsXTranslate
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-12-19T02:49:51.888551+00:00
+-- url     : https://prove2.me/theorems/206c2c67-6043-598d-a6ae-a4ce694cef1e
+-- title:
+--   Is XTranslate
+-- statement:
+--   Definitions and structural lemmas for Is XTranslate, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/IntegralCasts/CapelliIdentities/IsXTranslate.lean
+
+import Mathlib
+import Definitions.hex_eb.hex_b5.Def_Development_WeilBound_RepresentationTheoryGL_TwistedFactors_TruncatedCuspIrreducibility_AdelDefs
+import Definitions.hex_68.hex_ce.Def_GroundTheory_AutomorphicForms_ReductionMahler
+import Definitions.hex_3c.hex_cc.Def_GroundTheory_AutomorphicForms_AutomorphicFormSpaces_Archimedean
+import Definitions.hex_98.hex_d8.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_MkMemAdmissibleAtIffCocycle
+import Definitions.hex_57.hex_e2.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_InductionEstimates_IwahoriHeckeInjectivity_HeckeInj
+import Definitions.hex_67.hex_1e.Def_GroundTheory_AutomorphicForms_CuspidalDiscreteness_Smoothing
+import Definitions.hex_47.hex_be.Def_GroundTheory_AutomorphicForms_ReductionMeasure
+import Definitions.hex_09.hex_a1.Def_GroundTheory_AutomorphicForms_Reduction
+import Definitions.hex_9c.hex_4e.Def_Development_WeilBound_RepresentationTheoryGL_TwistedFactors_CuspDecayHeights_HeightLe
+import Definitions.hex_6a.hex_44.Def_Development_AutomorphicArithmetic_Foundations_Convolution_PowerSumTraces_SummandFactor
+import Definitions.hex_5c.hex_fa.Def_GroundTheory_AutomorphicForms_AdelicGLn
+import Definitions.hex_82.hex_ee.Def_Development_AutomorphicArithmetic_Foundations_Convolution_TensFun
+import Definitions.hex_e7.hex_ad.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_InductionEstimates_IwahoriBlocks_SimpleIn
+import Definitions.hex_79.hex_39.Def_Development_AutomorphicArithmetic_Foundations_Convolution_GeneralizedMeasures_HeckeFinAlt
+import Definitions.hex_b3.hex_72.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_InductionEstimates_IwahoriBlocks_IwahoriCentralBorel_LevLaws
+import Definitions.hex_28.hex_af.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_InductionEstimates_IwahoriBlocks_IwahoriCentralBorel_PiHomExt
+import Definitions.hex_f0.hex_e4.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_MeanValueUniqueness
+import Definitions.hex_9d.hex_c7.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_IsOpenRightInvariance
+import Definitions.hex_6f.hex_a6.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_AeTranslateEq
+import Theorems.hex_cf.hex_ee.Thm_Formalism_MainNotions_Proposition5Numerics_IsMH_C
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+section
+open MeasureTheory GroundTheory.Automorphic GroundTheory.Automorphic.AutomorphicForm PositivityTheory.Rg.Tf.Core PositivityTheory.Rg.Tf.Adel
+open UpperTheory.V.Z.InvariantSubmoduleMonicPolynomial.E UpperTheory.V.Z.InvariantSubmoduleMonicPolynomial.IwahoriBlocks UpperTheory.ConvolutionTheory UpperTheory.ConvolutionTheory.C
+variable {K : Type} [Field K] [NumberField K] {n : ℕ}
+end
+
+

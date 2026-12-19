@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_93.Thm_GlobalTheory_HilbertThetaSeries_theta_level_eighth_root
 -- name    : GlobalTheory.HilbertThetaSeries.theta_level_eighth_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T17:32:07.414624+00:00
 -- url     : https://prove2.me/theorems/13932044-f6fb-57b3-aa46-49e9d8339183

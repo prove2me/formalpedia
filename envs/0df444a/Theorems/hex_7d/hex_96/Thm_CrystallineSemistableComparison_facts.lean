@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_96.Thm_CrystallineSemistableComparison_facts
 -- name    : CrystallineSemistableComparison.facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:03:33.452429+00:00
 -- url     : https://prove2.me/theorems/7d967fc1-7f47-52df-b6b8-295619076167

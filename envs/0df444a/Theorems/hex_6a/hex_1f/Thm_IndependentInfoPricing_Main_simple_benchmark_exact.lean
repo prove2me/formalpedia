@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_1f.Thm_IndependentInfoPricing_Main_simple_benchmark_exact
 -- name    : IndependentInfoPricing.Main.simple_benchmark_exact
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:33:37.197421+00:00
 -- url     : https://prove2.me/theorems/6a1ff617-0076-4523-acfc-ee0df8ff68b7

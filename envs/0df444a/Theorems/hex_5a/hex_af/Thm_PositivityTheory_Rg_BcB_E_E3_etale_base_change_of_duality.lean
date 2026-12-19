@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_af.Thm_PositivityTheory_Rg_BcB_E_E3_etale_base_change_of_duality
 -- name    : PositivityTheory.Rg.BcB.E.E3.etale_base_change_of_duality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:19:27.69751+00:00
 -- url     : https://prove2.me/theorems/5aaf22d9-b0a7-5435-b44d-0ced1b0d46de

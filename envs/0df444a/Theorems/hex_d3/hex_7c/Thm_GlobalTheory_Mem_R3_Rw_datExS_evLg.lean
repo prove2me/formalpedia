@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_7c.Thm_GlobalTheory_Mem_R3_Rw_datExS_evLg
 -- name    : GlobalTheory.Mem.R3.Rw.datExS_evLg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T09:15:25.268077+00:00
 -- url     : https://prove2.me/theorems/d37cb5a8-56e2-5e8f-9942-bd660a89314b

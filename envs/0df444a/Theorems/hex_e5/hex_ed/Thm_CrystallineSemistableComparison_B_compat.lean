@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ed.Thm_CrystallineSemistableComparison_B_compat
 -- name    : CrystallineSemistableComparison.B.compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:38:06.018129+00:00
 -- url     : https://prove2.me/theorems/e5ede571-2375-53d9-a6f4-763a33034387

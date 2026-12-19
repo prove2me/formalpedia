@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b5.Thm_P2M_GlobalTheory_T_weight_lambda_shift_nonneg__65c877019d90
 -- name    : P2M_GlobalTheory_T_weight_lambda_shift_nonneg__65c877019d90
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:49.193078+00:00
 -- url     : https://prove2.me/theorems/eab503be-26fc-52f5-bf26-4dd91adffaaf

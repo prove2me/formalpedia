@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a7.Thm_GlobalTheory_ExpTie_numSt
 -- name    : GlobalTheory.ExpTie.numSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:08.94177+00:00
 -- url     : https://prove2.me/theorems/19a7fb3a-4236-5dfd-99b2-d8908a711b2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f9.Thm_GlobalTheory_T_full_conclusion_of_inputs
 -- name    : GlobalTheory.T.full_conclusion_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T10:15:50.114687+00:00
 -- url     : https://prove2.me/theorems/eff9e20f-e8bd-5417-be99-3cc075dc16fe

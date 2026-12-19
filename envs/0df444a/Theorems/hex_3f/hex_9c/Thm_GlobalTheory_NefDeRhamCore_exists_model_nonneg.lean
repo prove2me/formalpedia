@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_9c.Thm_GlobalTheory_NefDeRhamCore_exists_model_nonneg
 -- name    : GlobalTheory.NefDeRhamCore.exists_model_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T07:25:34.237354+00:00
 -- url     : https://prove2.me/theorems/3f9c8693-2fa6-51bf-9485-fa1cdf5037ba

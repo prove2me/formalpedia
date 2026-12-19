@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_6e.Thm_ATG_code_cut
 -- name    : ATG.code_cut
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-13T00:24:46.768926+00:00
 -- url     : https://prove2.me/theorems/c86e3db6-b64d-557a-8655-0896b3420b46

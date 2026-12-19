@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_27.Thm_QuantumMoment_mixed_state_wigner_positivity
 -- name    : QuantumMoment.mixed_state_wigner_positivity
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-16T18:07:35.917526+00:00
 -- url     : https://prove2.me/theorems/132711ab-05c0-59de-8bb2-bae1a9a53335

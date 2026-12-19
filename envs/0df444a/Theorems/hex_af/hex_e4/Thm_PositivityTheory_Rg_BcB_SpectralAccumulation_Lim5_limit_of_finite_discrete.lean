@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_e4.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Lim5_limit_of_finite_discrete
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Lim5.limit_of_finite_discrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:38:40.303183+00:00
 -- url     : https://prove2.me/theorems/afe4ca14-0319-5c89-a68f-94e74ac2a42a

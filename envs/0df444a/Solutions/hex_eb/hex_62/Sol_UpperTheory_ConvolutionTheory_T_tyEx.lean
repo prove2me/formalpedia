@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for UpperTheory.ConvolutionTheory.T.tyEx
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-19T04:08:20.197249+00:00
+-- url     : https://prove2.me/submissions/d2d9bee6-e25d-4b31-b75d-6d14b7aa4cd5
+
+import Definitions.hex_d2.hex_f5.Def_Development_AutomorphicArithmetic_Foundations_Convolution_TraceSplitting_TyExOf
+import Definitions.hex_1b.hex_92.Def_Development_AutomorphicArithmetic_Foundations_Convolution_TraceSplitting_SplitLev
+import Definitions.hex_39.hex_90.Def_Development_AutomorphicArithmetic_Foundations_Convolution_TraceSplitting_SplitStableAlt
+import Definitions.hex_76.hex_d8.Def_Development_AutomorphicArithmetic_Foundations_Convolution_TraceSplitting_SplitMatch
+import Definitions.hex_9f.hex_d9.Def_Development_AutomorphicArithmetic_Foundations_Convolution_TraceSplitting_InertData
+import Definitions.hex_56.hex_06.Def_Development_AutomorphicArithmetic_Foundations_Convolution_TraceSplitting_OffStable
+import Definitions.hex_30.hex_0b.Def_Development_AutomorphicArithmetic_Foundations_Convolution_IntegrableConvolution_TypedEx
+import Definitions.hex_74.hex_7a.Def_Development_AutomorphicArithmetic_Foundations_Convolution_IntegrableConvolution_EigBasic
+import Definitions.hex_bd.hex_eb.Def_Development_AutomorphicArithmetic_Foundations_Convolution_TraceSplitting_TyEx
+import Theorems.hex_5e.hex_6f.Thm_Formalism_FourierDecayAlt_P_LEx1_L1
+import Theorems.hex_ff.hex_81.Thm_Formalism_FourierDecayAlt_P_LEx2_L1
+import Theorems.hex_77.hex_ea.Thm_UpperTheory_ConvolutionTheory_L1_eigBasic
+import Theorems.hex_b7.hex_fb.Thm_UpperTheory_ConvolutionTheory_L1_typedEx
+import Theorems.hex_02.hex_9b.Thm_UpperTheory_ConvolutionTheory_T_inertData
+import Theorems.hex_6d.hex_65.Thm_UpperTheory_ConvolutionTheory_T_offStable
+import Theorems.hex_16.hex_94.Thm_UpperTheory_ConvolutionTheory_T_splitLev
+import Theorems.hex_8a.hex_ca.Thm_UpperTheory_ConvolutionTheory_T_splitMatch
+import Theorems.hex_90.hex_d1.Thm_UpperTheory_ConvolutionTheory_T_splitStable
+import Theorems.hex_eb.hex_e4.Thm_UpperTheory_ConvolutionTheory_T_tyEx_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+open UpperTheory.ConvolutionTheory UpperTheory.ConvolutionTheory.T
+namespace UpperTheory.ConvolutionTheory.T
+theorem _root_.solution :
+    UpperTheory.ConvolutionTheory.T.TyEx :=
+  tyEx_of splitLev splitStable splitMatch inertData offStable L1.typedEx L1.eigBasic
+end UpperTheory.ConvolutionTheory.T

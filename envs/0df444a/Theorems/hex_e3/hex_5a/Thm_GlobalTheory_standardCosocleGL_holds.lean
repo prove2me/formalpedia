@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_5a.Thm_GlobalTheory_standardCosocleGL_holds
 -- name    : GlobalTheory.standardCosocleGL_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T18:33:19.780849+00:00
 -- url     : https://prove2.me/theorems/e35a1835-b58a-5106-b258-5a16225df2db

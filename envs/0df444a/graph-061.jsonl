@@ -16006,11 +16006,11 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.Rep.val_det", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_BdryChart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.Rep.val_det", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_ClopenCondOnto", "via": ["solution", "statement"]}
 {"parent": "BN.det_submatrix_mul_transpose_eq_zero_of_lt", "child": "BN_TN_Basic", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_of_isIrreducible", "child": "GroundTheory_AutomorphicForms_FiniteLengthLeviJacquet", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_of_isIrreducible", "child": "GroundTheory_AutomorphicForms_FiniteLengthCuspidal", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_of_isIrreducible", "child": "GroundTheory_AutomorphicForms_FiniteLengthSeries", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_of_isIrreducible", "child": "GroundTheory_AutomorphicForms_FiniteLength", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_of_isIrreducible", "child": "GroundTheory.Automorphic.IsSubquotient.jacquetRep", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_of_isIrreducible", "child": "GroundTheory_AutomorphicForms_FiniteLengthLeviJacquet", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_of_isIrreducible", "child": "GroundTheory_AutomorphicForms_FiniteLengthCuspidal", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_of_isIrreducible", "child": "GroundTheory_AutomorphicForms_FiniteLengthSeries", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_of_isIrreducible", "child": "GroundTheory_AutomorphicForms_FiniteLength", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_jacquetRep_of_isIrreducible", "child": "GroundTheory.Automorphic.IsSubquotient.jacquetRep", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KB.SplitAffineSpectral.PrismSpan.WData.comm_range", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_AffineSplittingSpan_SpanInj", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KB.SplitAffineSpectral.PrismSpan.WData.comm_range", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_AffineSplittingSpan_SpanLevel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TateLevel.tate_pairing_level", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TateH2PeriodDatum", "via": ["solution", "statement"]}

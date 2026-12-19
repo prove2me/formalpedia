@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_81.Thm_RobustTechReg_corollary_3
 -- name    : RobustTechReg.corollary_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:50:14.759481+00:00
 -- url     : https://prove2.me/theorems/8e81e2cb-67b8-53b8-8261-05264420c5f9

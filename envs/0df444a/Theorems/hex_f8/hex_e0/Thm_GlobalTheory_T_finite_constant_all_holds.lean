@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_e0.Thm_GlobalTheory_T_finite_constant_all_holds
 -- name    : GlobalTheory.T.finite_constant_all_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:49:56.294182+00:00
 -- url     : https://prove2.me/theorems/f8e049cf-d424-5f99-aeb4-5a4f652e7bde

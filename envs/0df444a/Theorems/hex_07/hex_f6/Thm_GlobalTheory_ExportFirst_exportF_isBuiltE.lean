@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_f6.Thm_GlobalTheory_ExportFirst_exportF_isBuiltE
 -- name    : GlobalTheory.ExportFirst.exportF_isBuiltE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:09:24.37175+00:00
 -- url     : https://prove2.me/theorems/07f6028d-24fe-5c05-b3fb-a5c21ecbe080

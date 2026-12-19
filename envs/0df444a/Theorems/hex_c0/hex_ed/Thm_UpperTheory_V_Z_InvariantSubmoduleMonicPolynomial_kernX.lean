@@ -1,0 +1,49 @@
+-- Prove2me | Theorems.hex_c0.hex_ed.Thm_UpperTheory_V_Z_InvariantSubmoduleMonicPolynomial_kernX
+-- name    : UpperTheory.V.Z.InvariantSubmoduleMonicPolynomial.kernX
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-12-19T03:58:58.647814+00:00
+-- url     : https://prove2.me/theorems/c0ed079e-5021-5424-b4d1-069af9d52510
+-- title:
+--   Invariant Submodule Monic Polynomial: kern X
+-- statement:
+--   The Invariant Submodule Monic Polynomial construction uses the kern X property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/InductionEstimates/BorelHeckeBounds/HeckeShiftSums/ProjInner.lean#L123-L167
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/InductionEstimates/BorelHeckeBounds/HeckeShiftSums/ProjInner.lean#L123-L167
+
+import Definitions.hex_a9.hex_2c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_InductionEstimates_BorelHeckeBounds_Full
+import Definitions.hex_93.hex_e2.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_InductionEstimates_BorelHeckeBounds_HeckeShiftSums_SfiniteOfFinite
+import Definitions.hex_c7.hex_5d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_InductionEstimates_BorelHeckeBounds_HeckeShiftSums_OmBdReal
+import Definitions.hex_f7.hex_73.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_InductionEstimates_BorelHeckeBounds_HeckeShiftSums_OmMeas
+import Definitions.hex_df.hex_ef.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_InductionEstimates_BorelHeckeBounds_HeckeShiftSums_CtVanish
+import Definitions.hex_85.hex_95.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_CuspTrInt
+import Definitions.hex_90.hex_41.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_IntEst
+import Definitions.hex_41.hex_6f.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_KerId
+import Definitions.hex_af.hex_42.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_NormLeOfSq
+import Definitions.hex_4b.hex_f4.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_KvCont
+import Definitions.hex_10.hex_9b.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_RopAe
+import Definitions.hex_02.hex_98.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_QhtTw
+import Definitions.hex_ef.hex_bf.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_QhtBasic
+import Definitions.hex_e9.hex_d1.Def_Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_QmapPres
+import Definitions.hex_d4.hex_c3.Def_Development_AutomorphicArithmetic_Foundations_Convolution_PowerSumTraces_PolyBdAll
+import Definitions.hex_11.hex_4a.Def_Development_AutomorphicArithmetic_Foundations_Convolution_PowerSumTraces_SmoothDecay
+import Definitions.hex_a7.hex_c2.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_InductionEstimates_BorelHeckeBounds_HeckeShiftSums_ProjInner
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory NumberField Set Filter Topology
+open GroundTheory.Automorphic GroundTheory.Automorphic.Reduction GroundTheory.Automorphic.RightCosetSpace
+open GroundTheory.Automorphic.AutomorphicForm GroundTheory.Automorphic.CuspidalSpectrum
+open PositivityTheory.Rg.Tf.Core PositivityTheory.Rg.Tf.Adel PositivityTheory.Rg.Tf.IntegralApplyAeEq UpperTheory.V.Z.InvariantSubmoduleMonicPolynomial UpperTheory.V.Z.IntegralApplyAeEq UpperTheory.ConvolutionTheory.C UpperTheory.ConvolutionTheory.K
+open scoped ENNReal NumberField.AdeleRing InnerProductSpace ComplexConjugate
+set_option maxHeartbeats 800000
+
+theorem UpperTheory.V.Z.InvariantSubmoduleMonicPolynomial.kernX :
+    KernX := by sorry

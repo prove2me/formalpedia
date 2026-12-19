@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_63.Thm_GlobalTheory_NewLevel_newLevel
 -- name    : GlobalTheory.NewLevel.newLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T18:56:35.34635+00:00
 -- url     : https://prove2.me/theorems/db6333bb-c5ab-5ab2-b8b9-7e464be05760

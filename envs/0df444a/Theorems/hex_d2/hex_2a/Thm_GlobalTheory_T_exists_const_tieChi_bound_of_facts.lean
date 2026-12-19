@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_2a.Thm_GlobalTheory_T_exists_const_tieChi_bound_of_facts
 -- name    : GlobalTheory.T.exists_const_tieChi_bound_of_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:38:07.098814+00:00
 -- url     : https://prove2.me/theorems/d22a846e-1fd3-579e-aec3-9505fcb8313e

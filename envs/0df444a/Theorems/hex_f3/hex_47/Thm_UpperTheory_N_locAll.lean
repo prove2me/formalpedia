@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_47.Thm_UpperTheory_N_locAll
 -- name    : UpperTheory.N.locAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:38:18.824001+00:00
 -- url     : https://prove2.me/theorems/f3477f41-8aa3-5be3-a4b4-d1aaf942550a

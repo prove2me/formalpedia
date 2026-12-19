@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_4f.Thm_UniformKIV_theorem_E_1
 -- name    : UniformKIV.theorem_E_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:25:59.969263+00:00
 -- url     : https://prove2.me/theorems/074f8c46-1dcd-58a8-bed3-b26a18e1b592

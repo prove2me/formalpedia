@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c5.Thm_GroundTheory_PAdicHodge_ACris_isUnit_of_galB_eigen_of_finiteIndex
 -- name    : GroundTheory.PAdicHodge.ACris.isUnit_of_galB_eigen_of_finiteIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:58:47.210338+00:00
 -- url     : https://prove2.me/theorems/93c54785-ebb8-561b-ba7e-aa0e9bc08aa6

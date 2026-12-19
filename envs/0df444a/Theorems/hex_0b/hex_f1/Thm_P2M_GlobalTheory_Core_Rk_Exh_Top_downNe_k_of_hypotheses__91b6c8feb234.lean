@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_f1.Thm_P2M_GlobalTheory_Core_Rk_Exh_Top_downNe_k_of_hypotheses__91b6c8feb234
 -- name    : P2M_GlobalTheory_Core_Rk_Exh_Top_downNe_k_of_hypotheses__91b6c8feb234
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:41:17.506683+00:00
 -- url     : https://prove2.me/theorems/0bf1514e-cfec-5a84-981d-7a54bceec754

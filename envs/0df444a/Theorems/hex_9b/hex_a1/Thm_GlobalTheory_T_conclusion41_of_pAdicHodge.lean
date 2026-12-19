@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a1.Thm_GlobalTheory_T_conclusion41_of_pAdicHodge
 -- name    : GlobalTheory.T.conclusion41_of_pAdicHodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:26:40.473455+00:00
 -- url     : https://prove2.me/theorems/9ba19caa-55af-5f87-ab10-874c2ee17c99

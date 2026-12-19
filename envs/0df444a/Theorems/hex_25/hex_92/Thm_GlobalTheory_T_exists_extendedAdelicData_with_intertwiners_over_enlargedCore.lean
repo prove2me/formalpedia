@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_92.Thm_GlobalTheory_T_exists_extendedAdelicData_with_intertwiners_over_enlargedCore
 -- name    : GlobalTheory.T.exists_extendedAdelicData_with_intertwiners_over_enlargedCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T23:58:39.879917+00:00
 -- url     : https://prove2.me/theorems/259279bf-9b5c-5e50-8e81-747d1a2d1137

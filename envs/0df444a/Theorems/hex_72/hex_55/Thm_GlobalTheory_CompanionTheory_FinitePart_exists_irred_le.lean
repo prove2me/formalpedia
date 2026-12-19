@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_55.Thm_GlobalTheory_CompanionTheory_FinitePart_exists_irred_le
 -- name    : GlobalTheory.CompanionTheory.FinitePart.exists_irred_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:24:54.678277+00:00
 -- url     : https://prove2.me/theorems/72557ba5-b40d-50d3-80d0-1f7effdec798

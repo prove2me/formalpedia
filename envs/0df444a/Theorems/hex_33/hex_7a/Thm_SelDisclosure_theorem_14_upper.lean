@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7a.Thm_SelDisclosure_theorem_14_upper
 -- name    : SelDisclosure.theorem_14_upper
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-19T00:08:25.495511+00:00
 -- url     : https://prove2.me/theorems/337a1d2f-1cfa-5765-b5b6-eba5b5579952

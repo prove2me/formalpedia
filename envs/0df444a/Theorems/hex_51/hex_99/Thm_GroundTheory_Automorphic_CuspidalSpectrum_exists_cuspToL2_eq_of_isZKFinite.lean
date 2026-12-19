@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_99.Thm_GroundTheory_Automorphic_CuspidalSpectrum_exists_cuspToL2_eq_of_isZKFinite
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.exists_cuspToL2_eq_of_isZKFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:22:28.419482+00:00
 -- url     : https://prove2.me/theorems/51991cda-4579-5878-b7f3-81a7d754a1a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d2.Thm_KellyLossNetworks_Routing_feasible_of_reservations
 -- name    : KellyLossNetworks.Routing.feasible_of_reservations
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T11:11:09.436519+00:00
 -- url     : https://prove2.me/theorems/7bd270eb-9c83-4988-8c33-f2711a8fbd48

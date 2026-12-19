@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_bc.Thm_BoundedPrimeGap_dhl_50_2_v2
 -- name    : BoundedPrimeGap.dhl_50_2_v2
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-08T06:19:59.854413+00:00
 -- url     : https://prove2.me/theorems/32bc0ee3-8d0d-5875-9fb7-348c24e4f54d

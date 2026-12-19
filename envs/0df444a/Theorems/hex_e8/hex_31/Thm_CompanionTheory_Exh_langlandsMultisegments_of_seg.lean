@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_31.Thm_CompanionTheory_Exh_langlandsMultisegments_of_seg
 -- name    : CompanionTheory.Exh.langlandsMultisegments_of_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:31:20.577696+00:00
 -- url     : https://prove2.me/theorems/e831d815-c59e-5b5d-baf0-4de8948c7167

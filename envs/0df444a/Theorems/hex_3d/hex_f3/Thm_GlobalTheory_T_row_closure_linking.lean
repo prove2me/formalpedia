@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f3.Thm_GlobalTheory_T_row_closure_linking
 -- name    : GlobalTheory.T.row_closure_linking
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T01:01:27.104942+00:00
 -- url     : https://prove2.me/theorems/3df3566e-0758-53d7-8dc0-76e79353ec5f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_23.Thm_CrystallineSemistableComparison_q_mem_bcr
 -- name    : CrystallineSemistableComparison.q_mem_bcr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:11:39.028997+00:00
 -- url     : https://prove2.me/theorems/1023c855-3cc0-5c84-a1c0-9b53482628f4

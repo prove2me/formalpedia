@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b3.Thm_UpperTheory_V_Af_formsFiniteGL
 -- name    : UpperTheory.V.Af.formsFiniteGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:40:02.140535+00:00
 -- url     : https://prove2.me/theorems/b4b344dd-f07c-55e6-886d-23f09dad81cb

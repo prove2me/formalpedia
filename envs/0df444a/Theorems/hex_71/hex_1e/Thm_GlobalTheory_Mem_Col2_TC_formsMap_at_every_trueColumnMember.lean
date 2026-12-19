@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_1e.Thm_GlobalTheory_Mem_Col2_TC_formsMap_at_every_trueColumnMember
 -- name    : GlobalTheory.Mem.Col2.TC.formsMap_at_every_trueColumnMember
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:00:09.693473+00:00
 -- url     : https://prove2.me/theorems/711ed02d-8783-53b0-b062-534a73fc0d48

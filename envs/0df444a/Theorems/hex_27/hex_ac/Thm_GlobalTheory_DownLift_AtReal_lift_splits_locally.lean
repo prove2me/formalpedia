@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_ac.Thm_GlobalTheory_DownLift_AtReal_lift_splits_locally
 -- name    : GlobalTheory.DownLift.AtReal.lift_splits_locally
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:35:40.815126+00:00
 -- url     : https://prove2.me/theorems/27ac4632-592c-57a9-9ac2-31a577301a97

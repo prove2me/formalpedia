@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_16.Thm_GlobalTheory_NLink_rowsAD_in_setting_alt
 -- name    : GlobalTheory.NLink.rowsAD_in_setting_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:41:02.638053+00:00
 -- url     : https://prove2.me/theorems/5e16e29f-4da6-5bab-9d17-430524b83d4a

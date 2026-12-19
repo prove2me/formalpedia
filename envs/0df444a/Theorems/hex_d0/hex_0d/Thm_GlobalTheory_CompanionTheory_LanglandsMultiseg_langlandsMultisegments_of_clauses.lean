@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_0d.Thm_GlobalTheory_CompanionTheory_LanglandsMultiseg_langlandsMultisegments_of_clauses
 -- name    : GlobalTheory.CompanionTheory.LanglandsMultiseg.langlandsMultisegments_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T11:00:45.689481+00:00
 -- url     : https://prove2.me/theorems/d00d9779-e85f-519c-8744-cb8d3150c4c9

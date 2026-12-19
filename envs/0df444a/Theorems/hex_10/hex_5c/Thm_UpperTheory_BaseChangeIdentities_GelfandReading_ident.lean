@@ -1,0 +1,39 @@
+-- Prove2me | Theorems.hex_10.hex_5c.Thm_UpperTheory_BaseChangeIdentities_GelfandReading_ident
+-- name    : UpperTheory.BaseChangeIdentities.GelfandReading.ident
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-12-19T01:52:22.711742+00:00
+-- url     : https://prove2.me/theorems/105c7924-d717-5e42-b7e6-5a0d60919883
+-- title:
+--   Gelfand Reading: ident
+-- statement:
+--   The Gelfand Reading construction uses the ident property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/BaseChangeIdentities/FrameMatching/GelfandReading/FrameRead.lean#L14-L14
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/BaseChangeIdentities/FrameMatching/GelfandReading/FrameRead.lean#L14-L14
+
+import Definitions.hex_e4.hex_0c.Def_Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_FrameMatching_GelfandReading_IdentOf
+import Definitions.hex_9c.hex_3f.Def_Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_FrameMatching_GelfandReading_PDerVal
+import Definitions.hex_3e.hex_04.Def_Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_FrameMatching_GelfandReading_PInfMatch
+import Definitions.hex_01.hex_e4.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_BlockCandidates_BlockCandidatesOfInputs
+import Definitions.hex_17.hex_37.Def_Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_FrameMatching_GelfandReading_GReadOf
+import Definitions.hex_f3.hex_70.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_BlockCandidates_PLimAtOf
+import Definitions.hex_61.hex_94.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_CandPlug
+import Definitions.hex_05.hex_d8.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_DetGelfandMatrixEq
+import Definitions.hex_c5.hex_3e.Def_Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_FrameMatching_GelfandReading_FrameRead
+import Theorems.hex_e0.hex_79.Thm_Formalism_MainNotions_Lnk_Mod_ident
+import Theorems.hex_c7.hex_28.Thm_ReciprocityTheory_L2DbarEstimates_C_ident
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.BaseChangeIdentities UpperTheory.BaseChangeIdentities.GelfandReading
+open PositivityTheory.Rg.BcB.F
+
+theorem UpperTheory.BaseChangeIdentities.GelfandReading.ident : BC.Ident := by sorry

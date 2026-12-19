@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_69.Thm_UpperTheory_Esk_s_HFin
 -- name    : UpperTheory.Esk.s_HFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T19:28:03.010801+00:00
 -- url     : https://prove2.me/theorems/4d697cad-79dd-59ea-92a9-9729e719da37

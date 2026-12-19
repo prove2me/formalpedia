@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_90.Thm_InventoryExperimentBias_theorem_5
 -- name    : InventoryExperimentBias.theorem_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T18:10:38.064245+00:00
 -- url     : https://prove2.me/theorems/4a907259-985b-5f7d-8b29-6a45a162adb1

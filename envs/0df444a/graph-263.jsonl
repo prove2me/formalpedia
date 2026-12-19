@@ -71943,9 +71943,9 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BalTau", "child": "GlobalTheory.SqZero.IsAway.lift", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BalTau", "child": "GlobalTheory.EndCalc.Rep.cub", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BalTau", "child": "GlobalTheory.EvenTriv.Compat.cub", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.sqIntCrit_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_SqIntCritOfFinTr", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.sqIntCrit_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_SqIntCritHolds", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.sqIntCrit_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_DiagonalInfinityValues_InfGLValDiag", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Rs.sqIntCrit_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_SqIntCritOfFinTr", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.sqIntCrit_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_SqIntCritHolds", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.sqIntCrit_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_DiagonalInfinityValues_InfGLValDiag", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TauLocal.exists_chart_all", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PullUUnitsCompatGeneric", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TauLocal.exists_chart_all", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TauLocal.exists_chart_all", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsUnifOfIsMumfordOf", "via": ["solution", "statement"]}
@@ -75139,14 +75139,14 @@
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.algebra_mul_mem", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_NdHomSingle", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.algebra_mul_mem", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_PreDef", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.algebra_mul_mem", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_MonomialWeightedHomogeneous", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Grow.exists_kill", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_UniformInitialGrowth_InitBnd", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Grow.exists_kill", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_LieSumDecompositions_GrowPHolds", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Grow.exists_kill", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_DiagonalInfinityValues_InfGLValDiag", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Grow.exists_kill", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_TopNeg", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Grow.exists_kill", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_SqIntCritOf", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Grow.exists_kill", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_LieSumDecompositions_ReLtRho", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Grow.exists_kill", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_UniformInitialGrowth_InitBnd", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Grow.exists_kill", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_LieSumDecompositions_GrowPHolds", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Grow.exists_kill", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_DiagonalInfinityValues_InfGLValDiag", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Grow.exists_kill", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_TopNeg", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Grow.exists_kill", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_SqIntCritOf", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Grow.exists_kill", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_LieSumDecompositions_ReLtRho", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Grow.exists_kill", "child": "GlobalTheory.AbLaw.CechOne.exists_kill", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Grow.exists_kill", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_BoxVolumes_ExistsMeasureLeProd", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Grow.exists_kill", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_BoxVolumes_ExistsMeasureLeProd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocM.Cht.FamPf.rat_core", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ChartExtensionHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocM.Cht.FamPf.rat_core", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ChartCocycleHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocM.Cht.FamPf.rat_core", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ChartFrameMoveHolds", "via": ["solution", "statement"]}
@@ -77255,12 +77255,12 @@
 {"parent": "GlobalTheory.EigSplit.eig_zero", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ExistsInertiaCharpolyFactorOfTameType", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EigSplit.eig_zero", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_PointsEqualEigenMatchStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EigSplit.eig_zero", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.Rg.Rs.satAsc_holds", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsHasSatGLLocRep", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.satAsc_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PSatTw", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.satAsc_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_EventuallySatV", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.satAsc_holds", "child": "GroundTheory_PAdicHodge_AInfGalois", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.satAsc_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PSatCore", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.satAsc_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PSatAsc", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Rs.satAsc_holds", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsHasSatGLLocRep", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.satAsc_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PSatTw", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.satAsc_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_EventuallySatV", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.satAsc_holds", "child": "GroundTheory_PAdicHodge_AInfGalois", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.satAsc_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PSatCore", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.satAsc_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PSatAsc", "via": ["solution", "statement"]}
 {"parent": "GRHPack.Lift.KummerChart.PairingSide.exists_relLength_deepConstants_le", "child": "GRHPackT339", "via": ["solution", "statement"]}
 {"parent": "GRHPack.Lift.KummerChart.PairingSide.exists_relLength_deepConstants_le", "child": "GRHPackT340", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CplPt.intAtA_sum", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_UnderTie", "via": ["solution", "statement"]}
@@ -78115,19 +78115,19 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BaseChainCommutationValidStatement", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BaseChainCommutationValidStatement", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BaseChainCommutationValid", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BaseChainCommutationValidStatement", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_FrameTopAlt", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.expand", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_LieSumDecompositions_PBlocksDefs", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.expand", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PSliceTens", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.expand", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_LieSumDecompositions_PBlocksDefs", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.expand", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PSliceTens", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.expand", "child": "GlobalTheory.FiltrationEquivalenceRelation.expand", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.expand", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_LieSumDecompositions_PBlocksSl", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.expand", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_LieSumDecompositions_PBlocksSl", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.expand", "child": "GlobalTheory.ThetaLine.expand", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.expand", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_DiagonalInfinityValues_InfGLValDiag", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.expand", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_DiagonalInfinityValues_InfGLValDiag", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.expand", "child": "ReciprocityTheory.ChartRestriction.G.FD.OrthonormalPerpBasis.expand", "via": ["statement"]}
 {"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.expand", "child": "PowMulEqZero.Bridge.CrisLoc.PowMulEqZeroLemmas.expand", "via": ["statement"]}
 {"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.expand", "child": "GlobalTheory.LieONB.expand", "via": ["statement"]}
 {"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.expand", "child": "ReciprocityTheory.ChartRestriction.G.FD.PositiveSpanMatrices.expand", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.expand", "child": "GlobalTheory.GKExtLevel.lev", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.expand", "child": "GlobalTheory.GKExtLevel.lev", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.expand", "child": "ReciprocityTheory.ChartRestriction.G.I2.TorusAtDataPf.expand", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.expand", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.expand", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "GRHPack.Data.Pair.trivialLift_ne_zero", "child": "GRHPackT330", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsSectionsOnOpenPullStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsChartOf", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsSectionsOnOpenPullStatement", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_IsAmpleLBOfRelAmpleOfIsAffine", "via": ["statement"]}
@@ -78724,23 +78724,23 @@
 {"parent": "GlobalTheory.LocMod.Place.heisO_mem_iSup_range_of_fixed", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocMod.Place.heisO_mem_iSup_range_of_fixed", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.IsPol.up", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocMod.Place.heisO_mem_iSup_range_of_fixed", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Formalism.IndefR.LatticeTransfer.Lat.Tr.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "GlobalTheory.CuspRep.CG.HasSat.card", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_WtsOk", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeightLambdaShiftNonneg", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_AtPtsImp", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "GlobalTheory.LFun.HasParamOff.card", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_AtPtsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_ExportSt", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_ParOfFurtherStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "GlobalTheory.ThetaTrace.IsRepsModTors.card", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["statement"]}
-{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "GlobalTheory.LFun.HasSatGL.card", "via": ["statement"]}
+{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Formalism.IndefR.LatticeTransfer.Lat.Tr.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "GlobalTheory.CuspRep.CG.HasSat.card", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_WtsOk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeightLambdaShiftNonneg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_AtPtsImp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "GlobalTheory.LFun.HasParamOff.card", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_AtPtsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_ExportSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_ParOfFurtherStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "GlobalTheory.ThetaTrace.IsRepsModTors.card", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ExpTie.Lift.wts_ok_alt", "child": "GlobalTheory.LFun.HasSatGL.card", "via": ["solution", "statement"]}
 {"parent": "GRHPackT345", "child": "GRHPackT330", "via": ["statement"]}
 {"parent": "GRHPackT345", "child": "GRHPackT332", "via": ["statement"]}
 {"parent": "GRHPackT345", "child": "GRHPackT333", "via": ["statement"]}
@@ -84153,13 +84153,13 @@
 {"parent": "GlobalTheory.Mem.Col2.AdT.sup_dual_eq_N", "child": "Formalism_LocalToGlobal_GlobalTheory_BlockActions_FiniteAdeleRingNontrivial", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.AdT.sup_dual_eq_N", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CompanionCrd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.AdT.sup_dual_eq_N", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_RepresentativeLatticeEqCompanionOfAdelicRep", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.HullExp.hullNonPos", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_EigenvalueSeparation_StableEigenspaces_InterpolationL2Bound", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.HullExp.hullNonPos", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PExpFin", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.HullExp.hullNonPos", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_DiagonalInfinityValues_InfGLValDiag", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.HullExp.hullNonPos", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_NormalisedExistence_ExistsNormed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.HullExp.hullNonPos", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_ContinuousAT", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.HullExp.hullNonPos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsStableBdSub", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.HullExp.hullNonPos", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_CommonEigenvectors_KillPoly", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.HullExp.hullNonPos", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_EigenvalueSeparation_StableEigenspaces_InterpolationL2Bound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.HullExp.hullNonPos", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PExpFin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.HullExp.hullNonPos", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_DiagonalInfinityValues_InfGLValDiag", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.HullExp.hullNonPos", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_NormalisedExistence_ExistsNormed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.HullExp.hullNonPos", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_ContinuousAT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.HullExp.hullNonPos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsStableBdSub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.HullExp.hullNonPos", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_CommonEigenvectors_KillPoly", "via": ["solution", "statement"]}
 {"parent": "GRHPack.descentsVanish_hypSum", "child": "GRHPackT315", "via": ["statement"]}
 {"parent": "GRHPack.descentsVanish_hypSum", "child": "GRHPackT332", "via": ["statement"]}
 {"parent": "GRHPack.descentsVanish_hypSum", "child": "GRHPackT330", "via": ["statement"]}
@@ -86211,13 +86211,13 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitFrameGLFiniteMatrixOffPlaceEqOne", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceHermitianFramePropertiesStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitFrameGLFiniteMatrixOffPlaceEqOne", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitFrameGLFiniteMatrixOffPlaceEqOne", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_TwTransAlt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.FinDiscN.finDiscN", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EquivOfISupRange", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.FinDiscN.finDiscN", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DiscreteAutomorphicRepGLExistsLocalComponent", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.FinDiscN.finDiscN", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_FiniteDiscreteFamilies_FinCut", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.FinDiscN.finDiscN", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdmissibleDiscreteSpaces", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.FinDiscN.finDiscN", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.FinDiscN.finDiscN", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDiscreteSpectrum", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.FinDiscN.finDiscN", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryDivisorDualLabel", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.FinDiscN.finDiscN", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EquivOfISupRange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.FinDiscN.finDiscN", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DiscreteAutomorphicRepGLExistsLocalComponent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.FinDiscN.finDiscN", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_FiniteDiscreteFamilies_FinCut", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.FinDiscN.finDiscN", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdmissibleDiscreteSpaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.FinDiscN.finDiscN", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.FinDiscN.finDiscN", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDiscreteSpectrum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.FinDiscN.finDiscN", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryDivisorDualLabel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.ChEx.TwLift.exists_approx", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCouplingCosetWithGivenReduction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.ChEx.TwLift.exists_approx", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsStepPointGivenReductionsCosets", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.ChEx.TwLift.exists_approx", "child": "GlobalTheory.UnRep.SmallMat.exists_approx", "via": ["statement"]}
@@ -93684,13 +93684,13 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ChartBaseCosetBoundedTypePrimesAndTwistStatement", "child": "Formalism_LocalToGlobal_Columns_XtPhiTopGCongr", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ChartBaseCosetBoundedTypePrimesAndTwistStatement", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_UnderTie", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ChartBaseCosetBoundedTypePrimesAndTwistStatement", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_TwistEmptyOfChartsEx", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.satInd2_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_IsOpenStabTw", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.satInd2_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PSatTw", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.satInd2_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_EventuallySatV", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.satInd2_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_ExistsHasInfCharGL", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.satInd2_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PProjA", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.satInd2_holds", "child": "GroundTheory_PAdicHodge_AInfGalois", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.satInd2_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PSatCore", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Rs.satInd2_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_IsOpenStabTw", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.satInd2_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PSatTw", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.satInd2_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_EventuallySatV", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.satInd2_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_ExistsHasInfCharGL", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.satInd2_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PProjA", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.satInd2_holds", "child": "GroundTheory_PAdicHodge_AInfGalois", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.satInd2_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PSatCore", "via": ["solution", "statement"]}
 {"parent": "EulerChunk3641_014fa2u", "child": "EulerChunk3641_014eb2u", "via": ["statement"]}
 {"parent": "GlobalTheory.AdelicFourierSch.fourier_mem_schA_std", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DarbouxCoordsGoodModel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdelicFourierSch.fourier_mem_schA_std", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeylElementOperatorBijective", "via": ["solution", "statement"]}
@@ -99561,17 +99561,17 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalGroupElementEqLevelComponentBadPrime", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdelicMatrixCongruenceBadPrimeIffCompletionStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalGroupElementEqLevelComponentBadPrime", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PointDeterminantEqNormOneClassOfLevel", "via": ["statement"]}
 {"parent": "GRHPack.Data.stdLevelIndex_lastResLevel_eq", "child": "GRHPackT364", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_LieSumDecompositions_PBlocksDefs", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GenericFiniteByInduction", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PExpFin", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_DiagonalInfinityValues_InfGLValDiag", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "ReciprocityTheory.L2DbarEstimates.Ck.re", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_NormalisedExistence_ExistsNormed", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_LieSumDecompositions_PBlocksExp", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HarishChandraFiniteFormsGLSingleCharSpanMem", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_CommonEigenvectors_KillPoly", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_SquareIntegrableCovers_SetLIntegralLeOfCover", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousOfIsAutFormTotallyComplex", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_LieSumDecompositions_PBlocksDefs", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GenericFiniteByInduction", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PExpFin", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_DiagonalInfinityValues_InfGLValDiag", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "ReciprocityTheory.L2DbarEstimates.Ck.re", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_NormalisedExistence_ExistsNormed", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_LieSumDecompositions_PBlocksExp", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HarishChandraFiniteFormsGLSingleCharSpanMem", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_CommonEigenvectors_KillPoly", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_SquareIntegrableCovers_SetLIntegralLeOfCover", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.exp_span", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousOfIsAutFormTotallyComplex", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockFiniteGeneration.left_slice_lie_first_block", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_LieSumDecompositions_PBlocksDefs", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockFiniteGeneration.left_slice_lie_first_block", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PSliceTens", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockFiniteGeneration.left_slice_lie_first_block", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_LieSumDecompositions_PBlocksFgA", "via": ["solution", "statement"]}

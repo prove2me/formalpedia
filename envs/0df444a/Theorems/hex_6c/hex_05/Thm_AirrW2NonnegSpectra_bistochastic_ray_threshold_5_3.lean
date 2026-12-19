@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_05.Thm_AirrW2NonnegSpectra_bistochastic_ray_threshold_5_3
 -- name    : AirrW2NonnegSpectra.bistochastic_ray_threshold_5_3
--- status  : Open
+-- status  : Disproved
 -- author  : @airr.science
 -- created : 2026-12-18T18:33:01.060781+00:00
 -- url     : https://prove2.me/theorems/6c054851-a470-5050-b0b6-64dd122167bb

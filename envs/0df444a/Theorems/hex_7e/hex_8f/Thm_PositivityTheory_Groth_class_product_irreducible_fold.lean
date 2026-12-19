@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_8f.Thm_PositivityTheory_Groth_class_product_irreducible_fold
 -- name    : PositivityTheory.Groth.class_product_irreducible_fold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:44:43.792482+00:00
 -- url     : https://prove2.me/theorems/7e8fd79f-56fa-5e3f-97d9-ff6825847a94

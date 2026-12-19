@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_00.Thm_PositivityTheory_RgGu_SRC_StageC_comb
 -- name    : PositivityTheory.RgGu.SRC.StageC.comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:24:22.942428+00:00
 -- url     : https://prove2.me/theorems/40004bf5-088f-5213-a06a-e80bacb6919a

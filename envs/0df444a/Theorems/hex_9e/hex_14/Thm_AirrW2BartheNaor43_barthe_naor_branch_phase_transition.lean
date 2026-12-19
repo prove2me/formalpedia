@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_14.Thm_AirrW2BartheNaor43_barthe_naor_branch_phase_transition
 -- name    : AirrW2BartheNaor43.barthe_naor_branch_phase_transition
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-18T18:43:44.062598+00:00
 -- url     : https://prove2.me/theorems/9e145a43-ca99-5605-b025-ec3ac200ee85

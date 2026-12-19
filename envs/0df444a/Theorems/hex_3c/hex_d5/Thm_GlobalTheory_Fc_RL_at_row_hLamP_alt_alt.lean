@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d5.Thm_GlobalTheory_Fc_RL_at_row_hLamP_alt_alt
 -- name    : GlobalTheory.Fc.RL.at_row_hLamP_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T02:38:29.283007+00:00
 -- url     : https://prove2.me/theorems/3cd51b3d-7523-56ce-a335-7a2bf176e416

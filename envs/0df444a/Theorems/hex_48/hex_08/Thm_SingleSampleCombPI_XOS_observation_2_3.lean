@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_08.Thm_SingleSampleCombPI_XOS_observation_2_3
 -- name    : SingleSampleCombPI.XOS.observation_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T09:08:35.420196+00:00
 -- url     : https://prove2.me/theorems/4808dbee-3a99-46df-8275-a44c07f55b97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_89.Thm_GlobalTheory_Fam_BaseLevel_levG_base_of_bWit
 -- name    : GlobalTheory.Fam.BaseLevel.levG_base_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:46:52.692707+00:00
 -- url     : https://prove2.me/theorems/91890b58-f487-586a-8041-bc42140dfa46

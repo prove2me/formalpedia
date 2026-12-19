@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f1.Thm_GlobalTheory_WachPlace_wach_lattices
 -- name    : GlobalTheory.WachPlace.wach_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:14:50.684739+00:00
 -- url     : https://prove2.me/theorems/8bf15af5-475e-5baa-9514-1d9c1963d01c

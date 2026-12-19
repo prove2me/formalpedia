@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_1d.Thm_GlobalTheory_T_irreducible_subquotient_cuspidal_permutation
 -- name    : GlobalTheory.T.irreducible_subquotient_cuspidal_permutation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:09:24.540484+00:00
 -- url     : https://prove2.me/theorems/fd1de336-b72b-54e2-8c11-c8c726d6b0b7

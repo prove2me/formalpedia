@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_44.Thm_CompanionTheory_RgGu_NR_redClC
 -- name    : CompanionTheory.RgGu.NR.redClC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:21:00.567058+00:00
 -- url     : https://prove2.me/theorems/1d4440cb-3f3c-5aa1-a216-49b3ad3a7188

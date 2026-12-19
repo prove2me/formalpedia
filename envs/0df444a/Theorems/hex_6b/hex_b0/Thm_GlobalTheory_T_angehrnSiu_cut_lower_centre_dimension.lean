@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b0.Thm_GlobalTheory_T_angehrnSiu_cut_lower_centre_dimension
 -- name    : GlobalTheory.T.angehrnSiu_cut_lower_centre_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T02:46:12.849477+00:00
 -- url     : https://prove2.me/theorems/6bb080f1-12eb-5c82-b09d-64b843abd85d

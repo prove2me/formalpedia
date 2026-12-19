@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_a4.Thm_P2M_CrystallineSemistableComparison_Pb_G3_perC_h_k_1809b2bc0e0b
 -- name    : P2M_CrystallineSemistableComparison_Pb_G3_perC_h_k_1809b2bc0e0b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:51:27.627407+00:00
 -- url     : https://prove2.me/theorems/46a4a14e-862b-5fca-a0b8-71b2e2048e0a

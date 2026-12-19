@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_dd.Thm_GlobalTheory_CompanionTheory_SegFineCons_equiv_piTensor_dec
 -- name    : GlobalTheory.CompanionTheory.SegFineCons.equiv_piTensor_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:38:54.009228+00:00
 -- url     : https://prove2.me/theorems/25dda1c0-5a39-5579-8a21-c4a5a74898cd

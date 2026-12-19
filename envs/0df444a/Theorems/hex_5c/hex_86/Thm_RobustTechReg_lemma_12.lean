@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_86.Thm_RobustTechReg_lemma_12
 -- name    : RobustTechReg.lemma_12
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-17T21:52:12.265778+00:00
 -- url     : https://prove2.me/theorems/5c863571-9489-58f0-b8b2-4cb95aaa8568

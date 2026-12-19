@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_52.Thm_GlobalTheory_T_thetaLift_scalarIdentity_matching_adjointInjective
 -- name    : GlobalTheory.T.thetaLift_scalarIdentity_matching_adjointInjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-17T23:18:09.944797+00:00
 -- url     : https://prove2.me/theorems/d752db31-f331-5c6d-a927-5917a7628ccd

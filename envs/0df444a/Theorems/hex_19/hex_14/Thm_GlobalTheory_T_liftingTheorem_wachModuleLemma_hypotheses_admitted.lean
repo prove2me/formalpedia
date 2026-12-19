@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_14.Thm_GlobalTheory_T_liftingTheorem_wachModuleLemma_hypotheses_admitted
 -- name    : GlobalTheory.T.liftingTheorem_wachModuleLemma_hypotheses_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:23:35.276179+00:00
 -- url     : https://prove2.me/theorems/1914fb7a-61b6-5d1e-a926-b30b67808988

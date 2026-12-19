@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_9e.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Frame_siegel_frame
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Frame.siegel_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:34:51.864172+00:00
 -- url     : https://prove2.me/theorems/2d9e2be4-1982-565d-8507-32b8096fa394

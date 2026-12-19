@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_6c.Thm_GlobalTheory_NLink_PowerSmulVanishing_main_alt_alt
 -- name    : GlobalTheory.NLink.PowerSmulVanishing.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:20:51.866238+00:00
 -- url     : https://prove2.me/theorems/086ca84e-92ab-5965-b0d8-93fc1b687e15

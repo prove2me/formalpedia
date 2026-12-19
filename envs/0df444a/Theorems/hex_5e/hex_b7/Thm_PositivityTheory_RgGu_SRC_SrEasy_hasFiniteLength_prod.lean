@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_b7.Thm_PositivityTheory_RgGu_SRC_SrEasy_hasFiniteLength_prod
 -- name    : PositivityTheory.RgGu.SRC.SrEasy.hasFiniteLength_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:16:34.259801+00:00
 -- url     : https://prove2.me/theorems/5eb750d0-542a-5fc6-97d5-93cd7a53e1c3

@@ -9,7 +9,7 @@
 -- statement:
 --   A UniformPolynomialStep between rows k+1 and k preserves the uniform complex centroid.
 -- source:
---   New frozen formal source /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/prefix_laws/RowVariance.lean, lines 12-35, SHA-256 ec1d46d038da9ff7bd8572a9828bbeb2339b62869c766598078d99d8fb79fde6. The source manifest pins the author receipts and analytic provenance. This new code is not attributed to the older public checkpoint. Shared variance prerequisite; the exact owner-frozen formal proof and compiler receipts are the source.
+--   New frozen formal source submission_sync/new_formal/prefix_laws/RowVariance.lean, lines 12-35, SHA-256 ec1d46d038da9ff7bd8572a9828bbeb2339b62869c766598078d99d8fb79fde6. The source manifest pins the author receipts and analytic provenance. This new code is not attributed to the older public checkpoint. Shared variance prerequisite; the exact owner-frozen formal proof and compiler receipts are the source.
 
 import Mathlib
 import Definitions.hex_0f.hex_97.Def_DerivativeChainContinuation_CollinearTransport

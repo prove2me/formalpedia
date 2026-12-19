@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_3b.Thm_WangZeng2026_lower_two_k
 -- name    : WangZeng2026.lower_two_k
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T23:26:12.737617+00:00
 -- url     : https://prove2.me/theorems/5d3b741b-b739-5451-9d7c-8dffc0cdd1b9

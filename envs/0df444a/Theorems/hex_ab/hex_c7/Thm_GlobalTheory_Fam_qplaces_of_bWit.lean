@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c7.Thm_GlobalTheory_Fam_qplaces_of_bWit
 -- name    : GlobalTheory.Fam.qplaces_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:01:36.507994+00:00
 -- url     : https://prove2.me/theorems/abc7fa75-6581-506a-be22-3150c9404c23

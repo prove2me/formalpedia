@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_7d.Thm_GlobalTheory_Fc_PeriodEntriesOverColumns_row_aPer0_of_overCols
 -- name    : GlobalTheory.Fc.PeriodEntriesOverColumns.row_aPer0_of_overCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T21:18:45.859493+00:00
 -- url     : https://prove2.me/theorems/bd7d0259-b4af-5146-a2c0-d8cd8c03a917

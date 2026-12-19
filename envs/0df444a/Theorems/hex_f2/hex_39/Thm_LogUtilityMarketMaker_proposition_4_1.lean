@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_39.Thm_LogUtilityMarketMaker_proposition_4_1
 -- name    : LogUtilityMarketMaker.proposition_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:31:10.159282+00:00
 -- url     : https://prove2.me/theorems/f239f323-381f-5df3-a47b-f7b739c0b4e2

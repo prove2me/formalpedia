@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_bd.Thm_GroundTheory_PAdicHodge_WAPeriodT_pow_mul_phiNeg_tTilde
 -- name    : GroundTheory.PAdicHodge.WAPeriodT.pow_mul_phiNeg_tTilde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-19T00:04:06.668109+00:00
 -- url     : https://prove2.me/theorems/0dbd9f2c-3f08-5802-9586-ec69cc5e6d69

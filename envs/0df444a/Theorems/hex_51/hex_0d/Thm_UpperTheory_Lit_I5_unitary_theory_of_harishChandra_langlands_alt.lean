@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_0d.Thm_UpperTheory_Lit_I5_unitary_theory_of_harishChandra_langlands_alt
 -- name    : UpperTheory.Lit.I5.unitary_theory_of_harishChandra_langlands_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:17.848599+00:00
 -- url     : https://prove2.me/theorems/510d8f9c-0d67-57e4-ae69-8fbca67c2fe0

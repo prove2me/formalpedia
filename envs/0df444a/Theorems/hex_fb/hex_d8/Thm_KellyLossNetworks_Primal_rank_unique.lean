@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d8.Thm_KellyLossNetworks_Primal_rank_unique
 -- name    : KellyLossNetworks.Primal.rank_unique
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T11:07:26.25124+00:00
 -- url     : https://prove2.me/theorems/fbd86fc1-a896-4ab8-ab61-9e862ff21879

@@ -11163,18 +11163,18 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp03_k1140", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagSpaceIntersectionNumberAdjacentSwapNegStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsDominantOfSection", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagSpaceIntersectionNumberAdjacentSwapNegStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagSpaceIntersectionNumberAdjacentSwapNeg", "via": ["statement"]}
-{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThreeRLtGOfParams", "via": ["statement"]}
-{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReadingOfRunModel", "via": ["statement"]}
-{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsArchOne", "via": ["statement"]}
-{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Formalism_LocalToGlobal_GlobalTheory_IrreducibleOfCountSizes", "via": ["statement"]}
-{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_LevelDvdBadN", "via": ["statement"]}
-{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Development_AbelianVarietyTheory_PublishedTheorems_PublishedFoundations_GreenSeriesSt", "via": ["statement"]}
-{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRunModel", "via": ["statement"]}
-{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RunWeightArch", "via": ["statement"]}
-{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitsCompletelyTypePrime", "via": ["statement"]}
-{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModelSt", "via": ["statement"]}
+{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThreeRLtGOfParams", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReadingOfRunModel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsArchOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Formalism_LocalToGlobal_GlobalTheory_IrreducibleOfCountSizes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_LevelDvdBadN", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Development_AbelianVarietyTheory_PublishedTheorems_PublishedFoundations_GreenSeriesSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRunModel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RunWeightArch", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitsCompletelyTypePrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShareOn.modelSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModelSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MetFam.famAt_param", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MetFam.famAt_param", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__EqOfIsometricTrivShift_3fe2b75811f752db", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MetFam.famAt_param", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
@@ -18092,14 +18092,14 @@
 {"parent": "GlobalTheory.T.adjacent_flags_height_comparison", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.adjacent_flags_height_comparison", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux1__46bcffb5dcdc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.adjacent_flags_height_comparison", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HtGen.Crit.nefOver_of_genOver", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitKOfIsAlgClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.HtGen.Crit.nefOver_of_genOver", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_RatIsomOfInducedHermitianBundles", "via": ["statement"]}
-{"parent": "GlobalTheory.HtGen.Crit.nefOver_of_genOver", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralPointPlaceConditionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HtGen.Crit.nefOver_of_genOver", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ModelFunctionFieldCompatibility", "via": ["statement"]}
-{"parent": "GlobalTheory.HtGen.Crit.nefOver_of_genOver", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RegularSectionOpenCoverStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HtGen.Crit.nefOver_of_genOver", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NefOverOfGenerated", "via": ["statement"]}
-{"parent": "GlobalTheory.HtGen.Crit.nefOver_of_genOver", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralPointClosureExtensionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HtGen.Crit.nefOver_of_genOver", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinsumLifts", "via": ["statement"]}
+{"parent": "GlobalTheory.HtGen.Crit.nefOver_of_genOver", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitKOfIsAlgClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HtGen.Crit.nefOver_of_genOver", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_RatIsomOfInducedHermitianBundles", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HtGen.Crit.nefOver_of_genOver", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralPointPlaceConditionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HtGen.Crit.nefOver_of_genOver", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ModelFunctionFieldCompatibility", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HtGen.Crit.nefOver_of_genOver", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RegularSectionOpenCoverStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HtGen.Crit.nefOver_of_genOver", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NefOverOfGenerated", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HtGen.Crit.nefOver_of_genOver", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralPointClosureExtensionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HtGen.Crit.nefOver_of_genOver", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinsumLifts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchLim.densInt_pull_eq_of_cells", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchLim.densInt_pull_eq_of_cells", "child": "Formalism.L2.Pj.FrCov.Rl.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchLim.densInt_pull_eq_of_cells", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["solution", "statement"]}

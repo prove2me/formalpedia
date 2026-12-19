@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_50.Thm_CompanionTheory_Groth_GrothendieckPhiBijection_ell_phiOf
 -- name    : CompanionTheory.Groth.GrothendieckPhiBijection.ell_phiOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T11:02:21.38234+00:00
 -- url     : https://prove2.me/theorems/a750d808-618e-5bac-872e-27ec27d53d2e

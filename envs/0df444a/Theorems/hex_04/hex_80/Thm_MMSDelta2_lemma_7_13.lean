@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_80.Thm_MMSDelta2_lemma_7_13
 -- name    : MMSDelta2.lemma_7_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T17:01:56.302638+00:00
 -- url     : https://prove2.me/theorems/0480b2f0-f68d-4ad6-ab80-ac43d8c0892e

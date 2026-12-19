@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_5d.Thm_GlobalTheory_T_exists_characterisedData_weil_enlargedBase
 -- name    : GlobalTheory.T.exists_characterisedData_weil_enlargedBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T23:52:40.243915+00:00
 -- url     : https://prove2.me/theorems/e05d2e01-a6e3-54d4-ac8f-dca44cf1633b

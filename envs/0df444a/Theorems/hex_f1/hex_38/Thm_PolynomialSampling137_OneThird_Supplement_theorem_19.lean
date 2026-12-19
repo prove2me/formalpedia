@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_38.Thm_PolynomialSampling137_OneThird_Supplement_theorem_19
 -- name    : PolynomialSampling137.OneThird.Supplement.theorem_19
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T07:52:24.976248+00:00
 -- url     : https://prove2.me/theorems/f1380701-c9b6-4c25-85f6-105c06c434a9

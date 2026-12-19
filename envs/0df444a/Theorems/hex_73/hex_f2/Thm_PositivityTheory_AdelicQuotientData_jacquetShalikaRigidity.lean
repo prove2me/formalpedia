@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_f2.Thm_PositivityTheory_AdelicQuotientData_jacquetShalikaRigidity
 -- name    : PositivityTheory.AdelicQuotientData.jacquetShalikaRigidity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:44:36.336094+00:00
 -- url     : https://prove2.me/theorems/73f26461-4fe3-5fa8-a2ce-6fdc9d7065e1

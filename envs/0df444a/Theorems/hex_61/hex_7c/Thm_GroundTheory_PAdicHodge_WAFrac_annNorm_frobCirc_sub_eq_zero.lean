@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_7c.Thm_GroundTheory_PAdicHodge_WAFrac_annNorm_frobCirc_sub_eq_zero
 -- name    : GroundTheory.PAdicHodge.WAFrac.annNorm_frobCirc_sub_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-19T00:09:11.249198+00:00
 -- url     : https://prove2.me/theorems/617cd73b-b50e-5d81-b8b7-b31a20501fc2

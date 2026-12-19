@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_64.Thm_DatasetValuationPMI_pmi_kl_decomposition
 -- name    : DatasetValuationPMI.pmi_kl_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T16:33:55.693086+00:00
 -- url     : https://prove2.me/theorems/ae64c07b-2da3-5d73-a74b-60d1b8f2e8bd

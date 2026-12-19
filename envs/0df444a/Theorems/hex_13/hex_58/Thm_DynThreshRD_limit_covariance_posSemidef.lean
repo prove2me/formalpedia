@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_58.Thm_DynThreshRD_limit_covariance_posSemidef
 -- name    : DynThreshRD.limit_covariance_posSemidef
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-18T23:21:16.766028+00:00
 -- url     : https://prove2.me/theorems/1358bc5d-1748-578e-8989-c97c8bb334ee

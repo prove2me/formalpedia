@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_15.Thm_P2M_PositivityTheory_Rg_BcB_N3_Pus_uniqSub__d3f7a5c23927
 -- name    : P2M_PositivityTheory_Rg_BcB_N3_Pus_uniqSub__d3f7a5c23927
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:37:29.518311+00:00
 -- url     : https://prove2.me/theorems/5d1559bd-64e3-57d5-9d14-b335e0de9108

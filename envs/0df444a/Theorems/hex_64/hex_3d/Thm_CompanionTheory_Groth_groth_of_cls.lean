@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_3d.Thm_CompanionTheory_Groth_groth_of_cls
 -- name    : CompanionTheory.Groth.groth_of_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T11:05:17.779873+00:00
 -- url     : https://prove2.me/theorems/643da72c-71e6-55db-b4e9-75143d1cd3df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_25.Thm_GlobalTheory_CompanionTheory_BZSegComm_prodIrr_swap_of_isIrreducible
 -- name    : GlobalTheory.CompanionTheory.BZSegComm.prodIrr_swap_of_isIrreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:07:22.14517+00:00
 -- url     : https://prove2.me/theorems/cc25b2ea-9416-5edc-968a-365205a309a5

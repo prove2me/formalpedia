@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_2c.Thm_GlobalTheory_NSizes_main_alt_alt
 -- name    : GlobalTheory.NSizes.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:35:44.579051+00:00
 -- url     : https://prove2.me/theorems/cb2c281c-33e1-5ae9-a3bb-bac02f823687

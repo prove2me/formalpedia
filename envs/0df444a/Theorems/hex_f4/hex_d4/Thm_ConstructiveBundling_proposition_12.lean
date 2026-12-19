@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_d4.Thm_ConstructiveBundling_proposition_12
 -- name    : ConstructiveBundling.proposition_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:34:12.654964+00:00
 -- url     : https://prove2.me/theorems/f4d42a2b-083e-5192-943d-b4194170aa0b

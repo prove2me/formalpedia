@@ -1,0 +1,44 @@
+-- Prove2me | Theorems.hex_78.hex_c7.Thm_UpperTheory_Zero_ConvolutionTheory_EB_endoBlockG
+-- name    : UpperTheory.Zero.ConvolutionTheory.EB.endoBlockG
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-12-19T02:50:36.445596+00:00
+-- url     : https://prove2.me/theorems/78c7ff46-2cae-53b0-bd23-f82a24f3c8a8
+-- title:
+--   EB: endo Block G
+-- statement:
+--   The EB construction uses the endo Block G property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/EndomorphismSlices/StableBlockG.lean#L32-L32
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/EndomorphismSlices/StableBlockG.lean#L32-L32
+
+import Definitions.hex_9b.hex_8e.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_REndoOf
+import Definitions.hex_72.hex_db.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_BadFinite
+import Definitions.hex_97.hex_5a.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_RStable
+import Definitions.hex_1a.hex_c6.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_PeakRun
+import Definitions.hex_bb.hex_eb.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_GenSt
+import Definitions.hex_91.hex_61.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_MultOfKer
+import Definitions.hex_0f.hex_cf.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_HeckeFunctionIsHecke
+import Definitions.hex_6b.hex_6d.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_RepAlg
+import Definitions.hex_c3.hex_c2.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_PositionTest
+import Definitions.hex_f6.hex_ac.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_ArEx
+import Definitions.hex_a6.hex_0b.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_LvEx
+import Definitions.hex_a2.hex_d2.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_PowRep
+import Definitions.hex_92.hex_2a.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_CmbTest
+import Definitions.hex_ad.hex_eb.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_CmbEll
+import Definitions.hex_ab.hex_89.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_PowNorm
+import Definitions.hex_18.hex_1a.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_FiniteAdelicEstimates_RealUnivNe
+import Definitions.hex_63.hex_58.Def_Development_AutomorphicArithmetic_Foundations_Convolution_EndomorphismSlices_StableBlockG
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory.V.Z.Tf.GlobalTraceComparison PositivityTheory.Rg.BcB.Desc
+open UpperTheory UpperTheory.Zero UpperTheory.Zero.ConvolutionTheory UpperTheory.Zero.ConvolutionTheory.EB
+
+theorem UpperTheory.Zero.ConvolutionTheory.EB.endoBlockG (h : CuspReadI) : EndoBlockG := by sorry

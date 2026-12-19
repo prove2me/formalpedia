@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ef.Thm_CompanionTheory_RgGu_SRC_jhMult_rev_jac_sub
 -- name    : CompanionTheory.RgGu.SRC.jhMult_rev_jac_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:45:30.521056+00:00
 -- url     : https://prove2.me/theorems/eeefde55-c1fd-5132-9f56-81c6fa79976f

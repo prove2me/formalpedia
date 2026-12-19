@@ -17,7 +17,7 @@
 --
 --   Formalization Note. Natural-number subtraction is truncated. Named functions, index embeddings and field projections use their exact imported definitions.
 -- source:
---   New frozen formal source /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/phase_lock/UniformWasserstein.lean, lines 24-73, SHA-256 d2b3a395a27d92bbd7b053e89aa3da51910edc46c26e0351e65151d2b5b8fe4b. The source manifest pins the author receipts and analytic provenance. This new code is not attributed to the older public checkpoint. Shared canonical history and prefix interfaces. The phase26 and prefix-core19 frozen author manifests supply exact proof receipts and source provenance; no extension or new global U is included.
+--   New frozen formal source submission_sync/new_formal/phase_lock/UniformWasserstein.lean, lines 24-73, SHA-256 d2b3a395a27d92bbd7b053e89aa3da51910edc46c26e0351e65151d2b5b8fe4b. The source manifest pins the author receipts and analytic provenance. This new code is not attributed to the older public checkpoint. Shared canonical history and prefix interfaces. The phase26 and prefix-core19 frozen author manifests supply exact proof receipts and source provenance; no extension or new global U is included.
 
 import Mathlib
 import Definitions.hex_70.hex_fd.Def_DerivativeChainAnalytic_UniformWasserstein

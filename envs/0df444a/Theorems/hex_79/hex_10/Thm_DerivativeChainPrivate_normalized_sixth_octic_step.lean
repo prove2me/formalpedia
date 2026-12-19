@@ -9,7 +9,7 @@
 -- statement:
 --   Write $S_7(\beta,z)=(1360/13)\beta^2z-35\beta z^4+85\beta z^2-(1445/78)\beta+z^7-7z^5+(595/48)z^3-(1445/312)z$, $\alpha_7=(455-3\sqrt{15145})/2720$, $b_7=13/32-77\sqrt{15145}/37280$. Write $S_8(\beta,z)=(5440/13)\beta^2z^2-(92480/429)\beta^2-56\beta z^5+(680/3)\beta z^3-(5780/39)\beta z+z^8-(28/3)z^6+(595/24)z^4-(1445/78)z^2+24565/13728$, $\alpha_8=(91-3\sqrt{429})/1360$, $b_8=13/55-27\sqrt{429}/4840$. Assume $\Re\beta\ge0$, $\Im\beta>0$, $\Re w,\Im w>0$, $(\Re w)^2\ge4$, $S_7(\beta,w)=0$ and $\beta/w=\alpha_7w^2-b_7+E_7(w)/w$. There exists $z$ northeast of $w$ with $S_8(\beta,z)=0$ and $\beta/z=\alpha_8z^2-b_8+E_8(z)/z$.
 -- source:
---   Preserved formal source snapshot /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/sixth_power/join78/SixthOcticStep.lean, lines 8-84, SHA-256 03960566709f32ea1dca17cc77038a524661cda82d158aa050a148984e309544.
+--   Preserved formal source snapshot submission_sync/new_formal/sixth_power/join78/SixthOcticStep.lean, lines 8-84, SHA-256 03960566709f32ea1dca17cc77038a524661cda82d158aa050a148984e309544.
 
 import Mathlib
 import Definitions.hex_c6.hex_55.Def_DerivativeChainPrivate_SixthOcticErrorDerivative

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c6.Thm_BorsukRetracts_finite_connectedComponents_of_isANR_compact
 -- name    : BorsukRetracts.finite_connectedComponents_of_isANR_compact
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-18T17:13:52.852488+00:00
 -- url     : https://prove2.me/theorems/f6c6306d-b412-56ea-9d6b-824bfc6f0780

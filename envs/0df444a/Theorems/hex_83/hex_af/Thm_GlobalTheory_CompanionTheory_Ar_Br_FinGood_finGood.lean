@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_af.Thm_GlobalTheory_CompanionTheory_Ar_Br_FinGood_finGood
 -- name    : GlobalTheory.CompanionTheory.Ar.Br.FinGood.finGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:48:37.102104+00:00
 -- url     : https://prove2.me/theorems/83afc9df-5a62-526c-b510-e99b4bfea773

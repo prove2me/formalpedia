@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_08.Thm_GlobalTheory_T_langlands_segment_dual
 -- name    : GlobalTheory.T.langlands_segment_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:44:30.185666+00:00
 -- url     : https://prove2.me/theorems/1e08be8f-83f2-5279-9556-3b0fc3a1306f

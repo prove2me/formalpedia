@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_4f.Thm_P2M_PositivityTheory_LocInh_reg_exists__CD_280cf3ff82e4
 -- name    : P2M_PositivityTheory_LocInh_reg_exists__CD_280cf3ff82e4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:29:19.259076+00:00
 -- url     : https://prove2.me/theorems/994fa22f-615b-559e-adc1-4d43b85cf049

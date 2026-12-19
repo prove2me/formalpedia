@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_a1.Thm_IndependentInfoPricing_Main_weighted_counting
 -- name    : IndependentInfoPricing.Main.weighted_counting
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:34:17.583164+00:00
 -- url     : https://prove2.me/theorems/b6a169de-997d-4380-9ab1-48e59e157122

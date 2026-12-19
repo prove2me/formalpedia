@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_84.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_LimG_lim5
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.LimG.lim5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:39:18.661553+00:00
 -- url     : https://prove2.me/theorems/57848aa7-bbaf-5faf-afe4-36de9ef9cf3d

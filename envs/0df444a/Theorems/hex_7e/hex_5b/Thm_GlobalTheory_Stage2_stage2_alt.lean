@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_5b.Thm_GlobalTheory_Stage2_stage2_alt
 -- name    : GlobalTheory.Stage2.stage2_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T03:14:05.217194+00:00
 -- url     : https://prove2.me/theorems/7e5b8ba5-3b06-5006-b81b-83548e8e8745

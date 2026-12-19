@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d8.Thm_UpperTheory_V_Af_Fin_finAt_of
 -- name    : UpperTheory.V.Af.Fin.finAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:38:42.10449+00:00
 -- url     : https://prove2.me/theorems/f3d8b5d2-0f2e-54da-a8da-33851271e086

@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for UpperTheory.Gal.InertialTypesAlt.L.finTrace_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-19T04:16:18.258656+00:00
+-- url     : https://prove2.me/submissions/91d66a1e-34ea-47c6-92b8-d10bd5e3279c
+
+import Definitions.hex_37.hex_6b.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_ElemPair
+import Definitions.hex_63.hex_23.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_ElemPairJ
+import Definitions.hex_da.hex_85.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_InflTrace
+import Definitions.hex_61.hex_45.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_FinTrace
+import Definitions.hex_66.hex_e7.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_RamOne
+import Definitions.hex_df.hex_46.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_FinAct
+import Definitions.hex_63.hex_03.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_InflFacts
+import Definitions.hex_cc.hex_96.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_FrobFacts
+import Definitions.hex_e5.hex_9a.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_RegularSemisimpleFibres_FrobeniusLocalPairs_ElemPairJHolds
+import Theorems.hex_0f.hex_de.Thm_UpperTheory_Gal_InertialTypesAlt_L_finAct
+import Theorems.hex_20.hex_78.Thm_UpperTheory_Gal_InertialTypesAlt_L_finTrace
+import Theorems.hex_fb.hex_fe.Thm_UpperTheory_Gal_InertialTypesAlt_L_frobFacts
+import Theorems.hex_83.hex_6b.Thm_UpperTheory_Gal_InertialTypesAlt_L_inflFacts
+import Theorems.hex_82.hex_cc.Thm_UpperTheory_Gal_InertialTypesAlt_L_inflTrace
+import Theorems.hex_c3.hex_ca.Thm_UpperTheory_Gal_InertialTypesAlt_L_resEx
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.Gal UpperTheory.Gal.InertialTypesAlt UpperTheory.Gal.InertialTypesAlt.L
+namespace UpperTheory.Gal.InertialTypesAlt.L
+theorem _root_.solution (h : GlobalTheory.DZA.InflMatching) (h₁ : G.VarEx) (h₂ : G.VarTrace) (h₃ : G.NormInt) : FinTrace :=
+  finTrace resEx finAct inflFacts frobFacts (inflTrace h h₁ h₂ h₃)
+end UpperTheory.Gal.InertialTypesAlt.L

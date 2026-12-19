@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_a1.Thm_GlobalTheory_T_parameter_large_all_points
 -- name    : GlobalTheory.T.parameter_large_all_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:18:15.705465+00:00
 -- url     : https://prove2.me/theorems/42a150f4-c1fb-5ce1-83a7-b8b601a7507f

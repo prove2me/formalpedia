@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_74.Thm_PositivityTheory_RgUd_bern
 -- name    : PositivityTheory.RgUd.bern
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:33:54.863149+00:00
 -- url     : https://prove2.me/theorems/2d7401b5-dd43-5f10-95e8-8c6f6b344c58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_e2.Thm_GlobalTheory_T_crystalline_block_lattices_over_power_series_ring
 -- name    : GlobalTheory.T.crystalline_block_lattices_over_power_series_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:06:59.50724+00:00
 -- url     : https://prove2.me/theorems/89e27520-a3b5-51bc-9b89-7524309a9618

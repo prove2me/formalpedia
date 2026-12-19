@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_3b.Thm_GlobalTheory_CompanionTheory_SegFine_shuffle_step
 -- name    : GlobalTheory.CompanionTheory.SegFine.shuffle_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:34:14.877954+00:00
 -- url     : https://prove2.me/theorems/223b0414-42df-5da4-9216-757f1a15484b

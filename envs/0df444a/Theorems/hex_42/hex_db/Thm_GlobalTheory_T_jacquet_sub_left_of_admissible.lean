@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_db.Thm_GlobalTheory_T_jacquet_sub_left_of_admissible
 -- name    : GlobalTheory.T.jacquet_sub_left_of_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:47:16.177427+00:00
 -- url     : https://prove2.me/theorems/42dbcc92-4a39-5940-a71a-934b9579f256

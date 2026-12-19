@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c1.Thm_GlobalTheory_CompanionTheory_SegZRep_exists_injective_append
 -- name    : GlobalTheory.CompanionTheory.SegZRep.exists_injective_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:35:49.818207+00:00
 -- url     : https://prove2.me/theorems/b3c1063a-d128-5c11-9206-96689ac7ee4f

@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for DiscreteGroups.T1.G.thetaFixOf_of_mult
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-19T04:06:16.178094+00:00
+-- url     : https://prove2.me/submissions/bffb264f-353a-4a44-9113-c8ceee7b1f25
+
+import Definitions.hex_a6.hex_b2.Def_Development_DiscreteGroups_PiInvariants_CompactSupportTwists_ThetaAMulPhiU
+import Definitions.hex_45.hex_2c.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_MultiplicityOneRigidity_GelfandKazhdanDualOfRigidity
+import Definitions.hex_45.hex_69.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_JacquetShalikaRigidity
+import Definitions.hex_b7.hex_a2.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_CuspRapidDecayGL_CuspRapidDecaySiegelGL
+import Definitions.hex_74.hex_58.Def_Development_WeilBound_CoreStatements_PublishedTheorems_FiniteGLInvariants_AffineLieInvariants_Imports
+import Definitions.hex_10.hex_b8.Def_Development_WeilBound_CoreStatements_PublishedTheorems_CuspidalMultiplicityOne_Bridge
+import Definitions.hex_42.hex_f7.Def_Development_DiscreteGroups_PiInvariants_CompactSupportTwists_ThetaFixOfOfMult
+import Theorems.hex_35.hex_3f.Thm_CuspFormAutomorphicBounds_automorphicFormsFiniteGL
+import Theorems.hex_16.hex_ac.Thm_CuspFormAutomorphicBounds_cuspFormsBoundedGL
+import Theorems.hex_70.hex_d9.Thm_DiscreteGroups_T1_G_thetaFixOf_of
+import Theorems.hex_31.hex_6f.Thm_Formalism_LFunctionChainParameters_ThickSetMeanBounds_SZ_T1
+import Theorems.hex_eb.hex_16.Thm_GlobalTheory_CompanionTheory_CuspFinGL_Split_cuspFormsBoundedGL
+import Theorems.hex_72.hex_54.Thm_GlobalTheory_CompanionTheory_CuspFinGL_cuspFormsBoundedGL
+import Theorems.hex_73.hex_f2.Thm_PositivityTheory_AdelicQuotientData_jacquetShalikaRigidity
+import Theorems.hex_bb.hex_f9.Thm_PositivityTheory_JMult1_gelfandKazhdanDual_of_rigidity
+import Theorems.hex_21.hex_6f.Thm_PositivityTheory_S2_CuspBdd_cuspFormsBoundedGL
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open DiscreteGroups DiscreteGroups.T1 DiscreteGroups.T1.G
+namespace DiscreteGroups.T1.G
+theorem _root_.solution (hM : GlobalTheory.Published.CuspidalMultiplicityOne) : PositivityTheory.Rg.BcB.Desc.ThetaFixOf :=
+  thetaFixOf_of (PositivityTheory.JMult1.gelfandKazhdanDual_of_rigidity PositivityTheory.AdelicQuotientData.jacquetShalikaRigidity
+    PositivityTheory.S2.CuspBdd.cuspFormsBoundedGL) CuspFormAutomorphicBounds.automorphicFormsFiniteGL hM
+end DiscreteGroups.T1.G

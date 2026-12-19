@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_9c.Thm_Formalism_MainStatements_RowRest_bDat_theoremB_global
 -- name    : Formalism.MainStatements.RowRest.bDat_theoremB_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-19T00:02:05.40843+00:00
 -- url     : https://prove2.me/theorems/159c4803-6089-51cf-9fa1-a2138c35826c

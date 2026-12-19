@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_37.Thm_PositivityTheory_Pf1_CLGD_K_frobenius_trace_place_norm
 -- name    : PositivityTheory.Pf1.CLGD.K.frobenius_trace_place_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:55.194517+00:00
 -- url     : https://prove2.me/theorems/1537b435-1806-507a-bec1-baa3f88d82cc

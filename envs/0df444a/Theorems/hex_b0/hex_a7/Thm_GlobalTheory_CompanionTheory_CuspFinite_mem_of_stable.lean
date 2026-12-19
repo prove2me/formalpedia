@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a7.Thm_GlobalTheory_CompanionTheory_CuspFinite_mem_of_stable
 -- name    : GlobalTheory.CompanionTheory.CuspFinite.mem_of_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:26:00.349116+00:00
 -- url     : https://prove2.me/theorems/b0a76278-8e77-569c-90df-f4e28d604671

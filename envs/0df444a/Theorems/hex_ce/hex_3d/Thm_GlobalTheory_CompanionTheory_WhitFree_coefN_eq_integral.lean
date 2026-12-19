@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_3d.Thm_GlobalTheory_CompanionTheory_WhitFree_coefN_eq_integral
 -- name    : GlobalTheory.CompanionTheory.WhitFree.coefN_eq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T07:07:03.99595+00:00
 -- url     : https://prove2.me/theorems/ce3d9291-0f14-5b23-a94a-5b9ec282a874

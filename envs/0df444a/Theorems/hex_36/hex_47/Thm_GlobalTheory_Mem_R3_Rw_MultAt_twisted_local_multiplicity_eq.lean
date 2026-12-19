@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_47.Thm_GlobalTheory_Mem_R3_Rw_MultAt_twisted_local_multiplicity_eq
 -- name    : GlobalTheory.Mem.R3.Rw.MultAt.twisted_local_multiplicity_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-19T00:00:58.436253+00:00
 -- url     : https://prove2.me/theorems/36478df7-3be0-5e69-851f-e86e80e9350b

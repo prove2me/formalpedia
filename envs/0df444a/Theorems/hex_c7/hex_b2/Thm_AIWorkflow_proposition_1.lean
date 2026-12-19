@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b2.Thm_AIWorkflow_proposition_1
 -- name    : AIWorkflow.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:29:46.60086+00:00
 -- url     : https://prove2.me/theorems/c7b204b2-763f-5864-9156-199718ad202f

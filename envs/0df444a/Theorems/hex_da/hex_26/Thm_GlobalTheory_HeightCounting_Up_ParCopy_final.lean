@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_26.Thm_GlobalTheory_HeightCounting_Up_ParCopy_final
 -- name    : GlobalTheory.HeightCounting.Up.ParCopy.final
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-18T12:51:43.851711+00:00
 -- url     : https://prove2.me/theorems/da263816-a329-52c5-9bd8-d1cc9abde36e

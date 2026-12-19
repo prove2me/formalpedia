@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_40.Thm_GlobalTheory_CompanionTheory_SegZRep_equiv_piTensor_term
 -- name    : GlobalTheory.CompanionTheory.SegZRep.equiv_piTensor_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T08:35:47.911752+00:00
 -- url     : https://prove2.me/theorems/9740586a-3658-5992-96fd-aaad4821be35

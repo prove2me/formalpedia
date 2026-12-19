@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_b0.Thm_GlobalTheory_T_exponent_estimate_from_langlands
 -- name    : GlobalTheory.T.exponent_estimate_from_langlands
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:46:43.673087+00:00
 -- url     : https://prove2.me/theorems/32b09efe-3270-5a8f-a1d2-b4e6d925db8a

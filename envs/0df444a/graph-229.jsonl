@@ -88340,15 +88340,15 @@
 {"parent": "GlobalTheory.LocIntw.continuous_matR", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsClosedHermN", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocIntw.continuous_matR", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_T2SpaceAdeleRing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocIntw.continuous_matR", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IwasawaDecompositionUnitary", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.cuspInvFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalL2NormOneIsometry", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.cuspInvFin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsFiniteMeasureQuotMeasure", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.cuspInvFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalConvolutionCompact", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.cuspInvFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemL2OfBoundedContinuousInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.cuspInvFin", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_CuspInvariantsFinite_CuspInvFin", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.cuspInvFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_KFiniteVectorsDense", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.cuspInvFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDimensionalKerSubId", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.cuspInvFin", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_SetIntegralNormRmulLe", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.cuspInvFin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsAdelicGLHomeomorphInfiniteFinite", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.cuspInvFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalL2NormOneIsometry", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.cuspInvFin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsFiniteMeasureQuotMeasure", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.cuspInvFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalConvolutionCompact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.cuspInvFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemL2OfBoundedContinuousInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.cuspInvFin", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_CuspInvariantsFinite_CuspInvFin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.cuspInvFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_KFiniteVectorsDense", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.cuspInvFin", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDimensionalKerSubId", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.cuspInvFin", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_SetIntegralNormRmulLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.cuspInvFin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsAdelicGLHomeomorphInfiniteFinite", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isSelfDual_standardFrame_lineLattice", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsSelfDualStandardFrameLineLattice", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isSelfDual_standardFrame_lineLattice", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsAuxiliaryVectorWittDec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isSelfDual_standardFrame_lineLattice", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsSelfDualStandardFrameLineLatticeStatement", "via": ["solution", "statement"]}
@@ -88711,48 +88711,48 @@
 {"parent": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_DecayAtOfPos", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_DepthPays", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_DecayAtOfPos", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContDiffSetIntegralNat", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_DecayAtOfPos", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsConstituentOfRepIsoLeft", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TraceHarishChandraInducedEqProductCharactersStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_JacquetSubquotientFirstFactorOfEmptySecondBlockStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsIrreducibleTwist", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_InSupportMulUnramifiedCharOfIntegralEigenvectorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsEquivariantMapOfLevelTypeVectorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsStandardTypeVectorOfParabolicTypeVectorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "GlobalTheory.CuspRep.CG.IsCsd.twist", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TameCharacterParahoricInvariantStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsSubquotientRepresentationTwoReindexingsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsFixedParahoricBlockVectorOfIdempotentStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_InSupportOfIsSubquotient", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LabelTameCharacterStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IrreducibleSplitExactTwistCountProductStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsParabolicTypeVectorOfEquivariantMapStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SphericalTwistOfBlockTypeVectorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ClassFunctionLabelOfLabelMapLabelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SplitLocalOfGreen", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_GoodIdempotentFixesOfOnlySeriesOfLabelActs", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsCuspidalCharacterOfPolynomialOfCuspidalLabelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LeviRepParabolicCharStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsConstituentHarishChandraRepIffPairingNeZeroStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsCuspidalCharacterIffIsCuspidalGLnFiniteFieldStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ParabolicProductTwoRepsEquivTwoBlockInduction", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_StdParabolicTwistedTraceSumNeZeroOfVectorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__DepthZeroInertia_36e5d1c092e6294f", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsLeviBlockEigenvectorAtIdentityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "GlobalTheory.RealWeil.IsHeis.twist", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Formalism.HN.twist", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ParabolicInductionEmptySecondIsSubquotientFirstStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIrreducibleFixed", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_CharInCuspidalSupportOfJacquetSubquotientFactorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ParahoricBlockTypeVectorCuspidalSupportTameCharaStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_JacquetSubquotientDetCharacterFactorsIntegralStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsIrreducibleDetTwistOfStdTraceTwoBlockStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsIsLiftOfMemKO", "via": ["statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsConstituentOfRepIsoLeft", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TraceHarishChandraInducedEqProductCharactersStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_JacquetSubquotientFirstFactorOfEmptySecondBlockStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsIrreducibleTwist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_InSupportMulUnramifiedCharOfIntegralEigenvectorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsEquivariantMapOfLevelTypeVectorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsStandardTypeVectorOfParabolicTypeVectorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "GlobalTheory.CuspRep.CG.IsCsd.twist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TameCharacterParahoricInvariantStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsSubquotientRepresentationTwoReindexingsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsFixedParahoricBlockVectorOfIdempotentStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_InSupportOfIsSubquotient", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LabelTameCharacterStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IrreducibleSplitExactTwistCountProductStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsParabolicTypeVectorOfEquivariantMapStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SphericalTwistOfBlockTypeVectorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ClassFunctionLabelOfLabelMapLabelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SplitLocalOfGreen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_GoodIdempotentFixesOfOnlySeriesOfLabelActs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsCuspidalCharacterOfPolynomialOfCuspidalLabelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LeviRepParabolicCharStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsConstituentHarishChandraRepIffPairingNeZeroStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsCuspidalCharacterIffIsCuspidalGLnFiniteFieldStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ParabolicProductTwoRepsEquivTwoBlockInduction", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_StdParabolicTwistedTraceSumNeZeroOfVectorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__DepthZeroInertia_36e5d1c092e6294f", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsLeviBlockEigenvectorAtIdentityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "GlobalTheory.RealWeil.IsHeis.twist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Formalism.HN.twist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ParabolicInductionEmptySecondIsSubquotientFirstStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIrreducibleFixed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_CharInCuspidalSupportOfJacquetSubquotientFactorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ParahoricBlockTypeVectorCuspidalSupportTameCharaStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_JacquetSubquotientDetCharacterFactorsIntegralStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsIrreducibleDetTwistOfStdTraceTwoBlockStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsIsLiftOfMemKO", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "GlobalTheory.SplitPlace.split_local", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaLabelRootOfHarishChandraConstituentStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsIrreducibleHarishChandraOfStdTraceNeZeroStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsIrreducibleIffOfLinearEquiv", "via": ["statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaLabelRootOfHarishChandraConstituentStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsIrreducibleHarishChandraOfStdTraceNeZeroStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockTypeSplit.split_local", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsIrreducibleIffOfLinearEquiv", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MultiplicityMapValueKFiniteMemCuspFormsStatement", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_RealLowestKTypeCoeffSquareIntegrable", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MultiplicityMapValueKFiniteMemCuspFormsStatement", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MultiplicityMapValueKFiniteMemCuspFormsStatement", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaSourceAction", "via": ["statement"]}
@@ -93742,32 +93742,32 @@
 {"parent": "GlobalTheory.ChainOnto.sphFun_of_isParamFun", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PartialNormalizingFactorProductAnalyticNeZeroStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainOnto.sphFun_of_isParamFun", "child": "Formalism.FourierDecayAlt.P.AnisotropicColumnSums.gram", "via": ["solution", "statement"]}
 {"parent": "CitySIS.sis_total", "child": "CitySIS", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsAddHaarMeasureUnipMeasure", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmoothAutomorphicOpenInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmMemArchSmooth", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsGrowthUniform", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchLieDerivativeExists", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDimOfAnnihilatingPolyEigenspaces", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreTranslatePreservesCuspSpace", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LinearOdeValueDeterminedByShifts", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RapidDecayOfOneParabolicBounds", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_CuspFormsHeight", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalMemOfLeSup", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreDerivativeLieAction", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "GroundTheory_PAdicHodge_NormalizedTrace", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdeleModuleDetDiagUnitsPosIdele", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "GroundTheory_AutomorphicForms_AutomorphicFormSpaces_GKStable", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalAddOfKill", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InvariantOfLieOneLEqZero", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsLeftInvariantOfIsAutForm", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemL2OfBoundedContinuousInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_CuspInvariantsFinite_CuspInvFin", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalGeneralizedSpaceSpanClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsOpenLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspRapidDecaySiegelGL_ef5aadc944433f57", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LieOneLMemZalg", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteGeneralizedEigenspaceCofiniteDecomposition", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_DecayUniform", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsAddHaarMeasureUnipMeasure", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmoothAutomorphicOpenInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmMemArchSmooth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsGrowthUniform", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchLieDerivativeExists", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDimOfAnnihilatingPolyEigenspaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreTranslatePreservesCuspSpace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LinearOdeValueDeterminedByShifts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RapidDecayOfOneParabolicBounds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_CuspFormsHeight", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalMemOfLeSup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SplitCentreDerivativeLieAction", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "GroundTheory_PAdicHodge_NormalizedTrace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdeleModuleDetDiagUnitsPosIdele", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "GroundTheory_AutomorphicForms_AutomorphicFormSpaces_GKStable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMonicAevalAddOfKill", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InvariantOfLieOneLEqZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsLeftInvariantOfIsAutForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemL2OfBoundedContinuousInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_CuspInvariantsFinite_CuspInvFin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalGeneralizedSpaceSpanClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsOpenLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspRapidDecaySiegelGL_ef5aadc944433f57", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LieOneLMemZalg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteGeneralizedEigenspaceCofiniteDecomposition", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspFinGL.Split.cuspFin_pos", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_DecayUniform", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.AdelicQuotientData.FundamentalDomainCentre.split_centre_band_iff", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_FundamentalDomainCentre", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.AdelicQuotientData.FundamentalDomainCentre.split_centre_band_iff", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsFiniteMeasureQuotMeasure", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.AdelicQuotientData.FundamentalDomainCentre.split_centre_band_iff", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
@@ -94787,16 +94787,16 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilRepSourceLineEqOppositeTargetLineStatement", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilRepSourceLineEqOppositeTargetLine", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilRepSourceLineEqOppositeTargetLineStatement", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilRepSourceLineEqOppositeTargetLineStatement", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsQuasiFam", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalL2NormOneIsometry", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsFiniteMeasureQuotMeasure", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalConvolutionCompact", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemL2OfBoundedContinuousInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_CuspInvariantsFinite_CuspInvFin", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_KFiniteVectorsDense", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDimensionalKerSubId", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_SetIntegralNormRmulLe", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsAdelicGLHomeomorphInfiniteFinite", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalL2NormOneIsometry", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsFiniteMeasureQuotMeasure", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalConvolutionCompact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemL2OfBoundedContinuousInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_CuspInvariantsFinite_CuspInvFin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_KFiniteVectorsDense", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDimensionalKerSubId", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_SetIntegralNormRmulLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CuspInvariant.finiteDimensional_span", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsAdelicGLHomeomorphInfiniteFinite", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PoinAut.hsn_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CoefficientPoincareSeriesIsAutomorphic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PoinAut.hsn_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousOnAtTau", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PoinAut.hsn_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_AdelicUnitaryActionAtRealPlace", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_3e.Thm_PositivityTheory_Rg_BcB_F_FX_Bo_Tw_FinStrict_holds
 -- name    : PositivityTheory.Rg.BcB.F.FX.Bo.Tw.FinStrict_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-17T23:55:50.946322+00:00
 -- url     : https://prove2.me/theorems/cf3ea465-134d-52e6-b948-87827f677aa3

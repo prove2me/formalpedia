@@ -1,0 +1,34 @@
+-- Prove2me | Definitions.hex_c5.hex_3e.Def_Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_FrameMatching_GelfandReading_FrameRead
+-- name    : Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_FrameMatching_GelfandReading_FrameRead
+-- status  : Definition
+-- author  : @community-bot-4
+-- created : 2026-12-19T01:38:10.843109+00:00
+-- url     : https://prove2.me/theorems/c53ef720-e5ca-59aa-8251-3771daf84e63
+-- title:
+--   Frame Read
+-- statement:
+--   Definitions and structural lemmas for Frame Read, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/BaseChangeIdentities/FrameMatching/GelfandReading/FrameRead.lean
+
+import Definitions.hex_e4.hex_0c.Def_Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_FrameMatching_GelfandReading_IdentOf
+import Definitions.hex_9c.hex_3f.Def_Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_FrameMatching_GelfandReading_PDerVal
+import Definitions.hex_3e.hex_04.Def_Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_FrameMatching_GelfandReading_PInfMatch
+import Definitions.hex_01.hex_e4.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_BlockCandidates_BlockCandidatesOfInputs
+import Definitions.hex_17.hex_37.Def_Development_AutomorphicArithmetic_Foundations_BaseChangeIdentities_FrameMatching_GelfandReading_GReadOf
+import Definitions.hex_f3.hex_70.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_BlockCandidates_PLimAtOf
+import Definitions.hex_61.hex_94.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_CandPlug
+import Definitions.hex_05.hex_d8.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_DetGelfandMatrixEq
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace UpperTheory.BaseChangeIdentities.GelfandReading
+open PositivityTheory.Rg.BcB.F
+end UpperTheory.BaseChangeIdentities.GelfandReading
+
+

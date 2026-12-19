@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_7b.Thm_GlobalTheory_Mem_R3_ScalarComponentUnique_scal_rows
 -- name    : GlobalTheory.Mem.R3.ScalarComponentUnique.scal_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T09:55:21.927827+00:00
 -- url     : https://prove2.me/theorems/c47b5f44-a5c7-5412-9b23-7017b83ba2f0

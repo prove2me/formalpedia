@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f2.Thm_CompanionTheory_Groth_tri
 -- name    : CompanionTheory.Groth.tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:15:34.693234+00:00
 -- url     : https://prove2.me/theorems/e8f28a50-c251-5741-811c-8a81b1a553c3

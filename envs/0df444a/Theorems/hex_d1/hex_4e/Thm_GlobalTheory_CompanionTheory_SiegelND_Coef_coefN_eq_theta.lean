@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_4e.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_coefN_eq_theta
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.coefN_eq_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:32:02.483425+00:00
 -- url     : https://prove2.me/theorems/d14e2f04-8003-536e-a678-c0f7a4701f94

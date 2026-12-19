@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_4a.Thm_GlobalTheory_T_realSideColumnsCompatible_bundlePoints_overColumns
 -- name    : GlobalTheory.T.realSideColumnsCompatible_bundlePoints_overColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-17T22:42:18.388394+00:00
 -- url     : https://prove2.me/theorems/414ab3da-cac3-5299-b356-7b689114f195

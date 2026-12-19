@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e9.Thm_GlobalTheory_T_thetaSeries_rationality_and_coefficientBound
 -- name    : GlobalTheory.T.thetaSeries_rationality_and_coefficientBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:35.340936+00:00
 -- url     : https://prove2.me/theorems/36e997e4-1eb1-5c23-bd21-4852350899f8

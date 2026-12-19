@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_7d.Thm_GlobalTheory_T_source_statement_of_slope
 -- name    : GlobalTheory.T.source_statement_of_slope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T07:45:51.989057+00:00
 -- url     : https://prove2.me/theorems/567d284f-9406-5920-8748-7e2b33460ae0

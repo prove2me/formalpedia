@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f0.Thm_GlobalTheory_ExpTie_parOf_large
 -- name    : GlobalTheory.ExpTie.parOf_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:21:30.270957+00:00
 -- url     : https://prove2.me/theorems/40f0282a-5f75-52ff-a862-855d5601eea5

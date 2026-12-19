@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b3.Thm_CompanionTheory_Pf1_SegRepC_SegTwo_hasFiniteLength_jac_sub
 -- name    : CompanionTheory.Pf1.SegRepC.SegTwo.hasFiniteLength_jac_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:15:31.853853+00:00
 -- url     : https://prove2.me/theorems/66b3e986-0471-5ee8-990c-e6f57e1a0327

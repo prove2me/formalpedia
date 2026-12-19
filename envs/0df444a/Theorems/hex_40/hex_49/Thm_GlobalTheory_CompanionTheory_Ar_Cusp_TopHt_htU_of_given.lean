@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_49.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_TopHt_htU_of_given
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.TopHt.htU_of_given
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:20.835482+00:00
 -- url     : https://prove2.me/theorems/40498788-0d58-5f74-9761-94de327eb01a

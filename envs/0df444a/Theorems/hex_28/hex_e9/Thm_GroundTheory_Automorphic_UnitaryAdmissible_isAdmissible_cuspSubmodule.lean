@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e9.Thm_GroundTheory_Automorphic_UnitaryAdmissible_isAdmissible_cuspSubmodule
 -- name    : GroundTheory.Automorphic.UnitaryAdmissible.isAdmissible_cuspSubmodule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:11:23.459049+00:00
 -- url     : https://prove2.me/theorems/28e95daa-f759-522e-9bb1-c1cad2de7596

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_fc.Thm_GlobalTheory_TopVal_TwSet_lev_twArgs
 -- name    : GlobalTheory.TopVal.TwSet.lev_twArgs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:56:36.863844+00:00
 -- url     : https://prove2.me/theorems/eafc508e-9baf-5b12-8e29-db04f7fad4cc

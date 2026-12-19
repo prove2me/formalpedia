@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_90.Thm_PositivityTheory_Groth_ClsOfF_ex_of
 -- name    : PositivityTheory.Groth.ClsOfF.ex_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:55:14.572407+00:00
 -- url     : https://prove2.me/theorems/6990eda7-3d3f-542f-983b-cecc4da3c307

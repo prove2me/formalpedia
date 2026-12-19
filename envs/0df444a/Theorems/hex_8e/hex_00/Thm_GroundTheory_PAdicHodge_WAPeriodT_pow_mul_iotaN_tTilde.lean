@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_00.Thm_GroundTheory_PAdicHodge_WAPeriodT_pow_mul_iotaN_tTilde
 -- name    : GroundTheory.PAdicHodge.WAPeriodT.pow_mul_iotaN_tTilde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-19T00:08:57.110188+00:00
 -- url     : https://prove2.me/theorems/8e006fcf-00c5-5bfc-b87d-2df388df2b55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c9.Thm_GlobalTheory_UpTie_LeadCount_main
 -- name    : GlobalTheory.UpTie.LeadCount.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T21:15:22.196175+00:00
 -- url     : https://prove2.me/theorems/93c95103-edfe-5e4a-a08f-f0669a972710

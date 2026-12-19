@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_8e.Thm_GlobalTheory_T_isSubquotient_prod_reordered_cuspSupport
 -- name    : GlobalTheory.T.isSubquotient_prod_reordered_cuspSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:28.092629+00:00
 -- url     : https://prove2.me/theorems/5d8e5587-3f9c-5771-a105-e94e7ac9a6b2

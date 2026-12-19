@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_2f.Thm_IndependentInfoPricing_Main_Supplement_log_concave_mean_tail
 -- name    : IndependentInfoPricing.Main.Supplement.log_concave_mean_tail
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T09:53:23.548734+00:00
 -- url     : https://prove2.me/theorems/552f18ac-0e3c-4932-8323-22ef759590ac

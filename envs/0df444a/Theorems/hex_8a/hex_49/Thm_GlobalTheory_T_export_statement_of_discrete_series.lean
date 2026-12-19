@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_49.Thm_GlobalTheory_T_export_statement_of_discrete_series
 -- name    : GlobalTheory.T.export_statement_of_discrete_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T11:50:03.165418+00:00
 -- url     : https://prove2.me/theorems/8a495b2a-cf02-58b0-bd01-e7baff7fccb3

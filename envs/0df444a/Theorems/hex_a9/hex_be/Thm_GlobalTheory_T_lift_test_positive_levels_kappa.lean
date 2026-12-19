@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_be.Thm_GlobalTheory_T_lift_test_positive_levels_kappa
 -- name    : GlobalTheory.T.lift_test_positive_levels_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T02:50:14.369192+00:00
 -- url     : https://prove2.me/theorems/a9becffd-908f-5e8a-8611-f9379ee697cb

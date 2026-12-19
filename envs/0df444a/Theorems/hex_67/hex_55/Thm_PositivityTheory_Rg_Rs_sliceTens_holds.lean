@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_55.Thm_PositivityTheory_Rg_Rs_sliceTens_holds
 -- name    : PositivityTheory.Rg.Rs.sliceTens_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:07:26.133486+00:00
 -- url     : https://prove2.me/theorems/67559551-178a-5fbf-8356-0b2db37c7ef9

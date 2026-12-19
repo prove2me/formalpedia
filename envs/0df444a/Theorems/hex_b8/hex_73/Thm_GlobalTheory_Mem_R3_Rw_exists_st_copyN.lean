@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_73.Thm_GlobalTheory_Mem_R3_Rw_exists_st_copyN
 -- name    : GlobalTheory.Mem.R3.Rw.exists_st_copyN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-18T23:48:44.656336+00:00
 -- url     : https://prove2.me/theorems/b8737ce3-a209-5a32-8ca4-f596846d5eb8

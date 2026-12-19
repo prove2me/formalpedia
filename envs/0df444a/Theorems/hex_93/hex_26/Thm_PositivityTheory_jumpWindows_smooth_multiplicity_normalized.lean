@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_26.Thm_PositivityTheory_jumpWindows_smooth_multiplicity_normalized
 -- name    : PositivityTheory.jumpWindows.smooth_multiplicity_normalized
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:15.92186+00:00
 -- url     : https://prove2.me/theorems/93260dcb-3878-554f-aff6-e8f36ffa243f

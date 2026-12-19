@@ -9,7 +9,7 @@
 -- statement:
 --   For a correction $E$ at $z$ with positive coordinates, put $A=\Re E/\Re z$, $B=\Im E/\Im z$, $C=(3A-B)/2$. Let $d_i$ be the nineteen fixed rational expansion majorants. If $T\ge4$, $\Re z,\Im z>0$, $(\Re z)^2\ge T$, and $E=E_8(z)$, then $A\le\sum_{i<19}d_iT^{-i-1}+(1/2000)/T$ and $C\le\sum_{i<19}d_i(i+2)T^{-i-1}+2(1/2000)/T$.
 -- source:
---   Preserved formal source snapshot /Users/amal/.codex/worktrees/prove2me-sync-20261026/derivative-chain-prize/submission_sync/new_formal/sixth_power/join78/SixthOcticSharpCorrections.lean, lines 9-67, SHA-256 ac72d09424e9bc2973aeaa84fcee06a2ade69c51b80ee5d85cbbd858789fbdd5.
+--   Preserved formal source snapshot submission_sync/new_formal/sixth_power/join78/SixthOcticSharpCorrections.lean, lines 9-67, SHA-256 ac72d09424e9bc2973aeaa84fcee06a2ade69c51b80ee5d85cbbd858789fbdd5.
 
 import Mathlib
 import Definitions.hex_26.hex_8a.Def_DerivativeChainPrivate_SixthOcticAlgebra

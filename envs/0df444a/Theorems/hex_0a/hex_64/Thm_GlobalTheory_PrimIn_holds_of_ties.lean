@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_64.Thm_GlobalTheory_PrimIn_holds_of_ties
 -- name    : GlobalTheory.PrimIn.holds_of_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-18T04:10:08.179875+00:00
 -- url     : https://prove2.me/theorems/0a642a62-1b78-5bcb-90c7-4a4fd63d4290

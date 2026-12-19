@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_3b.Thm_FiniteEnergyPlane_exists_isGraphChart_puncturedDisk
 -- name    : FiniteEnergyPlane.exists_isGraphChart_puncturedDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-12T18:02:34.762549+00:00
 -- url     : https://prove2.me/theorems/193bdc46-aa3b-5474-834d-d2507ddc1406

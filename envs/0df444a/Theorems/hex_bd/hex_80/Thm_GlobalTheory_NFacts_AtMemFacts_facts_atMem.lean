@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_80.Thm_GlobalTheory_NFacts_AtMemFacts_facts_atMem
 -- name    : GlobalTheory.NFacts.AtMemFacts.facts_atMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T18:13:37.373967+00:00
 -- url     : https://prove2.me/theorems/bd805f99-3c05-5f9c-b6ed-d254a80d5117

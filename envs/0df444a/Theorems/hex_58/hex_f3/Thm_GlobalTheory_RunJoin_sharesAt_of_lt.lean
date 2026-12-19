@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f3.Thm_GlobalTheory_RunJoin_sharesAt_of_lt
 -- name    : GlobalTheory.RunJoin.sharesAt_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T06:06:13.230372+00:00
 -- url     : https://prove2.me/theorems/58f3a289-b961-5d43-b100-92bbf0f26161

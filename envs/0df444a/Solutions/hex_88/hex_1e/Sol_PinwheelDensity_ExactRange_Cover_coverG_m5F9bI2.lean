@@ -1,0 +1,2862 @@
+-- Prove2me | solution 1 for PinwheelDensity.ExactRange.Cover.coverG_m5F9bI2
+-- status  : ACCEPTED   (prove)
+-- author  : @N3thunt3r69
+-- created : 2026-12-19T02:27:39.299574+00:00
+-- url     : https://prove2.me/submissions/a58d78d2-33ef-4932-aa3b-0eb418ef7c6a
+
+import Mathlib
+import Definitions.hex_89.hex_4a.Def_PinwheelDensity_ExactRange_Schedulable
+import Definitions.hex_a9.hex_b1.Def_PinwheelDensity_ExactRange_CoverCheck
+
+open PinwheelDensity.ExactRange PinwheelDensity.ExactRange.Cover
+
+set_option maxRecDepth 65536
+set_option maxHeartbeats 4000000
+
+private abbrev unitD : ℕ := 24000
+
+private def pay (i a w p : ℕ) : ℕ :=
+  Nat.sub (Nat.add p a) (cond (Nat.beq (Nat.mod w 16) i) unitD 0)
+
+-- A digit is one day. The unpaid service must stay below one full task.
+private def scan (i a seed n : ℕ) : ℕ → ℕ → Bool :=
+  Nat.rec (motive := fun _ => ℕ → ℕ → Bool)
+    (fun _ p => Nat.ble p seed)
+    (fun _ next w p => Nat.blt p unitD &&
+      frc (Nat.div w 16) fun v => frc (pay i a w p) fun q => next v q) n
+
+private theorem force_nat {α : Sort*} (x : ℕ) (f : ℕ → α) : frc x f = f x := by
+  cases x <;> rfl
+
+private def credit (i a : ℕ) : ℕ → ℕ → ℕ → ℕ
+  | 0, _, p => p
+  | k+1, w, p => credit i a k (w / 16) (pay i a w p)
+
+private def digit (w k : ℕ) : ℕ := (w / 16^k) % 16
+
+private theorem scan_spec {i a seed n w p : ℕ} (h : scan i a seed n w p = true) :
+    credit i a n w p ≤ seed ∧ ∀ k < n, credit i a k w p < unitD ∧
+      credit i a k w p + a ≤ credit i a (k+1) w p + (if digit w k = i then unitD else 0) := by
+  induction n generalizing w p with
+  | zero =>
+    exact ⟨Nat.ble_eq.mp h, by simp⟩
+  | succ n ih =>
+    change (Nat.blt p unitD && frc (w / 16) (fun v =>
+      frc (pay i a w p) (fun q => scan i a seed n v q))) = true at h
+    rw [Bool.and_eq_true, force_nat, force_nat] at h
+    obtain ⟨he, hs⟩ := ih h.2
+    refine ⟨he, ?_⟩
+    rintro (_|k) hk
+    · refine ⟨Nat.blt_eq.mp h.1, ?_⟩
+      change p + a ≤ pay i a w p + (if digit w 0 = i then unitD else 0)
+      have hday : digit w 0 = w % 16 := by simp [digit]
+      rw [hday]
+      by_cases heq : w % 16 = i
+      · have hb : Nat.beq (Nat.mod w 16) i = true := Nat.beq_eq.mpr heq
+        rw [if_pos heq, pay, hb]
+        change p + a ≤ p + a - unitD + unitD
+        omega
+      · have hb : Nat.beq (Nat.mod w 16) i = false := by
+          apply Bool.eq_false_iff.mpr
+          exact fun hx => heq (Nat.beq_eq.mp hx)
+        rw [if_neg heq, pay, hb]
+        simp
+    · have hh := hs k (by omega)
+      simpa only [credit, digit, pow_succ', Nat.div_div_eq_div_mul] using hh
+
+private def cycle (w n t : ℕ) : Option ℕ := some (digit w (t % n))
+
+private theorem periodic_credit {i a seed n w : ℕ} (hn : 0 < n)
+    (h : scan i a seed n w seed = true) :
+    ∃ p : ℕ → ℕ, ∀ t, p t < unitD ∧
+      p t + a ≤ p (t+1) + (if cycle w n t = some i then unitD else 0) := by
+  obtain ⟨he, hs⟩ := scan_spec h
+  refine ⟨fun t => credit i a (t % n) w seed, ?_⟩
+  intro t
+  have ht := Nat.mod_lt t hn
+  refine ⟨(hs _ ht).1, ?_⟩
+  simp only [cycle, Option.some.injEq]
+  apply (hs _ ht).2.trans
+  apply Nat.add_le_add_right
+  rw [← Nat.mod_add_mod]
+  by_cases ht' : t % n + 1 < n
+  · rw [Nat.mod_eq_of_lt ht']
+  · rw [show t % n + 1 = n by omega, Nat.mod_self]
+    exact he
+
+private theorem count_credit {i a : ℕ} {s : ℕ → Option ℕ} {p : ℕ → ℕ}
+    (hp : ∀ t, p t < unitD ∧ p t + a ≤ p (t+1) + (if s t = some i then unitD else 0))
+    (t k : ℕ) : p t + k * a ≤ p (t+k) + cnt s i t k * unitD := by
+  induction k with
+  | zero => simp [cnt]
+  | succ k ih =>
+    have h := (hp (t+k)).2
+    rw [Nat.succ_mul, ← Nat.add_assoc, ← Nat.add_assoc t]
+    by_cases hh : s (t+k) = some i
+    · rw [if_pos hh] at h
+      have ce : cnt s i t (k+1) = cnt s i t k + 1 := by
+        simp [cnt, List.range_succ, hh]
+      rw [ce, Nat.succ_mul]
+      omega
+    · rw [if_neg hh] at h
+      have ce : cnt s i t (k+1) = cnt s i t k := by
+        simp [cnt, List.range_succ, hh]
+      rw [ce]
+      omega
+
+private theorem serves_density {i a seed n w : ℕ} (hn : 0 < n)
+    (h : scan i a seed n w seed = true) {d : ℚ} (hd : d * unitD ≤ (a : ℚ)) :
+    Serves (cycle w n) i (1/d) := by
+  obtain ⟨p, hp⟩ := periodic_credit hn h
+  intro t k
+  have hb := count_credit hp t k
+  have hk := (hp (t + k)).1
+  have hlt : k * a < (cnt (cycle w n) i t k + 1) * unitD := by
+    rw [Nat.succ_mul]
+    omega
+  have hq : (k : ℚ) * a < ((cnt (cycle w n) i t k : ℚ) + 1) * unitD := by
+    exact_mod_cast hlt
+  apply Nat.le_of_lt_succ
+  apply (Nat.floor_lt' (by omega : cnt (cycle w n) i t k + 1 ≠ 0)).mpr
+  rw [Nat.cast_add, Nat.cast_one, div_div_eq_mul_div, div_one]
+  apply lt_of_mul_lt_mul_right _ (by norm_num [unitD] : (0 : ℚ) ≤ unitD)
+  rw [mul_assoc]
+  exact (mul_le_mul_of_nonneg_left hd (Nat.cast_nonneg k)).trans_lt hq
+
+private structure Tile where
+  n : ℕ
+  w : ℕ
+  limits : List (ℕ × ℕ)
+
+private def checks (n w : ℕ) (xs : List (ℕ × ℕ)) : ℕ → Bool :=
+  List.rec (motive := fun _ => ℕ → Bool) (fun _ => true)
+    (fun a _ next i => scan i a.1 a.2 n w a.2 && next (Nat.add i 1)) xs
+
+private def fits (hi : List ℕ) : List (ℕ × ℕ) → Bool :=
+  List.rec (motive := fun _ => List (ℕ × ℕ) → Bool) (fun _ => true)
+    (fun x _ next xs => List.casesOn (motive := fun _ => Bool) xs false
+      (fun a tail => Nat.ble x a.1 && next tail)) hi
+
+private theorem fits_checks {n w : ℕ} {hi : List ℕ} {xs : List (ℕ × ℕ)} {i : ℕ}
+    (hc : checks n w xs i = true) (hf : fits hi xs = true) (j : ℕ) (hj : j < hi.length) :
+    ∃ a seed, hi.getD j 0 ≤ a ∧ scan (i+j) a seed n w seed = true := by
+  induction hi generalizing xs i j with
+  | nil => simp at hj
+  | cons x tail ih =>
+    cases xs with
+    | nil => exact Bool.noConfusion hf
+    | cons b bs =>
+      change (scan i b.1 b.2 n w b.2 && checks n w bs (i+1)) = true at hc
+      change (Nat.ble x b.1 && fits tail bs) = true at hf
+      rw [Bool.and_eq_true] at hc hf
+      cases j with
+      | zero => exact ⟨b.1, b.2, Nat.ble_eq.mp hf.1, hc.1⟩
+      | succ j =>
+        rw [List.getD_cons_succ, show i + j.succ = i + 1 + j by omega]
+        exact ih hc.2 hf.2 j (by simpa using hj)
+
+private inductive Book where
+  | word : Tile → Book
+  | join : Book → Book → Book
+
+private def Book.ok : Book → Bool
+  | .word b => Nat.blt 0 b.n && checks b.n b.w b.limits 0
+  | .join l r => l.ok && r.ok
+
+private def Book.pick : Book → ℕ → Tile
+  | .word b, _ => b
+  | .join l r, i => cond (Nat.beq (Nat.mod i 2) 0)
+      (l.pick (Nat.div i 2)) (r.pick (Nat.div i 2))
+
+private theorem Book.sound {b : Book} (hb : b.ok = true) (k : ℕ) :
+    0 < (b.pick k).n ∧ checks (b.pick k).n (b.pick k).w (b.pick k).limits 0 = true := by
+  induction b generalizing k with
+  | word t => simpa only [ok, pick, Bool.and_eq_true, Nat.blt_eq] using hb
+  | join l r ihl ihr =>
+    rw [ok, Bool.and_eq_true] at hb
+    rw [pick]
+    cases Nat.beq (Nat.mod k 2) 0
+    · exact ihr hb.2 _
+    · exact ihl hb.1 _
+
+private def value (d : List ℚ) (i : ℕ) : ℚ := d.getD i 0 * unitD
+
+private theorem value_eq (d : List ℚ) (i : ℕ) (hi : i < d.length) :
+    value d i = d[i] * unitD := by simp [value, List.getD_eq_getElem?_getD, hi]
+
+private def Upper (d : List ℚ) (hi : List ℕ) : Prop :=
+  hi.length = d.length ∧ ∀ i < d.length, value d i ≤ (hi.getD i 0 : ℕ)
+
+private theorem using_word {b : Book} (hb : b.ok = true) (k : ℕ) {d : List ℚ}
+    (pos : ∀ x ∈ d, 0 < x) {hi : List ℕ} (hh : Upper d hi)
+    (hf : fits hi (b.pick k).limits = true) : RatSchedulable (d.map fun x => 1 / x) := by
+  obtain ⟨hn, hc⟩ := Book.sound hb k
+  constructor
+  · intro a ha
+    obtain ⟨x, hx, rfl⟩ := List.mem_map.mp ha
+    exact one_div_pos.mpr (pos x hx)
+  refine ⟨cycle (b.pick k).w (b.pick k).n, ?_⟩
+  intro j hj
+  have hj' : j < d.length := by simpa using hj
+  obtain ⟨a, seed, ha, hs⟩ := fits_checks hc hf j (hh.1.symm ▸ hj')
+  rw [Nat.zero_add] at hs
+  rw [List.getElem_map]
+  apply serves_density hn hs
+  rw [← value_eq]
+  exact (hh.2 j hj').trans (Nat.cast_le.mpr ha)
+
+private def bump (i x : ℕ) (xs : List ℕ) : ℕ → List ℕ :=
+  List.rec (motive := fun _ => ℕ → List ℕ) (fun _ => [])
+    (fun y _ next k => Nat.max y (cond (Nat.ble k i) x 0) :: next (Nat.add k 1)) xs
+
+private def capAt (i x : ℕ) (xs : List ℕ) : ℕ → List ℕ :=
+  List.rec (motive := fun _ => ℕ → List ℕ) (fun _ => [])
+    (fun y _ next k => cond (Nat.ble i k) (Nat.min y x) y :: next (Nat.add k 1)) xs
+
+private theorem bump_bound (i x : ℕ) (xs : List ℕ) (k j : ℕ) :
+    (bump i x xs k).getD j 0 ≤ max (xs.getD j 0) (if k+j ≤ i then x else 0) := by
+  induction xs generalizing k j with
+  | nil => exact Nat.zero_le _
+  | cons y ys ih =>
+    change (Nat.max y (cond (Nat.ble k i) x 0) :: bump i x ys (k+1)).getD j 0 ≤ _
+    cases j with
+    | zero =>
+      rw [List.getD_cons_zero, List.getD_cons_zero, Nat.add_zero]
+      cases he : Nat.ble k i <;> simp [← Nat.ble_eq, he]
+    | succ j =>
+      rw [List.getD_cons_succ, List.getD_cons_succ, show k + j.succ = k + 1 + j by omega]
+      exact ih _ _
+
+private theorem cap_length (i x : ℕ) (xs : List ℕ) (k : ℕ) :
+    (capAt i x xs k).length = xs.length := by
+  induction xs generalizing k with
+  | nil => rfl
+  | cons y ys ih =>
+    exact congrArg Nat.succ (ih (k+1))
+
+private theorem cap_bound (i x : ℕ) (xs : List ℕ) (k j : ℕ) (hj : j < xs.length) :
+    (capAt i x xs k).getD j 0 =
+      if i ≤ k+j then min (xs.getD j 0) x else xs.getD j 0 := by
+  induction xs generalizing k j with
+  | nil => simp at hj
+  | cons y ys ih =>
+    change (cond (Nat.ble i k) (Nat.min y x) y :: capAt i x ys (k+1)).getD j 0 = _
+    cases j with
+    | zero =>
+      rw [List.getD_cons_zero, List.getD_cons_zero, Nat.add_zero]
+      cases he : Nat.ble i k <;> simp [← Nat.ble_eq, he]
+    | succ j =>
+      rw [List.getD_cons_succ, List.getD_cons_succ, show k + j.succ = k + 1 + j by omega]
+      exact ih _ _ (by simpa using hj)
+
+private def Falling (d : List ℚ) : Prop :=
+  ∀ i j, i ≤ j → j < d.length → value d j ≤ value d i
+
+private theorem falling_of_pairwise {d : List ℚ} (hs : d.Pairwise (· ≥ ·)) : Falling d := by
+  intro i j hij hj
+  rcases hij.eq_or_lt with rfl | h
+  · exact le_rfl
+  have hi : i < d.length := h.trans hj
+  rw [value_eq _ _ hj, value_eq _ _ hi]
+  exact mul_le_mul_of_nonneg_right (List.pairwise_iff_getElem.mp hs i j hi hj h)
+    (Nat.cast_nonneg _)
+
+private def Lower (d : List ℚ) (lo : List ℕ) : Prop :=
+  ∀ j < 9, (lo.getD j 0 : ℕ) < value d j
+
+private theorem raised {d : List ℚ} (len : d.length = 9) (ord : Falling d)
+    {lo : List ℕ} (hl : Lower d lo) (i x : ℕ) (hi : i < 9) (hx : (x : ℚ) < value d i) :
+    Lower d (bump i x lo 0) := by
+  intro j hj
+  apply lt_of_le_of_lt (Nat.cast_le.mpr (bump_bound i x lo 0 j))
+  rw [Nat.cast_max, Nat.zero_add]
+  apply max_lt (hl j hj)
+  split
+  · next h => exact hx.trans_le (ord _ _ h (by omega))
+  · exact lt_of_le_of_lt (Nat.cast_le.mpr (Nat.zero_le _)) (hl j hj)
+
+private theorem capped {d : List ℚ} (ord : Falling d) {hi : List ℕ} (hu : Upper d hi)
+    (i x : ℕ) (hx : value d i ≤ x) : Upper d (capAt i x hi 0) := by
+  refine ⟨(cap_length _ _ _ _).trans hu.1, ?_⟩
+  intro j hj
+  rw [cap_bound _ _ _ _ _ (by rw [hu.1]; exact hj), Nat.zero_add]
+  split
+  · next h =>
+      rw [Nat.cast_min]
+      exact le_min (hu.2 j hj) ((ord i j h hj).trans hx)
+  · exact hu.2 j hj
+
+private theorem take_strict {k : ℕ} (hk : 0 < k) {d : List ℚ} {lo : List ℕ}
+    (h : ∀ j < k, (lo.getD j 0 : ℕ) < value d j) :
+    ((lo.take k).sum : ℚ) < (d.take k).sum * unitD := by
+  induction k generalizing d lo with
+  | zero => omega
+  | succ k ih =>
+    have hh := h 0 (by omega)
+    have ht : ∀ j < k, (lo.tail.getD j 0 : ℕ) < value d.tail j := by
+      intro j hj
+      have := h (j+1) (by omega)
+      cases d <;> cases lo <;> exact this
+    have ht' : ((lo.tail.take k).sum : ℚ) ≤ (d.tail.take k).sum * unitD := by
+      by_cases hk' : 0 < k
+      · exact (ih hk' ht).le
+      · simp [show k = 0 by omega]
+    have hs {R : Type} [AddMonoid R] (ys : List R) :
+        (ys.take (k+1)).sum = ys.getD 0 0 + (ys.tail.take k).sum := by
+      cases ys <;> simp
+    rw [hs, hs, Nat.cast_add, add_mul]
+    exact add_lt_add_of_lt_of_le hh ht'
+
+private def unpack (s : ℕ) : ℕ → List (ℕ × ℕ) :=
+  Nat.rec (motive := fun _ => ℕ → List (ℕ × ℕ)) (fun _ => [])
+    (fun _ next n => frc (Nat.mod n 4096) fun a =>
+      frc (Nat.mod (Nat.div n 4096) unitD) fun p =>
+        frc (Nat.div n 98304000) fun r => (a,p) :: next r) s
+
+private def W (n w s : ℕ) : Book := .word ⟨n,w,unpack 9 s⟩
+
+private def J (x y : Book) : Book := .join x y
+
+private theorem joint {a b : Book} (h : a.ok = true) (k : b.ok = true) : (J a b).ok = true := by
+  rw [J, Book.ok, Bool.and_eq_true]
+  exact ⟨h, k⟩
+
+private def Certified (lo hi : List ℕ) : Prop :=
+  ∀ ⦃d : List ℚ⦄, d.length = 9 → Falling d → (∀ x ∈ d, 0 < x) →
+    (d.take 8).sum * unitD ≤ 20800 → 2 * value d 0 + value d 1 + 2 * ((d.tail.tail.take 7).sum * unitD) ≤ 41600 →
+    Lower d lo → Upper d hi → RatSchedulable (d.map fun x => 1 / x)
+
+private def excluded (lo : List ℕ) : Bool :=
+  Nat.ble 20800 (lo.take 8).sum ||
+  Nat.ble 41600 (Nat.add (Nat.add (Nat.mul 2 (lo.getD 0 0)) (lo.getD 1 0)) (Nat.mul 2 (lo.tail.tail.take 7).sum))
+
+private theorem excluded_sound {lo hi : List ℕ} (hc : excluded lo = true) : Certified lo hi := by
+  intro d _ _ _ pot fold hl _
+  rcases Bool.or_eq_true_iff.mp hc with hc | hc
+  · have ht := take_strict (d := d) (lo := lo) (k := 8) (by decide)
+      (fun j hj => hl j (by omega))
+    have h' : (20800 : ℚ) ≤ (lo.take 8).sum := by exact_mod_cast Nat.ble_eq.mp hc
+    exact False.elim ((not_lt_of_ge (pot.trans h')) ht)
+  · have htail : ∀ j < 7, (lo.tail.tail.getD j 0 : ℕ) < value d.tail.tail j := by
+      intro j hj
+      have h := hl (j+2) (by omega)
+      have hn {α : Type} [Zero α] (ys : List α) : ys.tail.tail.getD j 0 = ys.getD (j+2) 0 := by
+        cases ys with
+        | nil => rfl
+        | cons x xs => cases xs <;> rfl
+      unfold value at h ⊢
+      rw [hn, hn]
+      exact h
+    have ht := take_strict (by decide : 0 < 7) htail
+    have h0 := hl 0 (by decide)
+    have h1 := hl 1 (by decide)
+    have cn : 41600 ≤ 2 * lo.getD 0 0 + lo.getD 1 0 + 2 * (lo.tail.tail.take 7).sum := Nat.ble_eq.mp hc
+    have h' : (41600 : ℚ) ≤ 2 * (lo.getD 0 0 : ℚ) + (lo.getD 1 0 : ℚ) + 2 * ((lo.tail.tail.take 7).sum : ℚ) := by
+      exact_mod_cast cn
+    linarith
+
+private theorem divideBox (i x : ℕ) {lo hi : List ℕ}
+    (hA : Certified lo (capAt (i % 9) x hi 0))
+    (hB : Certified (bump (i % 9) x lo 0) hi) : Certified lo hi := by
+  intro d len ord pos pot bal hl hu
+  rcases le_or_gt (value d (i % 9)) (x : ℚ) with hx | hx
+  · exact hA len ord pos pot bal hl (capped ord hu _ x hx)
+  · exact hB len ord pos pot bal (raised len ord hl _ x (Nat.mod_lt _ (by decide)) hx) hu
+
+-- Prefix code read from the low end. An even token splits a box.
+-- Odd tokens close a box either by the potential or by a schedule.
+private def parseCuts (b : Book) (depth : ℕ) : ℕ → List ℕ → List ℕ → ℕ :=
+  Nat.rec (motive := fun _ => ℕ → List ℕ → List ℕ → ℕ) (fun _ _ _ => 0)
+    (fun _ recCut c lo hi =>
+      cond (Nat.beq (Nat.mod c 2) 0)
+        (frc (Nat.mod (Nat.div c 2) 9) fun i =>
+          frc (Nat.mul 2 (Nat.mod (Nat.div c 18) 2048)) fun x =>
+            frc (Nat.div c 36864) fun next =>
+              frc (recCut next lo (capAt i x hi 0)) fun rem =>
+                cond (Nat.beq rem 0) 0 (recCut rem (bump i x lo 0) hi))
+        (cond (Nat.beq (Nat.mod c 4) 1)
+          (cond (excluded lo) (Nat.div c 4) 0)
+          (frc (Nat.mod (Nat.div c 4) 2048) fun k =>
+            cond (fits hi (b.pick k).limits) (Nat.div c 8192) 0))) depth
+
+private theorem parse_sound {b : Book} (hb : b.ok = true) {lo hi : List ℕ} (depth code : ℕ)
+    (h : 0 < parseCuts b depth code lo hi) : Certified lo hi := by
+  induction depth generalizing code lo hi with
+  | zero => exact False.elim ((Nat.lt_irrefl 0) h)
+  | succ n ih =>
+    change 0 < cond (Nat.beq (Nat.mod code 2) 0)
+      (frc (Nat.mod (Nat.div code 2) 9) (fun i =>
+        frc (Nat.mul 2 (Nat.mod (Nat.div code 18) 2048)) (fun x =>
+          frc (Nat.div code 36864) (fun next =>
+            frc (parseCuts b n next lo (capAt i x hi 0)) (fun rem =>
+              cond (Nat.beq rem 0) 0 (parseCuts b n rem (bump i x lo 0) hi))))))
+      (cond (Nat.beq (Nat.mod code 4) 1)
+        (cond (excluded lo) (Nat.div code 4) 0)
+        (frc (Nat.mod (Nat.div code 4) 2048) (fun k =>
+          cond (fits hi (b.pick k).limits) (Nat.div code 8192) 0))) at h
+    cases ht : Nat.beq (Nat.mod code 2) 0 <;> rw [ht] at h <;> simp only [cond_false, cond_true, force_nat] at h
+    · cases hu : Nat.beq (Nat.mod code 4) 1 <;> rw [hu] at h <;> simp only [cond_false, cond_true] at h
+      · let k := Nat.mod (Nat.div code 4) 2048
+        have hf : fits hi (b.pick k).limits = true := by
+          cases hk : fits hi (b.pick k).limits
+          · change 0 < cond (fits hi (b.pick k).limits) _ _ at h
+            rw [hk] at h
+            exact False.elim ((Nat.lt_irrefl 0) h)
+          · rfl
+        intro d _ _ pos _ _ _ hu
+        exact using_word hb k pos hu hf
+      · have hc : excluded lo = true := by
+          cases he : excluded lo
+          · rw [he] at h
+            exact False.elim ((Nat.lt_irrefl 0) h)
+          · rfl
+        exact excluded_sound hc
+    · let i := code / 2
+      let x := Nat.mul 2 (Nat.mod (Nat.div code 18) 2048)
+      let rem := parseCuts b n (code / 36864) lo (capAt (i%9) x hi 0)
+      change 0 < cond (Nat.beq rem 0) 0 (parseCuts b n rem (bump (i%9) x lo 0) hi) at h
+      cases he : Nat.beq rem 0 with
+      | true => rw [he] at h; exact False.elim ((Nat.lt_irrefl 0) h)
+      | false =>
+        rw [he] at h
+        have hr : 0 < rem := Nat.pos_of_ne_zero (fun hz => Bool.noConfusion (he.symm.trans (Nat.beq_eq.mpr hz)))
+        exact divideBox i x (ih _ hr) (ih rem h)
+
+private def startLo : List ℕ := 2880 :: List.replicate 8 0
+private def startHi : List ℕ := List.replicate 9 3120
+
+private theorem finish (tree_pass : Certified startLo startHi) :
+    Covered (fun r : List ℚ => (r.map fun x => 1 / x).sum ≤ ((13 : ℕ) : ℚ) / ((15 : ℕ) : ℚ) + (r.map fun x => 1 / x).getD 1 0 / 2 → RatSchedulable r)
+    ⟨9, 13, 15, true⟩
+    [(⟨3, 25, true⟩, ⟨13, 100, false⟩), (⟨0, 1, true⟩, ⟨1, 5, false⟩), (⟨0, 1, true⟩, ⟨1, 5, false⟩), (⟨0, 1, true⟩, ⟨1, 5, false⟩), (⟨0, 1, true⟩, ⟨1, 5, false⟩), (⟨0, 1, true⟩, ⟨1, 5, false⟩), (⟨0, 1, true⟩, ⟨1, 5, false⟩), (⟨0, 1, true⟩, ⟨1, 5, false⟩), (⟨0, 1, true⟩, ⟨1, 5, false⟩)] := by
+  intro d h hr hfold
+  obtain ⟨len, hs, pos, pot⟩ := h
+  change d.length = 9 at len
+  change (d.take 8).sum ≤ ((13 : ℕ) : ℚ) / ((15 : ℕ) : ℚ) at pot
+  have ord := falling_of_pairwise hs
+  have px : (d.take 8).sum * unitD ≤ 20800 := by
+    norm_num [unitD] at pot ⊢
+    linarith
+  have inv : (d.map fun x => 1 / x).map (fun x => 1 / x) = d := by
+    simp [List.map_map]
+  rw [inv] at hfold
+  have fold : 2 * value d 0 + value d 1 + 2 * ((d.tail.tail.take 7).sum * unitD) ≤ 41600 := by
+    cases d with
+    | nil => simp at len
+    | cons x xs =>
+      cases xs with
+      | nil => simp at len
+      | cons y ys =>
+        have hy : ys.length = 7 := by simpa using len
+        simp only [List.sum_cons, List.getD_cons_succ, List.getD_cons_zero] at hfold
+        simp only [value, List.getD_cons_succ, List.getD_cons_zero, List.tail_cons, ← hy, List.take_length]
+        norm_num [unitD] at hfold ⊢
+        linarith
+  have hroot : (2880 : ℚ) < value d 0 ∧ value d 0 ≤ 3120 := by
+    cases hr with
+    | cons hx _ =>
+      simp [QB.Lo, QB.Up] at hx
+      simp only [value, List.getD_cons_zero, unitD]
+      norm_num
+      constructor <;> linarith
+  apply tree_pass len ord pos px fold
+  · intro i hi
+    change (((2880 :: List.replicate 8 0 : List ℕ).getD i 0 : ℕ) : ℚ) < value d i
+    cases i with
+    | zero => exact hroot.1
+    | succ i =>
+      rw [List.getD_cons_succ]
+      have hi8 : i < 8 := by omega
+      have hi' : i+1 < d.length := by omega
+      rw [List.getD_eq_getElem?_getD, List.getElem?_replicate_of_lt hi8, value_eq _ _ hi']
+      exact mul_pos (pos _ (List.getElem_mem hi')) (by norm_num [unitD])
+  · constructor
+    · simp [startHi, len]
+    intro i hi
+    have hi' : i < 9 := by omega
+    rw [startHi, List.getD_eq_getElem?_getD, List.getElem?_replicate_of_lt hi']
+    exact (ord 0 i (by omega) hi).trans hroot.2
+
+private def part0 : Book :=
+  (J (J (J (J (J (W 46 810519852810248343923756634226463816643843992290935585 93184371016772256406916023638253606231789182115851252286090633543683120)
+  (W 38 545008915970191209254243566393226902378972210 90254494603980240367107409009526868680652693594182385726747094594686000))
+  (J (W 69 19014684467529027849909973791889868140774149429442114225880045918778144101137535043 135548531608159047497633662099231718330023316311781070913336867617180720)
+  (W 84 27617114118887033293569017898243769730280406262757978101131055223262499824183744180908452206315181316 163195650865716729984630656066383344680203743522728787907908010055765040)))
+  (J (J (W 23 1305797794371264889868129797 185912787333000998303259104341729513560295802459066890062964984458120240)
+  (W 69 39933456785667042374510992946542962482809715063276227667783620885277292197534179590 272069967902051143053329462174128272481214163446436706891323872459492400))
+  (J (W 23 1958696248544566752837837063 409448719497035335204830639982896518963462672593309534563461321276132400)
+  (W 74 50354357837159544790264558797131697592756696948410141390666530328241508319111580479586839 415812184262444078967305860257736241483393940970157590070379364853025840))))
+  (J (J (J (W 49 2065050097332411793698127017864817916439840314344142496279 299220093582300643188881788821240788569368897211749358664848407724035120)
+  (W 45 139937703186872729241394021018688299102789319517274920 800175145870400612999828884790179401110135718104482413699938954814753840))
+  (J (W 45 774596531124398411725300172602943849655448874859693106 18597560579674184221756146484206834182974406559943658927830456077360)
+  (W 61 14184851598079363255521862471875461814881592686636684406617195907784119602 20583849987921123600981358311099501571933089295997331355949150702640)))
+  (J (J (W 53 546397825986201736950047438596886740907211709558041692535457831 637862252255434130793872874539346200258372210081298314410246581822753840)
+  (W 72 45447952478868525610397114403966390319790139332573012544271891621220947129406105846568 785890041596395776476833248199910908780358371657456318092776079409155000))
+  (J (W 72 43376396801188459695092122983378498124241679583418050510291004911628814205310399415079 407959249204144246857984312489659833749138936859770864656028303409155000)
+  (W 48 983036149324899850505291125559064285438675297883269779523 125046991512378994342892762774274835713795944848791093012389462077443000)))))
+  (J (J (J (J (W 71 15704038813834642083220448585603324844070329443740682053044892360838745763015759781938 20636860981343680218387749024270247254377416834750605784790450146230)
+  (W 55 219353517186989344132000643044679774725124934911222052338596409444 387954309328783258562743953187323265265764519735922715158389411940625390))
+  (J (W 40 320575130469908055632087711101989012219525207300 85752489371987099422877544436697284640825311370822562158852997193731000)
+  (W 56 13737238108184403733987287601879686340809969058096602368035308781621 18682928214046489803612238360098493820761051130266075581620821904310)))
+  (J (J (W 70 982362277112946333085968486337077706492168819539119471641503067664791303696628974898 20932300138764651119329529086750053921289849659787827574486462360502)
+  (W 59 55753824259038902076821698126873310942617328977836818521383755736692517 84966602807430637746886892486815413533911709756996565126349750900165680))
+  (J (W 45 769014775581444256082647582482562318680135320555832097 18595248091353882866752175684847380890377553141638793504170652142640)
+  (W 46 12643987145911709299353073185818894758503139036969263413 18196949047653750382494232929138358236887860519199851622876409695280))))
+  (J (J (J (W 74 11097072544966177312138941901254344893566063323098481905167143492346702751706900186268455 453539545948493533161283537948386272360911116410222702143237041726753840)
+  (W 60 893355252107910282208538051386819168001146324182810582080292218464325698 20932300138755779593278646021527586216946329398646655301318132698160))
+  (J (W 70 154623213022742267838514251133895088389981166679878149051089407575695542842599932503 486975759862963695910408627712865873115136894344780920222816444530445324)
+  (W 62 34481295190429095902679302710750199458733607810251183249087565198673708882 160623393928571480794684172348659405074047695333016049142927321061460996)))
+  (J (J (W 76 4115389607171047018541670688835655778021058819860677422910256953928151756501289695209146486 598927283974910072727903024389454079764036864813818128034670817259916312)
+  (W 39 14305058671519280754041415097537647458123141187 130762079706157697837417229279563989026890250622624152159758919860177924))
+  (J (W 67 59886800695255035222241194716453256222394470652246955509428534919773580929615990 598927283974910072727903038903734312439331059992133617184810167972334640)
+  (W 52 8487118166345632442779166670384447074629414259654046186042150 277576029651349716120807699347049198655114795137971255666125127024643120))))))
+private theorem part0_ok : part0.ok = true := by decide +kernel
+
+private def part1 : Book :=
+  (J (J (J (J (J (W 54 9179082791886327264167031427967471017525884683776199483757560887 412673943937210086703451150471104928326294591526772843842434804334472230)
+  (W 44 2299353484386378897382630231108415676417332989149495 466541572289025103132383380335425059407841548951279466178600314142723120))
+  (J (W 54 9616445738639579058337090196329738772226490033634943123523371816 824753060221745549755129772640081983232983908568482413699938953838472230)
+  (W 54 52846293026189797837472880960624205982999174884326187027816334113 19380143930584917840543144715870026488925771833359154085307036101670)))
+  (J (J (W 62 34246661366972024314031087883168957977255826604388754759611117008061596805 744166778849152788781805322993070078493303541879726080866275065710119960)
+  (W 57 7313655616787104642303714519576170862510039054337633935965083023201 409457819429804143713635796390962484520052193384171821595400037797727280))
+  (J (W 58 593376901335384556982392223110022815846422951890236925848382313891124 559845100632218494612600619085594722513904700536682245593049409024822320)
+  (W 59 29830345230390191294945683522204330238875564154829982998430927925941763 355160399486607172796998218237952231410888865257969694709665587932040240))))
+  (J (J (J (W 47 34016098502062639746485689836127219656849200445229723780 747454098514667484852290860365095379895252412186654218434801598332136438)
+  (W 60 168314346278145454632862727867210325397676861796322938339777770538811509 101894399917116793140886112925266487425015222929787056480031680821660720))
+  (J (W 58 2170954582089815898838802803926216924438180760544009967077241727165459 142760469245932800779831009898787526211152204576079287918474370240678960)
+  (W 63 660837119219448889388228456594622224486911852916044579059803371228380791592 857260219088689290781326124810229700973719929048482413699938947545967590)))
+  (J (J (W 39 46752325854765030018045331888077964147387933972 16101767714854493136372033869596562513689494632380668405531899366404)
+  (W 63 2302232842386547101672472579383545964861912691150721769497558742528711459382 389383165472251841501966511665051221734263913346493930201482278315297840))
+  (J (W 48 124564332647554881005193351494007303837425457131995465510 285789302604509176044932812028987720510525588051012366520853757955935280)
+  (W 61 14929375875137260279939439650225423648968759936848678510786346903245493344 22235280200189559036952093367274448269511465726338619673053613354191920)))))
+  (J (J (J (J (W 53 1802100395614413294000993826531334067245358394094722042904523344 435817864944383377237425064803828326910471773839557796142787951418739760)
+  (W 60 126550879952542983313570362767281263455288019984076619635993703124258883 427389237571835205083976031731071400200857221468507722202437713978985520))
+  (J (W 53 1340920784315697426685999735095496333171145382984326871595188486 623001656764812416983398420745153710653801252178403592334429561493589040)
+  (W 63 176832716956135011375761005969614620295876785731382600131242052050098411555 651576436301999887585094504577604860090000360931337069393857977581571120)))
+  (J (J (W 58 1327820216278006271910693046706499777061141170326999422428397105972594 389810747242451530548289132478050155672022147270536911731525431112830000)
+  (W 76 16582946235037915521959943790165687974317318555862008166106195934084605611379433265744077109 19277906846554704316302510157573868368394015726891390996235527457840))
+  (J (W 59 36397635681692749772421881232681901086878147479881511483479001686018098 667009233666319589796637680693736009167403177466560634462255956481805360)
+  (W 50 415476790129318007152455898379750809299546174362872716494357 582991330945391176193326236576559693201345348987337098346202472162593840))))
+  (J (J (J (W 68 986551853331912127777246301623578918923377125870228108254574346476889478508512101 257001257179420734615454339132068783453437958379258516150681990649613360)
+  (W 60 795467351565512438921684736416834892586238395646993859000525632108369184 353445765121279475666199987931690769866840635259434382942726324313459760))
+  (J (W 52 157512668715843575302071211978661668235992452454803791476654913 593421358414529571019649234446082152176492077161009265700841186223066160)
+  (W 49 51862756517449639937233631507994948915245033517300243891733 45454682893102034802570617341661345937638147888698381246429673277361200)))
+  (J (J (W 38 2903403601297586875391135260098874929256157254 16521602687208605396948978088700850410649423305903980763710818552880)
+  (W 57 188861201546369264531577271922574338902268509064382004425854345619011 270497746956498941953780584444260877510423228230538677738996508344650800))
+  (J (W 56 12225019221541515565381437696526630471730244879212438863810521490208 550911639452258844644542786376098728235650330989494254106092798019832880)
+  (W 56 8860666063635334436980598045145052952889368182787085189651094406768 612281151979505607811986572329877784137969493982998751163427543202532400))))))
+private theorem part1_ok : part1.ok = true := by decide +kernel
+
+private def part2 : Book :=
+  (J (J (J (J (J (W 59 42734921355281277726822105740092288119316104737576610299211691287998596 782957623347108228064765001711749443391583143755317895439475010553777200)
+  (W 46 2131956786224486208237377297633233754907992985494038352 296644830830634382218733461102170010825017313846857035227120134146624560))
+  (J (W 53 3353807602191386991546316575438199240516826204303748006999573763 19746627750891236333076199449176667278104757255214281074212940680240)
+  (W 55 844999464225227662313584913937171113234151983546816856064376706339 19015882449536848994470477145658990141864810291708261420829332335598)))
+  (J (J (W 55 153088772527566061243369486055739947567596882026060222543840880133 480683469091859760410548637367150360748320473821206005479950903294446574)
+  (W 61 5577231773387168514323270973670437299711808682000922346996381824014442580 181485712854584271008809243519725029241980094979319153967164998359125040))
+  (J (W 72 252723875664886662068612216267752817631324239032671245422278529532001799478302370522115 20340418901447319578156593001386601401756699309114459206538370960310)
+  (W 70 494856775115731943226504562250866106372515330492132993289238440348120933007896347223 489547113520898587740328576196700217385859980789584525473619654066146230))))
+  (J (J (J (W 62 117503715010331601430444783784956160265824096525930064288640986338966050309 193130584871591868962115903617697594312761624387716687936452420777348120)
+  (W 52 4049941674845182957631232440652013126161422831309788617597255 212633872863704171076388547677468051002268130084249458187961833623391280))
+  (J (W 53 1447979515777072394014162477326129534522519897710046684971799136 138904590917056961333095318469191611021671864289606219634680242789747760)
+  (W 54 13761857089021219757014770862295101920471244711966369303045230723 778747315844754891068462131773035755970905803068765190936619952763210790)))
+  (J (J (W 70 266292199679180674682911066493171094916045779119102064454605571064845767626334818376 856620146898211751488982397398057624897296508270400843707197561174821900)
+  (W 60 341640578172234851852320591143386444316416479842857161797630433921482853 256286827544422885892643714876277256012060118753926310619248981492698160))
+  (J (W 53 1856147617928586800143937611199507948407782832572092913817835296 138904593350234036689558315588332890978203552547652626816258573675400240)
+  (W 72 159454420830367360139068076421647634958287713849183110384113485860576407445767159116550 329515064457268360990675134658166209977994078939469835761398666370894774)))))
+  (J (J (J (J (W 64 44470271997271594417025257508002785867735692460519171847395415986933187482375 401886300531001894625860539963730017222200776569944382664023804628937654)
+  (W 64 58916070619147143811140516377317734174778309258168344664796192644475101737014 16348879098038625585112154317886329745901869894082789690548821904310))
+  (J (W 71 8074793810046056484145074641442844882167186577081869473646248649776671304520983343205 227209035865310612232426581472205678579562857483787381354581172821969846)
+  (W 57 220768401355927189964099234812451086805172084166831014296466640611094 18355991475559508208168114198374233073364804148356500674350250158978)))
+  (J (J (W 49 14545717441098903734878573911771663322235429417023782138887 344657817515719995877508349652346394686257139779221456648798203296050042)
+  (W 48 2829208642239892310970165305266457599790109039015661736968 785890040627616095087858354713792576931039997608090493990635769581448118))
+  (J (W 60 780876343444338575699902054936091197283416507446178383959955594233087491 545128824260052499641320700720677405078962048497128212829434242738097200)
+  (W 60 375068510806481253782505504889589264092687732308190427760067503790846018 283788881801379772779467051780178852039706297694987547814313970956700720))))
+  (J (J (J (W 52 87006938136489099752633954445235064161812601196497752821334388 593492803891876312457063301614835430139966638762763015712264144082701360)
+  (W 62 178682412002554407514536632590942505016741180881477334843670099806498403336 857188779368668348231438703581414500562341785884081385296183140958571544))
+  (J (W 51 5630617384083983759101665907363297754067276348926279990388550 165267831027492991284855285286150965832725422540689875934539827221957680)
+  (W 58 873171091099064271687062943317364924470489163276940209742190876315959 569274966567926874512769423463183881209734156179491546920807682617838640)))
+  (J (J (W 58 3080318801629034585655511275080710631166605574574215199970179565060869 570132274272971617714612827054207670450558406895803247289230335478008880)
+  (W 60 140256596312355406657934407957299283106378029595472616575627859744416519 427389239937417319649972407802815801139715821160427880994155059030920240))
+  (J (W 59 15992937066218543068704106223652822999996256470462502190663762531532920 783389526426755135144849227334085502610292937842145481519098445232540720)
+  (W 61 13253619637926096470542886068039773007461160236371618500358919939697152866 111325283583650548685420544677983048638709657830108452007730155185114160))))))
+private theorem part2_ok : part2.ok = true := by decide +kernel
+
+private def part3 : Book :=
+  (J (J (J (J (J (W 59 8802635356796003098465995457077493311561974659037119625564802930331763 205558140208210386569129959555378211725980384241031196095924319156636720)
+  (W 64 16001368191600554764784589227806427900625034607146051638020804741375133239317 654219563858781359514182007054519585851292037833101281989163140359457840))
+  (J (W 45 33021733550957214377704963046030213673279627597194097 152334998841006101586156741839824333870835130281298847099085759450975280)
+  (W 63 143359786135920973834620793627157658950203889525879959475672960601128380020 329725383016187773817683051950266745094492019363998656610127571910659120)))
+  (J (J (W 46 12475622156326692935763904650054327573827447384328659253 18196306560737133573874954595451517379476887405865603174155523525680)
+  (W 46 2025033839687613405097351008060630319114303945733988408 712875317895698848750632996102808234880181615460287053624416126961912880))
+  (J (W 55 160083872330611255230873207349127960310959236761691730687466677808 77891846097215092746666302857424315159643522617824360866564663294692400)
+  (W 54 21835112794096983863917373799395703530810523604779977042873615986 474968317087461321382597669402908827235244340006749886848366892147510310))))
+  (J (J (J (W 61 256022204589288142967006534707153639189230002655379035778671898855281719 307435807640022989521961775770556841374579857738149696945575141908155440)
+  (W 63 1815477769479806729557735154332078092498916583957374083451519403404029863281 197841672139069850450636108157130467435482462364262889604683654058150960))
+  (J (W 60 712613966286830302678398008962990162850176954033751233324220128997419057 639789164262996886160915244067079441490447485573613158949038055790021680)
+  (W 53 3349363947559643041056684357519735389904219365127123289073213489 15318794853052827769521622384370863084517619609134549372402529733680)))
+  (J (J (W 60 154087917369365503329694549485669912777149203664951839539062478822670402 650004812545082722928458251544434391661926906139223936154888077183224880)
+  (W 43 1974508026598674874362665944519983716533158616958497 497900614062026546546531151038080564247298084952362556321498012427553840))
+  (J (W 45 671991707783768498711801076577465082067144613233366565 400094549878383315546844882966445108891703466687347936064432538927434800)
+  (W 65 745511078731818490460578671479866493630772360844371622672235231192002244661570 387954304517627806924590311430554426403285447305637309946315073749650480)))))
+  (J (J (J (J (W 61 14261282745307357076368559493436837414762381001794082945098950113416857347 40170871062168081312757034060189902151846660029886496654468215028452400)
+  (W 58 1412043695828629245970277484264125697480682164605173057689506057159959 439249277948701743123967999400362926511247000990297897160225829983685680))
+  (J (W 59 17041023042290352300726897941088050370250273589508983884966111259858180 172623922725951590494030612999714586770193921345295029924304291179400240)
+  (W 64 9244711298196661154925019742828973572676213851097926190027171168071875330854 545128825009317995520948902535729924390717843456163241214973549057477680)))
+  (J (J (W 52 208010751042998810648397116314985622700114878200884803227747651 20112948090607383273161833300027235784929096979714638394815989681200)
+  (W 50 302266481278573805606353357026261744999343152998303423418696 856692828252924545327555442634427689785176846449793238733116942594542640))
+  (J (W 49 21977736327309522178799129076669499855036593458210561861143 103895153487733046927342475909088564530350626223718442526175783248858160)
+  (W 57 91005248616883117183409282816525746540591544016283616725391390147607 356875035299598038443272765730531335085551414210146034328171784135642160))))
+  (J (J (J (W 64 9703541501081704691224777271763712665921010305705007750176053677312565321827 395667233316993826398369717340481628472290683306121563137746790369201200)
+  (W 61 9615211416151307967089396575104305282927046179062925066805078280560074804 336584947453398143906281968072841250224942873408518964335069621258488880))
+  (J (W 57 31174579387042520389179415068336271989407724307089258939427100575587 222777359214776549359733470377608019970203222892032559635109628064894000)
+  (W 54 46181945584005148165822979728435165893812812385760660294880925266 317222247192921294320354670259318747505568880522073860048061382351875110)))
+  (J (J (W 58 1483048959874897432404198862052819648232174166756388754331162068256065 472681072891593501540618890261134309220847225507960584925500847715126320)
+  (W 43 780466571190916409264871758457439995428849995249027 737091659368085987901884382940027924950863280664711438709360271398341680))
+  (J (W 51 12875275216827914118259963680126014875064739657832218470012692 49955050844714106284491125278200799866954574654411589877126467760622640)
+  (J (W 57 83198416104455494922829877854007493683384715286744143029002744123911 538194450063204654317041601415106819586493995018123057444881869030362160)
+  (W 42 35259959559870700538761673451002873563921654154326 61241572182933163176724814461407749284814524155265901586414781113633840)))))))
+private theorem part3_ok : part3.ok = true := by decide +kernel
+
+private def part4 : Book :=
+  (J (J (J (J (J (W 59 1029963682456794167990730716697599215645490005020960698238449244205396 580845479790082229527138265100754046597720184712016611946268021227523120)
+  (W 49 52601408056220079412530370331219822616746383823198508876658 17082816286324264233399073981536188981870689809708310770254071729200))
+  (J (W 63 2802820114472217469267636700913974693284926591296061364849219523651917992001 427173999782118451943614715052375549904605149107934763760583502854556720)
+  (W 55 29654937706210567639265484782320706127260034030025928588539287331 169192154234305875249628670377231384782328995375688302693304955633667120)))
+  (J (J (W 53 3302691619613482512501640141108781402093296574374820153768879635 47882572547517735020755277979384382000368023046614647312755731808586800)
+  (W 56 679802792647625239757715721023231003980954902728196740692647814419 244921428640244313245298785923335459565765859388826497688793938726751280))
+  (J (W 59 55815530735809653487353807874836934632898394279487001434665985548689475 14185679986593388220431882084617894498270132800958208096280110697520)
+  (W 60 255958059163064832190568063901190931880067566571204926937741862677000308 627926149425271114980181742849564120360891006196667063323981507581709360))))
+  (J (J (J (W 59 9139675433021205830862747062812846549663964837628350361677738139852916 348512964246076424851005582580354238683943527496638607260552436159941680)
+  (W 38 2923414141230398516108400353215179216595068164 11008737779372582631529958750113709332130254507944347901721389960240))
+  (J (W 38 1504021648053327949480376136556253328245360160 585705934070783515222506644919664065052246344082472750881862501096819760)
+  (W 46 7964881433762685382002963857320373314773174477140553990 260427799779288417776764274510409116297273779271136218572768613579492400)))
+  (J (J (W 40 645210066276919346639719350984562446591628162342 342941923580077014045440364419989036574839140695368891969743126553562160)
+  (W 69 46993121263880562575981545569744160082015172885976913740197694933361949804089917479 409457824296857343414586194735293557282116873542497927472504092812905520))
+  (J (W 65 30535431039686767539784011261706432166468758475137956076682143282032474007061 233637506526746114319383097241802403676572100869805413581620821884931120)
+  (W 65 392611868412938707284220201175246738619640888659099301353244323908591792694552 700874487815339122629411856970169925908735159365476435833960593659333680)))))
+  (J (J (J (J (W 60 269203862745391744150634838224125955560684722237779566817798122591564822 428246549552371916487939559148976659708231177821510711605186486952922160)
+  (W 53 566471727135366766201944960799936927080379108595978361368506963 233637507708456382146221071167224138759783562513484281739526036554386480))
+  (J (W 70 383258898321159006753872864233592416892652310506066419803860510297421747120265850981 253429110732655848123068965700247017249993202395198080327178153234721766)
+  (W 54 54073603367207261238420212507417969521859682623173560909099570436 19380303050644179558817220233121418508320756691282724251407369653238)))
+  (J (J (W 41 309112067983985183412065157123052027319243931975 571134977837652905275946125324494208906935979777616121148513662074883120)
+  (W 61 14482920453722213770003034482403304447213777085544680752465703097686430980 17148164673876614879731351557784293452300540054490402104397085412400))
+  (J (W 68 2465011408753893282990995760703424855186954246617476375878412258217827068239180038 276502728142728920747098656409067434739218364834167340525536613575560240)
+  (W 50 309942867004789881878682527404408211301325399000105915720964 445820841018536622974314686206846616532154548679454644913232541164833840))))
+  (J (J (J (W 63 3659487955188249280723856646130496692271338585973958754937917682626265818372 19920980735262922464951673024966990237172687393317665688727994846182)
+  (W 75 518863853235340676320719813226017067248689013590059212697853608281525491434871188562117238 499834288323000670814309831195978064304920105964220934644804253705833520))
+  (J (W 56 2437493622795005665267502556559530482810716986104649926980479759876 356875028147601501082483418423443345800904945988990695920762126220004400)
+  (W 64 16776241920185720432756536511365899298864610752752245199255203891223391928374 641288386894090430376396787556540027792629615780040494220484367472397360)))
+  (J (J (W 55 430363751997300334331246149699607708949911620192522735627081896051 375951334831551208609129929033975315706130108484471480143129017190673390)
+  (W 53 3397613535265099851731716529127372823644978964235691035896124931 19015453669929165197969541466908137661653775366291028447815478152240))
+  (J (W 60 499999528407784035051005807910891750149555323328116241645851335153037393 65957957003154989873125064425881066918997689811620492472596437780401200)
+  (W 50 616897202704138183359222697891414530782902776471357971825537 754454441616650450445524509554248711635052289094852520652980606785293360))))))
+private theorem part4_ok : part4.ok = true := by decide +kernel
+
+private def part5 : Book :=
+  (J (J (J (J (J (W 57 82811816946982898250034878991160976881972494252833952485022591248132 285503513856322241803736382753843396355349945429322360166093414939364400)
+  (W 56 3838586143306105719368470660216307250630148908349123644231135926277 646291642827996314718006462718274717132714952434869674258269893435395000))
+  (J (W 59 14403879367501276844240203735983362049281383907432902758695906072363783 639789170670834810826389941571338996166011755350419559507311886997589040)
+  (W 56 13811579494114945316532127730270943345873112963804180719468643751172 18684872975134682199387369421555828961327649822514161630848372550582)))
+  (J (J (W 60 483557864122232368314391937490511906557016452627646366509581833811797843 427389237323274724948075669362298763952534999738747198892589462361246744)
+  (W 52 3825973869879475583348348422501683429019252208660295176959813 329653938849221809279390413465739329843683021432557462189390381461802008))
+  (J (W 56 5807842107224777846071318962885868654656830437596012119738368201736 795961005174424374543333407332575682124240824704182056458500997193731000)
+  (W 65 942339822978136654755088336851829133092034986510888168686203043304050466690308 19312717704121746025206360404154130845450074521617646182394510371714))))
+  (J (J (J (W 52 110887557509615773021735592468668012062488436397464176038082098 348085612327516591738487329434545750435161030141591569208979133854518320)
+  (W 64 59322035303896968985442358441790482765870718071338907500997328026835507044612 19625121513218537639560576542344121787811794997144947118843252616118))
+  (J (W 51 1935897900603723544410001431808177869440482391144459895328882 268927734651797790024443903661044354806764331387877377282634882349468720)
+  (W 56 4238855614252244514360664283630115885779557884793852415297391170931 132759626640027928062722081975234024053097683232843954828501801080261680)))
+  (J (J (W 48 1184847076594884333870360020190637978071750797772466824216 784246839381118677186464197450870679181480412805993497435496130884078640)
+  (W 47 28162720397027085863129669055257923494019119243132733251 285503513511107891783430931328813014021159188295820004625397505440426998))
+  (J (W 44 30411200977957618269256115483823787110267848907518470 233637508111072917031965693350370858984989366396043726587136324467100720)
+  (W 76 653180044492703888457296446224625280481512719601422087048092569281342498706471051333829687 623001662353553996249498904618094396314470359953697321166122821156867120)))))
+  (J (J (J (J (W 43 1964578650174121593667972230046751939252315554326294 311510339110734275107661458602424667876982303787793625925152566502362160)
+  (W 61 10934715233678769704997924734774071803015667053555546043875318799324906004 602924318635011418495058950459747909205018922922350657808130295033695256))
+  (J (W 53 2554229641905076126959891529308516975953648177879038788879254129 208272030967991028883469717367999938814155874378217657960678456157801520)
+  (W 56 10249616715003097342455091131896009821936631642526275699812783588384 612281148211971456864001325286630186165627630827651181439994049988856880)))
+  (J (J (W 41 10249478366252774595313877924230319195824998974996 334511269928407517625605631311434045622132970110726692754545495589194800)
+  (W 72 255355372366397547328095024189241357652375167969672745282962731611375852468445512865028 20339677610917763534542740930891537525834330003605501669327130373046))
+  (J (W 51 5662054681495533807197309944676724727093834622672834481111333 100536666961832594696296680872232770791288625618514876410711688451525680)
+  (W 40 105623665092016157891880548955586600804644046391 150045929980342980011217620752647038103420407400952499939649552420867000))))
+  (J (J (J (W 57 135064739050201100797221356741895899455783913516735829813294463742742 282931565952287939713742730500062023556362900680575919757043653886282800)
+  (W 43 1525077830060538653948053407611540420385966124368485 239210512080644972012892735841080374470411661565606191961670546937613360))
+  (J (W 54 27597805137787362889209405276933863109188717411562979731963389191 389383171709257455854312271204474885312645403689847196122844633905318950)
+  (W 63 1048223516783696825734307385109949052647242814023085006968363455002556268599 623001662353553997343720555010045673762745754866580495650502395690871782)))
+  (J (J (W 50 703553704203722662066206860113606319755712598603422417429252 479613341241234802140231079655191411632521488534735296669493084838956080)
+  (W 63 1143262295523722477605923608482496999803877068650790802138806598966592167989 65957956171731199377481796908278999442415269467512091019791278664748006))
+  (J (W 63 115634528204775734168729395439045301470428750282967156217750354874864920629 604423886628968447926964199099175420575983830279598528971051814682627120)
+  (W 64 36863955785437226138991597818387559656236049814936003266337385011735509271139 156046925796195620225893475814080354339950922862495698193480110155041840))))))
+private theorem part5_ok : part5.ok = true := by decide +kernel
+
+private def part6 : Book :=
+  (J (J (J (J (J (W 59 35033399276129250599586310769426109034067300109170413123616878504591400 785104153201118871723883380283541380522945206493136130431952515299740720)
+  (W 60 678611266279142172829832122941875475033468162606440551943926159579907184 641503798830381018833380450278786560808127504600087624889354377387379760))
+  (J (W 64 14706269289137065508045714333648493351370879377236815808248714004540124517398 197770225283071884177706673172646120238043045860849650055372201865710640)
+  (W 65 949150694060503067572296514093683220423642690421685310749176202217908481557782 16101839669535971803594040774983598225293223537514309092412610292610)))
+  (J (J (W 55 740583718769186193093372401665039457223197606210944964976215204149 139471875066553123200168032158090059444333081874157714260191003881466806)
+  (W 48 1352243616065235962095923928216338364249039642516070405128 785890041521521704031792362232481898701409243771561618512132997193731000))
+  (J (W 57 111888144629833992258694680524897436435173881465938031313494768451667 641503796976413630999821919804673573989636108442798575463439880419740720)
+  (W 57 11941074704864123607161355892144467171622526790203867532524367598212 639789163961401227337127413793055581873831510147360107141718650060803120))))
+  (J (J (J (W 55 549781851284610307861445820860198903146254710759439361979534434624 154332013073370280080763207567052389836654693745261285757811064993950702)
+  (W 65 271479594879668107920339653328501878645704129563825972888209165939655203649040 197770228578887758205738692044802547678582086423002170812433971018140720))
+  (J (W 58 3073875489157599255060439336565913848335797412128451091053447517266309 752312441679232229174651353981827059461062543723563376996044785607642160)
+  (W 69 23477361763780482302993951370691712400469460279772882559424885088199758506284433509 256286827544422885892643714876277724209537842188610795715180001281477656)))
+  (J (J (W 59 56164355537828790538486596741877239721273806507554844368478013085648405 41168872140723374941616599575857781564257083555677016447895198615473200)
+  (W 53 1649329450877129194007162440465474549257366891416464595523630355 543553385923903447498623599279680923217271027340007189291230332207434800))
+  (J (W 54 26415357008319562337902809550950881034564328011860052457176772978 474968317059848310792654628335289189432671981246316031176728307648105510)
+  (W 52 130984460268946421275145555016212384649734560579521353228682818 197698783174238741989812992918973180068886285698456057105005687654321200)))))
+  (J (J (J (J (W 60 341313564218852227592314675117510520853123604127007755916582521477169189 659434654087268095021022717716719011177734723451919844220287333816077360)
+  (W 52 85312881226843605128787882340643169084163328561882754495029318 527479501849116479103408086376271638907054469700259902329182436784540720))
+  (J (W 50 102864671165322043580068479212078605291501538863691943192692 659434658932552921005880682535176322186168245046459107122807540888046640)
+  (W 62 36222606513805351609863799390977059454617830141565211879658942937351349031 203772067603282632300926370543069055458182567123413939648785472921832472)))
+  (J (J (W 65 400299315624749784435110397302398773722652320254861064535416501673156935746180 792175069474094832393698246894642320623998391321414429513683438507461680)
+  (W 63 3203310240048280596958056255300945982879244170115318172368016249957965112451 760741280253434942114304413176888021024462537183147776860629775783365680))
+  (J (W 53 138511097031196185847808383038713659943626608105323077422973300 612996417486389696640225017202916075603685486288054477240967451119455280)
+  (W 64 1428413471353915196867887106599013847311905592497813010843077316873458697809 226704869629250210949522804464519811129282437517903645667417140559875120))))
+  (J (J (J (W 69 55058098629492654090151098884089360268371438665614283788917306237413508110905200680 818888334984355487850863264628082391986533622402722760570730281761180720)
+  (W 69 47521653069661562253295985297714436619525860996185021834479783020885503126826983447 458321776634116204098511047114535660483208989588521502601594547602721840))
+  (J (W 51 6478536511235406571599259649768237046181907152073384848216630 165910815488198445401213819770616391735552592543690425623962146386414640)
+  (W 58 2237827943571583147391176851868891418951968071273984379858563110020740 737948798116321766879578722641440803614284112510151613967876027679378480)))
+  (J (J (W 58 620436057243971067301201052338917485147765215446560207053530711077970 342511504391801526335312980432033334177917110855885988172333812904758320)
+  (W 60 443171824548378104711210357104514198622768965966321018073325358482096471 389383171709257457806206834156708089089358979841167546220504429379914800))
+  (J (W 49 45591941766239045032661299416913296389417554685481840693512 854760569061770806204965582208605596386853172456053960900004492497062766)
+  (W 58 1026192263143516011321331321738991543845820324754879355437315167109976 712875318118804911785590798608554652210633003179035221292043717879073840))))))
+private theorem part6_ok : part6.ok = true := by decide +kernel
+
+private def part7 : Book :=
+  (J (J (J (J (J (W 58 868329082043851780856857809141279262136625911898488847914316541937686 713732633680802395089107876552009083244707726613630614838199537125583862)
+  (W 59 48454133309441376921563602668796346477336511624114583851248849074271762 375949600938485817037901793781356874491026428522689073797706466541898800))
+  (J (W 51 3817074308081188129832680698335790588517379275814301080770356 263783526990035415415311047984445479451153664215037555682450646598290480)
+  (W 69 60808731780672420105332864545081457283683545833677307702893516673961374590420002068 18196306560724691384758578341852497949372082301238765350351810554806)))
+  (J (J (W 43 2249480928079351040512499083189150163026464462763089 311510338658696938735788880075902996133600047483179604520581077745994800)
+  (W 57 168626794980614028244466683529807018805902782550258555320978117046311 464969164129752477233866337928002807729695093055658753961074847253056378))
+  (J (W 44 12115136739476038206863402373432015790561892352734580 298078243784270238436130375410872135641456660815144478452847824417262640)
+  (W 59 8412044887745270973094548822802892840087145445232294858104951001866823 197770230338392935121942485834156521288629382399833063039466556204321840))))
+  (J (J (J (W 51 210416546591325392306025429398656948003114987050734240355142 263712081448039984626033166854366171616092715969535195032582506483551280)
+  (W 58 3592731361327757161539616848195209356055345398484917685220134112145921 70531635060441266330973704781138509006535523306892837344907435558833200))
+  (J (W 56 10322381004544934573904709898088744814854681706150355052887789753363 489685024703927440200698962221487710621234150328234002208506764169128886)
+  (W 56 10662906710821319757281972269328143870467176609178510702659515716227 795961008767469012015148583142267548447846345880796759177131415672261680)))
+  (J (J (W 56 8867008647769799924013016098750119348993203135316736357856485470470 335657729110834034292941123420346366642276680834126272731451690733382582)
+  (W 68 2409423573334776639353551630579048252893777805241349298332443512460389331479261702 276502728142728920747098656412296469893915276434078630084158174071032880))
+  (J (W 59 37993956643811260269101349107217357227157629971801002040674775565034242 71388950392780780293090105818773964130944853749157255425857154067336240)
+  (W 51 2335209624301643213914642837761719590269441806761334961898338 605066872162376789821074800601016359642021110611056750277152779834821680)))))
+  (J (J (J (J (W 61 7201976454646581225960567895404057905544394946109007278371112448612041302 244783516842380440947677335471010391764293407379160099672223134570253360)
+  (W 59 28235542709921116907909872249757344274443901219772453908239634593284707 390382075243608731109808203692577721134988744165826351094091587110833200))
+  (J (W 58 2379322029642759308302149320466703508616380178486782182920044642657026 121470972968002338234190552230587380203290102701392641287223131031473200)
+  (W 61 14625673476637721034310534681000726274748712962593145578315840592606790931 16955648611986097763672401084014347110274762896193243793075590925360)))
+  (J (J (W 53 2959202309343055015044855207313124372332149829263422858357658208 310795903923325109251583494226847979963325428246060469775145319873252400)
+  (W 50 603836218343492613017870739513317682750687939720627801499457 342585742529246120353154032770021107168782034130270295796904697348426800))
+  (J (W 64 37287928714345086155036055758789942472482416702757037843937959287353203950689 395595790007552803669201450973198981348633214196312997792481966925089840)
+  (W 58 3510513263613038278867368064708922043361273667800666396926784988205316 16732232354838704893130539477250579309310343877942801480736648072240))))
+  (J (J (J (W 48 1356456248390320160302831714151714646941624952757833308224 712875315931997919697697915562932094502487852532481042874640924739832880)
+  (W 64 15958860200552191774465498965622956329425059214457534320584750855101207566096 263712084071591292390691430388860871294712168503744784786496603446643760))
+  (J (W 57 30995965208579884764992337560431244475372099554601726630449243193415 499618076683219531288817381904787974959852908676727630771937043810552880)
+  (W 70 995263694701209140028816186540419762323280073549679976355309597309066991406028185861 17933239269753267912949927781749859679911840145800225479107756542988)))
+  (J (J (W 60 775616616430646298200683180323575305583846772288247497931205098061509204 425674601219526646276631787135320248988839979039415508817611301401070640)
+  (W 58 2626930586320587673895071669151379619032350356157777003666281104344356 498760754520826302564039392007093333327522951126684726035779444843809840))
+  (J (W 64 10069862739371887046900805743993300234586053373715446472635230232038427809824 659363213475538478176560803084357480671744502391207403938775276088527920)
+  (J (W 52 59867078446482431905934733342170856270505536119389956673208375 659291771807121103563984174953732659837217544660101816954244334946552880)
+  (W 61 5966593959416690447853451095404738691890900221657419804167650327398795026 197841671906512708853618882872004461486407912278582462373706383589051440)))))))
+private theorem part7_ok : part7.ok = true := by decide +kernel
+
+private def part8 : Book :=
+  (J (J (J (J (J (W 49 26289010871385958865161930825006845055727672474208965890135 461609094246548352764867882513008212488604650126116902026902730281454640)
+  (W 49 7576899746989984789224178747653035622318689627157499881220 365662169785759155756355664239148349725281270745436482648798423131425840))
+  (J (W 49 25903899064704897268297242975304496827266567822559283315590 763885121786548114125767681367500173216818244466730355268512690697014320)
+  (W 49 32172106232688134350280520021540901476909947342138489521795 761311711222576563204093534850245413462588436632663418907638562776026160)))
+  (J (J (W 55 752493759190163191219032439961599427103284702070182732825459438593 542981732135709790210393695869060878539516488833912129364064893798648880)
+  (W 61 12597418457316445277364130856070833947594234517173172217149302004726695477 435604824831749025727812050716131229688244063105190358871199116216241200))
+  (J (W 87 151201054731819894027875404021684646131499871987641930147803651090654632463205271797213643158205381088773 205131991175235656300464756874097379850726828390516794272623196909652954)
+  (W 63 1898265387586600049127236102744174677585283395445516295870619535286118717447 622287232718556140178174761627402106515826577895958010060707072721374182))))
+  (J (J (J (W 55 152628822510695463581577240199308604375768544876727986272357122632 792174789597676438063810076905612830645919414298534474551085970603027438)
+  (W 62 142066497291975792189563084343107460609741232874709498298694275735310464049 218346115836947945092783787644995290440328148528419381557856659854953496))
+  (J (W 53 2481527198086061601230778590513421766404425286787795120931938643 126898196540019192812344495834884853215940369331243136711193350652234800)
+  (W 62 93659754954195849319047638722578525035733825412626689599116780269383878164 659363212257492367960263993591666997379744939173837264518964082473421814)))
+  (J (J (W 69 39012576803445319893886240138728823137692912499381190346203609091071171132586550024 856475674155260652439034921110640167717588822140258986945302529387400240)
+  (W 49 27119175859165110874002863269780531474948051904766251765815 395667239424625309737001291529029424903238564869067073096044533749189680))
+  (J (W 57 39216902505248743249336595467879929942871769554437359913496710697000 641503795452407547402827282591853439466729044281602401642663800732060720)
+  (W 49 891153406269770045258274432296202793041251801315802374455 263783528672477417811263581775772503679922998048891261951330521386847280)))))
+  (J (J (J (J (W 47 200991902499718304176899772951322590308910422525569425669 17811190145777307166431932514477235572865089917954455411327387061238)
+  (W 41 6166455747756216355367583103618224539193096410629 207919435327920772887047388062251421204411160353935866228063984823118702))
+  (J (W 40 274506157727954236269466072343631998260488455794 364374819396778989204762467137313321025705782610710234448833839120714800)
+  (W 48 3241455714282933818113773026818975759551843563234867421205 17446490470602869365767085121246379178070061854207735168400224259000)))
+  (J (J (W 32 89733741300823491196286596967457494533 187557405671114901374012715287836814112256575191172241452284805193731000)
+  (W 72 256807457162779783636004613729051784407850245168496717029074473963148760025233322237989 17445481761263979116887297456418291048975260201355913927622717443000))
+  (J (W 47 32505724250940860958708712618182934516760474034447450696 802393736299139103073087479109547806793716950078135074350197676037082102)
+  (W 72 225760360723082759478189726414171758774533385123343490472953587559241096882680006594824 856475671123258891322767899109973066081086474020814258883350001504201654))))
+  (J (J (J (W 55 863249128483860244552161021266161085254312622939360493647157289221 19014298122787306028215895435689669734842136024217539554007207816118)
+  (W 52 104789997792131927222648513625059176954687565522933310543102551 481830959494408362434366008085431374704801396278313054900102493689613360))
+  (J (W 58 140119686568112932197972859671419461524550161120000958987287712441366 324654866565634185564751124368679691397965068232414124363479862742879280)
+  (W 61 2567590141384699690071576949327496344497861121597768659842249447338706482 593492797862683336125017601175208609257211329847899251892712348161477680)))
+  (J (J (W 59 34576783745908680746197779594410280176869877026980614518769176304170817 214131992104892698628226351174581382240311525559552863401384107069606960)
+  (W 52 115909503840832258409970831750278930541292548548958593683116806 161909678339593712093404227988438908401883222181678952242962007403400240))
+  (J (W 59 9571638505579186386619052157684738982662072613914187608555731664512327 285503514075792927426249736868470448939710529816287728438616380446149680)
+  (W 63 597678736861774608669823590995595808084153847524488387073384391516822709104 585705938013456946183537724809437851373642061933076032818769160190692400))))))
+private theorem part8_ok : part8.ok = true := by decide +kernel
+
+private def part9 : Book :=
+  (J (J (J (J (J (W 61 7740363001980186077969526926845246289337573662889231468570567151034114163 179621327462773607689872037223915108310535479107963761234968788404472880)
+  (W 57 67821712525739710518389746308751629170206865973711617739008296097078 79316292370291090176087661978126688105783639832403953057989992359201840))
+  (J (W 48 2846436984396804536952217358831223329700816682764060545064 803746420970122148134541351110352881452278939058046175098247086141443000)
+  (W 49 51453929144488913993892786657250625990298667663289982673157 17078688320098975587809892128788681379715257839602032970249425062766)))
+  (J (J (W 65 709826418828222739831884993457780890708219762542705502569031064091318499689223 465827142654027244554711990641144093129082267190149056853147249952697198)
+  (W 65 609332661225563764923728158797469980610295571744382807574903131674707705889031 622287232718556147585835296350870418500350244285275963054890989012781934))
+  (J (W 71 15830351548421472106078668068401764627377904011717901402899766533600160724090128257091 17690614881736982309323412870961196540303105084174215204020821969846)
+  (W 57 141580072152153618854144226462972840038688935746972262884077375791491 785104155459121827453563622088677342456634636560656033995319905841605506))))
+  (J (J (J (W 62 68935974535353688124522473702991459066104060625866092660146760640880981525 479613341768853204463174367975325893767092454620028286758855145257798680)
+  (W 59 22441049484476465206968495880130646563257083563236791417335785412051477 356875032956532237486869120087542567746850297731351066729286124793695256))
+  (J (W 61 810148451048588293159151659559314064172578566864959014783384576092963124 552985492250303874991373136694015979158972940595259727165938720116575280)
+  (W 53 1263486580950723771479216513017321540681348488353628101309464694 646574611280435805744272043087180233507886265612117821848108414403578904)))
+  (J (J (W 65 848626143021046740067161657591768950353231858587905863307017930511002269585448 857260218119884258186044114553330847020876231518327926342407875207293826)
+  (W 70 980524553984739803166872318717217637758961634249850688908255929105429174973363520804 17934733478850663540866490402870959551289463096541268120450482146230))
+  (J (W 58 438850871947394837949152092583534794264722719303806633164491374879621 785104153137861884317705866145184111441249115043759327525421301903354806)
+  (W 40 109346156529554442317520922500234202821477816326 707301039179006873203793705149387497457671445830237059815387201413008310)))))
+  (J (J (J (J (W 51 8161614760578742969600288062958403883334923742943947453063792 318866367024779804626230790728735318563954426654618457587231484432329654)
+  (W 53 112600617930820590485628711025272211000313538290196482571194935 517262847688113984768388775498887309471287114431814126009887536447491096))
+  (J (W 72 72056139151869835163367094898303225948972181840867427564230584140515001331315063013432 844398917651948428047775716914312281509566314261810672767917654077443000)
+  (W 56 12151358591980682787695187896639963408553586827780515877044489622536 795961004256536193414579652752644771681974622911998718850795769581448118)))
+  (J (J (W 43 2275782132097535220213104459679036179093806133690672 518047531045152940646543253086581385788704801492136044022738728401636400)
+  (W 47 57380015818329672949306244056597153909427310167763010400 345082859340468246303069649067231148467955551699613534327446621550259190))
+  (J (W 59 2213059010246929301176227159270891744583429155876194238495966343086451 570843221581675456898721259239106128354988437002303272365730105982979120)
+  (W 52 57883538815101552527947535501349287517280885327569302810071928 795961010883066632701782710352534954834854143706947178041331617457114160))))
+  (J (J (J (W 57 222565658018047018950224922274251076088008615119135142813763463488775 14694986549295493865370629048001847164394546536261520405856537078658)
+  (W 53 1247212284123638798237500814121102993265549040026462905912534385 122468195265663556225481758308651167184378924651947039324557596439022640))
+  (J (W 55 849218963750492971511734054548734695023398986385121177246452695667 61098689604813233191245081638011579611086120890491667750990656932662254)
+  (W 61 9631420767324934681875011712612696543770563032571416510419216353240106498 209627366114456026659641707247263787707418168144817747359324919966600240)))
+  (J (J (W 56 10368017794010555446181938010891749123971626520583767967896377251856 673507767111541060316146696555658468838161292218847989523285571424259000)
+  (W 62 125690022989156989634326196585025691317467815712738202366394269159352840576 756168739518184739008924385317700873801143807700412911222030779705101336))
+  (J (W 58 3135794460376833114413910483552211913809702356044856240369407680192771 507546301451966264443669788083016521939607364074330410538001661203909680)
+  (W 56 5515785153810577923655078452946913272678384246059608888760722289173 367374671970650801287099855800176598152752734009240923827399587631107000))))))
+private theorem part9_ok : part9.ok = true := by decide +kernel
+
+private def part10 : Book :=
+  (J (J (J (J (J (W 56 2456430387604562594348122417946452254456892247667663845836585197698 799174926890534802343496176834203836410907705609024363837653228056579000)
+  (W 57 94618986863608807699166041977708712279499277686045992764988564324433 99463206528513003747991949584352077193504793089152105869986324806044720))
+  (J (W 54 15253860622339509292500143136492337659793161339747953325903212598 311510339118001829174615586384465152970557569098020390125253019959135270)
+  (W 60 264212580488449026195771875727440093680392431345363392496052919709675601 171477071331783397749252808427553329190257267315855356373615391144348720)))
+  (J (J (W 53 2986199390003597650444059596407961096454839856755010171323900035 799174926772808417707333226364398487965218655375178743269272279189752880)
+  (W 49 20535448908758594564645937666054247031239839469703175536994 191479949931159018444989992465787842403541187367895504299177916483505200))
+  (J (W 49 27073650058670571360249085448154994514773147336907807659779 314647619876167832848706972205899449448645031405939375963467138167606320)
+  (W 48 3140577006147677668203255277752821566572025897085784163907 52380760224890234835047593714211640714445332485970112799699568247114800))))
+  (J (J (J (W 57 165583912075767453287875969727532016835691340064252030624288975848208 616281695213367142635204761487111320755773195851408744692793789507177520)
+  (W 46 3640928071680682393548910139585188219708233661722998593 315934430772765234211136823268209009987265109288614762836651988775734320))
+  (J (W 52 111684624753226392174650418351787444475252771544516796198433393 197770229175570062014978141027132766784685978419859862883838884685089840)
+  (W 65 271426959492785483455343163155374012542800980171336473924672485738598194639680 125469163633621754995974785638017416345719478892500591896816819858639920)))
+  (J (J (W 58 3136147450935813924586575593171703530390147590475556438891548029182465 264067617736710439621695786056676742301538893717153357724147762727160880)
+  (W 59 28186665150060394685128859470389364228366029050259361594957406152296242 214131992096171639255658564398829373264985832282761095293155947366321200))
+  (J (W 60 560071034812102066102261728407528359197123028336897877913944870508236872 697371846922785043824583704622896811527218394487733710271494501828856880)
+  (W 61 2453709420170681014306141125449071717619905480112768046289161518071247904 209845065480650984285445941661270869219627597432262942828898150415404080)))))
+  (J (J (J (J (W 39 35685820674079068048895968736079731145222468119 461609094978381069679331576591810399464230121360297404292934675819564036)
+  (W 57 7320594287776600606314257427693995574913988409362107802357894362898 171262726794214087681399440612268187375779122132002358698938420494339120))
+  (J (W 57 56027505906706037368199135457366493923000246891382800828061504787318 413597747987220330644493045565554976772275394362921137071992978384161840)
+  (W 65 746783208618434340425549520878329669412016299895523276414892898748801286689090 263783521581542418471235026305747286232284846877367387206035633378757680)))
+  (J (J (W 57 81420163580922321973958098016323891146661860627858224032510611232868 676436669221453527419373979720630164352039313500538380666769528795630640)
+  (W 64 21882968754961731445496129304260458309363030124478566727325476826415845438504 770742377040567074344765933491315478829514193950793695955951526425070640))
+  (J (W 58 1779892580714895681900091131488685772523298294584194627497152447874870 683937431066343034061482939621956540432132007304161695965427298493402160)
+  (W 57 4024938295583890446309218034270185822892847043340265290140271989063 255351846534745282864513227632374060600967001642264198043324851097439280))))
+  (J (J (J (W 56 7629540998765720961574161181713135590576863849297662606738024707329 122325303274613495447236253769161924451053151009672663056894800313060400)
+  (W 57 81538995360251728611920845678861890556209196449920383735508741804408 796746623010957008318931680307600389557585270563397840610119699087690800))
+  (J (W 58 2701800214618008029872935588337039475122376655396351485512475611766865 386662822147734618225557552866672331864371804425494438928211936610552880)
+  (W 47 77200008394624816670132657335950655376804797859411526932 580844640742212557775857236272508339326416423748339014323480609012394998)))
+  (J (J (W 44 43783783155199657585135383012291797401457817020612914 389235532809165659761276006561051307983038260917317321212905948472282160)
+  (W 49 39291941012644552760960594400125488554422790476045140636944 654787060338589059063635167351792184205474148847628083411292983392668720))
+  (J (W 68 3001353797294126331684099147509214790055837676039985258790844418498325187532096023 414527466770245625680191110529793586929141268898470147122031021888965680)
+  (W 76 16465391689826850576531977356185027872097784438553692939499609263964961704795975483629437734 5499114936006447273435286306833892872805884957924249908557240077360))))))
+private theorem part10_ok : part10.ok = true := by decide +kernel
+
+private def part11 : Book :=
+  (J (J (J (J (J (W 33 1155120567113125813774765595346651333143 440880867954075596928148327016673472439384200197048789899728495744453680)
+  (W 59 27647781687900828480805522497950898751308472315869572909487730441204341 245209979319113788124989969081468524470573600457345403126762919771507736))
+  (J (W 60 359514294268531760255622236541110240206722370844315516364081570226767448 593492800356946236930755803373560996708086854172995579631337380311002038)
+  (W 56 10441176761917797836552837706867991496930372536781424220919113990407 409457824671863133269536739647176931782302184319250039037074129178569654)))
+  (J (J (W 35 283139469699926839470961515174440576493189 785104154566661955241916613789271524772407859730973269574196546069466160)
+  (W 52 160915660880385875034068898955300349403233955486571319412348688 395595794472748237820442068581758151932004768053137390563775630363200560))
+  (J (W 59 28957242827774046198938396789230540921923134910424870083693837839066496 785104154278864687870345659908677666092167825161089096879787289242831920)
+  (W 50 102138086840487966055002720141048566647421798804051389145970 329653940340489520193653982509066978977983871300139838484532596588874800))))
+  (J (J (J (W 58 1941368364868279459744890076231383729407973216448365221001101207303443 113108153631825993936183894380907020953040574170087766313428722742070320)
+  (W 42 141778311031632824584807836654015673304000670872836 428601290498826900461327888882538352307017098994763085743460723553078320))
+  (J (W 34 16808421108597320597060529860839919271976 804817286207789973838771164390071890571532150748210828862166047259036720)
+  (W 43 777554985902854145361418251862584303941618556229432 827181062372054373899966206343537346882249877768843881455772365329861680)))
+  (J (J (W 44 12074213425237179566033021606459788353464518360527638 253065249923719494733304642065471398358794991792447839165816161525681078)
+  (W 60 562551937011143252952142268649418489852565640508565510418780879697622532 139902403459992366328009357854244309041962175682179087998589035231972400))
+  (J (W 62 173711785176796066620402483107736733962537752575899091671848157552134329095 487257432827328681738228700749468837340510282830308167426559156821904310)
+  (W 43 1953120010230228649185540042885110208045949909009012 159260972203944026520372655429501692219389514019879910160471898583002038)))))
+  (J (J (J (J (W 52 63103786645122117539800879773513084674364110507201060383764577 527550942239139691197985578935416408477989770824620990297095090263821360)
+  (W 51 622250659815822700851559393548566419023996255467907382908231 453322024995596867499444442010673789149638531807866858823580406841347120))
+  (J (W 60 31224892505745742948334262693457062219678184156738125242924417012691477 131899816240807135046463702889247854434087501908324192656475357191867440)
+  (W 72 105185608457777446663850701210712870103231075743548449298078243636447937146371369669639 357232267623171965097232514274954913289937606805104487373060997193731000)))
+  (J (J (W 57 6986968245055295322236963511575883475320975576927017230472675993363 270497753280687931037294029137230018284294894969067522994987614404611120)
+  (W 44 13130680656105030073588902506162235422765892792373319 171262727114023893318576636782526572410960532465956857648592765720661040))
+  (J (W 61 12479443081628786239622738271338555217659431378661624239466975512489902934 274071935700045026707404523484056414796341070467089763684085863246728240)
+  (W 51 9674617094574170473449743454661817646922548936760424012977970 503685195841840241406985385928230271002311538933913688225389151338826800))))
+  (J (J (J (W 60 816568159924381748748581782480091329141382353372881646157344943601033281 444960417279190417428943601494176313556607502352419496587914131326028804)
+  (W 59 23430300910705203491600865083433580174610184721943596305861198653506055 570843221581675427585758894589006276493645190450333673486606546897144880))
+  (J (W 49 45173970068356080814098361292940181319369079424157876633864 839038965864935104534475625879821938097074118043675274697525457997990766)
+  (W 72 253407317628846637999657742480490102440733975654375207764607854816010567873063198740547 14531231857123045456078484499745257891823630705737443364020821773238)))
+  (J (J (W 64 52189689372122435193173901358296764020734906380231725961346946406755143586824 803746420970133141256475474760914894805461668593286161315563769581513654)
+  (W 65 841022881585280139021068901325395297435621944590209976135042573163178174337288 843611385297452429756539560757206436910314507984851119876024169809849198))
+  (J (W 63 1048554827041731183040780330268536344000279242481427415299103910973318512696 856185541490513034042199940659407610543033799240471141501875963690871782)
+  (J (W 64 59800935676412270901196096631220895165310791950374683063726141630093312791815 9811183683312680901729419894170597394018995497272002149289709513654)
+  (W 24 5053801975626503336569889650 178616137082074078362573429388665090941081898551876082569576742924291000)))))))
+private theorem part11_ok : part11.ok = true := by decide +kernel
+
+private def part12 : Book :=
+  (J (J (J (J (J (W 68 659567799764004569753548910437738697871905788719441206147275349424774363062862679 414527466770245635534837777513747308818409023341421353617609502270753840)
+  (W 43 2363614649690860518722912447686214179453572992806951 418598930724117628949085822140441118090892497314626197897448209827761200))
+  (J (W 41 9249682178843020183088898626755637904670523072775 418099545098225532890493406049021510968085223950538810088789325006777198)
+  (W 49 27267712016776668491752470798142970034606359540672647737442 120751416204406542220114133586172548400090472590044104382044297484045360)))
+  (J (J (W 57 224335039940762048645833588278782281576058165207263849065496384331841 29877849911742453993254422003938381882525770753040994753445716281265200)
+  (W 41 1686074345161400991673405704730101759548456457024 564557613465993418552045220456301391364925309164002260082014502136712240))
+  (J (W 51 5431397149411698771269603893130332795169258166816509154907936 317222253257661750808723880101590144771511095150126530945487714466532400)
+  (W 40 464036711848678544769677902112016363584892334179 214344594957097656242952933060339474823893762543075397223665926205443000))))
+  (J (J (J (W 53 133621210223514134973653880265169703292032906211068788157342084 734734387313358824909732901098524507971569266218384757127576482487012400)
+  (W 65 950425955614845367641089736673680658057948549295035884841732679748143629475862 16103110704415720730195621108432755236061957851642631397451371842440))
+  (J (W 60 133485475896292913787593766964947293612324200857026828563087400774418530 570843217307577954181981792579109146350065350461269304395012800379292720)
+  (W 59 38050832103140374952190667166402213343872854893753540249127772199788864 112036508535408493916810404382651994794234861996046091084862506298575920)))
+  (J (J (W 61 5467919193450104394372460678766421599986371761306888007829860822876030802 123467157619223569297935315814714785122228788533912914612364785076145200)
+  (W 42 147978167088872854420628703189669268946460367585815 367374674318032768264082158194440841784675081539436879180251472369093680))
+  (J (W 56 10664156734869722475710321891436484278673653146678451827187858481416 857187628335581551395027050175583837182185464721489987588876282253192118)
+  (W 44 36784901342776715257529354064368990400249084015547143 409096685181084438278907788571888418692897827053941849237901313374620720)))))
+  (J (J (J (J (W 59 16186500493247415573214448736908001611016541310535506201252873019618064 114179798546525892497804696571718144560350384892447357645723012047834160)
+  (W 49 7514328639070271537205358562672136386370630549418070397958 435386224753938941491878941852732383642882184975208548789870450323778426))
+  (J (W 41 7862863836765049700285559124619558218977768849923 376157410684757698705662927386668654781573567438728709298395508246776880)
+  (W 41 10704723067774573489136021418707680910336113836616 836326644918619237407218547924769489481009041782015391569929700759333742)))
+  (J (J (W 60 904705253898577314972965760268288700314850070297954192273927925975699972 69674319182299029487934009041259176303306449346018644856087723453320240)
+  (W 51 2323711351720941094805590445392163115165252829197418929283141 487257424796681495063765389617491084595763746456870005375706786744241200))
+  (J (W 51 5474541868927647560953937115244440561865493831767661660696896 157761557997936200176186155274075758273178940796705890107935888596339760)
+  (W 64 60276218400945219955607677756306296030200483155595319041813855005494019825926 16347624656458223851742876348659249124019366708534226277922656201654))))
+  (J (J (J (W 64 37613089122831629606932138873547264334153764075901202382183472547811215808262 310795908690840587153815860554139443835675689925264163200152571629382582)
+  (W 52 3347031585931891233364435314680311744558372030167978772607348 461537651216206767940357575881765993807639488824782277961144161337346998))
+  (J (W 73 3143361824860991851373232371155106259573265052471061401152277315763932378635637769700407 457109287010712571379021372557487419712572082041195131602252744352967554)
+  (W 53 849194652966933572431381067987271480069285387293888473335875125 367231783448411082473798273640792496603566745030209535617287167512488886)))
+  (J (J (W 58 2265393482819869698675079477326764541060033642307196503684836675826198 382234281543424443717783196370148854092270837491267654211290759991208886)
+  (W 61 3680523101032045993846805194124172531303834239749745800346949224612966664 718518616190381617711045070783471308213801152880614858432861575459081220))
+  (J (W 32 155857300484639032903714102885908284200 803746420970099984105290255596447329864839796348140468411532869681155000)
+  (W 58 1330212828608503002858555866141466690865837890923687856587045111758948 511617000731249486330641178683324441143652170209363245961749370310724632))))))
+private theorem part12_ok : part12.ok = true := by decide +kernel
+
+private def part13 : Book :=
+  (J (J (J (J (J (W 33 92233385723450394926132714170752186130 285355883776140764402525366547569136847438521141530664969926190170115120)
+  (W 64 45320189711285438822363389944005334946314056947132222819051469671487396716807 414599869031269611181709290150743184774556938051128372981954803552201654))
+  (J (W 73 3640572035223382680717969964777987051897387995229474086808193361281530321443570696852296 854972124653625096003506926955615633021042929591867252019001771726769038)
+  (W 60 255913944444294290059168152218939492192122797741733933260489568209371191 691009851147404388859335707475966094747793966757669343877525138442488880)))
+  (J (J (W 56 6780750097991001050500592816426648394318623950927686264475708784978 612281149638587375876453131539624041227841343303333582888407187677039542)
+  (W 61 5426687351336870294656033119640451718504181226523728219201389531198939269 725376510690441682566911278024702772399269971843151818681796130310392880))
+  (J (W 53 1287172067134869065279622419954831117426916325427241430880901190 697870360933493557583014193347224283183065152983322869612317240311712694)
+  (W 62 143489045685687743726198805901977257122694132184358786982302497148891250802 411099546710871522311184988350973559960876940911752329350784497088433176))))
+  (J (J (J (W 42 6497264298344477169285446629109578084843610268421 428601288103437936767275160012287013847888059323794973498100766486457270)
+  (W 58 1784447706900407895208123019275909365857361077899845518043189429469543 311505597233727422088227177710944643971714398986519779815681850647841840))
+  (J (W 59 48430392763942484226610738019540900829039148200532202520736485081620789 594776851587384801330991290885636724608008136676903942352016184455662640)
+  (W 53 1394938079864376357083888436306550622033729232393134791752505120 550911644190684722416059408027354611720156909446916211013086381432179760)))
+  (J (J (W 61 4444891615498300486763361458539916944669851637395027043553597765628999189 69459519434961198060995027455752463098853720082212245573477358671301680)
+  (W 44 36036932071180294820763065391192741526795679361495844 330795191570440069038039825676324285673557487681953160793799820591434800))
+  (J (W 49 22092565885391916872817527135927522370986233530830583894532 68312280609667243864468366523709548831180325929747476546292587795909680)
+  (W 59 14455615233914275913313476991046753307839622567493424940233457671734389 170191082702181611436467210819465187550430260098593130250442913202146230)))))
+  (J (J (J (J (W 51 2336406407454652005306134353887933390136248784749001370194050 805888925771411476258589259705114793114143041944042619420453154388380720)
+  (W 50 202634828634392484071288945437589920411404313867271885165879 188621990686869869211796859243684449963351968908836348489046735794670640))
+  (J (W 55 146244952837398469818227931357366637421063484773601659426947925284 244778544816478267889304492555822016466292341413830410113551558629428206)
+  (W 55 639419958997503104763992956946315612505587978273873063975492985859 244921432205705448235274553612135033200485694482951506023026222570957806)))
+  (J (J (W 59 35405783285965856354752078879411567736211699859637351362250837232935984 434458847302093750232781245314457667197973420737203285217297388669176880)
+  (W 59 50528021946004093424860027640617728560579603494428640080584795242234904 856257853806777794830514709629739580063069771993014826686625897564081200))
+  (J (W 45 487516312501571790787257115777976409479999007361336102 455605716425897970870357751540487589711906432104628694249306977772833840)
+  (W 48 153543748927724777462005877896355971227878576258074890872 801531678911019949019988280789601172302547661983027710808359655505923120))))
+  (J (J (J (W 45 780871585837187229076034262463677538737892353068060739 9298592928916145630805357626243358363831356058163587255403870620720)
+  (W 62 145042006434807769294778413551746668357374785017580221316822473275887335520 697870358608621279071660649994548388728400076492558622522417605663329304))
+  (J (W 62 230361756843222176182652216898977374399432362127511224637123569983854563395 16870883467247749584409729028057513145253029497614215204020817988632)
+  (W 71 4623918104822970872821897413681879195563626410988195666700440776788327163724132007991 428246556617862531839481088757995577613096435862767239738481611898399714)))
+  (J (J (W 61 10630175679555628439461936216409987878189881577722963646190038534727107153 629501030665559369828980601620651907324580448755835002136014013673966640)
+  (W 61 4094473146910304219564805920538535601365166036496426899312750211244491624 803321761426678493106056626142349835869966029036216492390959813028293670))
+  (J (W 54 16079325389181589867859362979921623523822848573452248972489085000 808888850171986444857650167151564352480495229370345207003689371959135270)
+  (W 45 708308108175168619163340825027736501416227946753171760 512688642580507259612704312064118653123075642465914529571679851080911920))))))
+private theorem part13_ok : part13.ok = true := by decide +kernel
+
+private def part14 : Book :=
+  (J (J (J (J (J (W 63 3742190476381441605598911249716964111645167971921313610944619032593961063250 14304382525306290859802046616968348463365005791589612757867255928261680)
+  (W 57 54572031113057860022628950111476744179288770807895078560163203126663 782029372672445385184229748141325612060896261799207377086245169742154800))
+  (J (W 44 6910346969600420890721247750993705343591946906783798 194624902604974350028913173741596378260525182138516091275173620677020720)
+  (W 52 1936228619950897279977686551022675837909341097585719737864486 312360710511748348120395895402244259612664140550819930053964045815647280)))
+  (J (J (W 72 107135776972489444231634257937660438693388708343914706695381277726203396588895851582472 808888850171986444857650066903488436384027908859242867661060997193731000)
+  (W 73 4076208364246813875238214428646247214729284217883033211738816944252789810342386662311445 14324727210216585478554520778649399265279242670336715844123875109774))
+  (J (W 57 138178094311754810063130120007163435935110168664364019076726848047158 701298402105943479742731091614781037840819894421803314783868372215131002)
+  (W 58 2785511387763792302930721665415069944971876082921524171282769762386708 471466541824557228212668873112266301924964411940646134594027736580066230))))
+  (J (J (J (W 57 8545264959333698757179694958530522054880296087903896236348010866243 513760292094858146981068636152657474776206623132944991563142062609279874)
+  (W 59 23081722982920900026056033250157805215545173122987155777350647442511364 130111822153468464179547995951300930209740098890667585219536098052672560))
+  (J (W 58 593449714513058800871123900142602416086532884199614887035332434346613 455605722311157508106572908504386631006722505928951733019658652836826160)
+  (W 53 952149730636241516402518615707310607308202426319610869960815729 208272031296484512128938680363604763470328948132847457130999872315378614)))
+  (J (J (W 52 11388673585502810957534626789879811454271212992972625353736771 713726822969022887532885610512518876747583091618402752874449405542403120)
+  (W 64 52083257973065794631578701849678777258297497581710064441050855113884279329800 856610638323373012460135310216287359629462358467722738914274007207881654))
+  (J (W 42 140592132750004752121998287369748712062444199113029 488894162638864046509983899451285845581050979025157595417538172047526960)
+  (W 61 9222462567312821485200136447332189653188909307513208393361405388639379553 137044336570865591423641990427144295021485329231708648845074405576543280)))))
+  (J (J (J (J (W 49 39727076492228061161872464303954398510881225197720197865495 453608459643266091633671967315968672054633400447151580184007437652511610)
+  (W 44 36372602581386858152554034720506805394219375458931008 506116224256199702436678275410584246725353814915116512477273667021704240))
+  (J (W 61 567401486127212923458752092651988572551064065778745879182725553377714504 857260222734031615546483868662918126021735647316447854978431931782007812)
+  (W 51 1809507058689124314364303885180105314665033050097459065652611 673507769090438950510652225358135703429574353563473955004965224280886320)))
+  (J (J (W 73 4048924374196524774605669028759389317449096585429253307998397436630018214193476642492438 17202239604061208066412564547842890747828685629617355340357762861954)
+  (W 64 59794303987640670994600519164522225840716854832099777290105167051035207950357 16347624656416564933994254517259982290143451545579255168400224259000))
+  (J (W 59 955946565412464886493729776244820556743182424998111475364469109245974 741020355859710762283110025622055692292514494640508847101880843448183734)
+  (W 48 2783612474347558227030554131142463532254806492104541623042 107177527564482692893988180670915770566368552761092255839762580131785654))))
+  (J (J (J (W 60 490681369827900802740273570170952300882861874606720461841973884453528400 227274004520962700479866306704615695882621191335354968133046559398997030)
+  (W 58 2320585558389355521444305090679528619046513329755367054703991478301728 560698806264176015969345581318194807377774091112114304492548084611812400))
+  (J (W 59 21143479332577351522083767721230147418536798739479796573769689469322534 652859985369166305536187526811555494586689971574130197914224965022518320)
+  (W 58 1808583161378173220999398992030176702906087017093475426665476478367008 228345653415397752127251617867607746445871895823697650838453958040259608)))
+  (J (J (W 50 408065773292972752270584868325029059433872391319825003251078 788742879726665934555666771675256530688451705986758334556654175810358320)
+  (W 50 115743762227230335258774578123524446318066526560453268624515 659291768316489514889308146783652328372507080461132722360426598282366000))
+  (J (W 50 402260458602250729706439005131068138689474044284411394937638 514401898659277516847386727128035162865933986414940501037361861049715760)
+  (W 60 485281087954866410488944162760747758309395687794961985075342118470308626 513760291144980986093759906447584087310027060327113643680348815594949680))))))
+private theorem part14_ok : part14.ok = true := by decide +kernel
+
+private def part15 : Book :=
+  (J (J (J (J (J (W 57 94400242798914336580158596204453446833635851211447215059533126116673 90032825356644213596845618070090519635306279509491963069546835374902320)
+  (W 57 94899720836750911918192192710548983413436621681304105404637265396038 74886915505995466517138266237919674637156979511603559819563090823089200))
+  (J (W 60 907155559568670964717195386235199532793556075646701947250111158960849190 13955156043186239676120511654588034674387975268940560998253839322160)
+  (W 57 32786682128759265833417083241534186186523369932428072383171058484738 601564440354432168384546115975958577825884194738797903229906032392604720)))
+  (J (J (W 47 207019443090841290434433380029587867352520185154941109072 34305966634504483586951966045386464762549286813374882217231020881587190)
+  (W 46 6456246539163047189084386188293019460261332078367539793 167618835746288704242538140236687288354922831051092177656423264675433520))
+  (J (W 56 758616399842741861522248952845907116875631435014720700271896499494 306148048001991396892219129289718320633640864670670522290648864853855280)
+  (W 64 58071420340552826269874797946111159532459712930310009246399101568913285530193 16104378895015100539966359981175227942483023678522475826786685094960))))
+  (J (J (J (W 58 3592519500016909040883389092949162423833533558896381995139734055628838 28948830773957460113240247328776526186564937838273497728926837433961520)
+  (W 63 1109589107068492891349662017766672719159498842573103962656601280226114162998 527550942708627952110463774085087069864918113462260320664801116787256294))
+  (J (W 64 30535205740559608782041942109888700873827814862309601761322221357830597924368 129327554428569801751424423798949708754743324707500118815997328238513200)
+  (W 53 2094462495996994523586542762600104510687870923279040305663541824 661791852688750022254623718834535808406186179217709553437100713786084400)))
+  (J (J (W 56 5522853467300952993313479122880932209848013366435319583837646034464 489827907829272203979068718043172594937616674700580720808909933246876720)
+  (W 51 2210434040454764479947810554425322756977540557625112490295349 302216036233124495553820675256103662281866994404962710400611052450614320))
+  (J (W 62 148471725660581232570406991728297968997344783522397017178004345844050130465 197841671610695457687106239465353437937786101102514923248677984435112984)
+  (W 44 43473947645925555857824248167768086492357722240456032 700864978678698490282915765141340833396312809954500583364697378073480240)))))
+  (J (J (J (J (W 58 2238110485462053012902499722945850554386120138786729295800281629618536 785104156807975636010923602353874278330958662953214530103857557041974320)
+  (W 59 36325316940323450099169869945519419796240741473594286921941545486848624 290429835047171269335667392798325819120875038087817770169967839898831920))
+  (J (W 72 227803600148625576700324905989485249938237883737364196834710511327475205455447414153480 832673547819439550398252297124216482578661035158980527544981964083145654)
+  (W 72 227801821580862726858598274275623127526317901615848691356825528113399860721979305959688 856469862894048596390694454102855729335991473896342204907586766131145654)))
+  (J (J (W 56 12349161492700585147441495787847585771139802257281297679493164638472 857187623975813881028945750690402132889294335940149315588889167155145654)
+  (W 24 26064596644180622088508743942 214346337716580665220429762324945697689196792204147261162924572745731000))
+  (J (W 33 1791145442723864391401425821432437436678 233637508111072917031965693352040760429754179255498111542797330495982428)
+  (W 70 631042920694002193489955256519519378343400657362587663642441997689560646554153677062 268357707132879993802813664993594162253064537849176323338156956138900492))))
+  (J (J (J (W 73 4142137208308213133801331905962498588546054536384216059604592662140056151751417140740391 14328686541712766911326905543977207165382122412585998429648115493774)
+  (W 60 139091435223072415610526281935370770307294964975549929532862535323320421 663147089425987527528606935823144978571224530307569411793112917997980720))
+  (J (W 61 5445537504175537508094512518828444744062532618995186007068885762268231204 464250022924903779965768180969771730137934142703650146748180569629985840)
+  (W 52 51945793981845152790156509854258462262211784726892025045287238 593421356598327080046377431799241733625664736605804061073004122628099120)))
+  (J (J (W 59 6961486814091175772875222665196380900167491845745784861361173388559446 641503796856491244074898797834850715114975645240913537828456739189230640)
+  (W 60 35912579972314028774704530420127635136266929171041919061103020115236706 571557668236522715287937330440131346366835030457865596114694310465375280))
+  (J (W 63 2358853044710040278119305379964119200630466449508742262098238315648436670982 527550942909934947043524160728314745190475664586545587899685997234097200)
+  (J (W 57 89765594361046524523095411310043603073848217716648245703194069700647 466108586680290151543775548741253351385839655714390595712297044530957360)
+  (W 57 161881581444181009116159300155321380337162116129039197283672934131508 294216553029156654227865501263683388850203634795469758169709298270538800)))))))
+private theorem part15_ok : part15.ok = true := by decide +kernel
+
+private def part16 : Book :=
+  (J (J (J (J (J (W 52 77844358834088412303670023429130988674102519522581776440584258 659434653530537793040754283694732641690837541357603482967253778444782640)
+  (W 53 85909298649562081630608679907347607899373141898649438664537121 581918725293408870856020613805577394803741335141536815363933502250683440))
+  (J (W 61 10948328951549684913323984901281435995081237813906216657857466499385657409 710513619737774142398447646280931322899329376589417302711625873218481190)
+  (W 52 38868753757014688195727358975393357804153318565053425122289492 82028599181211410830043470401610256542681387746396650680662027179461680)))
+  (J (J (W 73 163602536161191219909883551152922887173903471958380653161706704375938234413627480433176 854760572040698489453528018629890124766112152105937849427884881805315120)
+  (W 62 208829728285460944828866141829871832691216854745207027645010898528727536192 317152181642377414506784384870992931644912808134532574838503537734487064))
+  (J (W 63 3711048452255431523271299838775025674497087524464357705929848989478951261442 65886516403746689786049092646268553530103617285362493698003372210588720)
+  (W 62 228478087096100534418111786854683641781728090187698626706513795956983923762 66601260497086007998207751641073482516363624182336933402650662451579928))))
+  (J (J (J (W 57 88264901935385682470921025289193598023157153095193843713340548972888 856687179249240434349941546837375792816032471542404244140118686025255960)
+  (W 54 13689537911814880445575368261461206100199057239264153644227190915 727019087417788579555638518559131698151102066628603509032546059348421670))
+  (J (W 56 12137781784593783298666620099432923774643501433639513259121371602984 857044738292996516201960759668315402933257239465953372641631174719900720)
+  (W 54 52813752604891620443929572766606797907954142398764236561220845877 29164223527526508636856266335699067631670776330458649603282579304901670)))
+  (J (J (W 49 8705067211342997380561317664994586978243377796981344720932 604419773274733500681155753298342455319770655702343284396345827759557680)
+  (W 58 3023552174047153697612504910158460353210603129830262372213050268734228 323150949229069916111765036211672219121642597186330761624746794176678960))
+  (J (W 48 1326292590842295694780418207036026661406816793569379034117 425813128792171819892416990667559592827960545377756269878814448958180400)
+  (W 71 15924219115298854358376496048679347546707255660761771506108622768019791323279896371461 17689141021801346419952817368969358796076321357632176179402523724770)))))
+  (J (J (J (J (W 57 138533385323873475704625282277109890079523017589252166062917847113752 718872601838841017560093303621901523455161924511356116793206553967004720)
+  (W 60 255533234422145393803253094228723804038726716970738144989575248116744503 570989597672990596405715316571957444747986075543302793498753061385014320))
+  (J (W 47 49359786067788823469391550411495791143959499982853591396 327936548802509354422252752010785014067624881141776788687041636419791862)
+  (W 57 222676675453338091831769078801943376888255162109155582202704122220597 28948827036988229668664392923047748359730802974729943212872127740316720)))
+  (J (J (W 61 9174200905078562363596275374008757302091714257508724902054117373479379064 797317189480740415848414243146569545073969594218027597596440914954488880)
+  (W 49 34525826775325710315126761350863076252303930161954980636212 94316332272556891736127406221516924859117660571609290451354230682422320))
+  (J (W 41 385044783064132530005735861640947560025966453093 459745676928605146170348294460269964226706409195542368513701999607811120)
+  (W 63 115558180183056843838739080508725032720776278564520247157032334988398383912 612138262376521099980503472650206819886066290908435017210992683720379440))))
+  (J (J (J (W 61 7877561736331158119273058765877560737622629749400532927496305173571383314 531549359293418871744029791125418407838580115885786216332449118026140720)
+  (W 46 11118894470300017718385124065194871623831904351216160808 835887207901452183322194533213847917467281993976942626682730281765112880))
+  (J (W 53 979152745047670377281725954865379029278231938111040491361746999 419028774604109644324731304899976605708909672942831240492021283617180720)
+  (W 56 8445306531591621334389064764979779239591697006680488358427409520194 428601290097640381645866610349267970054532950744076832171659168399690800)))
+  (J (J (W 56 120719952637409050103573185325526922812725653025998388183834985526 673221996073616275729320083021134101575012213998851439750312919043935280)
+  (W 55 454315948116912779511001589159294903387779886745436195517909439091 306148053926471081256757390584871773457426679324285587322316003838774254))
+  (J (W 55 764079992255411662476980578449902186465354718923104056233527674147 465823331555903443547787213804948146711156585336033310863012916217777200)
+  (W 58 2729715208056572042964519325410721846079011194967227542765417177219607 413597748756087549750297729576123327005057535168418353645813059065285680))))))
+private theorem part16_ok : part16.ok = true := by decide +kernel
+
+private def part17 : Book :=
+  (J (J (J (J (J (W 75 804296387485837968396110368944862876298501027006177607131485065580410367991807325943115815 400094557442406335913297273803706672557714617154532517552509631911693360)
+  (W 74 10569113865593527166199413989221022383636259230667123365479320084730598365267004064465702 277787201488713564945318056617386847929442879180197420545876471358753840))
+  (J (W 45 802597053561781623472481448451408532154431162252604676 17450679503346618748746882692860870278160727922453936557817019837320240)
+  (W 61 2256962264599719422847906592469467957969866311631661349339967229569401432 856692828185332217968219568481194181243991130866470958494816448066686000)))
+  (J (J (W 46 12376332221978226243836096175714642017325198259793560148 18195560952633542732868926720404084624953709979052169864017401613360)
+  (W 62 37548172691459766519369637554806201592516535320047101784416993346702215207 652722842154407243770612349683962247133948591480665994410246579468667928))
+  (J (W 46 3192018992707597077450874238968242374427444715992925703 356017720521069080146195347984556319816140913436642704743054812195720240)
+  (W 63 604292405465293738352896282194432056002227801082878250533706135836954133288 855048997073043869619408327709664699533909047094483765542795907545967590))))
+  (J (J (J (W 47 200788399653084190880758892085992541050216301807282693745 36025069819593935334014922948652571382010601654727809074148985102846966)
+  (W 58 898130823125726018691933690269676705600126509367064696865019435956072 812610308108596637732018643001095883973120248196182728318311069160901680))
+  (J (W 59 34682550190426528549778330717370063358143043950953432780449541121319985 362947979261208145255702527643471392616654492881839316447856974905674800)
+  (W 73 594512293436049084478417453263313351806563183032766969148715565655938140174829828245064 856620148012317699930273391800733589581234536679046632048882396730821680)))
+  (J (J (W 58 1739456881739292034080574678620133503550882025134582385514939876012342 147115491715860359181870038750389310677081433437218482599202854023662640)
+  (W 55 152631007335297939381184133260463372002937413006263962225650722084 466541564367391197646704926729862903277434671612708162949254717215386606))
+  (J (W 70 989872333640327601397875334452120561631128321233147017403423774639976056207502823491 20932300138755779593278646021527586258441126441782854899625234721766)
+  (W 54 7826017121858296583413002342582761522651744393070243994193576581 649931069136924704451262189918270064654929630030411077076003745003564070)))))
+  (J (J (J (J (W 53 3371502499310651531376644050164401840502715265376775545435543104 31093477517531652959929223093671541926214403560682708627748324732111920)
+  (W 61 9085723613001572584080932065193754875137279273133364382881380784373498721 461537645986480920923022261753152796442484506778068618299940790654733360))
+  (J (W 58 2669799264713290715006009347577034305681004055918284619851731401441873 501547641481757305977887434263871564437058631957929721904958907376602160)
+  (W 70 169323749635758653873475283115734249034032113541167545759835486427587384095431328824 856475675605861734809982311603993495794257223453632909075523346546445324)))
+  (J (J (W 66 6154734681889698453133673728540588516999653233711785844398943650261603910705201 532194492818581182708626663666932173009208299449075974402959375202716720)
+  (W 60 42475720146769620737811135332649058741230110494142066689492486816478229 347658538611672491728953062202024098767157144682507679983088322350943280))
+  (J (W 39 23628077510680476996577812395261684219028910177 263640639153149129299406837106005659497158246390871457496076116232588292)
+  (W 60 134207075795920132967363335596780101757451234956246430980130494654857304 659434654351807063132078702999727899349584086594238216566473010763533360))))
+  (J (J (J (W 39 28991699157019564324592887108871419071403788067 244921433040049789878156238990822103329127666288987165467761558600338436)
+  (W 39 28995770952220554446448819928619991576433877632 725376511848928835147039376040451428181400935883462191335882592046648324))
+  (J (W 55 757038665249770091555445203553582020678939867501220626580159747608 768097725227712061009959174497265367389609848514057142854532351746493422)
+  (W 55 467889759684634187239120889797851118619770768770754794546965906213 306148048335611111935679383223461438559559105437533825438519430336842734)))
+  (J (J (W 53 157890073519988302006003535455912940644334462931000675738785875 551054530809561476733379331299814610785127488407019140008318696161283120)
+  (W 60 885745585740540402297432709527419680404935855734552476887118192528487188 13942361549693941090300678258591984380055269610278417513256071662640))
+  (J (W 60 152820794518779685994422249109045861191543860806393226177808190796219141 626854502351367563501108485146043877155572045940251475085226486077525040)
+  (W 53 1292019162415122813416298685516888525909551089629980551576749649 324365484029452232583974304522251970752848997157598238797396930110753840))))))
+private theorem part17_ok : part17.ok = true := by decide +kernel
+
+private def part18 : Book :=
+  (J (J (J (J (J (W 61 2693460781049804292483109181721783580345380210327928663151547280590525191 131756932217208711351875861072514778587351688562005684182094931634097200)
+  (W 60 554059040020206059537376999759892227511515284285294374304654995505775201 627926145553111601056019021012608525834279635964634614474116256252234800))
+  (J (W 46 3647628221838611970270347667549265974308135248909058103 483972835227132974541098436536500123372234631244825030843627043617180720)
+  (W 74 64872073668943947394494579579363220557636149674414912592205920873854814026113124128605443 19798932338044216648457211405822744211884793486009553862705884040240)))
+  (J (J (W 53 1705001703709574246994728070900419724772027020712633692016638001 700160059077162084379225099165377303932745556272578179484307184723233840)
+  (W 57 224239157053331234772490931800942329044736161238930564162026280784480 72961461528933666606615851975241465906504448761794752856459787722099760))
+  (J (W 53 2522091306736031832096280374994476856028959900497189016339698436 233637508111072839140029673232936696659795110013641253393242450883054640)
+  (W 61 10935882941237524563841067580312138050742001876100328128707182674619868481 210702449029913530116608480897562549277391205925731598051549320340442160))))
+  (J (J (J (W 68 3859278109596110907455126868787177930614494862581231819872221807095240422880006215 18462480033086857727775588193715113923199446938032877165118818552880)
+  (W 75 311023263719058094425455981907875820079599858262010391218017692600804308552115760365912120 800175145819515322696949193338310660928371511327987406694184483617180720))
+  (J (W 50 235494130106914976587062530820534225558449411134687241531744 171479862072545170144756805443312255236970640911430739266047251668339760)
+  (W 58 2319314020405487843115162981246494671932765151666857697617172532250642 707799867512144944545367896467790089132770787053527905591121173570522160)))
+  (J (J (W 52 184812889062513219047813557566032964883043386964424891952158785 725376507499287586157372475019893421378361986899773896238868308976602160)
+  (W 46 12549604854508912898117361197125603769464477312381888277 17302843449813708621495887981133177699048679265490184068919252774751280))
+  (J (W 59 2648954228625757461733619268289387446717322941197996678183808219292019 536693729233130010355004360075976958273038374926254624755575687741443120)
+  (W 52 84376956448018717622375791292076783193527199674156629180417873 183551927839948739303301834247734150423615237559945592085114889226161200)))))
+  (J (J (J (J (W 58 869586431732638839493526782446803409924543121118855798868543915111702 342511507636758959733585168990825298594685097458881123465965370356206640)
+  (W 60 270895810850325847623123255108390734944931136914384253442389937765024099 498760753605835097515285794218175018519685910709869383890251958228421680))
+  (J (W 46 2205312720545959068739827001978164339811634276837901093 409457816716798479593462324589934948513391241016492175599923838095854640)
+  (W 65 398615398700671362424058841139901293663005334681480823065551593600441169039968 263783521896960017452018792178142245528613993134115865198893709483379760)))
+  (J (J (W 53 1826005022998074110588804294343531882070313336922999597119713921 623001655052573807945901091281389791959321703621234706733895361524534320)
+  (W 46 6148459135205515379737852380865975176721561213784384088 856475675671272415022119539829861960675405780059485723802742043455982640))
+  (J (W 58 522382881527181516071673896834407412097346745319947642911645435757128 784246839533743496031215654280909903016663030054504309538232249922686000)
+  (W 53 3445821768495174096224033712111382324599093401962816069734252835 15789081176245863606913394946166238985132473480558574572344468442160))))
+  (J (J (J (W 58 1483048452088751273962850757239685560751310396478750664586545992860948 641503795296880298190135588571631092416666317875896230665390561719094320)
+  (W 46 5091451348329249996986806921276039730929274762603689473 197841671482071980470077403757936662917125950079094928953221193472085040))
+  (J (W 58 222639800838158148953269373481975755399889090332881820233885329547573 71388949562823102495506850409171924839673882388456862193347872686083120)
+  (W 58 1002997181039130392888767543440594683885402912631193112994735861466648 854760573409181762491352590501696669463126336634169654708635343308721200)))
+  (J (J (W 58 1325092040410807531336494227904513181344251187608044050025571214774388 340799670866195315146909089207286170803037022040474128835805345806748720)
+  (W 37 56188475119063936799072125207182953009055297 135258261852549574108376662188460250263281154846982251725022479029701680))
+  (J (W 59 20769422460202515601818671209226849421354887211894109477412018750362952 659434656439029404046647123468159116681236751807287533085710879306222640)
+  (W 54 3037565370217054146293149294475268733130282850502615349944657171 348085608017845998809596750201667166635741778565919872279324489491131430))))))
+private theorem part18_ok : part18.ok = true := by decide +kernel
+
+private def part19 : Book :=
+  (J (J (J (J (J (W 59 49283362223532495410092117781417204128111176669035899638202246798509617 404099123177411552901731439860149804115950568772829615916949346759806000)
+  (W 58 1760868624697499648900591501120370961637229849919739475633544614904419 354514412829804726993274036036878385317087723289319518961718161614113840))
+  (J (W 57 32660063345514635130628774029271875323863688469681636564981693710420 616281694337634711028469621938809909179777719144141487110647376824241200)
+  (W 58 1762838502072866383588550136495400388217748394258272091348578254468384 590847736838558130664553856846867011077540202700143232341563012627172400)))
+  (J (J (W 58 1467869474104292219744456707773871187876151625243451783875005568418128 568417644461461523785319463522450861602716895803180439500225189071424560)
+  (W 59 9571631105629490491855144338241108442995595163867960279131479048484132 263783526861409997367039380184496963558394264595098408342130044474821680))
+  (J (W 57 4056205714223044988436538375433937817243940311404325662227821654325 179407885123033985811845029736922991344015543144108371128762438778883120)
+  (W 61 561697327758225005871631634698546800863968045650545579931732947655291444 329725381857749565941371415758182285832321003857646654681266239569923120))))
+  (J (J (J (W 60 808026885567765198440620436333685244264457543354542562594478348649763332 461609086258056473707333544651265598033439533474067570950565918223240240)
+  (W 52 35654857476362322120636781285043072574858134552766093432325447 461537652014881294662023338754021640649724393936953488442267053630753840))
+  (J (W 58 1761140394395526324071940756866098963805049991535482621631280433922664 827181059672141921361805001295639055981104217358479019816979396085681200)
+  (W 63 2318796575396632814705902906161505544529822992819154888124981874891889330195 725376511257304123474025923958322448026352691525778748919108620350262320)))
+  (J (J (W 57 119762293964359885631085641004197541994854132524351685071723728089125 450962672610106563096764325980639612066947898937923241718625811888540720)
+  (W 59 9113121591535417384170433909554167785565801490295864710796176441505859 724874493616205207510019936892071982071436496337633755465464228124101680))
+  (J (W 58 63023343600638720768710491270697640990903199947264447931116486541624 856758289078963139440205394330925020345339975524628625226449228926815280)
+  (W 65 25365532980020997484147287672565016651812656700007268667672250227061787019045 155764679480634155795603271609689717906074007937919679673956892672003120)))))
+  (J (J (J (J (W 53 59578817471961427371181754878206794460425315099145605263595620 634429009102959983835447838750541771603123824695574426204593877158792240)
+  (W 57 32438451763359228529274396834269672514613417571941919520488200275750 330652728062762562539913188947636834096513270256547886370019126846753840))
+  (J (W 56 2001923925724307177121371115430851282209951184101337649077932918132 306148054126364125847138348275894746327967963477697710591725317681974320)
+  (W 57 91517390738694738417820595442494485145083952354704405550246191441025 777385488726688997531080353437371160862468630584112120401748665341381680)))
+  (J (J (W 52 183701742630576285443594029516301799780938880985182327009711107 608991890980964168309864922245171646309950261449527321539330097875192880)
+  (W 66 2373835236415616978175469111526871913129694438842614999003331621549210852328997 155764676311980603533024971386837088747940044289238552931675188798753840))
+  (J (W 31 4195842848932340117720176739911865604 165910814934410791166511551394983417840382264577538448116246242466958360)
+  (W 59 41909976420684177206245361540985394491289795802659855039434861278875715 247423503671896500141725627477449723140978854760575320368363499747740720))))
+  (J (J (J (W 51 9774628232191942557313215661438961501221660821721308182282868 453322022260125175522724816172784268455101638671137826176382662133681200)
+  (W 53 1801610007577240981283133196912541237846646120224679257228537939 419028772301060625516086361942368644197688541668467551270190637713656880))
+  (J (W 53 926218196259733155328318141219429653064884368529114534926057845 646574611137987091563322113123250286168277582224890676511692378629082160)
+  (W 60 265798667555620019580344687669204014216462268530111226783304397712721009 197770229405230777655363256607408853290836112187031304648876991498161200)))
+  (J (J (W 61 932334167716567924747029655055250122705683250351427208157797187076567621 92460836472279582748321973439736635201753206918607256292743323062111280)
+  (W 52 86803076179127732396832670625397127318332770022024818050744913 306005165120114470749243226793242774826858832274210451772683428852534320))
+  (J (W 53 1339125698536250787303826094341752032483268970623505575441616994 380663601984268991329024737286233604297242739711800618478912764705180720)
+  (J (W 43 2252923360398970929944135511019975335660349921915922 198911815324206529616216598699221943037867101692740016458735311929674800)
+  (W 58 443405579118726938886464227839619151054422456416894472041498994164613 713732632146627897058474837051307575654720480302880497266778746409126960)))))))
+private theorem part19_ok : part19.ok = true := by decide +kernel
+
+private def part20 : Book :=
+  (J (J (J (J (J (W 59 21364285523306905352364891177299263748345714593553054308613702154342470 142760468136884763538885167024063127183066225361597122555672917506460720)
+  (W 59 22443110023970321455698174392524969776206181570290758851217113317671445 548127145504285164131880050301243798847780766792713807464530006537014320))
+  (J (W 61 2244151062110619940178046354613463341863284004964501890459900480101431046 307435805272247878983081337931830857958818958010677026867126691507080240)
+  (W 57 173773516932218816375755783274712189888298103171025348960283816710275 782029365649081119147740676250719103204500228965401689288283293022620720)))
+  (J (J (W 57 37282696924158127913568457634488634737177406480677573856537488150595 577845292436336545883840588635036593491878749178191223692689599407393840)
+  (W 53 2147579471786379038373159486822215071619992633053789191463637568 122468190035937692307840417471566897638485404495842539227822279974259760))
+  (J (W 57 136742878197134863535900151741235643647677830538440907521582501867840 300789564881555593770532172770340518702253561002824012002464117644659760)
+  (W 53 2908961757103656504946132082942853846463581946134085445451260003 385379026370316220845182310716481291319214768235524389347606787581545520))))
+  (J (J (J (W 31 5597347122864530378913338370330481265 303931873963723667524298207740145168183953269285135312504672840101170200)
+  (W 59 56977227771954798579177805009619052498265915405451061906053077405017347 16520929671726887220833810754654714319385384307062541219634031496240))
+  (J (W 59 28634012255353169027303654665068202612521611631904808413317571067065712 355160403908150832418964018439640250841255745399546906093294406950259760)
+  (W 58 3562118411189145029839382005829455365909009976013180393592254870087473 65886518037507421122654734738938027317280118228393509498089481213381680)))
+  (J (J (W 57 108691010920438241043483921456185472783053325834849555003729123948065 176049892513188539714080616941375809726467126247722416580834017952074800)
+  (W 57 162109003068474139548492433610784767888110271596999419476226768990785 375661794786371021824195119099019184740007601623753794178337999438154800))
+  (J (W 57 37316346206813542685809429359635641327567831528700037050597030331440 597349220218845985737396987302275418352954600724710860835743787973020720)
+  (W 57 222526290155337846046595916243515665546014124695073374498078787306850 14690620886665307142845196367300711552033260784246955279072670846000)))))
+  (J (J (J (J (W 65 17732232440052206084141350975920551104156438735317834879642082786810100332565 504117041109533529387004253407161540524103096153512165189737976958815280)
+  (W 55 27361480418017219620488252971868247668857746589745098469677675798 244778545608641731175928214082633515149958474178616958807715394948959280))
+  (J (W 44 26612791714307695001049413421806524301911455130916104 837468686598979349882883355932143631771637959720035845610372892011400240)
+  (W 56 5199926893527426051353407130600470367366060949603314143689644180039 612281150172018035858230055840317636986520286637133935523136549725473840)))
+  (J (J (W 53 926438746447999001908780343515815038418078156619518050138346353 225061128066315583016122198014650156616960824291413001234237203448466480)
+  (W 60 28230786301583463240191223212160487394318011046448034414049574898701154 507547768633042851125544997677750759158060506080588446748970804846267440))
+  (J (W 57 38784622794893279129191094607680963618820338928026269939647530676822 334942805786522918433685563048536954967534776278568344758540463989722160)
+  (W 58 553028587781784321786154315911048482206325793065208406079970773135878 213274676587960362859847257156777760142504282734338174131345063816072240))))
+  (J (J (J (W 65 24913220124532882025480468437400690222612636737098741096521705634358100236325 727019086723040558351385866876083333429302653072338761297621976350723120)
+  (W 57 90149029965052617168649625277368459227181425497127017602677629780577 213274675282709243927206979700751957984367248586605573171944727549381680))
+  (J (W 53 2086411401565892406795200728238754067216230671230658283802067783 337583795585744302098533790519404224627027889217347076799408240121613360)
+  (W 55 850032382484584636624237759934776092956870410104098222583634331203 44595622391337663677201715689071461278704395233837639561078452373425200)))
+  (J (J (W 61 14493731510883073937131989136599223905158749991292949676506033725104989717 16732003418919586629703039183472776379227129450810724170389296581680)
+  (W 50 332886008269731452358901895960338720309172510356472146699841 205772484207917428084397053482743722685929793618648592101722053702454320))
+  (J (W 52 59759727133885703499516672735076823237729778847655942003131415 593492802423819247149512594889978046397690880933895353751221066835233840)
+  (W 60 569126581832941557627293728054978967560255052027010650217641173265683504 559558368144893008347966825660999921064331110850745940384685492881984560))))))
+private theorem part20_ok : part20.ok = true := by decide +kernel
+
+private def part21 : Book :=
+  (J (J (J (J (J (W 59 2644228456640859286988562631163007803386884964413361800464122801050392 857260221951322580628218004615476745852110405297025386634770825875295280)
+  (W 60 801168998887000134415160797827195483098712492918877677766176238590231139 461537643294556719375145403237421536251840834738987035069355153541041200))
+  (J (W 50 113190620157495859379773255724792473922231653267931663455286 240065106687814187878659483787717169950632097289802849672955358114614320)
+  (W 61 2266010734543554493810943923975409151950327905117660021234331582127878182 131899815032209404119105906101773505373125458441270185252188124936604720)))
+  (J (J (W 50 410451539163746201593917636436914177605013292695922953889136 263783527652839715556800675539364379441575454469806527413410461203172400)
+  (W 60 566570652364324849517744455684541717923871592623736580031728366940932099 725376510377213632756740206545824930890731665067655936547124586818440240))
+  (J (W 42 122806841144770696083707919627336752182917763040817 489827908966669784642790178936209741708822154069629268636539900425014320)
+  (W 48 1606086157485662327283527813320959011546220109949612524131 142760470847666443084249804176493290959501397986248637758818137253153840))))
+  (J (J (J (W 56 3688940420004151135331435168271441037740050473293763839172626694534 795818120806281137192030262792259549215462547295052372563542179865562160)
+  (W 76 16734969669175657023072826516613503706440558092041739867014051465676335089554594619375883524 19275722946556076225921083462279745332912698255245044925145107991576))
+  (J (W 56 12341705424125889713623087714989448543922289488372482942999099147304 856901852741010349663358132609507421988223559126028128483835151697841200)
+  (W 52 34148761259779167631999687084093950144406192649810375124125735 659434658668732752509151802943278111875350323318969153493166941844606000)))
+  (J (J (W 56 10322025220379203325783581965483491561397053000573195344016612803349 550768757257852293013873739032995094198228031987345405661974125634522160)
+  (W 48 542534668502890831547434909332942308879906768098139898935 321506425188982793013472499980094927030583507166621027276293439329733680))
+  (J (W 60 449568941062607319572997397393632051120111970939234701065998594470991368 855186212522950755546715873808620539504309845514052894596870305290325040)
+  (W 59 20842476593982400040978056393796358179948801980696580854801114023269924 570843218110691652249743844897947029705070475775003527357706453660142640)))))
+  (J (J (J (J (W 59 20824994753643400105735058302277807519370183057539510571769510100492821 640999335165327332843943053825017923029145597736738781955465562042862640)
+  (W 59 38069886780693405225388451581286390175350655118426223845976029386585602 61241570450318094901588179237174551458935015068203432003203999676173360))
+  (J (W 44 13212637588172108318846664261062492515353564812429078 447675880564674712472234981044437961782662196750677930201347546195233840)
+  (W 58 219195708591017681663053871530379311971560369805648275275057992250449 116966561927780901361151579594905359384624069710844154068034434367491120)))
+  (J (J (W 48 1183580082356875052077404341262305789523415776077859268630 713732633680802392072805310579365618207164732903552168659687604236291000)
+  (W 52 183229807789276036524363428519391933254878620126493904451372053 550768753725829029805848302802466273848513693095587094079447847429082160))
+  (J (W 56 5694382664729666654383929060024773603437032559084843327464853152773 455605719093088831350869835098833408514872310657075507275978014793731000)
+  (W 56 6793186286454938646918758800705260754277541258622645491645996410483 122468194924080204913393459921106638636270033749329829609251045388291000))))
+  (J (J (J (W 44 24486033869501033303118059680679856312914612454818648 818179088023829116858414658326409443809059935130941328285810161141681200)
+  (W 39 5846297854854681144654474928199923061267518324 329653940051961199250073243039960497039152329734132299899780999829539844))
+  (J (W 51 3265697742562481950053101498307241217828275778152195895334198 126898195747855878293614224302377976275346807124604002152691125465582640)
+  (W 52 78785529991440429109320307444768359041671220610946234172332130 706515148900711115975762180030234126492277002111183660686672000483986480)))
+  (J (J (W 59 30707913333421566278078194292594823522297355491971771614386253948322401 513760288027225717193457183454051048430714011115670846084922068215073840)
+  (W 53 161404024496230308927589548031346942105158021172530097548697939 570987655278191784850755123589000604581478473866048224166453595865091120))
+  (J (W 52 32757129644322195415005038085638744326665308323807577915275013 306005166120120688425687111499654383927937515909670344046923703987080240)
+  (W 58 441595194683380636963061534400175879780094561561234796643823520330324 619782137649003409946528254614739596432846574211803271184054004302154800))))))
+private theorem part21_ok : part21.ok = true := by decide +kernel
+
+private def part22 : Book :=
+  (J (J (J (J (J (W 59 51008463901657831968665624958167744649228299737409780699125176871179041 492541971098266704649023315803354274188833396691439061564588024174021680)
+  (W 58 2195975258255060726326605879342020811847831951883729389079381548271139 285428577670280382545605780975578686353845644285447956931355358054321200))
+  (J (W 59 42286803180549709210232793760236789089357094891964662417712952232720212 197841671801842183016226323107858139383443222960784407539903322219482160)
+  (W 43 757430793267261819217236555904365887877106324828472 796889420269443170759435756807735440415749581511379606497481313497582640)))
+  (J (J (W 58 1302636535914401567084509816602286390130394590962222377398926428959784 795817601215403543676540528799220080618856464738459308243387103654382640)
+  (W 43 916386616551022756295579273222524008177751864395137 799174926728463364889071214083552306888580752241783373185445372925381680))
+  (J (W 58 2696134332832881408209998133351341092756643051657931275815208926671634 412383216183279061032883451230365590200951725136626522946126282777562160)
+  (W 39 2190114162603096890548096687502138157785314113 395447535973715421489598696750618460281992037909193612929523566126828548))))
+  (J (J (J (W 62 233335681401964528047573530644782079708118371511662065349525397582774600486 16870883467316621852842609203347795305978120783301374002612975995928)
+  (W 58 2193888350414546641949174260100170735674998174995878896577059119892004 413597744680473772246364995587715964173744028396628311441656454227233840))
+  (J (W 62 177017001433513873336036864058740058033283405540375082585522059051535630871 414528949325853926661151359486544921127129720980936332312828607314299928)
+  (W 60 30667270498242731032290009323312169120162089746697951126008319864558374 356017713259293591862358653404081352103628245675597518273266615586655280)))
+  (J (J (W 60 814465919727983607092650097860492384256049375507913960365607508198511169 392667481145117528533329061564222558707774479980756420881491534832602160)
+  (W 61 6108695966849104448634885525363435186181744849792151547727389110711706116 263783521119331718655209540552104966832215192945409190694809260936874990))
+  (J (W 58 3559261765486816771134199479962737526012468562384199752959932144564001 72032444426765491645112107077778415599916207419925704347659033670454320)
+  (W 56 3725456510133766117611410510295184640403466783996744771151918993492 551054530827720960308410303024556626437905118393042097875060031538138160)))))
+  (J (J (J (J (W 57 109894379613230854543532486431892430914724596502002265956705662739718 238562657978605977298025620630067398124028093640716106460170302335880240)
+  (W 57 9064882159976092826154627255630245816676436856679321170224287397668 330652727884698021308316573482356103046039126307644386532404004126723120))
+  (J (W 58 1469740453160263078965089452674104322516649224530433410234450385897249 118181092078362741371378843597953758981686296481615703770068319061937200)
+  (W 58 2595653909525194686176444681607137467200854454215894088332459832066849 456677361847874496597510489078569859316234424297968497281104454639619120)))
+  (J (J (W 58 136946888629743847997945427153473219906298776519619939378472330490754 736734268607442888472006106655866775633387728603522092857353149222751280)
+  (W 70 638935309016141447870362188969118726295655709097750799943251874699045927610897031431 285503515545292407818246625096118749087438843925192208544322725036542988))
+  (J (W 62 37546993252858093719840998881873088665331356986577443106058714939185455912 791318366466587642072086341488927145130552494229649941785179961004968964)
+  (W 58 2698042626503161071762406918990034755305533168488569695985482694087296 570989592196166967669530064361615035030519287084121956918088908234099760))))
+  (J (J (J (W 50 38160905011190220574134244258825245773590989529881639133555 480109278982513759496583013490148299959628100315899178794727749713923120)
+  (W 46 10836540683254124674145295024201072475170306101128406276 276069111921800202407581566396227323293429113748103830166087605373504560))
+  (J (W 57 113527681013741930979629662560736226186021735234484395620001191569173 315506819902552275096845405153994506699531573301474050711842178966817840)
+  (W 58 1946698716269029965615643358669244738125611669281728774088051095962209 86817630020550354407058524228283362836883082388494938072922563594161200)))
+  (J (J (W 57 195785474801002546807017581328549111720027080180113060835815702225413 239205641592641361840110508210874438815023247620242896683331519855332400)
+  (W 59 984165180066746034097428913527446571873263567633987342068830507062038 214131992104892735755202004289282101847394432753854397789104916398083120))
+  (J (W 57 166936572330636985687660298954608368004572454719442740280356292941632 255351845164775669296268985490136274242716898470433155486526684618099760)
+  (W 49 2846432007694773344868413269540797494828555283596400730968 831037232528792699968348459402788136993258423156275855168155190558723120))))))
+private theorem part22_ok : part22.ok = true := by decide +kernel
+
+private def part23 : Book :=
+  (J (J (J (J (J (W 65 37577575135559070690802127606189911500179226947430999253259553790583175725672 795961008951311932995287117109209824007141439997395496476765631814372400)
+  (W 61 9179976442623412281997206688507042371772123883414341486947425374900941830 307436223834650544844798981701584355183918853696371402998598496504384560))
+  (J (W 41 3472520843291660208765316409108910105729454854935 418099544886012966732423793805328599465265161705864949714972691686362160)
+  (W 53 3394163256462730802641305437638432125741824325184380961290596645 15789390014507565521979575667389176513823207756078584601019704282160)))
+  (J (J (W 63 3625814921534349751772336249395940172740630589636493414744993465536331788881 65743629529052948178688898429576522809772221387521457593767553483082800)
+  (W 58 89736006612002216714155457284388116589643757737004344994032338100759 353299887851548346557752531140982353703321328157939908633233575120735280))
+  (J (W 66 6152112050575985232015192578779448974627542919619088968547484242692361655764998 734734387729059904140645386088378510740958394816879914017561806187400240)
+  (W 55 875496932561607741830689532209636121864771100338004863200218268002 14950893777937488612126019285723821158611036568645909079528924122160))))
+  (J (J (J (W 53 2113269480232842706202879358439730572241614706215284591951955464 795818121442154137199877123790949958314482403862823916032167019883400240)
+  (W 58 2239610800946790354463203286743624178017496754708573138605277187305544 795817600211001655855814717210125142346876154214678639848561524144540720))
+  (J (W 53 1363494099897259091336824353131972294129682803900358802964682306 225061126071339199253998525519206375697394947360451545400052288090934320)
+  (W 64 59257117833240876844090538895676146922952727456014174897593625107310822163988 16102885412703208482513167006125807238088793971606939170675127094320)))
+  (J (J (W 54 15227467369148324476845004334876540883144899320910243694792414775 428458408403236835758918671560443166310771981738196711494168201487240230)
+  (W 55 539814004293122967290289057345129527992837815601038354312581898568 792174792776508861324638552457515868237851949952181589302881018012634160))
+  (J (W 42 105685933220539152210466686125115563646244684521505 122182421095453611542267929512706101556099490542895484423263048213793840)
+  (W 55 21917166871650065943076067370133494726749467576855383148686885250 729876527337196327522905325258985094473543807955942970558854600134495280)))))
+  (J (J (J (J (W 53 3395505262813785623527470406389806748208408872139706993017381669 11846659850114172869169464706387954649972359668970948796038558846000)
+  (W 53 1681090795777960196068543127715412207501059927278703751707763568 612281150629163326829069241795013740765362471096221187822068299295951920))
+  (J (W 46 413597840158295370303988835217756068322609338515723046 539408017951068922440299359815456589325211163392705080473566212262792240)
+  (W 53 1266505912678527961100912996919932788054978542390147585811834119 404882963007586194298633396619984484077077873948067502953152771594325040)))
+  (J (J (W 38 1564449994342926853275990491195674371010220051 360655088247715048812167498889225536689710533241919660712042779170573360)
+  (W 60 35114081192779486374946570624725838602317030205565551192484779217995826 685866406206751681315369929689684988397626141519173840793809627389627440))
+  (J (W 64 24202411728560424095224789400018764037652903150033182432168016596808546534928 131899815072897730552508255859520223040584898303766566825305427242191920)
+  (W 63 1482509064556935857209317600104188362858091288662077035502274153329478148197 538409663590863030887472321355613816682991299394336813729534537496988720))))
+  (J (J (J (W 54 21867617024502374269193377908817447726082829490734930450146878465 229918776687427237252170416749107678172318992634218347817756232655629350)
+  (W 58 2375979830015341135872099612085649054577784066716838138559215556649219 57096868290115615022814500538274121498705342948154594521294748920712240))
+  (J (W 46 1862596181406633734512185539084162719877713047887963141 319934656934188437115441503637289813088844610107376451409745766067080240)
+  (W 56 13692402654720233978622283333074053839646498427177570755463765820241 14952265162689991828719124118471083172135649624909977783917638454320)))
+  (J (J (W 42 26338163000741837932743049074764134462343580288099 489537149085077232368308140337181998645526582908891390566419705393974320)
+  (W 44 37883897988826869865894734470009998686446827490973728 701298401723660646400522722111735016693254559070509418948680254831332400))
+  (J (W 52 33948341109002588533465796075984458378847706054217662770593847 279782723731473076313227109134750173486122563998446897104608488367393840)
+  (J (W 59 1053669336935869234462415525957608940833502699414585697530402903175524 607850235616116509539522666531027793117742437350185082947284828160003120)
+  (W 68 687387584107697701919364241505401382516689614732717832491771252610154451941261896 829887604612178350607918722092273966918351037376790364998341013054753840)))))))
+private theorem part23_ok : part23.ok = true := by decide +kernel
+
+private def part24 : Book :=
+  (J (J (J (J (J (W 60 229995963690839909738193158056999490661982558456445044863293518580680580 801603557958282725036365175810576698640565565030938652868334483461901360)
+  (W 47 3496524327478838610057359888669345733725828476914004277 198267573054808938449591269108819910272436146185163166785736633548803062))
+  (J (W 59 43600994531719430347784046251997528011444499260332205409447444417163303 420527472166738097577829667011704123140987283012965565976411585959693360)
+  (W 48 1278622122566427063631513187243086356015848216767798314577 535120863675778574501678461576929375848478338202791536189942239719386038)))
+  (J (J (W 44 29990124371434644192065799330302399979804699826533908 200409814863715064445960978218876090290857788093137161809529408078154800)
+  (W 59 15104845940928177415497720508862077765579048347131595717536057263416599 434458848872598714774287350009405188558002591631258741889037586949082160))
+  (J (W 47 76746760119275171978043031449941004513124525150002298997 302216040292063755236913680109689123805523376581286103629588304368823286)
+  (W 56 12461486462412666047125208879485089599327696532873345726004313923848 856179939813149523764133322104206173151212588051937250675644876083145654))))
+  (J (J (J (W 35 30032834038953541920873818044764397183766 48872957472145402355403325775992835846957669877185292492224617516895280)
+  (W 69 46630402266533087428413908963051725047323213455926495037175188814992998827123020551 489685028452493853147154481429038748488084869184732967690882228809690038))
+  (J (W 76 14928163625256516020835806767749864656782841627266836340716419180769987698015372513019757352 832673233861063408690024155689070894053489172628880308412064383686413360)
+  (W 43 1900517364815686814998212977857650460389445925876231 657570777071799301571114612986666762836140203602046876829807408642460720)))
+  (J (J (W 43 31253959445433986654271038199690743199406411031667 338654253754619081525475250102719211826800639552957135319083937955843120)
+  (W 47 107418486669483445810454358820759507984272367352231841827 198267571393454735016953791757093932791085845824055648058939249126312950))
+  (J (W 57 190617109063933073874091473707802236191858375216916046535434877419573 338654246760353819207795259893833475611333929698751853426012190188833840)
+  (W 50 416839083186707353766251913144751353945619176942254983360533 188621986668590235607011804805166538705221449860767427001640343357361200)))))
+  (J (J (J (J (W 60 814516141041015171525929415930797489037079413315506170905010476815504146 456677359631263408829980830196150516954186236901635160109130220856282160)
+  (W 61 12734315566444791940756897005794062264526315695780069854812098961701409794 469822428183183902510600993219187760664617397400174328936356540647672880))
+  (J (W 55 214020566827725572739782376299457790480086010602761812643863205685 183409042000109974174005552975196945096288451472424466517685443056495598)
+  (W 53 134086789109404896928506015977534435232501874462545062076629346 612138261735512401820537716224157214317597057455727040478331160494083120)))
+  (J (J (W 55 877132713869774639398801187990910900217909700341579477594403967014 11411906037338738792690414969883375429210392651463725104910178020334)
+  (W 58 3129588412420474585066805968474106437507103133058768031820728387057184 323150948551016388313736360943862500247861285723384081052853173041892400))
+  (J (W 55 661571586264692558727967742882802249871232022984246264104574456325 122468193349897582479105274969110455335925527554725012156894302046456880)
+  (W 56 7418765453877543695720063568353766787270047421521900942440440102931 456677360198114530675084933254202911062601607910516508877747149916081200))))
+  (J (J (J (W 58 3159377135894360862722767097352266348163873421652055227612898701542418 472681071495453783432352670140364931137857351328361849292859525076421680)
+  (W 59 34618619359705886464316604407993019972683888554848284702609037313925656 857260221750008375066205459128252986868701915899542621211913420812782640))
+  (J (W 59 30659390591778137885684170400561147946863574356416119384966240788374816 285503507558977244500025481209823746038612881357301161822009407659379760)
+  (W 61 4088506376542250439626026714633279829686977667235073455384601169356077121 725376513074922582670026914971721581227644761664199003798782260372442160)))
+  (J (J (W 46 7800241977660167712329789595177925001341809369079120706 670434410679688702656044063627286276307631889305012868693845976061381680)
+  (W 58 650727640846027635475992889761328501905978642628050925956506076644438 53523847446850222536109210391394052021271278551463791361779499853417520))
+  (J (W 56 3844469141187116716914467565707478040534789673359018769423181886832 183551928739648500630128553967453830535548864809882897649525620812680240)
+  (W 50 131926520171175159768984440230056910831792246418074977466403 703011325101805331957717441100761648885857133915240028791604817454042160))))))
+private theorem part24_ok : part24.ok = true := by decide +kernel
+
+private def part25 : Book :=
+  (J (J (J (J (J (W 58 175458593856028886527970979658628895407777313671606061158435031290933 170191081117851770336815047430771105920879740541231726976509267152735280)
+  (W 57 10236000929918628568262502231873069170442052935518677199250839917188 751737552574344095048468455389541482046275097522433859945491430113283120))
+  (J (W 61 8946078882058691253643723384451959575630518097517958634368960635710235431 347229765054156082950816983534513623877542801891331211469901037929106480)
+  (W 45 120556806302567130272059600920233422870438256853865222 228631441985498041833431298384001503778382654312586283773254888401800240)))
+  (J (J (W 61 1788639785287511527153433584485221042435538368639060147353654066382513239 276069119151552350669957730033898340857580334862144617377069039443971120)
+  (W 61 14480492361643802827403102293449435057348883723099311407447975652240019716 17148471331489408312096201747149133254184103214066490539205345078310))
+  (J (W 23 2268022224372983757673661224 818888334984324627803918346922284173814637316315528116411677836629773360)
+  (W 57 7274163443786940005143265757764635536106323286395173838732842328691 345798637105214983754524629313304771972278576507247607911887176990723120))))
+  (J (J (J (W 58 1334776218799035620039231163015233787677270377407922853029696044619328 147115489391661071509430576427719242407010643250124890988715023949171760)
+  (W 58 3127903440875869802703353916396576296821848839574156745752162249029138 350084788811253954628849341967648796828021521305110982083116848931802160))
+  (J (W 56 3508330117320201907860067690812588832628015072939546974307876881976 795961007370607222540458469035561379439788365914608851830431938024901680)
+  (W 58 1949555577321713607971594419327184541402195791313609768936353007010673 59097763104178287361254759497322437348341646790757378146486213715233840)))
+  (J (J (W 56 640164464418319088335068947032139765141741821815471810971905042515 673364882004976318918060797444539559508803417880554759068041604042591280)
+  (W 54 34327814627162364489175591346273064420412341770728606071376733185 550911641317779303963860281804696759825515277323924675394186679821069350))
+  (J (W 58 542611795088212750693842146417419940835327133139740238537676581897047 353299887255578380165907974461127333169974761036305510519474301212101680)
+  (W 39 497952924855261676835748458712589914305021746 285068157982060654902730383383985919486509140553177831505457955874540548)))))
+  (J (J (J (J (W 55 666459893359546163499433571018197124012430202184424919428604440615 428601294660177787346302718698935432865573601544689138634070681851620334)
+  (W 53 84377327210175175236165130278451685147031796698990292013360481 183694812044485508445000705487997937183797912228999161205945220472507440))
+  (J (W 50 308369371221540518459112168818314468276074370336498857164888 840181812828026198090431002234196278518584583462961356325265995240901680)
+  (W 56 3801274646479852469800397953150397209926629101218448245235643741008 244778547706743207705371019697882419222403540533597220773451742653320240)))
+  (J (J (W 55 770954259813444478815392500843395076653162048821888283942540369972 489685020354258404423795220218153474861353337202950923929402902706588720)
+  (W 60 693250300015892092559462865733186720938340673794436581897524507180340096 743020776113393957560189384401298351496324081439317323488894242090191920))
+  (J (W 61 9063449030733751652967124260928629055272179022799609873100935891275317319 527550950288682541689330390411406813599949080752965275444071820229020720)
+  (W 55 141518829501227487578882229215644250163645222250792161564453701412 124611745154299012590171905596813070429222689809608173277656241247685680))))
+  (J (J (J (W 50 509314764363546307323334785660554097455285783285318742663488 428670342763317285069678923656404841048805804253181730416866467405171760)
+  (W 51 408973064090266552768185986814465879102733772873804275016485 604419771119170795518212923941353803560994997351587880985191464304643120))
+  (J (W 38 1540756153072297197635084964602581101968449586 360655088294943719602510354739562457455133839960097248741995296904973360)
+  (W 61 12948117946977758688311750849661908114775775513486347488573467659067261736 840172669415112604832983562924394732028246003914619828412064383686413360)))
+  (J (J (W 45 785120690995662100158823684397395818825757329570796804 4642513047778984545037559691525586370303758022902381051906698120240)
+  (W 76 12517253295880242757337435903343636603884045513913915204739914631143605308132885801627554567 415597489119920017127796053391543830855526441801686759517793206995192880))
+  (J (W 76 6406269781634239800968774041403641460940245757809967530987707229730875912235716045401691142 270642469166156474937046361661560948228556805029350149788996010051832880)
+  (W 45 228024970582982084642800055288756342646133403065335864 856110121769397544745160038004676871204223092543599009608693283617180720))))))
+private theorem part25_ok : part25.ok = true := by decide +kernel
+
+private def part26 : Book :=
+  (J (J (J (J (J (W 47 59900901699758883292613669510033543984383444944961224760 856475672041168179297977149428075492256664539465692327669205874900200438)
+  (W 53 2137831943289887841217197230149085599597243751004511649619249025 734734390205882754057540994168112518292975470952219998518303515002801200))
+  (J (W 69 23924269079388900776764394831158484194014617115167802240474573652965955520115840008 856115457946966301536050631052822577974042145529204001805636010055765040)
+  (W 56 5200746436630911723617019301082550139381054806934864560843855963144 855618360850570463950274064312427852208911410004654905123603284621724720)))
+  (J (J (W 53 2161671428875219568735877180452191172519208784061385183262376560 646574611123451991739075906315273959809808947509488599762381258181184560)
+  (W 60 905153402926967359976584465984945956791709398698414951626038132931167508 17446490470595742480942164128804273876823656504016038566793103281200))
+  (J (W 59 23305432959138899132654877350308879231596141416191927015276823173211265 639789165715054200138172275924550643754663333355822086152465964102454320)
+  (W 66 9504224111451795495067843283110820532693374700876575184200486614812022810949382 311510339110734275107661458600167668366355534139637069421483227941112880))))
+  (J (J (J (W 56 7597065253564592556107860264587675720671616971627876450663622922592 122325304990483052691419428774704794206155739545160984326168057044339760)
+  (W 55 641850137463150177903669614735646318991784845342403924521222735666 119610127083645958332064434540938843501426076445702723630453567637425200))
+  (J (W 58 2211355503823972167280764777156117999536001035583331031300777036940337 472681076257895252092363175837019251144131740204810913145905482330934320)
+  (W 59 15234923848215384169861657608778607023836423047531185392126720309729030 263783527251680719970377444074303923621317614843597371268730257484680240)))
+  (J (J (W 52 86925433795872694525175925243706917539835236348597083088946290 197841672139069829173726923449061033698519169480340030553509165844401200)
+  (W 49 44040989686827968841853182585436843299886360115193791807797 593493774166273587480782797370362142313155330887562189357978340569582640))
+  (J (W 51 11381321825518280089449479286839606953299328986201174503994496 756168738726030562886347522709696608945152806162475216611131651603172400)
+  (W 60 28128507489852159814802218482665249971941391315663530717480434772678183 285428584157310143400962219421839057973523019670950478156965633071844400)))))
+  (J (J (J (J (W 46 12561931055930593602541178951921763306206454452402394372 9090151475457845944489278198702496999136085990175504891906698120240)
+  (W 46 3738549077434652598980098133244944043339368836412749078 167618833241170687929767710345027189266436222263607761337096509875162160))
+  (J (W 52 212130367451921081949141129965815945093817007987579765964219158 14952600935447314724925766158681861357031535952801707419733877722160)
+  (W 54 48211393362165856716480221049004351131277621000032259965838296088 824753059252931823862850920555413561924623625663403235338861444262661144)))
+  (J (J (W 52 8651058420148334332069908238716179378687449088977978738811268 792175071921777391027223214552535266633538250496097299439939163258883120)
+  (W 54 53170989462972361396631503998449348871909541417177867515509880178 14954805208503918867338207526354054066980324621251527246150736858150))
+  (J (W 54 33093691395262084779604835022262662713737956589488058331801223523 634429006858733255898964103192641138522669572901411177554521789904981030)
+  (W 60 386634717109578347142685469931408898936305356598243109076329624456402546 57096872067057262340854088745115961644559969774647294344961838310362160))))
+  (J (J (J (W 59 23300380763346710385297879817306258477008697756621774788198462109599521 390307097159382865619669948119322876086125922178788830097395524592602160)
+  (W 52 57895035129750285192870988626232415954461559398729167776266261 725376509511634456555965945742993045831909273787322452463959432258522160))
+  (J (W 51 11387533485892461686637795288179216306452915139371898020115008 386094187797109237788758659770777796774590503408301444485943931788659760)
+  (W 67 118854738435540423656475352531952188807936711464712569438018312978869035812988184 855333615588002671802770607016224888914667138545658143365826318184942640)))
+  (J (J (W 59 41471896988303057181377463980770585319279335571115340027027751149261601 478610596308879660740445684823451015232697303259300442021944992747686960)
+  (W 51 13171051994690177232212224605980814174416101632660134339690593 15492714655556597914549999449664639979041407751083301280785434872880))
+  (J (W 54 47343834836864954328282125726587033200739331902365123539065979397 428601285940571947725755725222708385631045163348025215008230134662843430)
+  (W 58 1058317376291420520930923079154227026093716369864595108100167396823814 442532141454489067192924935186964114445340686109112528469276263787400240))))))
+private theorem part26_ok : part26.ok = true := by decide +kernel
+
+private def part27 : Book :=
+  (J (J (J (J (J (W 59 27691771044366071575394093378977166266724224725675531779996509481886999 434458849907478897482975546603885574522022554119197690664110608892234800)
+  (W 52 32371214538846124395257358959637449655606696769677222580717111 329725384357778267011974075411590409650942869422267936765703925319601200))
+  (J (W 61 2322067302474928129119404892521234917273193869119065064683166450733041187 593492799290753467075008741146342709502541824559711956659379332739894320)
+  (W 60 145921029770557246835694289688000333133145462474675191699040859041838704 263783528313467350068533633973786669535108237462152479087226180283272240)))
+  (J (J (W 60 347784163224527183597878753646458170015659700015903374584473335944709489 285428582969770833741755732577110182502130392547508117935989627340721200)
+  (W 51 5330979600875977149153613334052261900145191119944909580407408 380663604574384773630825799775391452587167087934047387020127090859379760))
+  (J (W 59 20736026432586035102908822218810940008060695401586417967280283008189046 376375719912825408565930844203938729415763861335632578140392865149422640)
+  (W 46 403384775726957907829337665878939407236281235873998613 552553383939252708529943773889364731724154505334539769085336918425603120))))
+  (J (J (J (W 53 3368759289652759872726982835791233101252911061525755754940016449 61098686680308132669555890025821640235862570475658936448720476595162160)
+  (W 30 593931465495932515441271930831049736 800175144901612055649040127689400349566432932751484430343767444761480240))
+  (J (W 76 8542099698393667074464869032660835539730946845834991872745218619418417018898033220517307909 233637506526746114319383097241801173479196622281121420393705470765960240)
+  (W 71 6132231193697775427324585091621180869082834068019874620449793856451922847967591404804 169054689119214440956057851249151923604799499458204666099022022581857250)))
+  (J (J (W 59 3087461872735271967081094602390099026262067442874029780312764564456289 202126325920824020475217667145690620023944947640499518867774481370975280)
+  (W 59 10487670709498760975738984510803479404912804512440686861809765899596850 141045841170641427916865492509488745494162287115343053569915808683461680))
+  (J (W 58 539443858723571085279867249635625748245457681601272807553803659404167 737948801130140953287792049138931036412853011371025984011045744174042160)
+  (W 54 33411501376387386129588877992384824088347603954470871602753111138 244778544700191780310757135783021472764752833257014351979109450113846310)))))
+  (J (J (J (J (W 58 2602169722754390053688978256594827182006717231797537331036469917389682 147115493685338153450755597809195251314197467368055187010698726617582640)
+  (W 53 2063554465703750699514481942908795846693951790800875493377192470 565129629729284755450201307697625612414754197842340346336090283065674800))
+  (J (W 44 24724500135573222949888578051197403103118886038607622 467256000339696244045320821141220640796108556152659947600345806993820720)
+  (W 76 8414803275332605703738606406040294385084253307782086639570385335880971692604018728522421765 233637507318909515675674846146698687422127556593116919874138581305592880)))
+  (J (J (W 63 123813451056576815431558669556532206332351319862101001396552222319622305829 680153622164122835700741368993510468260242491351422891753120296665091120)
+  (W 58 519026026598970626768235527315415012863998331828619204570186127901272 856115459163526126328308633874398210414555997134719688937853726266821680))
+  (J (W 58 2222829987546597060232185978657464905684696914478141038107284774019137 295431080125907563503544857824522953342307102735751891163217241098161200)
+  (W 57 113047115005446834302515789148530037423303082670290945112972979491456 736591642075431818197578651889561643315318888697110401367247633857252400))))
+  (J (J (J (W 47 58283222620502694356603878195519117889331516604856758580 198267572169661101788429631211594757425284060937951532395112787175918582)
+  (W 54 27237731725187610593896478016381310864109987027754946830005507968 727019092314702319613764842049066948785591449112417609716123735044213764))
+  (J (W 38 408676550961230207449187520134265951794454644 450816111760124888251596848615921676230720130367844989373566463576312880)
+  (W 69 31988418740727306113292033239636460002947511947660340522954173843727797977564189960 818888336727111774172509224984095691601960049084760749902964984458120240)))
+  (J (J (W 52 9952013808263048414866315657592175277482781666386318161179220 428458403959890064489804606680819982432715344133159267197438690590723120)
+  (W 54 54379499553207810614523205403231646874592092105531480890139501077 15492001738650728948052856631862108013768406473227775483534684531750))
+  (J (W 55 258043856243021685098324664549730106798362716966237823302061409552 538194443864680145694757387904177376876935850476143437372854679000591342)
+  (J (W 51 2046389324357444603633585411892101348755857003052003455468328 789461164504032493015106329724588344696756471569698025215622048683461680)
+  (W 54 956840685689413554658016280403160921322952030186272365841166692 380663602084556630143957307193298529289782555227379153435636983734971430)))))))
+private theorem part27_ok : part27.ok = true := by decide +kernel
+
+private def part28 : Book :=
+  (J (J (J (J (J (W 44 1530662559413759745766697307914393090549340406112824 837468688048118646184001067661117098298159447536622742747916746100575280)
+  (W 47 105982163604758829602139372519351168694364481582080070512 163974952449941155453167546396162405192784970477860824523787451127540726))
+  (J (W 59 27804461598523938661854113009852796180896401620269769555937603180900993 783389521623593178640467914625547808211575005479161346170574856536394800)
+  (W 58 601756265011530461055875128199429006263149643215956724367529264415875 766883199912938601180784523801936464597388505345840048969998739752881200)))
+  (J (J (W 54 53613890014961081694113637343004777422345887341105758141712434707 60955800523695238606219217119838649356663080465045810635294398598556710)
+  (W 76 12755418430309628427415298737422326627827396156917158456278263991658071795797728422400295447 461609094978381069679105974802181324518208231869323230097237399348513840))
+  (J (W 52 206124011236739713574131219790047254277398602211898698061865746 16101769113911495437156157527802090145624664627168994560597053606960)
+  (W 43 2998185804859256127959990730346459493210767235551814 19518530474734627054217426232379142395970734094329697932738677977582640))))
+  (J (J (J (W 61 5790629342157975709800379543755718987529780052928448031499107423177704737 593492798272569118726028448096410257146450717420307414435154826405153840)
+  (W 58 521402854938419081542978562585486946581379279988575759207684527112230 589633204986644389202030898791663477389740437620905872565102489159601200))
+  (J (W 40 750063651015030136876622797184592244267241571409 15702277476766084402353929026828836142222983315606021932875827121200)
+  (W 51 9793137318308347249488646274498595063752051411519076066096448 131899816030764501976707092019544098139216307716826934901316384262392880)))
+  (J (J (W 57 8688680707694366688118848953321562200434712930690714732423620793188 179407885878825775480483879475604673263268939476413109235908610621443120)
+  (W 52 133427679237767956414995862920179743070100003996543536836403986 190339548068931396863462265688326485341514989085408293834478785684442160))
+  (J (W 42 117577409563768629832226711228861697390181525709377 551054526624856510791860102104247096595013696442222732102923014648302640)
+  (W 69 31929133194570631843148866501104299647950042754389840644002138587774494219147810312 856687179371317275309233299418344734564530626406362543950964984458120240)))))
+  (J (J (J (J (W 53 911761977152238884083239530365879984560618673202686147624730960 665292366453968646880224888273849760899355316628309832924082295356132400)
+  (W 55 745902514011432122540788615425954629164831104576568335781216006210 498401323365300731963985865956723545173456251028585061753270265300913200))
+  (J (W 60 567355336303609562311870059530633592372128648946852140144732115987366256 486114885389156108164241668236510332133175443725324222544236335680064560)
+  (W 51 8086112175475512387727822869860354071809868612314673597280578 131899816030764556787916723410402006961966721896136245680392112714222640)))
+  (J (J (W 76 16806149899110469798187662810482172834719863057932470496569274329256399691196380498278880037 16522052496592434506948650940553948279372961563052799568130892762160)
+  (W 51 1645469701251827598138285544999963703291502922763167372620372 503685194120870858173315589086429358446799187988442168099340594725194800))
+  (J (W 52 103079062983682558430698845464874470928429499723079269957665633 673507767929068930874011163875158974993174532636911331897610571624942640)
+  (W 23 2577585818477269114135121974 9091897825799268462978045643753700955190423267264623061240449272880))))
+  (J (J (J (W 44 37604530333291363578646641328066666924350434830324995 114179797082815464129629576812673325992622102911661683316015877392632880)
+  (W 46 3378900471053626810836995323428434502163916816327575061 371802824685203132551755144940654174032705609773112411125948468483853360))
+  (J (W 57 62996914986555684122453508610203757450115400051291059883866737547328 709014400204141515747086023321191514836611219026650554615393275152632880)
+  (W 59 492881433509538649555672948468072067630500394522089805579521263548261 274140838108286226909974593886452408805351121330614846947921380311043120)))
+  (J (J (W 55 436915509816096632483308564877228453378964470594979665861319684872 856257858888978313559952702881319514940994816372278767884570192132590574)
+  (W 75 1035067608361602285285481276810969488025149404518490345240232383354982116705584828492681989 16747235481413867731452755029219622956926082595687973511362058325040))
+  (J (W 46 126893989085626449905139926827290585386640254298370631 296644832917081592337544581452844670564453946353302314061160505675615280)
+  (W 59 2194096147088275233967431221970799201207683917002672982851513339687540 478610599130858683450374059595886932843481447921899269048002247393283120))))))
+private theorem part28_ok : part28.ok = true := by decide +kernel
+
+private def part29 : Book :=
+  (J (J (J (J (J (W 62 148756793712661984243679894901350652902380653952419932753900755303749742630 301363292906695145053959259149754851406393371844920751387689215132666904)
+  (W 75 295050632583836369410289927507395360525811570201351710037083882776435984662776634268540984 857260220910598954399164006682156787204377924569383013330908707617180720))
+  (J (W 56 7512577084558061411283526356177044194452955506966649007289678499890 489827906904087336436413641687084715750092804190811603182664581183900720)
+  (W 59 3509982294622937014133716332635479523413055274801378691783625845187665 113108153362175793788475098995415706630677902413458588292186534645599280)))
+  (J (J (W 71 10222964951972310549015349997949880168435705575624239110263679983604857311235885134086 285503512632456765757898575658893471729847900563366746347727272297548770)
+  (W 48 2036700170178119152158886627894687110911745904371251029126 750164203223940958539008580436386001864287727255715615246104914924997680))
+  (J (W 58 2696320197035778154691525227355890964158457728614837003001157862495618 768097728527115538653981922371313827403830790182995058706887593190362160)
+  (W 57 222452968492316945085663112150645249558842896303301518134941391532386 14731941649788051998057618862476724082982591362066246740412205658934320))))
+  (J (J (J (W 45 773109539978855167674347223656480383310966589475676227 51237672060353173632927469004176369868160659653915995993797571443100720)
+  (W 59 21356387101429994658005625850278022619270725927906854087012143502348388 142760469381800623559953877953192618061929446052373496503883658758392880))
+  (J (W 46 7698961377730561351534969217555896266089963580108665636 214056189326260299144226901080511478558164218386805571713942864547023920)
+  (W 51 7145308111171054326838737023765203633370902820458009251360790 400807322957986327701179559725235490967481271449207616261772291458993200)))
+  (J (J (W 58 3053254365036922947235520638194554290266689062948765934061271210394165 413597740341744005829715826920591236375349852805377354867438646760901680)
+  (W 57 108197326290861848435065391207162142345514575293864968034668086886936 766883199055336720766994299338869659526116716580849543216741768253606960))
+  (J (W 64 53039658849273244082072029353465244625987993824134406950312444779380306485512 830530991483892231975050363651634335195200779537008559544981964083145654)
+  (W 53 1724962082309159771197508639531883066955294239121576544466970120 611995376405941610661261787946726616870236511999243467736877978764413956)))))
+  (J (J (J (J (W 62 231726727260335682872536477392540749301761740531270736641965036055772402948 6753010748822434141231054197170426834982670013402368543721600388120)
+  (W 54 53927472484742314005508922333965523617247834465131487218214774020 7747212145181745108032948303135351681980174212580149626542897318950))
+  (J (W 48 569046870026875612528271711470246908132065578670974263812 428670863936330542438456344670508480137748925763163069763053545453980720)
+  (W 59 14352817784121836791161243364575609887895093819399839393092433911246931 594776856643419155291749190155927992201651478619406735489336096184077360)))
+  (J (J (W 46 12657377344744850146469478075200040109161856168825925968 17302842278946523754789852815165867432208976725208325226839065319836720)
+  (W 59 8792630757182197814683700120938393444905064956737063701162828474046336 774169459943846367053137259588195826397959769773784377495562278734072880))
+  (J (W 31 1352313681307936185610287054206673797 801811131838986639172351599234293611853952543697281272768002997373471768)
+  (W 71 12294933898431902095914901207022148499731380674164049702238029224461326193530612424727 458249775664902459092537723510167484168001328748492835455220067735808994))))
+  (J (J (J (W 52 104685653887765781655900196452934528840291914111273653110121223 399594438860438795841122470888542036977862942444149202122980566051720240)
+  (W 55 355611002485804473577024030438579196978884667544781711390517105986 501615473241941904864538124580521879762614762692869038705017597820259310))
+  (J (W 52 77580713090202845272151258690869865682480119459598028946563608 627926145143179313841910857458385920902164949990336356135935028769164312)
+  (W 59 7899708044451350177265410358499853419325936985069275830651504863622151 391092430646361449582570619863762772088609239939621218981043134439558168)))
+  (J (J (W 59 35031293178747366251848171593043649470753357222415188017198741948232736 444960422987815122762988190982630371566251045499736993048434177538460720)
+  (W 57 91024429330536221583100824922735723322078853909513869828719521514008 856257858888978308118681479255870608887401416205102255029825068098522160))
+  (J (W 48 3170746515901588800312231351175899242654049673098546012932 13069521716509080252475651730769061142742537998287613284614182341680)
+  (W 55 139945638331759150898963352258800085255974729908868136497599426600 856901857100051303294852305119294895833721598446280243321048727406513200))))))
+private theorem part29_ok : part29.ok = true := by decide +kernel
+
+private def part30 : Book :=
+  (J (J (J (J (J (W 45 492032726540159496350852206716356883839083739231754304 685866406208906930157337890371478102295733012082257088719694775016819760)
+  (W 40 13585713612869089031104339149382867143241054021 340936276633711673108803189104553438958282657653866671576451416071867440))
+  (J (W 61 10967771418482146743852141197691869933921332895644355087191791420140819463 419241027899315237952201876133564819137708798936922655427700984458120240)
+  (W 78 2200264930895765827283908488771349284397436752450754621896010552287532392135968655679876634117 207203366096370971300744640528549857270666120014791458581799963668745220)))
+  (J (J (W 31 5738268918551155679305626273471080195 276497775592442287903011915936908324464126546531462018372427583924538392)
+  (W 54 33015158636157465860100392122649478118320596485641552747502637683 518047533722515283748135002635114578100427745516154258413413226594266150))
+  (J (W 45 293472767230374092461347400089038573265935283620643412 683937431143351371875378388769300369197995886058867521281409283552054320)
+  (W 60 8793103685275516564006560258226721075910663247798062913346962899472949 398522790293799352760272536603434161556814018369638609168715232644959280))))
+  (J (J (J (W 60 554032111286684034747149974422703033704125504845862981263993737826480514 743020779175228001863242937668446471697450630621847590965829375115594800)
+  (W 56 5825118493934259067362244760593185558332109062693517823622561142304 531764403261836477667352842085355646054913054066614753086769758250273840))
+  (J (W 60 676891855426818509513342442968274887833467353654250699660894333625004804 400094554221456895642870590965864357393804048399844979942951582505045040)
+  (W 45 31089715090129847598309520669072760038299574773945922 283285290168646390099618390012641004069422427461662646285949387411295280)))
+  (J (J (W 68 1990708007148120142559697256820200419618157711098170984479114640792600232972129797 250640373817992340770425263229000169549123785955481247709754821258120240)
+  (W 56 540323579459986409320703783484071920214743623521932503597340247683 734591502017207439243556531774893623348306822093259157176287003934723120))
+  (J (W 55 245270770625593940975231720843282275586854876540759925251203151617 306005167298906980636722721756437597537826836203598324143205319584648240)
+  (W 53 471457420520843678189509956881062708581090024785103505873778436 323295201857395610137074525838203284444678416253823885700875202145160240)))))
+  (J (J (J (J (W 52 38581524343551948200714712946164081442714922785626522565166371 122325307225223418794495258348622818240139185390867585115135863714614320)
+  (W 53 2525004609890148843871841132754293306681522708958168874214557716 728733719743113060947952853618131893367681832445621797186748979664653360))
+  (J (W 45 401644685999607105637443648006083571903709751857448485 245925277926839253767768645079103891303450159565624693546921589528333360)
+  (W 46 7991820353203261024678998740398405444669572355577872738 464250018727896098572513354016887342024444018130445488956196082200742960)))
+  (J (J (W 60 912460172095885683458946601591357700064521931958676446394422688787685394 56025223275830693630747038022802170954184227482302258628894030677937200)
+  (W 74 49307002710934623771830204906312015754363000971545459954411490752566882378207578115162375 415812184262444078967013610945151680762197668962686605058808335632632880))
+  (J (W 30 520245472682419349923137593292431623 400094557442406335912864364558237510738754226902317924304395963018120240)
+  (W 44 49834831348883848670944330981678684556480828706857025 38593472708060626993240814886880647115905609969098851044953971816860720))))
+  (J (J (J (W 45 689320263448383713185700858611062489469313206324580616 800175144901588291713995807810620005490808530012846994313760675015560240)
+  (W 39 28615173279215854008178715579218396695750713671 383730613513573134032299728817788780784854328925363551942561977746607108))
+  (J (W 47 25035597715554230591049265376833647327728036821357372471 563698331139633125141829587151322069799163587433700246284115679199456246)
+  (W 76 12756498432880491772173619830382700173664326986804815123502348912248214588353193828704133383 415597489119920017127511078344061897958712364876588378169467933895560240)))
+  (J (J (W 45 593511456181072546280901258393927040828357500382352391 400094557442406335913104267980542745184896420871673001665272335632632880)
+  (W 59 10464375763820313294673318368090535721345294603779949532477406120911623 99891450984799266402042134657175204292163813174937476140366752721800240))
+  (J (W 57 67821584190302762836382660558300008301068543592233185508947329573173 74886916762534783099093229064529561909762388352483814169201871459781680)
+  (W 52 128694033513038306594974996322502900044266846234069284133356088 823606556916442793439770587274601142976544809924773970955956484846062640))))))
+private theorem part30_ok : part30.ok = true := by decide +kernel
+
+private def part31 : Book :=
+  (J (J (J (J (J (W 48 1968317460017398934301900381842672501745879005208076824962 750164203409997382726549574511090445924632276175417669383383973900782640)
+  (W 46 9596922780239605825597672594883052809482969504845996295 408381627635222860482883430215907668309798308797254449739323872459492400))
+  (J (W 39 24043105348007120337933881266166038187280045319 507546310017479551723785253147164457771598137959987298069799963668745220)
+  (W 38 2945131024595920890366671722938938364880355893 16520450000938687476412486625561537439024801275103714713484698913840)))
+  (J (J (W 53 3398919169630073914876061829995168587007924208362739676747276549 15787903799710823908602023910220416069061449944644171323872459492400)
+  (W 68 3413348616054004048500218758330464423087833327181890336694252912357660951084028168 844042554745095159515866289700296163683761512431856432009760675019492400))
+  (J (W 59 23758506638921506094779443832802158732599423845810926074596343775891538 341439860253222109279884138656445872141197454723274592503962106648333360)
+  (W 74 49829616690092140535874113640703914570982932161373617912363052214924385585423789755408647 415812184262444078966721372687673401671813203887795208144395963018120240))))
+  (J (J (J (W 38 1877569258689948055155511421551913001886507048 857260221324847229899701857608475254842129094052969995465311568591260720)
+  (W 55 120261939977472010972059947752096607873628124564723958568986232880 612281147784604020752122274424439731903812773440396340385107765767048240))
+  (J (W 45 12424799175414989297012582117596415691510257511650119 399594439255778120521350175455699720037923778327413791272724052053855280)
+  (W 70 638931603331594754826920761407941580547940563157743775832780176796794909439722660103 415095574255824474299420459060567159702156453575743955674345298410900492)))
+  (J (J (W 62 177031978434574426530724792844065070243406954680153502650199947361928945927 414525582871954205734214336962069017024838333396107746620098593764740120)
+  (W 30 360236442483595442048787377253847075 285778833758207362708298614335668040786679259833683923448483726022413360))
+  (J (W 31 8412536340203571105503608935117168903 414525582871954205733865655209518392993336797797354713721751401218509848)
+  (W 49 2482942478152602588152294257578973823782134079229724471831 419525892729126857344094513968786236525772371457277314650772503724035120)))))
+  (J (J (J (J (W 62 206860445937481220745015970764758058621231933695444393935243575948534362152 829466306441108760486100379243366642986204549451020223460820404998212632)
+  (W 39 30042593834367382064710214286251945544098717958 263783525693500638317416082318654270954882829456381477885644038945475588))
+  (J (W 87 188580417893224689724567100547339765544267178362156486174097022571843051748628386225165082142305630494982 275786676465956145969348997800357358715745044305297890626476345671011290)
+  (W 61 11182178818951667877860771015797167292461472365414064598743112796436898055 419241027899315237951490560544347027372746015581747951441605382716132400)))
+  (J (J (W 46 9698994054903359050803872251093816334210998495657271559 408381627635222860482412013686011647940949644769349470563461321276132400)
+  (W 53 2164790751549374722659610899204711459601948026256946209548820744 855616422722506033159322009753970710991930153747391429195323872459492400))
+  (J (W 61 11174817470411649180506776692387822906357385012425346350591268704813715527 421523784081108036375831512693783832946483051642218505782795963013205040)
+  (W 64 37999849430542406400724530736573344200784495826789354621354726622380970681880 854830846756499459497721685499756280028056690844921181489764532249562160))))
+  (J (J (J (W 65 588012680650644145477600812828286595939311393767926660213497844202318417068551 570987661605288534699014202097139428058046870560789732889840711152766000)
+  (W 54 34636752485811116625547614207237407891689454737551041396729127174 253780900439449747269115119239778402019703821675241944590905698303798310))
+  (J (W 69 31958768734177085564928987671010404410387198676697033279636487239859317245621703943 420453971063156125252552848375676097610203459986139281230964984458120240)
+  (W 49 1693602207048770781913084911552979875463324003822979852131 330507959141518038295593678807062811706171973068977578419610486046723120)))
+  (J (J (W 40 114301266306221372404441810799752388994127954531 557265583628710890659942954870063995450287666498610673519645982745562160)
+  (W 32 93643177892594424228502579253233275393 533977774442849086012509901863524275354028329970443302845861363763121200))
+  (J (W 67 70553686028836989396753041443886433036268912157139163915256373351072919056367671 421525981789480256670895292901965228198728549202523520177082416551693360)
+  (J (W 68 1493406879200157566478965826681488849411891224114456089418704758255523817169687559 402950619038194062785388562675498202631930111282841437410241462995192880)
+  (W 69 63116901107701903285446611892505442718071461153152186875247862626176022115261874982 12126557262650574721046251602825002833036477530610934628505736973360)))))))
+private theorem part31_ok : part31.ok = true := by decide +kernel
+
+private def catalog : Book :=
+  (J (J (J (J (J part0
+  part1)
+  (J part2
+  part3))
+  (J (J part4
+  part5)
+  (J part6
+  part7)))
+  (J (J (J part8
+  part9)
+  (J part10
+  part11))
+  (J (J part12
+  part13)
+  (J part14
+  part15))))
+  (J (J (J (J part16
+  part17)
+  (J part18
+  part19))
+  (J (J part20
+  part21)
+  (J part22
+  part23)))
+  (J (J (J part24
+  part25)
+  (J part26
+  part27))
+  (J (J part28
+  part29)
+  (J part30
+  part31)))))
+
+private theorem catalog_ok : catalog.ok = true :=
+  (joint (joint (joint (joint (joint part0_ok part1_ok) (joint part2_ok part3_ok)) (joint (joint part4_ok part5_ok) (joint part6_ok part7_ok))) (joint (joint (joint part8_ok part9_ok) (joint part10_ok part11_ok)) (joint (joint part12_ok part13_ok) (joint part14_ok part15_ok)))) (joint (joint (joint (joint part16_ok part17_ok) (joint part18_ok part19_ok)) (joint (joint part20_ok part21_ok) (joint part22_ok part23_ok))) (joint (joint (joint part24_ok part25_ok) (joint part26_ok part27_ok)) (joint (joint part28_ok part29_ok) (joint part30_ok part31_ok)))))
+
+private theorem c0 : Certified [2880,0,0,0,0,0,0,0,0] [3120,2608,2608,2608,2608,2608,2608,2608,2608] :=
+  parse_sound catalog_ok 1 8195 (by decide +kernel)
+
+private theorem c1 : Certified [2880,2608,0,0,0,0,0,0,0] [3120,3120,2526,2526,2526,2526,2526,2526,2526] :=
+  parse_sound catalog_ok 1 10243 (by decide +kernel)
+
+private theorem c2 : Certified [2880,2608,2526,0,0,0,0,0,0] [3120,3120,3120,2434,2434,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 1 9219 (by decide +kernel)
+
+private theorem c3 : Certified [2880,2608,2526,2434,0,0,0,0,0] [3120,3120,3120,3120,2284,2284,2284,2284,2284] :=
+  parse_sound catalog_ok 1 11267 (by decide +kernel)
+
+private theorem c4 : Certified [2880,2608,2526,2434,2284,0,0,0,0] [3120,3120,3120,3120,3120,2086,2086,2086,2086] :=
+  parse_sound catalog_ok 1 8707 (by decide +kernel)
+
+private theorem c5 : Certified [2880,2608,2526,2434,2284,2086,0,0,0] [3120,3120,3120,3120,3120,3120,1738,1738,1738] :=
+  parse_sound catalog_ok 1 10755 (by decide +kernel)
+
+private theorem c6 : Certified [2880,2608,2526,2434,2284,2086,1738,0,0] [3120,3120,3120,3120,3120,3120,3120,1042,1042] :=
+  parse_sound catalog_ok 1 9731 (by decide +kernel)
+
+private theorem c7 : Certified [2880,2608,2526,2434,2284,2086,1738,1042,0] [3120,2918,2918,2918,2918,2918,2918,1620,1620] :=
+  parse_sound catalog_ok 1 11779 (by decide +kernel)
+
+private theorem c8 : Certified [2880,2608,2526,2434,2284,2086,1738,1620,0] [3120,2918,2918,2918,2918,2918,1944,1944,1944] :=
+  parse_sound catalog_ok 1 8451 (by decide +kernel)
+
+private theorem c9 : Certified [2880,2608,2526,2434,2284,2086,1944,1620,0] [3120,2918,2666,2666,2666,2666,2666,2666,2666] :=
+  parse_sound catalog_ok 24 3474635307300406248264481976651203066782712433912596903614111414405118530712513118702621122192295240780367753739583711539545915674756894394223678689409893699233791770486935894336461495268373331796665028743309879245630256136138724022171460732717769998158098810705130708957115071671621687935852059422597748680002238372931502788268700373226019661655702720811807075293087575494182518319186765254662693177826892226191590984426742424206376813727789713207070059651038831670710435955796997056431014287116170139421508418820234627918363298013999673846141119598468560671307280748243678902160308495852179460818008679261965728043574149342451075996793136355897854040663717463834509301358208421575950901506408936285860665293433673555521504917647317629411115150702358776957469717057744012114446485262574335109939866070571297370227562515737799845461912432459668462565847059338799217438045619069333228920595981010747449241478074109864484067151902494048243853010721681854348296797115611896559928702577428128363011594247878111478968679403021350755750013854233921388049592772516656845242905982568941386919185820050378679090280347625731564588007320981396039501677643328622390711810600517234452674752016166548407266016391789144825913991659233212199860977484452239330753958683435913689769125766973813639325846487233328974030045227959418585340466599682289395204352021048310655497845771181430045255399674497363104616628891171664319581465899738606532385843316514938931620807578779230192108956527650574496129557243148784731731499649217557669133189993317150913052068963217974731285864769616 (by decide +kernel)
+
+private theorem c10 : Certified [2880,2666,2666,2434,2284,2086,1944,1620,0] [3120,2918,2918,2608,2608,2608,2608,2608,1564] :=
+  parse_sound catalog_ok 1 10275 (by decide +kernel)
+
+private theorem c11 : Certified [2880,2666,2666,2434,2284,2086,1944,1620,1564] [3120,2918,2918,2608,2608,2264,2264,2264,2264] :=
+  parse_sound catalog_ok 1 9251 (by decide +kernel)
+
+private theorem c12 : Certified [2880,2666,2666,2434,2284,2264,1944,1620,1564] [3054,2918,2918,2608,2608,2608,2608,2608,2608] :=
+  parse_sound catalog_ok 20 876310700345372707453042215452856363080720979193435854002138686241716445633895638740673816441611895999111086600716328024186151269595543884263220790418555888910492596262290253783769326521245746157967921359686212242691620957666211274050285216489658077439810654836674268738222021005099512684039639282789434924988610463392413308147236459315100081221361347553623113018973433785449849174459480140630868696408958146161248530898501163322370751209576075712338807199353293993760508696669988307190935646174132339018213272287386461959411742039966313371027262062411954619532183906116734420496535492047437964277600133739190316018723760020873710491503584913903573330846642662642455547954284711887425872442820802935750620378615125982654740674235655990618382838253902570256671589369527420558848414474776398192249434313420615434852381167189275476290273316537006979204614796862716368435887847715998484493794608500078250069977298369714 (by decide +kernel)
+
+private theorem c13 : Certified [3054,2666,2666,2434,2284,2264,1944,1620,1564] [3120,2918,2918,2608,2608,2608,2132,2132,2132] :=
+  parse_sound catalog_ok 1 9315 (by decide +kernel)
+
+private theorem c14 : Certified [3054,2666,2666,2434,2284,2264,2132,1620,1564] [3120,2918,2918,2608,2608,2608,2608,1846,1846] :=
+  parse_sound catalog_ok 1 11363 (by decide +kernel)
+
+private theorem c15 : Certified [3054,2666,2666,2434,2284,2264,2132,1846,1564] [3120,2918,2918,2608,2360,2360,2360,2360,2360] :=
+  parse_sound catalog_ok 1 10787 (by decide +kernel)
+
+private theorem c16 : Certified [3054,2666,2666,2434,2360,2264,2132,1846,1564] [3120,2918,2918,2608,2608,2608,2608,2086,2086] :=
+  parse_sound catalog_ok 11 97444797594690070684106961389366958555225759309050651285588955853684553016973952117679149987806674112077266409066187139351598866438596781732061921694760287666038833396844760 (by decide +kernel)
+
+private theorem c17 : Certified [3054,2666,2666,2434,2360,2264,2132,2086,1564] [3120,2768,2768,2608,2608,2608,2608,2608,2608] :=
+  parse_sound catalog_ok 10 153349054159763270546760818565743915623521868894440936143808418473784626751360693629605226291956030677925246900820822125437088064615677103808934245728148228925199618117622574312410960158 (by decide +kernel)
+
+private theorem c18 : Certified [3054,2768,2666,2434,2360,2264,2132,2086,1564] [3120,2918,2918,2608,2608,2352,2352,2352,2352] :=
+  parse_sound catalog_ok 12 7758481292535485004233192355434212959526445891531060049019685406744321324138339671498262052492480900336273359954594373606350769463152852051091849395711309216309831756407624290031537995019961850272610902693255917043843986545224755825356590549908582631651519961404294774086150470387889454 (by decide +kernel)
+
+private theorem c19 : Certified [3054,2768,2666,2434,2360,2352,2132,2086,1564] [3120,2918,2918,2608,2608,2608,2608,2608,2608] :=
+  parse_sound catalog_ok 19 180093646203757112304398489567322593947966305023204907493085046403700174950164867849934936196746021675219196307792313152988409337528572948779096567084343406719053461074734512393036933271150759742438606152421355470049324312670859473686805165240028431155317957660043270015393402493913960345748709266988235323113485187077573069364108197523000127826128712148659977893953413156579081027529931610612639141358090179699400103830720778789077383914487091561080074286289742669192052988171026977426472828814544809591582285661652187300019028503699667492169698029466792297117959321818096633703975300646371826191070866471151317841513583533687282892836083138690638188837003857042904860040455600698465285028730954354648153760875648207083973264188611254381567506742160440889575326186982361318327381981366182921949293385129683081840630473383519938737130366250624632760642351685951724329537319605785814933154462234805452535508856681758316273998150944484805013320020453280585525167919351908372273340098842199483996506757208658416994087897877401881200611086076367066765216930511289680644282265337514252992022874333655954927933757761472074412012777487858230177413230672691034955834419072890242613501499643336387085846135811567619435108160629081229744181950551101710123240442053017394413232771487326883946347992108794465789395953767045711681006766143825128523254756580485322439764570782229242515581937365107797948164723725764667890105445703845478367255116590947794584492739102666736755294927917569854146885161106953300970407312987487013487602187703351216793327419078593922649483746149065419957180529392825948418534661136269026123027607779535247114736670942423597605904084266607578879596813878618432901689530770567584141895077685071821902843359538170547218737572111501047337353935927347365120009105552971428796833269356493602732305636113016898550802696540933283221298509805348257937234059405789135381830535540386309748893714251718675803487494421302703314123192880732038821539404219318736683583078601390876294689274084352343538510625340487461013049622863056278644860208400167251082685770379514979033784887253670948631932102190425196347458494923620937814862528028778670877253092228151657009264663329764847038764464778032600408665311664320632569207503754034905740448082195291490956375710022723471551867485926113903353744970036093955077566216404 (by decide +kernel)
+
+private theorem c20 : Certified [2880,2666,2666,2608,2284,2086,1944,1620,0] [3120,2918,2918,2918,2526,2526,2526,2526,1262] :=
+  parse_sound catalog_ok 1 10515 (by decide +kernel)
+
+private theorem c21 : Certified [2880,2666,2666,2608,2284,2086,1944,1620,1262] [3120,2918,2918,2918,2526,2526,2526,1894,1894] :=
+  parse_sound catalog_ok 1 9491 (by decide +kernel)
+
+private theorem c22 : Certified [2880,2666,2666,2608,2284,2086,1944,1894,1262] [3120,2918,2918,2918,2526,2526,2086,2086,2086] :=
+  parse_sound catalog_ok 1 11539 (by decide +kernel)
+
+private theorem c23 : Certified [2880,2666,2666,2608,2284,2086,2086,1894,1262] [3120,2918,2918,2918,2398,2398,2398,2398,2398] :=
+  parse_sound catalog_ok 17 49646691799168915896950783178870537353364837035641546714492730940709544215310921261853502283910727195168511044580234844609512869949755919684699296764664935305883468212407017263853521573696654799518355732972906077882205119395364096710129870599834784714714069582014476793682978148677483835389296552760047554570646580668825703245012190087558980604377707374765618564458382658 (by decide +kernel)
+
+private theorem c24 : Certified [2880,2666,2666,2608,2398,2086,2086,1894,1262] [3120,2822,2822,2822,2526,2526,2526,2526,2526] :=
+  parse_sound catalog_ok 20 360870936993124290891815459258492454790881311244873635480324773337293900045595891074652617533451457186742496603432553121879685500756733694897558328068366035365091955507718663391306350020531877842320914891400174049783972262438146199274208297606279815473787655894381052728429014319021093958872078780883696977191848654631877794912646002555600508636686621207167158276006578572392954172442499644420548634825768501919454383116331288454002436957418271091696793132506126730208748329958553185900748322913142813349877183976818841374168083986473580494863623552806054970956747988872093781243300096779681459898142813356655855399455750567786682329523993398219736303110118792865446554388824693620688494808437397392763941971232814354413270738550273076115784626905869617681520964739478014047706133744131508243372333918614271041476113825981332158793890452228180518142348141005203959685548090753105572262366116774233216819638939460010608168352605722292388347871047938688898983455802683544545832048283849018494234446562000739406678365499274917631572770217869188564365969547814718330747585693969212049102678136718652090 (by decide +kernel)
+
+private theorem c25 : Certified [2880,2822,2666,2608,2398,2086,2086,1894,1262] [3120,2918,2918,2918,2526,2180,2180,2180,2180] :=
+  parse_sound catalog_ok 1 10003 (by decide +kernel)
+
+private theorem c26 : Certified [2880,2822,2666,2608,2398,2180,2086,1894,1262] [3120,2918,2918,2918,2526,2340,2340,2340,2340] :=
+  parse_sound catalog_ok 16 166984536504492066245130225786824756289940969792727481841186282495385468455064423961189910202187303100255885802211211102227449077137383883875412177191493624321312634408074382466156801316736627406847531783128395625730728594791936969633714981304093445583386217620156909742323551179776581579342900926294359196481607073574113091229779008005068043505728898395157474111487700154556956641875793360082201144798941634176674807521974943761254602956016768693257408351891474034999916224918700335076503093662413455868117322293382592884889022187172571945806139356371184424459512448017189525591537339837535991019279342793900335870225478796161975755530437916043161972451380643751764109270085500142100453119427713873266918445059316948163194449356 (by decide +kernel)
+
+private theorem c27 : Certified [2880,2822,2666,2608,2398,2340,2086,1894,1262] [3000,2918,2918,2918,2526,2526,2526,2526,2526] :=
+  parse_sound catalog_ok 15 689217786063341489416491625295560882548075885660690110070057798995439967355021369695400986999010069499083533039785612113086379197333085991850289453543255828541414880363100054118688702819480372668922629768497987116379357817288996190379883221862094539846191468109453518847190275996591042815546888464929702785404649669546330420652903468490177325845648763485776607661817867914790202135762072078869481170984397911815744852639176386254660244966388880473573106131490847906469230012222563233993507534130999662953006713509819552053691103509471062156962634159275811362070289463580825043078535035482938565110152059850858999397502940687588934472929183839432398301353467587254021389283982693600492036937773931761119334011321117778 (by decide +kernel)
+
+private theorem c28 : Certified [3000,2822,2666,2608,2398,2340,2086,1894,1262] [3120,2918,2918,2918,2526,2526,2526,2526,2526] :=
+  parse_sound catalog_ok 19 44537933412939655623538332881065815977939214062555145716927494015077828267415679312040061629625147377013618972447451782643866438107261511471016822097955607867364786202202217472698600145570750859465389739104160638536884772308038896838786460418229170750581724687745964189942491807551015071134811730762898091155455059549429440246240721119804417513903960414670274392169172575951899960435654106968465005014227279010406336527309113925654303274557831568647277924717381010689492568588778655819150680998595640427771344684295471631750251472975593561205499559621094661260046553969332484058124605840782180529089060908227292242862823897129526567330422794047637469314728929004697025833521293172060305550957034246941100987199991037660546770518046065932458542558614848228129851988678948672834586223165656602687445189201663781315484391131125274887957657164414167851100965496411917300514362072332974331201432397073737746752009095630100102066520478065418458394522078407414386241694163899731400388204690442567980113050033169549586402567334899167218037813381800721509219233852776122583305313429267494993839117681037446055406130950612840006552184040213406349501237910563015156327399931923845786190522917162951354005087898606456365964082469123829841413914106737745512203872417608589293966335944709999336144794716920910011213523099311876387234156941447448309531372894878487899544382924776980737919812800879495028765422412749513737604625331562731893289393925412500633849109493755753335764718935491220659515748251168906150094697087897812439653926502734914305208191160367975022207647321296114977425404289582234869190099838473607004139614511991970967297081600655438521655154592526698380707936837947949663348820257887727327573281652457266760013707499083740489094172986573389800440061313789497153613580403447925471714030927941279631673812517302485482717297266628132227760499782943134044876344979386678040294988543601438114758768212393827671991438975156294002259018374849877483859966671864021617949184634227443383791033739762280357341765282437616451262776908706893693480590040162503411811934767759591615317478658938728772940229299733986307456105100623911334433705414577925832525840134800325685405982330917749061958143165775062517167190979298495123449706004353817404144728963488662427072809932082408838831877334571754 (by decide +kernel)
+
+private theorem c29 : Certified [2880,2666,2666,2608,2526,2086,1944,1620,0] [3120,2918,2918,2918,2918,2434,2434,2434,1042] :=
+  parse_sound catalog_ok 1 8627 (by decide +kernel)
+
+private theorem c30 : Certified [2880,2666,2666,2608,2526,2086,1944,1620,1042] [3120,2918,2918,2918,2918,2180,2180,2180,2180] :=
+  parse_sound catalog_ok 1 10003 (by decide +kernel)
+
+private theorem c31 : Certified [2880,2666,2666,2608,2526,2180,1944,1620,1042] [3120,2918,2918,2918,2918,2434,2434,1738,1738] :=
+  parse_sound catalog_ok 1 10675 (by decide +kernel)
+
+private theorem c32 : Certified [2880,2666,2666,2608,2526,2180,1944,1738,1042] [3120,2790,2790,2790,2790,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 17 2660706776561279031742466965482317321914300159806958118460805951998225532279982641055907021391755123575576310737442911214020170064529515150466388519235394815365921284503939212442703485833701355873735492099997296680137587475326270188146860706738514398090563602761266382446066217600483224458821151159892706313404012403110446611940011137055389558269718858184160885938030240168665917379033098492112967466405101655429384069121460883428729752196392921745091348696003687273438251927113974411109329755153237830612968499849291276697386133416540823496670704462463698649111450918683365722612710177968 (by decide +kernel)
+
+private theorem c33 : Certified [2880,2790,2666,2608,2526,2180,1944,1738,1042] [3120,2918,2918,2918,2918,2434,2142,2142,1714] :=
+  parse_sound catalog_ok 1 11635 (by decide +kernel)
+
+private theorem c34 : Certified [2880,2790,2666,2608,2526,2180,1944,1738,1714] [3120,2918,2918,2918,2918,2434,2142,2142,2142] :=
+  parse_sound catalog_ok 23 35241093669428769819544503166760724650768993674560564424792610155169425451074757981785584163614460684585560741186173912358669851962630176905941153412124301774430152518896419525991114542630734540660694104190157027252462632720923178331204895286589750967063658874960968181667272863513256024977332851492409536684086030448618736701536277609202179980238702287471633530179434743983694988375972066403668461980501044681404638977400841784720941749705473551170026254173824301788764177240724676188066856159413501649711583630220971878583553437841581227706180772974619810294744391150334149849327429684525052909518176901614977715585623531998982946082675926246400056521266417497826251873486242610095753726811311969069924804339316051761320440106376427405158391248370638184337456246019406099527193565070941435296217733041834019343821744646372819560349365697933600976063952530313186107133178615043741692397715947111854696712973449323843817426003105231106816799957603523315150558256458175927390320745260378826189336734685974455299607027461926355100127440013703366528759293559540906248812719363829841764853969437223580734284482919749619819767134362135109136900769132903454375778373836687008526193547707662941794997805284361446267082028571247262733187304704627309052880833103950663837673914609013981189336762989201245920030627769500393709873706898804078879867337504576556966805360125670468687897279901598570133354097792420925761287845648663549630726259998405755426040556775740575574140493855620683346588662371618715593606453109394749971776325258765996423219733940820430501298869872345747757481401401197005094966014751195996796487215450858164042577282637738121647271777222263458386004553788580901480143428656038300670275301135681907762185450206300874836464061949408562494511862331251990536859407362490594794176029511965591495290013626080730024998856446279110662532883777149147219881765332811649288323519471673665307425493999862130346206892966587933523380477154077401427491024243662428540693840423536588470805200832478784366220839474366605731186408763004580418806157775995557445698728984893281163037901225054221501156276698027318907658464698438583022513476117319665369749723508425759356423926457844571669062370781686287401257775326437424702354395340005071397043547005069501507395564324942770587605429190304389937502855216410487238411132147852820251919138916585833596591434900541324591759714100436401158427749869466403073981498887236950056897552041822124852384438386302806542331703150460614692903270 (by decide +kernel)
+
+private theorem c35 : Certified [2880,2790,2666,2608,2526,2180,2142,1738,1042] [3120,2918,2918,2918,2918,2340,2340,2340,2340] :=
+  parse_sound catalog_ok 22 72352018928026531443387281796881153285745629317462300188464388978190573232525967717775743043969891125963072747325349156120974674467146132512055354189722256499634397210284354564982242481025909984848476941231025452090007231679960488305097168101513489310648401900574064741904979235767868335333851955075491865117091007685526893629626671569300710304821168389481842133215096602051305130786019195401714792170701531668497487345395852127525049153791552062071079785045400639164666969417220865617552622338452653155905638547199287413799165914884902020379577525980492703066278399068863889341473962429738690448126672667278338444069000939802999027088219772353146097379948508215518817061444517966997008047247729170705592919557872861928735095334792060580881877084398092921436124950853817495745610654203608443833895622005875570633452642997870923272845133680491958947461102053045199004893943841386121765995408064029587848167339202489051930645152476322944830812829083635899236622318521765698987733944759405676913147184616945035643304635204514264692805683012257736515812786923147792401313898536488968716079346279985287450468140077595565013686177925694166876417738145270766615364541039772188764078887117464918029370496896039741412152675153955161056354976181798832338940013766271445987378765199939405378594417930498641110827883509704678720575897484406680656066913651716793916883691414407484881698415964263589445088944958283512529588766115101604549690543290288136604993770435003942238317636793049228036203359682764221651694949477010792879001527024970693634888618284496850266182401969274931164864478883641604765980859741655977166826799328591824670020108600392478781577212119161818525969770635139872944604740712911255682469124862607428851032045014481000261552478938806350861048716427913984542586004185506482863089002087839409651661571943675867031833858778395609611278201060049230630258642702236199901993191475022843322380575476087498076570635002074034396993653612632015619087061672102361071875969248424827817659577265262804369891845010518285855924161124929741328246032425334953712647589554285638585349532025414398928322121590067592311975381837796946651179270745838409555846454 (by decide +kernel)
+
+private theorem c36 : Certified [2880,2790,2666,2608,2526,2340,2142,1738,1042] [3000,2918,2918,2918,2918,2434,2434,2434,1500] :=
+  parse_sound catalog_ok 1 9291 (by decide +kernel)
+
+private theorem c37 : Certified [2880,2790,2666,2608,2526,2340,2142,1738,1500] [3000,2918,2918,2918,2918,2434,2434,2000,2000] :=
+  parse_sound catalog_ok 1 11403 (by decide +kernel)
+
+private theorem c38 : Certified [2880,2790,2666,2608,2526,2340,2142,2000,1500] [3000,2918,2918,2918,2918,2398,2398,2398,2398] :=
+  parse_sound catalog_ok 16 4249996150482607421529356860967124227786847299994458769993009596307751777884642727013772508360911549648535914080582920196541595885419417164856059078743970341530863180559262484891737287368685030806851713064490661713884921500691372674447283608352496366999379944278918578228178397591151465031357683967908057644644756710306831051000180549630234205484193396936052876083955869452882627859370643493437514723428077996138809214744733628108751586919138195496648171745134956930250949093846184767718078640840070097530366201045421409333172341395163881143355042120428297627793962164640622302719466285919137313724976566791049791576408552727411883795765266930119783416922392936640832111308647182172340837246530976594669601548675112133119288010988158203653976 (by decide +kernel)
+
+private theorem c39 : Certified [2880,2790,2666,2608,2526,2398,2142,2000,1500] [2926,2918,2918,2918,2918,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 6 20959535298631009638315130951251954819818554532245185766 (by decide +kernel)
+
+private theorem c40 : Certified [2926,2790,2666,2608,2526,2398,2142,2000,1500] [2998,2918,2918,2918,2918,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 16 47525584365220366413178902374852048964066704019362880467095332787948384981952548320806874409858196274898661909032693743647614911026569629731499034006378164371538467360828387562017032985607599843159858908651352044012136257013852897011633177173354791283857611508376565263551384853926219002161280799166724308328818091783441658719891160307803002013686596594586867098889129715370896867264121814111945003393070577110261467406521268238427133230449007465646989386158457956761819569293798881208698833373935446497155589785217459408417698126058238776707794886070619814195995684993434390937227533479208905858885667610600134106520208605361941284567125905652668257424923790652278787457341332007851935131280480155900270606137218069112405755110197938211967406440277121710971752522552260107496289343192510251772600642307998197042631272238461348562291055006834299961714345964839071682812056371872889825799249624673311944423660740711050969864985875722338588266569695036404397450207452426772009101434894535033459809555465073420493460944094819917537269370516771761420241706933035699562601962003020457459808714610037224458714505074295586165375156090926755776083024934145937761159093911470275552738746593196544655117475613091696135479724210231460058855295169272890360818505837697034244720091098788916530451487113322380433116034312075239755814434421159515768118965740165386916886835614509054409528356420859229299148970258067913876951996086618243903159050011159601721462397136532880206409198305451499096368366163090705310117904186901653696759335767957071349170297204262973229653340970906630260345864452849644738446596761936904587646044485330734146258537652170055069612306088759412673899356 (by decide +kernel)
+
+private theorem c41 : Certified [2998,2790,2666,2608,2526,2398,2142,2000,1500] [3000,2918,2918,2918,2918,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 14 76354307592573429702185220385650475437278085656134352991190533991871576597781645086880174708763873740606340090927271592170742312101286048951515359359681102627369063913582953634517329564543452014827147275864668101198542455590186204345895635250709513904886585671885603583495511406838921216472617242068679653075547993153719815310271914635986556659919954899143117835548184055763844344872587188710959867083777029390945571188901458960711235567619427074073560837681811848665856265430582055376680929540579580182033664882996698112306860604072869538246735061688874454055918239956357943664003156796674732496059124477650487646234351474351485431862902522165121819471846967961015697874126817086127558818005354310928471060776731501523894714455065734595221683432179624711589025776168446651087966408971331063220280180620593405498529765643485323250347496134226455400475141142683806091199167818451550625250164031182434442871081408802380154784467150413840053600716406022737184507402200277790080193935522478204906206254136438373254395731081433115124856460664832233524185465296829943548080602504791024718405922199769880704054670136839523935536 (by decide +kernel)
+
+private theorem c42 : Certified [3000,2790,2666,2608,2526,2340,2142,1738,1042] [3120,2918,2918,2856,2856,2434,2434,2434,1468] :=
+  parse_sound catalog_ok 6 984277086346539028842960510734120378426754138 (by decide +kernel)
+
+private theorem c43 : Certified [3000,2790,2666,2608,2526,2340,2142,1738,1468] [3120,2878,2878,2856,2856,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 17 8304345080608335809358054220797683735322696892273339679789984179238552817321299863133616696804690206416658033646570614439376282324708491373185546568067088131416519607622293826679035772175458430171250505035550712007338664828100235586032304004506260938676309966050365460062391228486132197359150899037028613201442912451205177652688255162863202659969267738554182281154132034315934999890645762724008058203435274813017825208948285091032285752335087547534332508251001380512469331443927902766600075904212527386659595873760189398841766128334123459161181578553712310736417961657824566360064644048508480650734121081245955416126502805304163622015135449408380415281385314549767056873894774867258385637115860580054925071546455140143306059869779753215790467290811516726122947984848874917198340758997089005290964646465360791579188794804084201177862224480526392752679159059264320479946586094266812532318467659411494210179347983200293137619217511953471643988209941765732168993310968461823427009466091774640834304943208764025790999040512153646867345442848067728597127571020871396633069942524240887031952807517108340964275715725129134361570760347723507740993695127833973074617932 (by decide +kernel)
+
+private theorem c44 : Certified [3000,2878,2666,2608,2526,2340,2142,1738,1468] [3120,2918,2918,2856,2856,2434,2434,1958,1958] :=
+  parse_sound catalog_ok 9 11231885233964006007598471524265087080381491580496607469531843244954356543992881104423447301919380051903211584206497225889220201678675988020701805759307289531700312 (by decide +kernel)
+
+private theorem c45 : Certified [3000,2878,2666,2608,2526,2340,2142,1958,1468] [3120,2918,2768,2768,2768,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 15 1104038768565477294360572877643709536666564414462486341042164609667084647601941716688276080955014295184095784842018390318153641379539728045703815476894443101613714927691447050145690004606062042775352521901822417346185383510101977643628886639822613753303337725687034425943240148497766814789615041677815929450273686218820282306816361687267851312329628497751072307286945479210648587590546816653716711446767542461421271320912117859689453665143330971481110047945384274242586185068768756773696107815176768580483104288662641406570423704516473541307808279246795474088908604747241020958454761137311261838445689490868638616431452929016740394128399879463263267970703480215892330951179671739487849801391108517933002516 (by decide +kernel)
+
+private theorem c46 : Certified [3000,2878,2768,2608,2526,2340,2142,1958,1468] [3120,2896,2896,2856,2856,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 14 173760176889543628038901559898286702453758266506620501273722292554858111423555686408191200889814242564977514327847280867722021904236206122197243093888235538488566283976426379300385757786293813713078233887697614840966602041470759980238976403919104165679177996767613245995074055998544989815051185383750347198073463894400393236149065865728697231537308528517560741482623733178737256921807428095053858460333613901553988846797340432651884618642361585653524810160035229853468014114318194962907724535075731980725941708037837991743818086553100326360239778882580036311008694489849623824530699605794732967052272256497732931737553436515094166623609932256194748966517725989196978696744661750931909324216014433779152992258832426470175853112598904858796382824972817677190211748446978684933128323308846815679635110009881123427188020206129068242374169401284152106874269096163151794701218789908989505188140508773166327053855207137196472470745043139115697544448177635101330754260128268614142905324090841493997417043740607708578134 (by decide +kernel)
+
+private theorem c47 : Certified [3000,2896,2768,2608,2526,2340,2142,1958,1468] [3120,2918,2918,2856,2856,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 16 246637007275598699217398282758219832766345889774693837781495677122263332228886656789540031041528737406728862334976866017212004253925570927198900645927061652893692824223133314230543554161369776635181518876171606810315492052239926655121018841831496708398160075448492065128446302180691529762877042845220274952598100123818839071138912374662826837488765027568766491016203299410978319459173943936982526014210025108667137365247013461756652387176996019002091582986569754001644450597712964769641439674406644015356227833252798122807368009868039390204865045665848603620724607996931476503824596272775350575480802498543932472938320283249438382527505318519387166141259852956098806625392932713118488297857089812136019659916055531316311995416276694867213109222877648022383856639055376259508330032064268315147813002093960269149562517097940453067718952167129638049237341290866903104919857992077163941660953351245626585639928228270190846371472672661506526516954936746052185166554338627112578198102915597206401880659442649958664646002406901562985694518656975744793425757415496833177652672980800523004291963848913977447007672900870667301824489212042715933512844764701305747922608686458989695173083798997076364536617548636477913090988667964333141933627803991094629856266638547427993530279239482854180069540706872011735305005917969438758426111655266490925302943343789169460519952918478476214480881066681281868412971611145188815040995726736238520501098638578384848914617432690727029058261987304394835612963127759490143468161640980978854983189743234262884534974880820239847661090345626111950461795453924172984846170177839508603266833950760400541039878994364661404002417184822455614480027202648 (by decide +kernel)
+
+private theorem c48 : Certified [3000,2856,2856,2856,2526,2340,2142,1738,1042] [3120,2918,2918,2918,2918,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 11 1299682296419802491714087929829114483662201817076284681479073506594408816753619953055742671946273730569792789158434129666192282229448797016352813136672210801718718317265050917426644930999545889549799943268826376696128592239822909774801543924389759387500914452066054001699045561260673428236820314192113648868774807611579868482416360299847554950712095255147295832 (by decide +kernel)
+
+private theorem c49 : Certified [2880,2666,2666,2608,2526,2434,1944,1620,0] [3120,2790,2790,2790,2790,2790,2790,2790,2790] :=
+  parse_sound catalog_ok 21 5385191524259314562705212911398872186148418142214427574877367940136840000006784578535981613661169365421932161591613290776175986088165821487777816744829019840841073516565190508454362574659643389185087010423122679777518965542097076302560179131265325145185629295285399808637151125408969367388835900438496151000944129302598719764804518867547927247007938799610857732986027877439148967671505679362860062803687086201462657545369682649180398791646576766914419833245595648839296691104661772128680207845272676061705060852464939370455710431930196088533532638108137842304620076950998543045378504408815623367659633173757862295022814233935663498934553175752033490415076858801998239283522300362266509850297116987049574477333141498787964838418673127474208710057540034131144871366410111081607764512427033670154348075983967229030084977883400851377819881755882396566967131220622405009494473673273850904060059331910649417697705130242405483698637760371237961355682368030473929653194280661101982891947541958935226177578397704473789142748929956017023811620721404769881256533587182883168626321388386464254421448570511914049374740710345413385654134624861086517742031987485565713562389595579061526652577644748679788793460310638440120898883522447242187207095673025878977755784409765613154400395752767349282160413261099344640791499509886709216734993705595466650392877400044248763197448856596248236716332406690690329261087890597826495759411961984160496660728101422078064997937386514207917944322234320925576923362268805004639123147165404566012986552571032958921221004701184454736047964058928769387306135100889359521390819625190551336998269417352876753457435824944129817064255306445239659215067950232484814069388552708121115499753745625060244819996913551062808608250450818729956513568778492520689019307869324568611859760039688185935978558629200208811211747586145983543526844449157137319323770143875025885983960085653886864260095541215620053039942528561021551804665672982060232895812559177920713259575063450237896334179873192658290101675339865267957772895502356259107314315938749951756785209845960212064600516080293419874420863741693048450032240846954944724144 (by decide +kernel)
+
+private theorem c50 : Certified [2880,2790,2666,2608,2526,2434,1944,1620,0] [3120,2918,2822,2822,2822,2822,2116,2116,2116] :=
+  parse_sound catalog_ok 1 11123 (by decide +kernel)
+
+private theorem c51 : Certified [2880,2790,2666,2608,2526,2434,2116,1620,0] [3120,2918,2822,2822,2822,2822,2822,2822,630] :=
+  parse_sound catalog_ok 5 3293179173035304823514811231322017222 (by decide +kernel)
+
+private theorem c52 : Certified [2880,2790,2666,2608,2526,2434,2116,1620,630] [3120,2918,2822,2822,2822,2822,2822,1764,1764] :=
+  parse_sound catalog_ok 15 486577201024100718164621156414231106594293542891639426587390590735140220595588627146163417430814410235686738612029625016203248128201270210346610366391061943719316810496495944421491536810655638079856139327502480976256848509871492587832585542702970538212539560227425016346393334613211491990661484900458480297092665689503876902519444260238700828075147895867229872870282946551590681007814525792810725804342896909677046663260114372 (by decide +kernel)
+
+private theorem c53 : Certified [2880,2790,2666,2608,2526,2434,2116,1764,630] [3120,2918,2822,2822,2822,2822,2284,2284,1170] :=
+  parse_sound catalog_ok 1 9371 (by decide +kernel)
+
+private theorem c54 : Certified [2880,2790,2666,2608,2526,2434,2116,1764,1170] [3120,2918,2800,2800,2768,2768,2284,2284,2284] :=
+  parse_sound catalog_ok 21 72202849032139481575856682993142996217986083442059665653947833505971566304766440394829516861053268938316623113350471446753114602610127659227924581340294650810577451850409789794890296652583254235881746607667823238182679944061224529578930582945416689450379905397677397230327004740491442487323966097422652737330452057776414721094509338106112955314108877549173825595900924578442197892542143015302965777357498106580321279405730060191219862618114415466409234131327971489246310206014291771767575961563407938855019915457329046601739755442109667919344767889747718943439086022199992936450701999336965477607594636130690532293679293896084782815605989906565656399936953734758144250961753598117225309979737342493339469072690392922304865190136660265384816791921374144762750765583101195341101007592972682985022702780228237118826694416461128338161767297595208247789087332456355690990126919101922618995646302111554115194598469006694835873509585032698006161825339659616187852467196911006836576300723243331122207844115665668370109879136510962197959344047911834624338583764449692021745215133952247966299580078107356095047778597498498706268987461027344948781192371240461015429333233621099213013566869460579667219746938640790845377611488494470037345093848666825455416753982854701886663912232007910313917667847771308389753092398835561152117400520986223757099976042732836954595813971654991058248331111386253399311953129277406703529884165917950469970814150621245314178987418860208031650097481449456315820656270319522701359122394346205409859518162469725013862206211912738254682825100785231446655413671849805431928215572845046862542771269770278872034664341314768275073188053794942994661792452686200936957021671782983581878696375673933060540237691785157473470610851854265281593968524717597374193344319013990987834935693079855855523435799450001222910859607423280960752965273683381443949468016981814857212123809385412870789365808781812533709302920695876300301587687545956419001849169248844178441845224747717050698317676777204160656262006689146016164539879797907172962616691277021497457103405026749491246284252795431574122950029853046483592040383392052520466334532483920500977330256 (by decide +kernel)
+
+private theorem c55 : Certified [2880,2790,2768,2768,2768,2434,2116,1764,1170] [3120,2918,2800,2800,2800,2800,2284,2284,2284] :=
+  parse_sound catalog_ok 13 68570866517579228710539607275290097799268792674478759302709511365796718130671009346021079012397458201873294352424438514403408879047271075577086870534368798652673357773562399783509286438650517341930428148580874051265704418237303224131120846483044266280414874268266243066437609058293108278962420454020280838935051518975153612890606844006055703676128373185903145166198493128915860694960248087333970568308604006921516024835357381726710408514 (by decide +kernel)
+
+private theorem c56 : Certified [2880,2800,2800,2608,2526,2434,2116,1764,1170] [2958,2918,2822,2822,2822,2822,2284,2284,2284] :=
+  parse_sound catalog_ok 14 41272676911880926902127199700292680911636636709753349096582948051834712354021687296325695579343651806226209508018206676308345980796096639798951723624661369197019666312628029717459877884353405252078607123848095748216490235451957373331705079794520271276811432238066978409963491901656885104462435840118669186432185602408076749685463378841392771772204703018811531996792634325135345893975726353534628913865199876727011525296703362644485891535642254267385308261220251915792474103253088002059757178735027124456047479899293905004869895116164335370483925430708819661763947580848409443461809215786407426028490318560334624191709508744956482560063912524261357999555905304743621107013870306687963990297809217850 (by decide +kernel)
+
+private theorem c57 : Certified [2958,2800,2800,2608,2526,2434,2116,1764,1170] [3120,2918,2822,2822,2822,2822,2284,1882,1882] :=
+  parse_sound catalog_ok 4 3133583602050793622683621677457358464 (by decide +kernel)
+
+private theorem c58 : Certified [2958,2800,2800,2608,2526,2434,2116,1882,1170] [3120,2856,2822,2822,2822,2822,2284,2284,2284] :=
+  parse_sound catalog_ok 16 8204248812730406850609017578883815612908118130641497653036401528591814765084216195208619211003476436502519066871082561488767557427506098368469856733392084096985039084878514575775324767497689808301592171218794367136839517625621359473600194972141618779603983541113587345278216385447333158936158254603176896167301825313347676691623529511836545840932893386449358838943155736231234366757370503252259271790981217890259049319390210525335679706653520621433443422686958476954781679087212621602749262867694154488024982974874515612857494103447089021693909080907634302293774043930477681028242813919318059676098487719306595188327665116786273978001655691491901997835684254590746192045319637371427319438771416598177206937041441949295474724687542390210886610283509512043634356230391465265316011440811893751236 (by decide +kernel)
+
+private theorem c59 : Certified [2958,2856,2800,2608,2526,2434,2116,1882,1170] [3120,2918,2822,2822,2822,2822,2284,2284,2284] :=
+  parse_sound catalog_ok 17 4895375318676103742450038551384202068606792156315089435802055279412133350504445064237018498305739468480500089207392630967552950942136926752879268394413949491488133758819687896941568076495555751835182168590988391123576468988367747189403584325183386234440004563379053585391573671720349213103797850778410823992660731537036336839480942387194943010681463875282401322509828914494766577410302156592393417721976561003553238278064846793087297393152424349088687433975932093524979268114522572075278479457335834889157305704341088571474623454068138573973478293729542036862528801960274550011554326216743155980961215328218622477442448663251080717325189240890416935694846704885989506783963217688253565127814670405853394509419893581473137443439543450206179309294220200884986622536678023077046142169950074101733312587305639616714611621385176444416038151877967019129140697146773883307497777016113894073331357691876016575052791342843445751326975247042636864302087930222368905502936298919975641905380549932511106960214831591383964158637155304474823095991990001527424362471834749027949964641078664192635563623158277301379519532843091188354253213510866847080109306802430506957615232022958972206910958561275607445728756417979387549737556960356196768328619907743745023666185136795027864150485123202798736321788642327069083054573203288205303805011792629460946412751020230247026093468277070626301871940780729168918202404177218071733597701801910029115758071998134375234009869129493585902532254954636778774714774999224888555884882624642813292043220676395381856468884979971177697733955211153345380091261342221182776703073159723633233984202558581949513593920831071135641475987669465479264960053487862315313142296577606478133266999376372091609293484165259679536307037511294947852692327243877890754264358002064962386195631487241247165174157458425505883445805945519696449220237912728241762629016213291865828365576428975558233080237996767924874750094260505323277368356674119515403153573946205713454408929221868543431190693487356148791237098339196785712122939260773509442601157689135936164552925609432896766324360604097080966269831259562607183673932485750043032779001171333222646910094103568971342972192952660352149746704040247238238082 (by decide +kernel)
+
+private theorem c60 : Certified [2880,2790,2666,2608,2526,2434,2284,1764,630] [3120,2918,2822,2666,2666,2666,2666,2666,2666] :=
+  parse_sound catalog_ok 17 5168656113301786673453139094297946853262869514681989539431355863168990694560069134885673611405284222011379725955312358640413051054979614042200451965067266938818089022617835821173951185290503021318817864132306823119597337343836430431483555552440381332584540989269832054940463035753677154497061992830264696260915301244967626988585183050771956290869996574682806597152742632025847760816533592510350439851081761082756222217886557866202770595558041743462272064478720995554589789743137501001071134305719983249701805610497521951197213629889923427328025810461389154227370699072890655304935571162958085554877365271658438760372349221929472552671884866641152550093256707502886499097190218332437570145119572446791673762504819617780413036391432535515256104929530612728667064513541266435390942219550574884780147932246198875358795369869284073930075059874497629021187217209542182662977943469350449691936520267968756933653880127083835475965582955572719666764528110646000448993520061629335026551023989467699412018944014968007303576785884528650885842980709706867313859389965802578577193474252828743592385239790755461831698422995434437567990020721112228829807626800765209277940928137384312495968217162747751226559478509804133443820775861552260262666436872339002645396096582303228307096521372732146964583779804337249208267291332524757254484573679686988331075269541696810358203302662622419909594368209506197386832860554 (by decide +kernel)
+
+private theorem c61 : Certified [2880,2790,2666,2666,2526,2434,2284,1764,630] [3000,2918,2822,2822,2666,2666,2666,2666,2666] :=
+  parse_sound catalog_ok 21 36047809238533488610688985338144737364975428168318953493495793386281401304416864552999469022872177747416635473163076807104765051805116669616752749280556986674637486012295978235501652034611522361679927795297983193146527980766011123517506493703133360531695419902368047644335281538601033964144047232750741544958567730491357822460751356969929734796961162278712502042769516607902037195844357457877370593927234671454563501831753716593148767882913774505707127176517619275678354354761069792737127962008070837969051954234874263258079465460691795013598586392619680420066251783493572704338291923966526454089769677655433868597901713363726729226642374009105537711941901559242289919573060347890384030718428126394761577420652903163484190633502296900360779956692151968128169650844363306713117705426907561295633410701768579036565713137604786344628895123611179234626324785186917026614371884129495873866704376904365985305869283188693386564118170078926405789037532897356229384024779563682008172202101830254086876068244152444511917490103050604143167424162016237100302579741339960264389016373974150226749376343501222542908460504577605281147984096334633883992190042716686448375583609735897064499107716488281885988923463081670698042816490013556211347072329541720228304695767205749699975052930747772809904791887923710637740361678411987125336466961934825096391808919699076860539122085039684959520725873577169712447997681753255445568528867733084061154509735992318791596559947886588674597008241327282620688781977426239100436928482212602823763849348447689178116893223725097128996336833921347609453714312974161599887652679763854993674519536022774021903867049413869132442761063151491288537246949782514383036803358777548549735382691050712233263893466587833359070250715498310368127789681169989905663304618672350063033336108386630338269727402363559094138708491517848044054151348330994097247125273573537984666815956970772849382039303856041338449456705376931195806343235937387609429419221115435123826028770766186341473121173711087342320775372110709956449914405032152877579604703121859952052004756894920907255760649599920129016140149729225120725839574950659828725816476179199865507154827515199650184259006650920954111733088956349377407629436003814212085773770149998860903887920508183188438245527326708400340598847496213585636 (by decide +kernel)
+
+private theorem c62 : Certified [2880,2790,2666,2666,2666,2434,2284,1764,630] [3000,2918,2822,2822,2822,2500,2500,2500,2500] :=
+  parse_sound catalog_ok 11 3241286753114030641776500442932443668558020046966075384179747727484529870699100713692922372246291071544287548969984187470780011857689011546997243304277073259660632512988255528838275185913966293980488079366330509104407756 (by decide +kernel)
+
+private theorem c63 : Certified [2880,2790,2666,2666,2666,2500,2284,1764,630] [3000,2918,2822,2822,2822,2822,2822,2822,1000] :=
+  parse_sound catalog_ok 8 1790671436891091206732660235803717199760816856520659735005868830591769484404944414587903500443935536951834524255398426206 (by decide +kernel)
+
+private theorem c64 : Certified [2880,2790,2666,2666,2666,2500,2284,1764,1000] [3000,2918,2726,2726,2726,2726,2726,2726,2726] :=
+  parse_sound catalog_ok 13 3695455811277621400023619140529774256783268581952386092649576089934905075170274357305920191891674851407306578775327076785062809624182403591889323656654189372704548634451047180399217038890844075449548547769031036229611129496094258633262597675105199882162229594084937565307884994365933220044426189460774458864403817952928310671559832698941821323064681656184730793359199446598675835321764526624920134730751086670433666751898578957841965129212962747554847116863964807742030320230102871497279846 (by decide +kernel)
+
+private theorem c65 : Certified [2880,2790,2726,2666,2666,2500,2284,1764,1000] [3000,2918,2822,2822,2822,2822,2822,2822,2822] :=
+  parse_sound catalog_ok 17 19888320591256587593113629840736772630565417601651470526874497859775336959709832559605270778836074930300437809667815352497501165993208719222021335107733254053109346610981768147533955168974578370085954319332759484193711895488216783089147331713135032598679840957614420048698914057602009289436181365949731172250237248384162047207647186240498233831409887567145556920001614908352954772136141000047418843147675015364096276979299528186436746562310527495202204944147498781065148139276293224881338336422692357409027602754034478005782353756719935786577201175219792453312367626135620494358947270680859137734462559268611453699441171411313822542722344829003814795080131135209043359132184538937891491594161404139271341024129835621954394002211951030782010962009708125216131966348723125095836869619372251844492816585023799315123282683574772032025340533056325542139186165645497553668241264007297577831335171353711332352947978379645672793161733684713091436675447129106972729080306016713472507265532269602441005430019086528337152857640216105584140719016903852137149797436445372550731603943267111487900062069469844431515901095238791122758726658427601414443253648929405931868613546382105903047056756750036623582655986627727923887948525838975452023796149010482966153447560892465371148592007744142805503804764128753714857804557128310987069641179858513195493877671457763069791058752935075384969660408985224027800329358364835322981260800425109993014546864936602624984174652825341143330449280617972671757578305482523654545502945839451772726812739776966473101530949111972225877622625821940619022030644714171014974010102854224949973092756594049786579384939074518604476632874742163797385252793799459435736410407286791581251837405253303217969949507583253061435136340370408442393866963297405802201508082467296053835187842461893220477765922640725314027267880927821349785444625726564920534936220719177082705122383178299769749777178087314432830247032087264417077050067830295978719233973639126922986315740622878835863195573752446911643300432077567332759452445017519697923972933916855474405002437267875325738265090947138334305439853548782748469077331366344839278945648203036880446804838579843275312569687240660436583665053992146223917553610146634936599238844696192051380952966508418117431758993379775053758104113244192348199357917222504465667498324 (by decide +kernel)
+
+private theorem c66 : Certified [3000,2790,2666,2666,2526,2434,2284,1764,630] [3120,2918,2768,2768,2768,2768,2768,2768,2768] :=
+  parse_sound catalog_ok 19 10135900718341068318791258393813911307310369428456652392817618088623696908601776219415068707342825983409122672819626173182334337068711490727671161392179488479258031845346407578162438888627729309255725500234246645476720141175261040283919833459586771531188936727496922053859515259094739986720959833109135011055026893876876900622329439705399502676987657843841838719444776423716483109109501201187233837097020631698116115149589890796067106092449711240815873504135578997045910865446509377047894091140690324416439891471979595637948252635398104303543805269857544486356338724744162616670948394226729330741960368924397017827342366505303472864521968030630655390119378121881813843959439486625919315230166073853801603511498768988769260321502302197362665665636581375260580226286309132383091304756711431833733895114765779879125247994308193731375950053082990517491907533872977701721715068056130469866363232637270651169363782855042267347481428636116159798536133192728049705992053356757181355101401228958356007434625720065527542774738235254757702559179639886960434517936609710724203327966823190219744933861093362841710290241285169042793048950239918766526500672132980483552938477242781481971206445778860046285831513534051847548084414944701648167934289137841798481218975419099400793424396878762263957488962613526785383548562014069930868365323785654404951377795185586554513198751607502811452939902688952240129936321402553584144397276553416505251972764274528169800328212944896176488076176252381495442860714756596380102838130129260922354104867587142399828846035987183137607535334276558300072048676090934698525781594655307152130205004729293606588783896586716807801216662776273068359676011929462791499079896739999474953323421209695880966162220310719528886137665822881971469189558741872705811138021942252468217936141097242205354193516064043771830001140728713543400510082829048905238001682717922266501829607205106482294500 (by decide +kernel)
+
+private theorem c67 : Certified [3000,2790,2768,2666,2526,2434,2284,1764,630] [3120,2856,2822,2822,2822,2822,2822,2822,2822] :=
+  parse_sound catalog_ok 18 41711341661747340388216231543428919095799965520416114944308119377592156178875692829594065416505036292411682357689132734198239231424658650689520777808861246960849566854793246227321689842026776113454652522160769070116497689145452310454120375878544872464904303109851803773695517230420908195619629621401047017468763391558150864176394487941494709312593879127119799762545538884581543402774231436653336447049168387898466927952304657868056268861453334906727432591110217892408673603577779729976982861493407652551706970855303404618322334724291816020272374844279016221407692543818112769561287041827735411309728378153641076830114205507251873317108832996748366982484359282966332875708206439758617971147179761626514734057878926197131652980080460658768913185766524633888533704689293071786999015782802231418363077146858017388072936326509169027731567460536017859049969914058530148135838710726308936036077090478257983188675039888916606048639745101912433372700277861105065512907907323125611346428335167536178577868417187883046861792035651581275793718991400274880948193637648884877893507306692357436439081973598661925305747439470771548340369669744476953200351510958303583960463269358280226210472412763526452944072990035943134121062839646102284844075335654614337357362278459460974746995838023636220841167508598542202483812504370027424673723963362816956706261752454820683672435258936203197342537810859084276230196746395530244192913091145697848667047780213742014366645029694661546952493697728428612484292958820886234973090858597481885517280774225413665998902 (by decide +kernel)
+
+private theorem c68 : Certified [3000,2856,2768,2666,2526,2434,2284,1764,630] [3120,2918,2822,2822,2822,2822,2822,2822,2822] :=
+  parse_sound catalog_ok 16 52145752046156791703245759150087752429604879944250312094514484000254436379569067762219345943090656412302171815863865980467352432883686235597363386811493730396987525037102993949557710306749926241320136707871919214586084951986737467852491436633737657405319509608676958882716324188485765008642222371833494647188900018899699259090786104482624295823358027649772795140513513397111437645110117900214998701444084188141867256133991544238442857347798517254599332861271742554141642335324353313450812369829094983852316984806301198918681754449795723201514175176094137188660900022849329175610059332584461827269196420155885511818668969796172160034813147805323746013145902935205088118012839284675752243599391171689380128998554475096708698589844735518269260537325098831225936958707860114970411281266557193848433414064905016496047649171649234394524436767192831259207088594817117438855713186321248582634310388520480445369440376594141792580656010469258453276371391081066399534284073699407371267573887795204621084074971526369272210386663976496904250416722398856736969879916222187727532364803576626947129953200877951331472348121978306535342727445773958210774897145872062545103394134615668684261327332116098604625144227392170266587749580008861624314313988299346703665717015191258473672450372058267147632980613681128727775645386402303242304245721557679402807454561566832964130397151942154879600163295679094907222217702214928580248270118877663719477227567991201086296805892208815792403837554411287312502041880556136658384709991002958371078793329979451807624742199887364181545672046885962973145517028828658593886651152078089158688510911416305860248301086212803763063459635048803293158446765084248110872317647013065495094124356016586635927948702535190700476834434923828492475829646730416941529671351461221287821667274523123667152297457320243205579360181174188530694547115207054488237301212021951306749296928419091588597977425827317950439579176466567472502695109882448 (by decide +kernel)
+
+private theorem c69 : Certified [2880,2822,2822,2608,2526,2434,1944,1620,0] [2998,2918,2918,2918,2918,2918,2918,2918,2918] :=
+  parse_sound catalog_ok 22 1200459469070794309970000206907410649121662146113753780434666113804806119511352195087601114284143356762332430504957640612727419107726844286485365507473502046841067555975773941877800256998306931770534812030023742801570395018490655498778326024297355566136777991038063383205153406995544069449285374927549066598165818940972266385612541642814708120658606840503853512390797074938668756186967563126088070091630994178260550717560676634936603103928708428383274736071918001513322867130068856446144983794558958415893361454251886387983194056415618639813401727992983756840071241968982839222938037884447807388239920995140194602047997345823330766434407763280280407136786585973729524416071672427275149849078305237455405494126896741690676388069236740016286148479008638772093616277072793043478505982742607741117722137690496511614904651000770710226833922222120894011020231742164907784093778834603002589709250111142986488355466277563020900428060866127313302551979302009956034650474367768649630604106195721420978154117127226320436043407082759625398337785440969488587247699670638454021203551291522709459487816444557344226321871353681595741586143520530060920784021033194482773832099476668391553173402702530317114552515399125690808232645953601969719905729348366551511110835547675264573168358678563591394113361382478886585856210249947677601987698248559095360491801933973231890978139174478950605405424677517509384151539980351925963924329302619725293685295056951694792068968752642628780596471844111790865395153316018518795778012250060522756712146358465909238623696517383356109852077776528213776636035325390691950709387635977715320034038202234620607965001200335532658306747812176297394684116180709663089386696306712043093874632056185677282411024842364281184492480642256318289430487124145458344959151314077179240371116513709372742643187769606031832542334733416954285810360603713594487240748061717931408161234478889685914279925235368746758924683223208224041483615766371124500819101357980560665610673153648286820051414114791097451474903355988737670138713562702421277350904720591621222002300985529287863471487118034204696449795321480924230080080250726670072318865179335168220216540735245794054138342679682357747217751115971988580641345398579526850438247411278269244418858578655479747817455461829885873903302293508414075777219027036104450257806876109250307173686705593030573075922039383493965074851003029721072478490812410197882 (by decide +kernel)
+
+private theorem c70 : Certified [2998,2822,2822,2608,2526,2434,1944,1620,0] [3120,2918,2918,2908,2908,2908,2340,2340,1170] :=
+  parse_sound catalog_ok 2 1553433008 (by decide +kernel)
+
+private theorem c71 : Certified [2998,2822,2822,2608,2526,2434,1944,1620,1170] [3120,2918,2918,2908,2908,2908,2340,1756,1756] :=
+  parse_sound catalog_ok 2 1605342520 (by decide +kernel)
+
+private theorem c72 : Certified [2998,2822,2822,2608,2526,2434,1944,1756,1170] [3120,2918,2918,2782,2782,2782,2086,2086,2086] :=
+  parse_sound catalog_ok 3 468498569581983310 (by decide +kernel)
+
+private theorem c73 : Certified [2998,2822,2822,2608,2526,2434,2086,1756,1170] [3120,2918,2918,2716,2716,2716,2340,2340,2340] :=
+  parse_sound catalog_ok 13 22221001111360417707397308531973285485723335816482516285649356795356444810963144968604247422482784895224035681053251614240293676393612395599108207018176243627493252117589192578293394403380838962102675324381352017824781310620815466130176000258459727058696642010065359679785528949679584215814609537411868753379580264132259231075664841047712709675510110186652074464666785910001952589607272026357079492 (by decide +kernel)
+
+private theorem c74 : Certified [2998,2822,2822,2716,2526,2434,2086,1756,1170] [3120,2880,2880,2782,2782,2782,2340,2340,2340] :=
+  parse_sound catalog_ok 17 573923588716047203162524236980726890530347313110156138200733371929396738348191379116186207443866802561101587597042571874641536536684796259974651520441981930988265320142206445539470959427811671745969195547152363577221753181730481393805274210586385397645837336515907488849448091032820768981702125180399340637416070538495745280848461471369778822338295927007853211398658133496616060809738641390353133692433580203135528524525522493283382587842711342360315150845743587821222276938920013756374146278190043567913845856581504782300109349834422836614376274584306820138765374722695618416172277045376548614643301944542314847204903056414798562606198489707070383176114126668483321193880146148832426121492454759863150307215405309978203492227052660718593506417816794590409392933514929457365706063591035075514123425229561650343327114146798967012667552643567210286390060221403333451529078227761324230379434138899643952098788112951978445763819857314287178545205584941211784131824079579983541937136414449480319389275784865398064983197406930224655995936178489164985209046073458452267733049712497260523428456101108843112254140727537016380641197113053625527293565794225316814894399768579409338631836311020852907204337015601563034059350230502411978327185781585776570548279202040721971482234209094835402441295920275394273559014699875943651903980486734670285354368900599017685666245778441683754280136588156418106404934518890532306613831703155632904775545239398602830393598619760853909278274984866514322088332094687348120674365305371541666288066448892851494106080019563112510632845735582719159223100284 (by decide +kernel)
+
+private theorem c75 : Certified [2998,2880,2822,2716,2526,2434,2086,1756,1170] [3120,2918,2918,2782,2782,2782,2340,2340,2340] :=
+  parse_sound catalog_ok 15 534128263036592992963861548815752889442568166337076258314286604586977197220726138287965950861219738170205615310511766513828423709857100416158776501270450272402329109881515493034492636900260336347655741624830320378331250211581578080993792797197251314850069277908470203195435542703284484334513746685382702469801254499623169727119918716570394068867037187336876749697751285134224778265115526867263772942229383415887177185119932194126402652185015519277290713995245069048249422602598356804567475262352080737383609211832559434299796046328323678146161549302708444581338773182900935788500157429743385352364282527180261161996213786211060058161385215039366482847897672199417307671056609770425102121854580317799972145478188477550710304739352987025453395003500511966453650816658583059340971665861725986367933249937555364249707004291495019652774433408643543960912440415424232947440725753738773972839270043105958482415871199259959838736146899959001812719652029484813030851701439579741142590007781615061846316752745548498670409472285520587138444900763689836833827875566517733117226334466080209308338057015009107672698244746951650248151309946293491446918538471848116898687478863642307207324163409127182554249963861279665447254272109086918102338244220709043102411095044952480264743340464129191309489119410376162938410635489770939265470636956736538902050906677739098576393237283414130464443836770686387772515457713012149444960893772874823832212958368016258526067636983303397240832958165859056052334407774624119650236276315511181950478668905631418803659398926564853509948049267960505382853135973326337872868426089185602566173594676228239257152342036787624625484933404487244627093167554 (by decide +kernel)
+
+private theorem c76 : Certified [2998,2822,2822,2782,2526,2434,1944,1756,1170] [3120,2918,2918,2908,2908,2908,1966,1966,1966] :=
+  parse_sound catalog_ok 2 1529099368 (by decide +kernel)
+
+private theorem c77 : Certified [2998,2822,2822,2782,2526,2434,1966,1756,1170] [3120,2918,2918,2908,2908,2570,2340,2340,2340] :=
+  parse_sound catalog_ok 17 14332745006605111395373530436890481781192981594636344479910874932861988137342409595262015819708262982367334842854175816916376552697165129405019254673868065210234209219341868549552390294386239076501971947585757765712565388138906278043346980065988834315514415737154743922140196417145643347167888596195968701751988600226358062185628151393567862921015495025088956365433054672251680166684741274211514463854181027950627422778590001341317633481795033885278049063030559990282229206992291903867205670459966742547537281740821039587144549411344940976790793436502144821364587293456448687449499041452935767326262792830132025602896162296671183656105715168575341532699944602819074736417158349365011878943915701244606149365216476453494445535364713459671771289824600945980198540564932319583652100247519376951008415874864474530952033264666964656512542219904131753531604023174295498484163988114740689592279601110980189903885356717397451595712932833774620994357749502756492720760841582178434237297460858321322461607000058444858865575697205460126277996822023111290669043053239003807190824726479932393678549400280578591672580544320343555701014367159406100406670247432634091843148390489941682293930983218010862879493801723487639340742007936425943021239687922514990969921611932215571347303569805199576155408359290111322679677618663122477008203973705172169628202018117253167083396246937040294328648907941620412795586887890672951610606610005064729158819142856315362403124467777914715588096989733230610088877763262866571434080310962727421815831965338680841443567623679845972648655842249383397895126455621601434810857367284239514348694508226554522530385447382626665069826654041373327869809618620148570 (by decide +kernel)
+
+private theorem c78 : Certified [2998,2822,2822,2782,2570,2570,1966,1756,1170] [3120,2918,2918,2908,2908,2908,2340,2340,2340] :=
+  parse_sound catalog_ok 15 34896749585784135939546597447823959511651273344556649374142574062374978853631370630265589371384765595600413911132222745607847088517364831707235429143828413769810839241845812813498435710513119377705291377135541873442451630495725958909707035585059007275788095852822732298157120008961016289071497350385091865658638097843564176534217642542213920604495273828037394834276175905298005383378272713834983004021022307666371862098333813647547615637384154976811097160409259022768963501738886906126185448425229758011317739231346907348715886819113514996149894944279779202864872350420912483517691631012908373358782645816671200384965273110901980670878840022157442886985994774821049696587163971110750112617179669897103556207820046496423603808217138100678388915659182699016491709783001567705709977554292904562722889214988319984102315096710437416780650179336200970405742556410052506513124435702567977465241251356924770700744820133659097254124415192518136498125399320935760938843220967985853717184471884945537134034658297704612657847080263186888191316360608678552284781700200298221865170217859015168982789987286760723037867246331015272122495281738458201787015359994416657658701089533817117033857849649249886409446591207623732709284258307117404977598837981530838490248054305892857353620714093752992475295557790342859551875348891465297667662406832220365717526562347803642894201246133375296201291280136365428152138018668294431644443758566486215475380536615648411483041367573467793271166158828294609560491986979371296945187465132182612332164790673470781209690559401576423709384632089122505694176990125514911889223741176532205935251615192733004311901046087756240133276767382618860458111318808072624030086597927099927755662788627209459415050253790578382826880853566 (by decide +kernel)
+
+private theorem c79 : Certified [2998,2908,2908,2908,2526,2434,1944,1620,0] [3120,2918,2918,2918,2918,2918,2340,2340,2340] :=
+  parse_sound catalog_ok 11 231573102437998709923178058799506876335294268560720114626608924681000717279636507632852347237078383981141310231669384062102497878175713198539909030540284767738909694814465973295777458186755708009770452704391014860869568818 (by decide +kernel)
+
+private theorem c80 : Certified [2998,2822,2822,2608,2526,2434,2340,1620,0] [3120,2918,2918,2918,2918,2608,2608,2608,520] :=
+  parse_sound catalog_ok 1 10631 (by decide +kernel)
+
+private theorem c81 : Certified [2998,2822,2822,2608,2526,2434,2340,1620,520] [3120,2856,2856,2856,2856,2608,2608,2608,2608] :=
+  parse_sound catalog_ok 16 5386655915974609646953843969236815591964790029790409900192950733588435080980453691639806191086781700971871361994324849537786726100075566717981619151731234501988937665599403193186687479448947408615026706870888666212268998113775266451768538789922865588235836867159850661460275668149184147500390530201125636595551196243464751761612119829645074162290173606105460452519839141105947071079284363326173515728565455522702447189736288630223696011223349762766413253662574957632246598595583364280655233950617340068445207110762261149802382039514490866137460869298992252176249896808205554635878099350629944832407426993989142520647109099749064692505465811653534699316374994325779742916928186561073698841806867364236980857709500904888977280555282764670238622397019967473718 (by decide +kernel)
+
+private theorem c82 : Certified [2998,2856,2822,2608,2526,2434,2340,1620,520] [3120,2918,2918,2918,2918,2608,2608,2608,2608] :=
+  parse_sound catalog_ok 19 108710957059717681879964000762329546130543427384484734265498492753540813966542409288988470362019974195487168746931280400102871443403262888681926066531828051927030133640734255426243973710205642182658360365807359402264831226568331412887393479348425048921062960424686642928219043381287926731013920610167863123064779226452712859027097911036208522867644689014963180494843092140551988755732393881565010176664293267668114249581758358175195624635878422284356511040393041569449468850410836492203460462128289528899064323778809626030974555234073351395254829537237066278158811129656846987000415485085870746444735334403520491286430402562233252821820472035867241354019918958855031110656850016244091506647946859737415103894301840149219040379294636964646231158121837379283166278736164251436632130278363975381859675285739517424936660736261012656159109392392478902416474974775456641983576367416124331522316732263791814791713266239935693552963899182489759393156195787862162208228170507797616370846673325311795348832153982977759476724070975895542429610531535590924453437950685479820953232353644908635633130488914985821411944702577295219874067376703258725847364753237894707879415269294454735290564759179905200046758121613630266088808953082530878218315646018064470770103364853533669747207561488954825179915316450890942255739927449913429369453391575011392184374854871958933861858604750320570215511041588377610277428132700938129129989468118327269118752633242130120660632980318029876044516617807578137034727220116153326143773182170546212163218001264639463057549751905104840700600430722136978278704463836450113201990429904676367430285643649590394107896711400286348550376796274848715938821784824344615521105991509617860975002023117338766718820083691590330028512889609379733145030199268813243899827820721028127177999054884140143097265386339904075205175773917257685419410541428497371571835347370276753787651970584824263642219736830486725153811737886595206728448060967350569334027927524513634410272689013765251057442310310590622551976111090480236884655786474694791357018645932984609581597520369292264603038226170800924399882255621483810079748435512275730396 (by decide +kernel)
+
+private theorem c83 : Certified [2998,2822,2822,2608,2608,2608,2340,1620,0] [3120,2918,2918,2918,2918,2918,2918,2918,2918] :=
+  parse_sound catalog_ok 16 1373325741164887619120748186013257973641138267417667089064420688900267574285212510900724808690812305265906054737534549264939154583699833551923123174509428889031116476808987029159625184194733647654197968626991697376501156159491094225441916637872639210547122096414624927073660224309162147899960838484114153857729267283893929497224793176466950170855831833305891185604824326422191525408924417490437485443304926925024717300661857944356629525818340934402888049932561409984244771844655793343694112219834134271234211961697208368180402924932278838911685894957147125176065291019233721762909236882963610426560570115091533613860879087469163208891287894979660363937232504382 (by decide +kernel)
+
+private theorem c84 : Certified [2918,2918,2526,2434,2284,2086,1738,1042,0] [3120,3120,2880,2880,2880,2880,2880,1600,1600] :=
+  parse_sound catalog_ok 1 8263 (by decide +kernel)
+
+private theorem c85 : Certified [2918,2918,2526,2434,2284,2086,1738,1600,0] [3120,3120,2880,2880,2880,2880,1944,1944,1944] :=
+  parse_sound catalog_ok 1 10311 (by decide +kernel)
+
+private theorem c86 : Certified [2918,2918,2526,2434,2284,2086,1944,1600,0] [3120,3120,2666,2666,2666,2666,2666,2666,2666] :=
+  parse_sound catalog_ok 19 456152463569672297320059767881736979748058604818589777107598783860798597759968625443499566795353798021593053420995116119714467088528618454626693009841186908837302059768222167240681363033859385654726651897309656782227045947542882091254148701303518033974142032152294067361850937160672598665844545738456822144401544579706069506466382908651131592242666789951445877927968441484793747996162038086197648733112286695665405868279915255908000568059753285551748010444943963959166160134582787435854877604735145078598354853444189673684540921560549725239039387558438357799712701847084356695491309979875648510507618352280275763043940674024039024923285209565253951621376850187700199550963260865617533850539339968523471402559883840606031789503817020279310980708607080294311768501610827201873315308962497593771581136887571081006151497151178509056342932259106903563570692612831701072 (by decide +kernel)
+
+private theorem c87 : Certified [2918,2918,2666,2434,2284,2086,1944,1600,0] [3120,3120,2880,2666,2666,2666,2666,2666,1066] :=
+  parse_sound catalog_ok 1 8667 (by decide +kernel)
+
+private theorem c88 : Certified [2918,2918,2666,2434,2284,2086,1944,1600,1066] [3120,3120,2880,2666,2666,2264,2264,2264,2264] :=
+  parse_sound catalog_ok 1 9251 (by decide +kernel)
+
+private theorem c89 : Certified [2918,2918,2666,2434,2284,2264,1944,1600,1066] [3120,3120,2880,2666,2666,2666,2132,2132,2132] :=
+  parse_sound catalog_ok 1 9315 (by decide +kernel)
+
+private theorem c90 : Certified [2918,2918,2666,2434,2284,2264,2132,1600,1066] [3120,3120,2880,2666,2666,2666,2666,1810,1810] :=
+  parse_sound catalog_ok 1 9607 (by decide +kernel)
+
+private theorem c91 : Certified [2918,2918,2666,2434,2284,2264,2132,1810,1066] [3120,3120,2880,2666,2360,2360,2360,2360,2360] :=
+  parse_sound catalog_ok 1 10787 (by decide +kernel)
+
+private theorem c92 : Certified [2918,2918,2666,2434,2360,2264,2132,1810,1066] [3110,3110,2880,2666,2666,2666,2666,2666,1332] :=
+  parse_sound catalog_ok 1 10203 (by decide +kernel)
+
+private theorem c93 : Certified [2918,2918,2666,2434,2360,2264,2132,1810,1332] [3042,3042,2880,2666,2666,2666,2666,2666,2666] :=
+  parse_sound catalog_ok 22 248068791230313018970428795225155945914424907994508457364644355714605268536914409824566939274744416844736055758081110713222792788883871864427899138622047489608448191060546593919228378861018302759902454490936903351090280713681367186114152763379207099083692657632974108338683153674613174465888519831272902759155047534487778257081216889596679163116425550903822094162254399393446183134585253799121394695735183379073478625688039251506018982574295496856082073498190024405345965678052030907559990269074380996328173141116652090720653925492104921230148624363069749814196398933326014265944968902181932254754121714149189724761600844299706904279489345809682027612462219271150024197701472484527726271387442566191537034038659976600531280603173532452019343971382073483469359801912526188827337433893727182542953120717798346709694366768453312806846325419815628290089726232519514938084038191233640511579677573616707536233744087065842538755547951347076753572556705583777052361857682923868375196487371025081792687715218456407149055715255092808810839967185154034638982472576971631375316207436127438357741004914406725911658092396521402072486919763496855885077430661516827061838867677390820448332768924542876035417593060622150163236927930316414894257140753921549764127385142229387195044149381379818448058155536785674001733730961706601115599979336772127086834263033826852781161125787161461118351568760619913301242732537461412593694729566784349164443412309550909372592816670186231274482665635935852740128291886710106449391589463469449169015595587304748138077209311975871349092877715343921798278430139781306122937042938435215171757570589365448215310718963760636379269827317443809628549828787357401914533019914893836187790678409647053999898756631102431013320045914192521866953576460729105321285725917277147538611464824968657341048444546941493323092906001459174311873852396876364298519560265036714381923960317909815083523066995997171092088741628170740857201798942120999860259186327654741303042594356183337464478240466650660176420694491284824038088335905408324941228320593994634512075015459358046485959430348479884201597274643059468126391717188029947077371003465406559389488284937181980129761269374969893751968435689163227377239683459353894085627996099922323124174804786264839415445169737477459303464553712273095078973861580987111933628082962038997057618472105035636110924 (by decide +kernel)
+
+private theorem c94 : Certified [3042,2918,2666,2434,2360,2264,2132,1810,1332] [3110,3110,2880,2666,2666,2666,2222,2222,2222] :=
+  parse_sound catalog_ok 3 476336023851498676 (by decide +kernel)
+
+private theorem c95 : Certified [3042,2918,2666,2434,2360,2264,2222,1810,1332] [3110,3110,2880,2526,2526,2526,2526,2526,2526] :=
+  parse_sound catalog_ok 20 6769301817037981215548660344632707587262635305660678907457498218499302885726065442152756698193758371482613535240799656447788830200557924462980453245374669974827887443925936230353875321740075232121046914897735693209325196271006440699033632389867479849303877702626246441723218789769910838203340902391856787017536877680171058438715779768983539137373213622725947275754203060567575425824706603617817682476328344858793828566038885215811170983671722956379125851740636198171878974427161718369044895294745939082197395096638650446249886419868024586254472537700805519064481917553881326849366049294292846762402205477005388015218950844304669133715517319581783966973453085805137863453222944819045738504190864050129878329368110687896946831650173303968300787678008714503994612280075758565711578133685653713753502453264316753499033021888538250359126405931377691920376979625824111302220107745737592382446927198076902597304027433991859107550028807064404257504123933509669383551495876076466470942288775861502351856943892706370917552804594598445811852782524040575340890827552450759034933080095492158634113107866397355710507324318171727346188628001277766199053023520836023155942877196736726672557583336331970104641468661373947947804969619061624106201067653602387236149613843351560329223759303041619270549297402561928162064740 (by decide +kernel)
+
+private theorem c96 : Certified [3042,2918,2666,2526,2360,2264,2222,1810,1332] [3110,3110,2880,2666,2666,2666,2482,2482,1776] :=
+  parse_sound catalog_ok 17 288373685070197817847048214348242406236684755383514929568138006309982231177437797911498317064337403330930650593746620586948112637510545564267483038033890477681065893707402533147237611056188350745600657566061295733880540929547903392055786970917760881641296634145886975205118531969427217244737579883519136827770400458468277766557605561969350570828336824780848711426644400472152019033095411282183765130669042258853087449216172399416272092013390914205543270881806530780565184311090160005279652405389150296394766210960552287400356235234185725321636289842840221059284666696845629045291325391249350449740035278295495828289753703231386916829435233581471555797145368328137512674421071077412781044567089697432321584848185356571622435518255169124724484924454218904223625715442183191562000283422794911460358091530871791927775684026229212826967223164084109107379141503858959759741799221254540248160543010261314359221839092333126537893572430515922234849371209484175753067730433746723281846499325761190546354531551679441607682981684817278300133222686041130375668460254465416212773003394773490481792188843310903872601638381401661536959398918129705575619741923712597421767818321028020758523821140518052697826553529597503652303549856996698114839597581390052908 (by decide +kernel)
+
+private theorem c97 : Certified [3042,2918,2666,2526,2360,2264,2222,1810,1776] [3110,3110,2880,2666,2666,2666,2482,2482,2482] :=
+  parse_sound catalog_ok 17 15132143527834361334887913723310046808641164840786685623424805145863681806347313913327352375151406344361802725159402955242826322333077395360044410939040658726158703280351127226899065938509765019098317017635499187119146468984887259368747154556147247017587408268297962330216939418540860641906768907977554117944856636432472760689104473234735026201093049683489044273531018968441849745862141414288010603807127410414756058862085593915045934914636403453817618157274639917112969073381011640749737234441870072938003811035347292253878191451198911354274070655091516096913667493444367429899828531400317744196710453890526663474427337470019196684737003103276140646487816664984765453358025355238818097444053912448715778306435348531886297187535659286135295390004660457895271695349852529054452277957406165051236005289224006736604260677065635003160036771516904369184185994065650593424675710919393173540130594110695540398036370807827902346442042020126470611655885438358362239825252921549245321286811828326425252888640115549335033047438268473356758441189318816458450864925060505184179529288977285997121180151880539844067237357466704747504002404533590465870327822230519221407716150234218711550445948574659524768030376299717462620138153280210679229681777402567079346269376822277074695852489380519941224068547618816915873675603896452103851805115363621124640198249671450451787377384357164764088897200404900958385540979739221246169581070387970727353758703556203961168018218409583859985933325280502031420214907232432916391705049319383374775245991736408075111165095521857971858299533287935346238611918697794644977149910429221227632398917684105945673390129739086408761568383127657653368847864644701174388777078823985892935367207429699712900203128859433839395081455721636274410562944963891010737008048793759966335596058395697062574359105925510316806567094579496529495161953597085088417468543982623240544913787146927406648310432605397733599155140821606827059211256384049185003516865252366141896248984736770921371235003695518507910824444957413804 (by decide +kernel)
+
+private theorem c98 : Certified [3042,2918,2666,2526,2482,2482,2482,1810,1332] [3110,3110,2880,2666,2666,2666,2666,2666,2666] :=
+  parse_sound catalog_ok 8 37656718716964313400432385202498350295593567138000961523068507961333303173123551490815707700266007869499824578927057797401350770778866457043597942000396374 (by decide +kernel)
+
+private theorem c99 : Certified [3110,2918,2666,2434,2360,2264,2132,1810,1066] [3120,3120,2880,2666,2666,2666,2666,2056,2056] :=
+  parse_sound catalog_ok 23 1088103394677956534038764865719871931433293633455746447270143456963125956085643949060636535936854704881544709958947896171176073313855803479105405617384197528063740048042449190862762099564339092290408399765548166343631898821977798600615446216094395672701678297436704205747353018454521033681120809627665158293017395457108643026343020946207825054809476367103877495969447611945447007381892029926346451707384430122120517745099055491571276602098158502310755602336637719530518564608853764515065269870845375037123206360492404324726717240605943049797681502068143075410218525907331584471335591837830083092615046516063428626820728704518591628056236993323455397529011296815267337336494752412445122555463972003477971273265420773525344362813491139081247197527686798278363972082403960843594105272721833290360270818299137329526419040208847068103354464378942236532574391007579042885173466999583964141466036014021109726795619730173440060642004204392288766072703243864964251095142763015175629885048484186096796724003294883430602845259377284358425936138958944100726497332971735633019376363816655085165481536837919593842986899995826260534289568965258573713903273673320734748588763653495612968084719964550994903418074015262301583656143327052523479194259666265266468498583945039325049109582297259445953551559710192912998699713805632972410798770757921931441171661807711846693441392107651303268515908132779434185495695774279391851879254795363667416396188309229631158999638764605458908349174596785522684409727933987249106770561895436828507029428728289912770024805539569410845093885249272000453424914693742985665934028272499374638566675928890627723689500814335330113771858534789357678142073557951630162455417115581442999479897094756823501150087319185179008617455741219333839632401143941846368201343323942019452490206378531386856564859480919069959912818517871322718039076300410863213219388214313997568532511080658905158675550034557054497501713714793576224095168574 (by decide +kernel)
+
+private theorem c100 : Certified [3110,2918,2666,2434,2360,2264,2132,2056,1066] [3120,3120,2880,2526,2526,2526,2526,2526,2526] :=
+  parse_sound catalog_ok 16 1841040953839253358268985373714656708854188621252226411240996425882481684556669011741858495418256681026009062739264146507608457604516276490395180533827615483786766815973394178311061696628671487220044459198400721488911846684679648980699546383314004899002231813233222289491086801159298366444581585458708428673460123641860296404914331670581682405884377870525544160872869753496349766809207729473320867386069014140350626159099550361328369935333463161880220506794074024300908218250208116877392 (by decide +kernel)
+
+private theorem c101 : Certified [3110,2918,2666,2526,2360,2264,2132,2056,1066] [3120,3120,2880,2666,2666,2398,2398,2398,2398] :=
+  parse_sound catalog_ok 15 1246905792287491063974225910836495608037612560444525866544631298789357712815963681133843990116262303528645693291612727478989568627430764995615173449168663781828309893179773945091429126807370853289479587699225464367776188990872171509883558859322897984780469228836887753037109347132620008219387732929567679704331291161437236051788404644589052455786188963670036779281405297089333183032364265588731756279782543690489103830527731600530000294830110785286448636479767070549527218327498428895737003344961577485827656675968333718136955768167967200889448286532456173527231150588961709510004155896023168334405338193775378843083520376134135994482227758733388795853399517621551264875666649274579824760531894187948761221146286687542930166677463424583962750039621569538049741661608260609453767721098131383141138674670799571889361176338396801074078755937729853741294659169395677070863753225588437935893201156662099860462875141748550175064064595917893021074631833395922308728528610497430466363080558255938186279659582 (by decide +kernel)
+
+private theorem c102 : Certified [3110,2918,2666,2526,2398,2398,2132,2056,1066] [3120,3120,2880,2666,2666,2666,2666,2666,2666] :=
+  parse_sound catalog_ok 17 111611377603014096560612026180120110306934278411402428573508574559368866809928725710646458882733232453078192230111251475635866031956419384077923994528302758741507610030836130618535884274837844652881563139251105420962998986403116669816503033913994027610022832574482865851463404186174397852897629287636845233259196328299851817554582734214541086223230350186869692263045816563455916268302594246880121413961437830871225007011593687694387760601724842726167177197181553384132324621950848136870940676376470693577675542341561678310663706972215557172856506743082240881757964675915428319101220257434153190183881784747196973795354630617169269537078430089971574080589424828971023650591052289627814521745872624580190462576768507128118864803192521062068376427106918429372379379520962363911571967982412854996173447248277440613105155024133736586179119791513247531596970843765476799956462184405330791424366494673373352316563538267305636990224692474525824520183077886835037505815281859854004545564909218464247161865160493001973945173862962208636213947226195321179750313831299256632774418248655489533923833749627127981594151828740239526090499430163314549581917877265486324383125794037604516861044917986247152899606195812292506359418786631606006346919722861864519687634393922714658601615862722824757400736904135551979198620270658338512771493605540205390136583147800290448896834472786360827462281908147935931450931938714575753607477356385521918831677808037133243179098154916317664860350156393919131793032825471360708815266742072660342393417612849215066754389072789756696834821655433173077998218261216115020742411234444998235814581293347324022084479564995092926096797406272106904102705737363240905239946438884342129260360132244604290844167047226497219070364394337107719629236024474690798410006836982763201346214712273592743923952103208936362571454196768869637304145142599413745462655491661480779823946136349738031277447703538002972960119297026406897786443054273234871563774081132396867972931836131515370508745806604631461907757396012387724619174498490569263537630719494753501712794340809086787090184228586597827620971919954206 (by decide +kernel)
+
+private theorem c103 : Certified [2918,2918,2666,2666,2284,2086,1944,1600,0] [3120,3120,2880,2880,2526,2526,2526,2526,1262] :=
+  parse_sound catalog_ok 1 10515 (by decide +kernel)
+
+private theorem c104 : Certified [2918,2918,2666,2666,2284,2086,1944,1600,1262] [3120,3120,2880,2880,2526,2526,2526,1894,1894] :=
+  parse_sound catalog_ok 1 9491 (by decide +kernel)
+
+private theorem c105 : Certified [2918,2918,2666,2666,2284,2086,1944,1894,1262] [3120,3120,2880,2880,2526,2526,2086,2086,2086] :=
+  parse_sound catalog_ok 1 11539 (by decide +kernel)
+
+private theorem c106 : Certified [2918,2918,2666,2666,2284,2086,2086,1894,1262] [3120,3120,2880,2880,2526,2180,2180,2180,2180] :=
+  parse_sound catalog_ok 1 10983 (by decide +kernel)
+
+private theorem c107 : Certified [2918,2918,2666,2666,2284,2180,2086,1894,1262] [3120,3120,2880,2880,2398,2398,2398,2398,2398] :=
+  parse_sound catalog_ok 15 442591072864530861556714510855753324027014513198660224903816841606553137864290926872001165398487437607828449637341978808688908886606201247865495812790991280949311679933775566437656510276919085096484972749973495162522288792322631112689782464590953600887456929045355776563383756236503153713319432230466331297235268496 (by decide +kernel)
+
+private theorem c108 : Certified [2918,2918,2666,2666,2398,2180,2086,1894,1262] [3062,3062,2880,2880,2526,2526,2526,2526,1530] :=
+  parse_sound catalog_ok 1 10955 (by decide +kernel)
+
+private theorem c109 : Certified [2918,2918,2666,2666,2398,2180,2086,1894,1530] [2998,2998,2880,2880,2526,2526,2526,2526,2526] :=
+  parse_sound catalog_ok 12 3671294190503822873265759843645601044009476130375620714856896496183106823046036411958928893259449760511544040276484191877980 (by decide +kernel)
+
+private theorem c110 : Certified [2998,2918,2666,2666,2398,2180,2086,1894,1530] [3062,3062,2880,2880,2526,2526,2526,2042,2042] :=
+  parse_sound catalog_ok 3 474643013560104526 (by decide +kernel)
+
+private theorem c111 : Certified [2998,2918,2666,2666,2398,2180,2086,2042,1530] [3046,3046,2880,2880,2526,2526,2526,2526,2526] :=
+  parse_sound catalog_ok 19 2120480807557422914669120694401854588828847772807013300290843488614165037523051801937637622416562180983707504424934693539805323158293355262372571940201993881791203635246415504980830760975083680627227678964157906990361224506628469347379521371975736048859565390114567949907847460715798240645308362928818381741248605338314769011601671770907634828567003376333020219934268543840515614560976045271991899525822980100401145262315111690780718019229324365554738910150788812877658788047758435291809334748977088823850333141288676859829489198127124391528416199665265583766944682155920679743400950113947236102583428005059675823396220455820584621454023082885995025911496130411245571716247756346850410644738772868657138277405595672923843782611745793704059791994445425337626775711378151237711628793716751408844964198333758842360049562204784572276860118309012501225988343120644819888801162822684554732627446739803562608848381210127001406153084521129507598939448246326722274238140253149798543713532709284872616976626513487851758354652545035532058474040044766823039722498550889345558049988954762249087344655228496079350916347042298786813407941152417195829033275401082135427889956200064941141831614225003071857211509599400966167838656480265515521063699948974169279626763936114922058804044691590368577184816776266462104194545343292579884944558102715693999877894881290153827036941082697463544789462424418086530597438783498004564722634332248036920013035278524317636787863430039574923013937291203041856120320787288477899826346920251956037243921197888813998652776591112665475174033133792333025734151061944121743045731410472790949133694563320336994492395882600534159265037508508710879555111192219806499120645089714608093815319806452799499570491142772553857313221465540760669218770075636995303281615071843561082682224979693738935176061475654733770103303466282375782211281602579940335926381004712367281197497004018476616303769747542 (by decide +kernel)
+
+private theorem c112 : Certified [3046,2918,2666,2666,2398,2180,2086,2042,1530] [3062,3062,2880,2880,2526,2222,2222,2222,2222] :=
+  parse_sound catalog_ok 1 11411 (by decide +kernel)
+
+private theorem c113 : Certified [3046,2918,2666,2666,2398,2222,2086,2042,1530] [3062,3062,2880,2880,2460,2460,2460,2460,2460] :=
+  parse_sound catalog_ok 18 15331236615136358307454707871021451462493794447165374902081161741624006842316320170746203002840366639988128055858623425439419208041419345207708924167417016939994209214589809957129864434096227642050577661211848300193150086551530394499221577938915567767503770746725172874276208980972466420391006356162881251211020743028688591728325244624729601490323514172091879715621922958775599741937067877394172068134547103664472136273476382906230003260064922675651505837367640929195139811969119601125120972598880885845555179290465844971302368552355758565514086073202440004283272758657414556190116372463513662354066599901909238598659703266077662324541198631873893683877703225823695224647116787129207940545012831880603354295082962406141138957365792269094400190183519178436987527160110458775647919424434523117197661702698364050816736260562985519362150844699553837936718929006184789728738086410090452428841306547551644955103586722419589673351053640213744850107540899758389045698650836785121266002620957239582188396724780875797029355045221559949236435531702440215934151762 (by decide +kernel)
+
+private theorem c114 : Certified [3046,2918,2666,2666,2460,2222,2086,2042,1530] [3062,3062,2880,2880,2526,2526,2222,2222,2222] :=
+  parse_sound catalog_ok 16 3053118893619745868712832259675661824178205099101636938781143967680788757167788656399751828605050363726703841414568122241100061925226756193966005820393819071043875902869831161547329594911754859194826047707889862678388218949653457964574020243288682605131303686293720897454430061615525864803580700314602428693921882573820362434604216209645885735217470152625942498686704432259970885424122330716817940637211643801349818806281441252705953103970485226655581507559757881380876243678810334616817987089030918692938977204540382015883237287879989608351214472280632871734534877425088527426992619125627358221192538576556330242931759366642994162040234835135933660078878384279599604864708224 (by decide +kernel)
+
+private theorem c115 : Certified [3046,2918,2666,2666,2460,2222,2222,2042,1530] [3062,3062,2880,2880,2526,2526,2526,2526,2526] :=
+  parse_sound catalog_ok 16 138419796999544673979494532802730457881429649334704025955395250899501089437992487779544801883977422332035942869977337749483520156896830119378507875887440133051354210933915592416742057799179991427254145078924670875936780401817240555648517399056975710039840200956647109862816028582535996870919511772107241777374177095008719271319326659079574488503488027149920718366103800491878683058748445221398837632683113043452599859227227018609186030078845802856969673704618726163984693523947237630485941832295123872778970382670744945041922318902275577413030818167123183935610815887192130494124999957759043374358505556622540971456950455576488299690754271227621014407231589379479990906218430911757251982178671731864474017080791293184896075782110737085963641908085941750120544315650993096794090734670833130407530445866790526537689630637469408958661249665889184352256653297027257456296517340379148064325806714062094826992805685624632421897067821353063351762392814007511373603283507927827025119195568361521958073445353684978027304080368857437605440958360659837635295486542265169354878552587949528822156196373408962197729154084262228507560843464320921043786494654204278629699316252948374779916211205547756043228315293843284750369753106444168823610997004772032198962982305275425617319687410595488131468893987548206350156980929552095037383773038955577282117180564068904351542135231545577974080538624850381134191304930378759644685037048880175372971400913372240698511473174974891742400356822534786715043203332888121752873517577684491525989564742824790634285957596894959322294885591309081914135436029741408836026961972111711679584201278318696405248030397182221038107187501557295946355103365254353144148022925819244013436128199126425687559787821306046646993753022566477693780794 (by decide +kernel)
+
+private theorem c116 : Certified [3062,2918,2666,2666,2398,2180,2086,1894,1262] [3120,3120,2880,2880,2526,2526,2526,2086,1564] :=
+  parse_sound catalog_ok 1 10539 (by decide +kernel)
+
+private theorem c117 : Certified [3062,2918,2666,2666,2398,2180,2086,1894,1564] [3120,3120,2880,2880,2434,2434,2434,2086,2086] :=
+  parse_sound catalog_ok 1 11027 (by decide +kernel)
+
+private theorem c118 : Certified [3062,2918,2666,2666,2434,2180,2086,1894,1564] [3120,3120,2768,2768,2526,2526,2526,2086,2086] :=
+  parse_sound catalog_ok 17 15382416762142617012285916580882490824907737905737086281060714887350099045387831337482668777642135224090382382759251843501959948787776206514618605667399085894228882756459140103626156875451908087240755640468718602721642374986942443991908269627661163734524420867317698695228654965947196737388350667434741696358110897896976141430889110234249808638606544489547204455467507368154830126136942515665254090654916209912335865168170473920765088212974916491389308667830403861821346264611481802292337602554597393502800844874620038499335217929832603708546667467507437139885219656515348517264327291367140261763674337924487605135870797695107133225130707128061475226775159625595788080677877982118712215376022046864703320796300917748590662113353347400859529500912979841896682207242169680622939632238884525953252436643919380529074153704859065620560452860085221179950139245466610578662610207987414000372838466601889383094627709544118909593783795996 (by decide +kernel)
+
+private theorem c119 : Certified [3062,2918,2768,2666,2434,2180,2086,1894,1564] [3120,3120,2880,2880,2526,2526,2526,2086,1684] :=
+  parse_sound catalog_ok 15 193351914205978538956380014834535694166684649390734289090345162016532682224109303843679518829921703831471953517313473115852167121893176542051566759140984070175550900902339694303082091298876205113446438320846950999975994931862011494137581918191361494544978209773743649972631445525727234035599885563701367193845568414386069894140507049004225799681955381253095590029719776400956536014964807445848907935514811296231648131893797338567865273196738189736059904195584025134629806304213588521777368217688037603558984785120917686917894332028129046129343586187070424506229723831575283628146130498300416896202617249296775692124749419222091243898979942853085667861895205187337612178481883013110474733167614073843577400401367030543375605997031216415867062582882149734953201356871976174680 (by decide +kernel)
+
+private theorem c120 : Certified [3062,2918,2768,2666,2434,2180,2086,1894,1684] [3120,3120,2880,2880,2526,2222,2222,2086,2086] :=
+  parse_sound catalog_ok 13 744915427613380782723587620321100932915334300032515468255225463961810222669845406609197737557748407525699027428165719251937570174183992530673201521015738782614400019964240901685633534633484520377868996936390174041988663767394022681675777697823291196819821427331272649184108813654 (by decide +kernel)
+
+private theorem c121 : Certified [3062,2918,2768,2666,2434,2222,2086,1894,1684] [3120,3120,2880,2880,2482,2482,2482,2086,2086] :=
+  parse_sound catalog_ok 18 6905928133020991455101656064709673560444835610993704690236919363216173131511079920952481153952828453328195431948986058423053745697705804558538799949912714737425968325085226348490071575339899231393123454545775164463041646943104436460232539568071902685864188698335878176784244683288893141116743843931560224461520960114945264313421211345949980469356191190523571614522410657297114356960840456128972693135674702257316819517073032824813361709126763174065438801841332227063445482533492323138081887692811527483471010264727737630796897749091920789942596107452219540326487948162168892596645182132121252897820683875847168313661499795055839050100984356302205881009863173285320182677468076751747933055363559010815144147432731583946214562479390962375034748796809981838754075226079423135239690191628212141021042665814888434218635002124362427437551251166715553239737141586904154322831187807953103868905170026136193650459018339056490571670111772494591221413067610466003538068222400493214273354482098971106231467823344777122746734657159044651652543903710189747656509738544177808464289557734979828357141981831418832640886606996215383298234135502785417940918011231600077366594461433817262767102174516 (by decide +kernel)
+
+private theorem c122 : Certified [3062,2918,2768,2666,2482,2222,2086,1894,1684] [3120,2946,2880,2880,2526,2526,2526,2086,2086] :=
+  parse_sound catalog_ok 5 1561966206018418517626340836042318 (by decide +kernel)
+
+private theorem c123 : Certified [3062,2946,2768,2666,2482,2222,2086,1894,1684] [3120,3120,2822,2822,2526,2526,2526,2086,2086] :=
+  parse_sound catalog_ok 15 4849568583645121123655942800150867423310536703538078956908490163714555889972771562725124841747191900954541714565313657630188171597855901977387774199833213885359872566345233451482162373508347388055056159395764715518411423159681589516823099608754728727988753095939340655521603588965615454210699483967151507762737995497385054925815626230862261434319716839717255998984538220576720310978180751987574504724474674426689285012865971489721636500312338082201747890966140820125522072314263760449123469075647370138811900963917590803334616091297633035170792691689155466809799759612642352077733660689785441332882109838258064228583391970953758594063069237930182099298428585578250395010502362149124528335861557555275370594341711748190619409455080798175399162655054908841798168480357953514781379024844353164952286020106460626848248704342939366299754057953202489714981685483420831839884376 (by decide +kernel)
+
+private theorem c124 : Certified [3062,2946,2822,2666,2482,2222,2086,1894,1684] [3120,3120,2880,2880,2526,2526,2526,2086,2086] :=
+  parse_sound catalog_ok 15 1603965518449630982680449187701274264155083139795642528485602227182708053763849027655677433017475767638441127157226189713131172658739276442345588733238124994135976379464462007314627712014936936553926833030208271132780459771252007139570501840052272576494221155492180804332329198366491638605643229721347386645505081844841906558265503439921500590263640130432614689919212884040505055515059178613309280578384926495157916646649683008583949331132941245944672913167576086890714102543975318207044118696297369714068585531663067277610771819443544876099109699397415556599536071256773766360299716127308174074187559334222729147970634508221036248295982470611265595667995154284083301886624680082061859416273339884950058088365985552029948280565108958731492613871982481039611768637919242167615612270465609603555932203507243493503507538045282201609119359508521826739168203170238064557080755635900302727654146205520796233168002240244680107448657100331690620961832092656093954169060652139897230274608736119556996618731080977168013047408483445293092713447446173041714688299590140018772729364843010610957531049921265430628998648428134574291698791286531194369388077287607954813538588108572161858982316787381766824148205776268717807095259624664417953336123389851069344094122924640800076416021938585456485356728438057382230944418525672569173529186894657430702604907984258167120934529622302873505164254874366351099718149864979718449914541310549941936502654024733728110027256298741446115337852403460242087726657835361982786951374873398506203571033621385438327253823382425613595957940136607963757860033461739239407217066768149197618574768540995926680234551212922392081712900047155774446536140025713535181773077964494219767239496721677097749223098908195425622 (by decide +kernel)
+
+private theorem c125 : Certified [3062,2918,2666,2666,2398,2180,2086,2086,1262] [3120,3120,2846,2846,2526,2398,2398,2398,2398] :=
+  parse_sound catalog_ok 16 87985327609877669568306442646944741999953027351335295737025797337162402675104409486520081844516359570522801931506827164554299985978907942638064780479000367757562999378411272215743006973746274324868455577343128740431776077033787539535317723077954162952721834670250685959493777633834335508969508326562869396648336238734841345364899873419251553136043525960199582799816163454366554960782263167454513979183533112885239792362160644308296275965766550421882818746115206508228951083403687755536339825158259552874609147774844796152916592790795943503375424877724608689685795549311209300317107760407924078250299366945717339843060095712569518180471496390976961735672012869776422009155874271079140040900649816788295215930290783342465949757416650141407986554257411910999168075113334054226979316740932855216758995086072391917582459237863711567301413587558049972445396870862740995628589564903530572296936083027767380936853314343959230918519955267612919757840678073934616049037172405770670566851947695808664022578770811786010351528039350789118024646550823582420107268310991349121842096901686252968344742798336539358688124190392207211759727779181773990730193519797246209521679141897700915561611299258849982788573230700185099632018423399621279793097612580831842579923671094707040868797675683779020286855939671326172632769005448026245244051841233013513397263118808455159679509006880605714050093224872850136688954 (by decide +kernel)
+
+private theorem c126 : Certified [3062,2918,2666,2666,2398,2398,2086,2086,1262] [3120,3120,2846,2846,2526,2526,2526,2526,2526] :=
+  parse_sound catalog_ok 15 131789660789575967922317198544542603914072424316869701672715446971767612690740378480328748070751742568835165926254458842606557781340798902295689963027660629074780634479420680996215117802497794224421472179194085634829896390736823503131877775131556827134002831504496351134292608358205760840382408224867690038460504841126143962054837357074839344397644929541457237573745703673506929489093313894790575727268319190359073739455312358296991293154305959039081973681344767934057643829240158644302882661279518305129242343764163323540377411556771787498955248994053527842436439949778011916704775723153461160966743781189885401163604140754562054880062833534546843594939413469945577958786480947835356942250964408330205790635294617711022279977357218631335462777114828241167091857462680000768682715518201391169898444707936686087204516331508906346321840056888677421002571492054532344441088856880905394196299544556936844963088986550154440024809258146794256473649682121618667195459927302700628138052264731680131070324614960621408435607863201518902204214676969321406217819482836015988960853132035609044474256568916640859567339890023585140253595085076490739368607582620970760566066282341829999642928144459905197796723869832674258869759468532040562179485397727369270310817351398837741532364636356395681510657615821227674966517703123520470922868153291798672516364099350683871605193352007740887687641697921329636776837822957147274485227290792017436684158323752305723771280425933795617761308764524374186129827276514587481605388703474899021561204519462586453093206705683303665539278843129363893773325487926102840451796310 (by decide +kernel)
+
+private theorem c127 : Certified [3062,2918,2846,2666,2398,2180,2086,2086,1262] [3120,3120,2880,2880,2526,2526,2526,2526,2526] :=
+  parse_sound catalog_ok 16 526392192802595388425581600313350893344319584623663898759491454413435770126466870101447240479978152105772677217399299171461876834866605868842317083889963801918114213762258575147315166386095092211348319517171370038907215365965634034034294135441849886293824151511102228478229933691238438873637334185458394936599201510485972971741711766171180305690445737680560701968519178019731883926848151763766511675532198720604501861487056347899084207543806321315289101135397850195130174643931284972919858941683700054003557687268582584203613399527370772702552725269553848534302073651976845544276134362753144608578244671846101703342095649975713014264203277204842260282384458085886841360089507634463621084681491290189011631401026160861385517362391533513915479139035033849192191584634190808189816936802960696350678998660253593922662154597708559898367325265805676284608199624512835184465448916102937888817904919522900242694936827002032845587520814428765105221714752573725634561972066536785090203997270889742728376992566945127669616987974060552720432192703885016519395273914302814802464749739017539815386900413551653559123689843023545541998030795980178329421241806989755012674045525880204369051929788563977637020109979009043156166232320045640346021379112930855758354229580042285606285641058304605372674481315325158485965838267928782300983517675341745143236802015815687154646088873503520793472652846668582987753553619994898523240359551413429213025318126750148944689956280608196372553214824073677991740114778571188344845087539670303770332998280782419222992328242080413849582542159080457968839080785885490811100543772062059746775747610541952846588677166658130554402443651427726846788538495765290515835887938382829429683032723124148442587344378248281698056066520137472950743979391469413960052451171024819631566842584361581996113962315556397790464002493782 (by decide +kernel)
+
+private theorem c128 : Certified [2918,2918,2666,2666,2526,2086,1944,1600,0] [3120,3120,2880,2880,2880,2434,2434,2434,1042] :=
+  parse_sound catalog_ok 1 8627 (by decide +kernel)
+
+private theorem c129 : Certified [2918,2918,2666,2666,2526,2086,1944,1600,1042] [3120,3120,2880,2880,2880,2180,2180,2180,2180] :=
+  parse_sound catalog_ok 1 10983 (by decide +kernel)
+
+private theorem c130 : Certified [2918,2918,2666,2666,2526,2180,1944,1600,1042] [3120,3120,2822,2822,2822,2434,2116,2116,2116] :=
+  parse_sound catalog_ok 1 11123 (by decide +kernel)
+
+private theorem c131 : Certified [2918,2918,2666,2666,2526,2180,2116,1600,1042] [3120,3120,2822,2822,2822,2434,2434,1764,1764] :=
+  parse_sound catalog_ok 1 8219 (by decide +kernel)
+
+private theorem c132 : Certified [2918,2918,2666,2666,2526,2180,2116,1764,1042] [3120,3120,2822,2822,2822,2284,2284,2284,2284] :=
+  parse_sound catalog_ok 13 4082524061230511420883016653108699765562966281791848436225863990725053726219523944476015442832387417776995994237933992392989124394625450745369066515069262984246367237498553976266551366368218228718382148333442595672764989745410505503290 (by decide +kernel)
+
+private theorem c133 : Certified [2918,2918,2666,2666,2526,2284,2116,1764,1042] [3120,3120,2822,2822,2822,2434,2434,2434,1498] :=
+  parse_sound catalog_ok 11 214293383988485295672553468945946905507175215819493222940359559076358500073692632463943352177005197561569990418780432300707174198040566478387654457349297841464845415234301449327621227766588232200463243080716360440505811301094733618145779631775986717915081484081353177685097691390489988351238834409453768789914714 (by decide +kernel)
+
+private theorem c134 : Certified [2918,2918,2666,2666,2526,2284,2116,1764,1498] [3000,3000,2822,2822,2822,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 16 3551969726046497825916567271562043441536851387528174594572198806344410064923039612457122422991816737165462968793451413325834328792995517472285250034287559831273614280585251956227961345996850469915255001157195009274721534966040870460099502128697911029388574485183912536223624262558647124120879836682229713602312685378291856671456006268891081532844375929948987280996385300279034772386590189505594805953149622319540591438950983638691426446918998059631944411529398740440027046510919763630362670490222857168387555771830861807113852952113785313623481331017118753957128861504557108337166305340714008994112307369929111238617668981142805879263052099479313986566274112217050681191293089941480419354481344459648646265376813712211170526381279235485317170770037658763834207512415560566993724613562819494731131141207361082427810094007911399375600324142339889198382929355191003724261245186058238132990940167041077565678193494610457180662100446982280864189554773100786652386656760744542721569302920937880190532785295872758457114335724037185786928319881060950324209150557278773989364154637007117829248328017647279993636318948412704758895117410686261850058791216405514533696722318505553882852077292417421462426689801843096076591382792797215696678456750135169189825667892037328398178615213747404709136467410507887169125480057960270021828824414323000580043877893027675003736532214902085054805468953773454995712748708698234672975103052264205876940854098659705344006180192405014323587317473757102637542801960284496610595671576195852646291432008175276752914150962678694141126054972297674060142938345484997770876933797890900432110352413936828956023724822702115064663442115681707039689123681917042562476700507935655065309356857375457340283308069758724369507233837194758026319278371774341166283162253482684005269319651462909626031273619174743385243874272451934058825079667196470122621298690174024167197821294553404881071112032994184615996441698552034930693409369939420459447398904850000465192987336971352190587747597397415589027839403616415010161981039335014048619880346110409333601185614951549992321740754104828376652 (by decide +kernel)
+
+private theorem c135 : Certified [3000,2918,2666,2666,2526,2284,2116,1764,1498] [3120,3120,2822,2822,2742,2434,2434,1998,1998] :=
+  parse_sound catalog_ok 11 27742587516267801937506045465425555137571214712038257116869642473919494354485246508481392919039004467904668248225129929791107955296623941049025430092135630570913172063214299195666545086310899047184467199446138536389444356825580632 (by decide +kernel)
+
+private theorem c136 : Certified [3000,2918,2666,2666,2526,2284,2116,1998,1498] [3120,3120,2768,2768,2742,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 14 17602707791820089521498914433205739708265043671249588508899348956834208785676973598808010757063011533646242754776928240944750582043776218539788146075368468937390472229832234931637671891167753387464142484849982303614794712937179575809011153639064820902712957747410922366945988641975366524994023453668941720401414753108025119341909025468749942326672308147071782277061730993872231747353465618630366071523498459466398349723780436520974692779236359311112322008823663351567257186581252073811644628731088445154528262507205593034952630524405041478884802028563797077112014278960325771706402318762443729927340444004314620728744854268668965037135685927937740114006615327108447460257460324505273277996142744959255312388574056489252710710677983857208981956021116499849116226311996127502848288525913031925980147458222658960657240163540376249977763474058660831173724906548712240175687091619566335523225693446365128983692471956917588390087608075707806352281872643330750759161572267177535336088825421764227062630869956872829825501341786567565951011891138228908873475376347080005478287740135187723555648350251218298853386459581640095079289142293559792807700 (by decide +kernel)
+
+private theorem c137 : Certified [3000,2918,2768,2666,2526,2284,2116,1998,1498] [3120,3120,2822,2822,2742,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 16 2881500727881031812215475455786393415907784775597353121938371492594196174581176646086924294009593668601766694976707805204350720076355134777851880431040382423273312596382094872849960172326362048821840354462926255587014645264749559350400796614998894467384306264674161074771160073810222351960062293769676181345728668287248011128236149700463483378722295128855233642472448661502423568276515015831486179014787626015617494570362362299601310042197517753581284632225816022771078891873921604287392884598627209804197689461082934395716517071353169419797992393257381567555737237629365761668340967749064747592161760089289641745072798876181867594017686302322532980073904622657242670133410471103502653906081454802525717346373512007959474318619274837951246086447933913116760270935155062014216331109377379584526130808794063585956353593726511509047790516818734745555034700133305634939758222269295852377925363491462081714311420026169488169702973558367205364240063717428331383144706922817189353220214341391330213443634238846286954671985424371872444112624099195074375224075419902141432865854815106877175658705159970936033027672188284532363651743738816469943604919477707336368628478871335288411293422883911837188294144755233580949618056988205016806210530645790591828705008569236582968334885464708655193851256608408319978450123445491789338058059446027961056303504761661536357664454758295427995989831947069018757496287923752191912909006923661951686042065100593680968063610764771607933046093746788765971524981651892515174488789783329452068374971946590008336036200155657951924368966426533061089678858052046860868500325140649857722 (by decide +kernel)
+
+private theorem c138 : Certified [3000,2918,2742,2742,2742,2284,2116,1764,1498] [3120,3120,2822,2822,2822,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 11 1339229321857778364976860601214472089902726020086579612321861558241965908794138357111544978345464772344385743625219278182832369561005294898381562191682843312332249151506674978907933361157320306767631479935851734919462858317191777861948398186481323012281544539318102849773512608260443920326884461209563992773949898792102943463839340450490 (by decide +kernel)
+
+private theorem c139 : Certified [2918,2918,2822,2666,2526,2180,1944,1600,1042] [3076,3076,2880,2880,2880,2434,2434,1846,1846] :=
+  parse_sound catalog_ok 1 10711 (by decide +kernel)
+
+private theorem c140 : Certified [2918,2918,2822,2666,2526,2180,1944,1846,1042] [3076,3076,2880,2880,2880,2434,2434,2434,1230] :=
+  parse_sound catalog_ok 2 1644119132 (by decide +kernel)
+
+private theorem c141 : Certified [2918,2918,2822,2666,2526,2180,1944,1846,1230] [3076,3076,2880,2880,2880,2322,2322,2322,2322] :=
+  parse_sound catalog_ok 22 191271241183477069515107572996157491055692113332211584985286679930821500222648138824787571471173474487012730851159029193507681148627782461392650521639540716401128649220831138913027339739690112657787335821375000906864021090089658665817479582366348673426837628930451148897747862465063000457549871030449357224301659382267634300640340713936136181269376124438164699446049541927177915387107141784139010723169824047748880204614728961527540021943292446501106244258965501818961596532843027986067695559392894650434905930952372826335710966783810284666187633819214266212053163539296159313849678030631342627130572310856350490631036612803823683489716135384326603898020428811925724669929144022389264259550113795261350050682063207317421388960117417863477295931016582768078115995324063149538492307642329921269470411600319160072262633142124521440726013321232323946837726653378774113093582572817520396438574592268604552063095009264735957445371859993527260520495966784018927128276176622274651435016847798269933832103479194542052500215545531953235585863455972856058303019143996833666534300307279325564258580409846800937015128780522916341271112972037713516719198297752670401852064637655453816985422074011651635338272962050029506307779624720632592352046646973789426712264826735708675758139471022251497959622482646054498410177922484618508265755523802935074266377462758535717921099653232080736979688943838546485878218369285668520463711652966936571603024685876750580033538898270423216686675469475485371618696302079372908063882427460624443046078590660716729061797458856137015143840413934229416651899993928489057919461795571345382494841018086879096896125894040787006974715355252480101483241961912955513806046085906582682863829991774766577222682747963580548285204073679805691069103674401201049856001365828570925130037328769788560910135086979063901022663827345044269264882304219866497049303166532111331547710849485435321738605964736707909548672802456503838874459051785486423374889300367038118478075469439199480997064926034511771321195747454672600198763588784318180294436281193238009523565530105177045575697605586267815016463387639867151051880439430784867276585433542272088596763264055762116889516899712485836497732149391193065659004883882030494699922746750525629806066953377518184477345525324000648567682519126197074493948259236115983967868 (by decide +kernel)
+
+private theorem c142 : Certified [2918,2918,2822,2666,2526,2322,1944,1846,1230] [2998,2998,2880,2880,2880,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 13 159473670788423050222624824662529470811595731733371592249902050389053594771139858185246606169714564597597112522350117665115685195845436394483101997037572788574902203256690334901369885289550780730753689720367163080229125838099963091230750331838738331003649496701044482353009923456326208200756885269074071620036762189870829747602667766165219113818 (by decide +kernel)
+
+private theorem c143 : Certified [2998,2918,2822,2666,2526,2322,1944,1846,1230] [3062,3062,2880,2880,2880,2434,2042,2042,2042] :=
+  parse_sound catalog_ok 1 8331 (by decide +kernel)
+
+private theorem c144 : Certified [2998,2918,2822,2666,2526,2322,2042,1846,1230] [3062,3062,2880,2880,2880,2434,2434,2042,1530] :=
+  parse_sound catalog_ok 1 8827 (by decide +kernel)
+
+private theorem c145 : Certified [2998,2918,2822,2666,2526,2322,2042,1846,1530] [3062,3062,2880,2880,2552,2434,2434,2042,2042] :=
+  parse_sound catalog_ok 2 1616836174 (by decide +kernel)
+
+private theorem c146 : Certified [2998,2918,2822,2666,2552,2322,2042,1846,1530] [3054,3054,2880,2880,2880,2434,2434,2042,2042] :=
+  parse_sound catalog_ok 14 6174075972131647649684118313211769161478763106395558292960020794235722913348722115560593234782780153092149892216449105073031479711882054552250125009405145316898008318055679202658546009784642101267317414654740834626589859329493105969740941092409147569654638079325246230786739367146745452183257881135900475100020687634766740754553973362101158352188499046770090447706199940657627963439172010071520149030156161517863302894085727150350921932387541244058642332398680527915344713990327759988407590444834462923612676073519715416025789953900730928927985236211705792719033835957228998541598337832701735656025354982764144846394350982354738231595553435031513389349987481260582147893767501763577780169405245721393379373136216517749928453363068633840809513906001000974521071019014292151688186333224734953361502204158398485366794328403494599627488309448207589155978519515288105138501901442120358020265684000779404125797130233296191739324117471308693924598303526157778442620467292161893850295908826589674193869298991334378724044852130703232395837546882217243030526784273052420395407564609563769424716433883009851526825517331959520380990206758903376457720711649910433929917928427943098622669302311564541084052830579228070636921768247289227936619264473724425652744692876482711702970454345098026689709310850137019110888239388740131482632212700337191884508749419128924593948309916788893883874752358439682434623242826261118176520586022064 (by decide +kernel)
+
+private theorem c147 : Certified [3054,2918,2822,2666,2552,2322,2042,1846,1530] [3062,3062,2880,2880,2880,2434,2434,2042,2042] :=
+  parse_sound catalog_ok 15 41532982622614617475810668912692778494070259484075881705436492946944436972202863047668812740121934766252887762540609278557561292889127611890893889478612028005505873562003366014743931052280988236546446689099529032467480522475096525619639703179723687411723299506305197169376624779562369176675569473220583716789657951139256668139653700444221079569966500008915712556184838505434806434643915958921183171369497369297646987619690584405530532733948159076618118665253791042945893387687854490564455358038785513638505498552048318120728460627366871452428586143032171448927217014889698461511295573007673307901037251364398281048013597007508377237822565630191397464623364821556466125360660570486432798504827323734054123875884965722172095899720618220053225456937400145861301923603499003184879619088155112924030924594093891367357409277586096993092237560940942859279483472910835621621559101062297449561324527161172270794756462081014829297106234314103494770318349100855656455352611747715753112643734902140258464649948277821450292480885596453249851114075881272058442958502802727406180241521566559390842953316482982553684276048519627802646971730758857631486311560738515789535496373136663095306614001472221347058380096641108201061216838011012395416118 (by decide +kernel)
+
+private theorem c148 : Certified [2998,2918,2822,2666,2526,2322,2042,2042,1230] [3062,3062,2880,2880,2880,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 16 898676177690250880396260532927955815730200586788212747648514053716905861518923157088083447575739741035672790302650768076578868493252552432427952742273553797272682953566621885236948284432128662884666316564257320936151507818000378383208949909698889223143075736971560955063512385733698608926092973695778119425832052675329386252723404832910948326327247691083114686363587652679820852724922244682258614155448875380951013931830055057702794337552458189678668754614317826841593453538364267941779840478012599982038669508410365060463643448428455132708134600799768539780456794032152371900000113262044371359783108536282614852185014724790729151839428581329037827928617577418079562927976284079679150948926636742109574707521913505551569131264119908102151047828293367494108863537412784232909405977590866386599939903108737784493976404367992721151911523272522544268365359500310067895309989667567769962618676300813274741288416828624527937345117446073427217709609252856799175050105883546048250606222576462685293518992187727909975596813625649951310829278734859379847732094836710813477097903123357812121599462145978791840766704765047633530964918766136194414795164001428646972135810065271941870046535463323546503732899667549504600388599048753057474290837126190871107270184264933154751434015462096757608683815122747105895653674004311019577397691055716110640656574775055565055517925377529252879655548473471538621418015465785232223856627753461179643907340972974710587217145659567307249236990100264435611342326601376460262799573656589358785290216417467241768636984836349033093472966299108287286887947403415914822182760726799099578690540093345115212726090169746064670705940529091686908842709436645233402154281657765271761357550933808056917384346231193811105320976714932474033535655069302996975458727530628677789575841623054803797204342964083660712685374022750422282198690713079359745103104866042204177716039722642085675980370510739968372286272826691921721337944643865868303154756955633400879784502359412618130619044107541027261718661839872773258186159852010984005690898674742970760143608041843331737492272437578609109085999719253352841926980849746308730911320164434230618920563165205062962 (by decide +kernel)
+
+private theorem c149 : Certified [3062,2918,2822,2666,2526,2322,1944,1846,1230] [3076,3076,2880,2880,2880,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 16 3215485201568279962668351754467653347318491488870773837021902592195470536375292360201108020112714775789546957228035389981991802961956592838177968998437694008416388374685331278951447240214642882835533967614967976580168778600452672802491831943179165255715114749543140490584491717322513716889052030835752876668551779235455415870268432439827030169085208019702180288469503810941738202779079154419345902341610013055721107996321818802206254512965400668668203622871049363633649142235782251646406232816126083409505760496814527527974410497401734555405682574519410467401820636318782610349950290108272738674723055797598699871300102212494872067428211272353126412336063404896171322862296567242260751501766578987220781906699916399288147635642546372321133423010349458266674876578477399901011864634129700233681080463602725809294640916683696944138838791656991799659339051214798441251458163042279036864613089476023832253177596414138525258228112526426930545394547890263871633196595234569891817053616911959643077041160751170798336470424090434859703567580379555392283999679017394170746764682355268555192614791019440924219691653101463355237749081401860185994386579632724605545640886320621075678228857764558596279886892277781926466295427974982109166544871053291427947020502514373925022282402574306175305139253840436938707259645876590889623372533015772661061196784348480977268466474322699491757078151603298932019068556983116196916966968342176321862847138359084320577126457707246228860294253142261967318112484159003463935606226248068293729810120510641306042706318675651684261004400958125667869942070567035973367108463550655101332993569886298027226394151163770436651218344846139022795796092260534176437271063511913114465588325467395111771440899064022522211543437932724832305029010518395394378805499352055894753430020794468557594613138080099970087747430424018367972187644429503486315723692385926252812289213415278572810748213877802121193735267152298989587027406062036 (by decide +kernel)
+
+private theorem c150 : Certified [3076,2918,2822,2666,2526,2180,1944,1600,1042] [3120,3120,2880,2880,2880,2434,2434,1684,1684] :=
+  parse_sound catalog_ok 1 10167 (by decide +kernel)
+
+private theorem c151 : Certified [3076,2918,2822,2666,2526,2180,1944,1684,1042] [3120,3120,2878,2878,2878,2434,2434,2434,1440] :=
+  parse_sound catalog_ok 14 114591452267284375339559612138250751113982083142121628168115669497210731206766784448516739924118163590333579587732712979772876267089072573329568747948217211075039163617650789286454435507552565173515001964985782935696867522281829330160895486075248330940215965584222820671081307677671341446349748660113403263339681498389741563851587302478634471481807998222847888570748584573576153701906244275086674290352566654761260666085256239397616970680624240 (by decide +kernel)
+
+private theorem c152 : Certified [3076,2918,2822,2666,2526,2180,1944,1684,1440] [3120,3120,2878,2878,2878,2434,1998,1998,1998] :=
+  parse_sound catalog_ok 11 15376521480574496659125006721631719778238222883646614013960583157566971774625033642077584777711924545639850185013456829321296958484 (by decide +kernel)
+
+private theorem c153 : Certified [3076,2918,2822,2666,2526,2180,1998,1684,1440] [3120,3120,2878,2878,2878,2284,2284,1920,1920] :=
+  parse_sound catalog_ok 12 199516589022829911216696355453077822851442693180137813238683019467201766439843492834810268150708745087491344674430405322176668484391070121529913923014155275496047235985156952894 (by decide +kernel)
+
+private theorem c154 : Certified [3076,2918,2822,2666,2526,2180,1998,1920,1440] [3120,3120,2856,2856,2856,2284,2284,2284,2284] :=
+  parse_sound catalog_ok 16 106614174436454577128044525535870144126429086808797191726922825524228891328979554098418701577479374859992297132322606906420495846257845400546988609051318041824902758446027117769548250366839108858945722020905162610381918788851848395244481955174197327245682037510263348157927823788648379793885073103093032511850538144025381876933605519940587036897348554225642808022240936740094925377858479928775609329220582068407265991913354660521930595688576192606497311086132603648239171794356236941961613590799184196237049192843079147476832679863820294687575125212405883270720667273085475437074432414749837044586661169851086829352111805242830065125384703415389510233045843366738993884896794038895358568063755376180249156600302173931872276283788468879887132383355811182555062912352402677556731898852980159351606093270805576574724622707425061554542779378770 (by decide +kernel)
+
+private theorem c155 : Certified [3076,2918,2856,2666,2526,2180,1998,1920,1440] [3120,3120,2878,2878,2878,2284,2284,2284,2284] :=
+  parse_sound catalog_ok 16 88868314771399650086068923139357605773795556327288743356921954072233746232183407929130730407417612675427056046752575636425027691203670043399692879575888035053316487098460336249427886394724958607408210909143336360225531326097172297190685430854704018919840441700355092393728270683893706880920723552806980112901350740620985133469965884933852423107553674604585477408809998337434362057890084131809692934956487713219931587032088241617117641275494560063986165095389153157186563019670936996106612392360301367433176298258821576594893851048447493975941898962746629854694805683915456768452307626538976574887954016361834882562614548019145830656938140275280306011800229053500157489117593095747749530489007499570890135844420265868680473669573290656904351736919893524561418932841099422235507588381954728167469156281161337474039245628176494272641982797930387593594674482421010722062918710484625039894930781513769742104137438537802035872962347411278172751455349309725218711841831263838914203818791778025125585338308362721949376118993735245324515270898619535398750143567208301837640850824052393007872841205715765762262920989430895608006203561218632468518006907987185461396615559784761454798764226358927378947105052489300049795906885999748596409340574814100895401186797229556119445805119212646279506152771381022792803020319516242326755326718928247168339334472877507652340791267555772278559750794022103763211053575651863926276164221498640307943185483897583897310877754941287465016023601066004682517793870466687620662177085210003713139705462884412655851746915036259595233636546123174714465308995439052377514294267095740016503666729159898 (by decide +kernel)
+
+private theorem c156 : Certified [3076,2918,2822,2666,2526,2284,1998,1684,1440] [3120,3120,2878,2782,2782,2434,2086,2086,2086] :=
+  parse_sound catalog_ok 2 1538684494 (by decide +kernel)
+
+private theorem c157 : Certified [3076,2918,2822,2666,2526,2284,2086,1684,1440] [3120,3120,2878,2782,2782,2434,2434,1920,1920] :=
+  parse_sound catalog_ok 17 114059879123594202980900000803947419770104206265081121278430158085911732129873622229160880441025654057374647070721338174851188864162525192766323268342611917261438156182159611144526071336561137095246979787252892689483133867249800152042540280022320623742731245714884074882168359899981265573870042146085683293147734049353941587432716238265156404557544588847856460778770483445734201133718812785421297462218087839192071970655286758582024880550895847743374679834460851428790838845996144798035018658254900917388824100706936390685805577466141535693348931146868720233718667363687551426666110106067190887397043134837887827841048341616273487912640364566638864429995206854821004740636063125464427048602687547345258555639271793152628734114249678880049241238605212553048861349258631628152284391068043171424274438363306345480480052446993640668938308436213858037513599184745381502974966366895297301496007740786085046043650457668114324994858646858227954764582430234594400953187146883809068689353585770181897349956427139209454934137044270974364264843001204988041742190530221536787059153234849173263782330295842682428190607960909517567106807205747654380005956360396211213521437366639083359638954701370424353494298965098 (by decide +kernel)
+
+private theorem c158 : Certified [3076,2918,2822,2666,2526,2284,2086,1920,1440] [3120,3120,2878,2782,2782,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 15 46419222960481929131628266846892506234293512877125678042108344160459310497574245695765851549250957829769675247043216210424268352239664642902791230138579336961551702991555917747238857126181835330152916621980527802997134010248046751797034670544291311815236719237932657956677183711860325302935914605766371258135464678477080769669124323940647809398531464577638788251286579305357754236707528978111993863855583407362946306165932925396816458242373061387376501448212680845324907148628185512683802422779911574317817441199216476695508614898899880299048495260349784895593774577840872908679767705189032059525331269040461747692757373860974812819183416086555634166478903043377224700610426180849584433801198282239862829351737460651808645637578747894269242979039048843733741389359697517946166878469082772307072294807504041347594565563238317229320146664325563730077166356830284366297960433404879493781410542579604486325396403384101781494964039129277278238807576789133802122986582861794436981409233724814514183931430525446764349427314912630649916769607237372498488172242498704186186716369509979185546821665354533935724510295289488584377907868825458816713587765108211442972984285634954798833213569808490115625953121102656103471591746265611089662643362541025387463124308339277198524734693768687724013502722637878287749240746712674425744872207444310844694194342712767727903778499279723440858479977263553827012558096665728932346838546471670158697331851244093003610726439349268790320636286683972013097339347710887659655586647838380752442160236289785450620384052462349169483242671624423131003394320332731542971393470898054194637768432068907119794377600392457430032134813906869261606453564121563245899765333741477794743597371513496930289268218889651042864297292696520641576326857791328000486816085766049199527686528159720183857758165447873787738547449233657022020099912858021486085797377431681086 (by decide +kernel)
+
+private theorem c159 : Certified [3076,2918,2822,2782,2526,2284,1998,1684,1440] [3120,3120,2878,2878,2878,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 17 1580786606227212504258595354057478959818712968199019051418674339120966696084156553873965420223222939634765060306200642315808029939717543425443816545218697522063427340070796967610575751275134401679682968104117532827436080850559028614157573349216809490052133425325520686204507891633789478916431355718785537670589996371975097425845091528577973357411912327793143805894200398258342900768378995999864954097621549770091735177506431663822234043785659176690473881492009404812573667557363571985178836238106568708923103844748480948870403923668891063532506611458081057031673726907099475656759626913146128335499111330633097219336527234775104204858752415557020310592406281882711272118895772388234364313457701645867301002951944588049696380123915197340634620490273373823906131078092716689691459721531051099746510647169145577093939803928802806141926198287503777200475495105705531877903760539495313788606821545189056910626963865580388891330417514189247605697111168911862190759516178086164725111882563230623581210308574362862853471334353442941891121001596839967157673524459754521479373605098020965774787547772984274640021839769351656072849390534259393301281741224008277476330789622100054494652183316017553955165233611047663417527436774857868307556767771542096346124948768685036379989295539136477209566766467300427134089322120745611497796044964372658596526764723834297871437700866166179268850351441742215081078587685583616851051497953359975901120509561166389393235371237996445553240938996188030168334881137920645713838257745348328525917962349055042565421649840469411535553286118065383260862064968011437875475491229233799363415168692381235507216042169138137995023215365990509350070525152709187625413366323277148908044178552845597884921232943254662458000556007395449169788982958554403207612792580784760163939385496096867828279359428145381360511924052608000767664136069857084098715626296417331327057626194163530583036453225044792957359115474052786314416285784792998655211707748422965793183860477817664740720923473891389505168007827413999698228951667230549491739477075487525562761464356908118439880302621060959381054607146050985426873213985678 (by decide +kernel)
+
+private theorem c160 : Certified [3076,2918,2878,2666,2526,2180,1944,1684,1042] [3120,3120,2880,2880,2880,2264,2264,2264,2264] :=
+  parse_sound catalog_ok 18 96797378912828821570620231493837837367963995835975324620392551297063178947891381506748654698145001105164362244263373071349227433385392187855583461179252448603891112651093756988181685810082111969753656556176585866707772822808871234467548985726840559867932374683590329316328333887441659447939549753428068415529711104849571958291207886078152126545422407364917852642075884468766138783708681368098461583381179274476471819503333594514865031758501523109599633188327897095222813331716157626669502081275582687286285116246564544900220967850071770929415755275145437027470818848596267982255698254942219523023709432005036258641664450656983741318566775415100092942809592236280448778254023426217825312341943920780990632384089524446725834139292660989695710410756835584938206799920314600753485013694304145656848440291077290738072435774797873024726781342238954452182287292061833854716214946257452600870041841860643109949668647869270783148471214713562309748204730289162362853892779575812046 (by decide +kernel)
+
+private theorem c161 : Certified [3076,2918,2878,2666,2526,2264,1944,1684,1042] [3120,3120,2880,2782,2782,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 16 42722269864725414395261160311852629726802667029532814421761980734076680808439894544980447818733505299897119527107325326080138584947455817390578049021608174021132465927048413364677655285972583863551331374650240557434335593290255054596648523654529120178078690971851270642663849481912871614978942172467280555240550623895876193925773008519569806437600890725743619216143882825913247992458149770528361823304317421967136013886884317053966328715604087425961869893342169799397507569421526691066282269981469105980252779984271323398234637389496821543598264055349555531104910475078286608712323932971849274387492589405694107736082065161209384118837521811454668097349198016549645579361152234465019157795535150968349334240900411587587456600557913429417960350332940597562671307150324463608203699827960073884625557735800241314031920589757814518978970575662502782559862583453301950646608415254197432840690130767708452671794325227386185580022869195086036418557436344380774006896752820098172150223501483526793723944676670670161597437647181358594427982337303988542102772830063067620916736483210611889135251123046882402503490354634491844555762586978843605799323644584539376344680543904978709738860147738411372171021569580057078565906358989024412108231177375534568908534351062570602733604082596555465593441455869311168013487495880150896878694347777418216615740639673698627627239946363327718341708683796254737227983104708260373027837632972471806188562423347405804625575843619092351950300193535755104353628935747212674887432116530534168388018365681438445005425548773393316190477148436467454316151295593588080777905482949997330380825136500911784785801439293676153033770777435308899847843170204445588672733408605088821486525461264099283912913978131465957709719477482944994238451513574807328631934983874914 (by decide +kernel)
+
+private theorem c162 : Certified [3076,2918,2878,2782,2526,2264,1944,1684,1042] [3120,3120,2880,2880,2880,2434,2434,2434,2434] :=
+  parse_sound catalog_ok 17 10010035375308871697705743313594648702281100294188304646283841163373215746453755725179065298190993391062874001255888627845318853165384459914451678614502001074231270371798018593929203770656640248132661210357427458282224380204735559706895049712853016584859607242369924003275949409218715412854102864105838551338401936254341184706240695486247737139638187810324509529623232833154643247825646430230580055667911906123745501456746538276873970239636969931545496603218471114712206932853701757033728017395769670455574489702359409163594451443734991284970364116885245790071471723316387932923819060589249481360834253205841207771679773855028961480865675958808355078169792085639934543638190976913107938935894763114349926455634452374294771085363064780272682873077907452802450329676564964314630115128262385824623330117889993355955209863275793368372326272977869213139312417714588608627765312549638193979797819445335938532868764018371620967136644870107118612991808957749326948644888621728612767330662788652155604876124733624383340671460678786964420417867819106185890743402765447362529230420279147345587928500413067829963545387704829423605752315415022373899887235255982585903009856734542223920644636176165129322779788163510803012008643246517208816456761253253723463775985094412994095700587365556167432743110324359105553754960413451618266244228896042035033142578636035001873532160905748614241175708967921972951176691300919730790047190132316642341213257157588723168824762555428652271910891310139310278512583299922362840371482781733160899067715730947703546035348823284311933020415893102270038290555999274175714392097675192362973698045161668450483546596569904507493877265071585676945674492464454443591519952619559793668533006161503297190537257440674022770627243291998204574696310141583031310160491530972764003153382343386537003911149892537005777419871774619226435368709039720459741075606002392293938266026001307044481347277406644412063583922880856378566873781697022298587653450803572761940264728376828535442638864160299815305341457196018759004911462423467340100953689535967417120506224260964912710461479601722898142119784507405359216212431091845152175998974489911104371821521554645007168124212013999618200802312781226851369501502 (by decide +kernel)
+
+private theorem c163 : Certified [2918,2918,2666,2666,2526,2434,1944,1600,0] [3120,3120,2822,2822,2822,2822,2116,2116,2116] :=
+  parse_sound catalog_ok 1 11123 (by decide +kernel)
+
+private theorem c164 : Certified [2918,2918,2666,2666,2526,2434,2116,1600,0] [3120,3120,2822,2822,2822,2822,2284,2284,1142] :=
+  parse_sound catalog_ok 1 9207 (by decide +kernel)
+
+private theorem c165 : Certified [2918,2918,2666,2666,2526,2434,2116,1600,1142] [3120,3120,2822,2822,2822,2822,2284,1714,1714] :=
+  parse_sound catalog_ok 1 10103 (by decide +kernel)
+
+private theorem c166 : Certified [2918,2918,2666,2666,2526,2434,2116,1714,1142] [3120,3120,2822,2822,2822,2822,2284,1882,1882] :=
+  parse_sound catalog_ok 9 442462389547572317279175237122034242112553498085812581745470619264 (by decide +kernel)
+
+private theorem c167 : Certified [2918,2918,2666,2666,2526,2434,2116,1882,1142] [3120,3120,2726,2726,2726,2726,2284,2284,2284] :=
+  parse_sound catalog_ok 11 623695262877381803982885283044323117805883859336331662968444570494073025137167870011790645594093446406269739969415524620593648596245810828516674373673715387531386029692557831398994258231094276569453181034048859864240 (by decide +kernel)
+
+private theorem c168 : Certified [2918,2918,2726,2666,2526,2434,2116,1882,1142] [3120,3120,2822,2822,2666,2666,2284,2284,2284] :=
+  parse_sound catalog_ok 16 14893910216096606266947035430994319710102670852830746855199579227641537362041166691787515776944491002668264694913655514168061960353849007832479238222584842658649020661798208419827849775157101629403598766889296513135383636192852980126740516086546517424276162915658407276879012949194765589281452566965933641858636620701746189988366082319327043509579773968162611352403517909500307260109886309264627583064262917768416226337522630127448894663926035081678509645756101650287551058328925542206710326801569329923042602377965718579245691279324068614964514794493687932045771609058785702197616383292456173765833998414437158195093765617870009224622057222334342958542585970763947983230189857233687680091471728520363337240411269588681802915820527984762620780593014441028829288672564177200217003929118930723177814211786404571091335136097931306290160791205362396451793221696167196442118547595208194391619833546026893303534388064199931664200975423730306019291767073669780167407167651131455612294836475164312369795891022475495006762498951755360277740757797090446962450459073454183421207261170634012759694272334687514399752821625993098859361958126689849791305280011309827114347522735001536104992489083843812647328285831613935697340576890003593453737437245518872355972216432563766648832044591400754514637206312937059015323013968218250736667195955065467787068326535565917388281634640895934346466624916533612574615121308436291327000052774555905862066182950401560933812159173778312246439874154452505052249212320915978793354111173830891759856118847111222073895092907609958623440304120685102898886035508949209899887901456791716189625266186846979695115322271652099390209601096272245904581914782536600829317143380231224616856133660379840935984772350121661995554186387435645447604626008067239377944731009496334972339805879662252413601686919834616131233243153012 (by decide +kernel)
+
+private theorem c169 : Certified [2918,2918,2726,2666,2666,2434,2116,1882,1142] [3120,3120,2822,2822,2822,2822,2284,2284,2284] :=
+  parse_sound catalog_ok 19 13584786572464128150748113299491535261380809403684495872472122722498721949452958021099178820233709859650745303517250891419304456302395284138882793814736792177718919830836161009717232323201919375048853052904716051758882334992382936137592026119455349526836451570529105612008308523544213892799489793551522045556817010906871048146476285513096727606591585395774918296917628364403970172350446097735860791503557086304253986255852870044122539963864667341180041305224630233957965951392142478153054086984447499496766809998900829452986659044897215075364679026760203426756647622984694718084623955216440701680667650872845925763313142172243132035509696409136915369803135384914870427721587759568969629319367097714863368331401681950057387263264932249249387483757081933177382910421230245470077674225242080551779435046944959864832044277157311473267773485436730612495311582869198912571086175049706520190372394395564350036795216060291522389200966642777995902270683980791074866455873235320905626786603976926705209410794987971852845835061193532323177973571213622269785888271616230417800489121346570534069205608329433181170781264082958242891146913277599886415610351061538894895019706122910521527736005584103212371403626268932967118083882496122319568449375099203057456720591791548014719786663964659855048849574810922114484591505222552139331415171687544199293059173723725751501694510227650911590319533260980566395253972106137020887257597161309642135575354388603003817776133168124340655393611573568424544629509324497580013399535373882198031804181791099838341746840305256442673192015482924846667763160968594928844334377622047295519792246214974391859572105644832525887073896335290557545323658714505434797530316283762709312658347474606482921415046892246695677201967118296036471950076577704999428361430327225673292893049588187881980213881109930022850735905709772420097620278565411336006388346138212778146265708219436734901353095145830 (by decide +kernel)
+
+private theorem c170 : Certified [2918,2918,2666,2666,2526,2434,2284,1600,0] [3120,3120,2822,2822,2666,2666,2666,2666,704] :=
+  parse_sound catalog_ok 1 16375 (by decide +kernel)
+
+private theorem c171 : Certified [2918,2918,2666,2666,2526,2434,2284,1600,704] [3120,3120,2822,2822,2666,2666,2666,1764,1764] :=
+  parse_sound catalog_ok 1 8219 (by decide +kernel)
+
+private theorem c172 : Certified [2918,2918,2666,2666,2526,2434,2284,1764,704] [3000,3000,2822,2822,2666,2666,2666,2666,2666] :=
+  parse_sound catalog_ok 15 25900045915642287526924169075579389283415934514493661302096893448782224259343659701099770837322012584484660469876369901520394209428444939217041675465293666118028302173615371458284098297250101590912468601870955313708547311579587964052497742346493476939629140940980459378369876857922648448684173553905457783593436349097167493376121730160140903950211432451252701771826564356601696360488383156763486631349074985046811703609050849928942273211422541577220142490461563072168075630212473556326760341668215176002718700169788958604450794887065016463728859177668380234162402566117674542711188108965648921106774769133831482938951922179812 (by decide +kernel)
+
+private theorem c173 : Certified [3000,2918,2666,2666,2526,2434,2284,1764,704] [3120,3120,2822,2822,2666,2666,2666,2666,2666] :=
+  parse_sound catalog_ok 18 34144005517146527339445817443511548573779118183283924801487830740122642730046390407084259098109741489512879393198017193478577177540162631350276691357689644814996025493434875414181380067668661844729716671922705345666997168387532273333902063769816245011729799969246792832156093357331043928472153282359253875078186280899086204297676665487614779903972339652373433683659085367457665314820883500951996755311960500726816750491961397861954422391916977963568425902683136735624594517390654667634144407985829142726476123193101316127535995738817308513288916042995715071311962903375417928111955128476814957436968921302983540642395611822590484346428890199673270050172605471347545968534216564458733207238384556431770017796460624096642225463931422632857793457695808792036335437467936444331037571127261044810905182597699040331543413321806346259105482201419953628087703205558300251826436795240196267323359172416994423983578977935361829827435579944034817015621058847812269573360585024709502935701066477052413013056777489318113606508101022533157195344644606568138389685323930471289286179177240609273467701918561943619782538042443785274382944957656814250313596717769651348398846411633121622974194247144079575683778824307476176589721765940674293919270245077248818184904800884311970482171257345803330417507704832776434330702320274225144762533665072296811556129997992932173339406152117179351613022805103861421036470718959386177150323182215951707856998329419130885645340373649805252171540300358184011168566186032165215921302536087350234558282691457318541399749269231718846202844320484123232669228572945963495052285396658932130867626322540339790728646422962113279261892705737593062393017188356239950402329303014019101882715554275669631823641003243664538486217365585211987795710664931314457234605574873042935815566599735608976310457807894963283725609956421128309072000173159200062868743241803940116989650912696198405162165945432287936875633342754960913477469250136745116276 (by decide +kernel)
+
+private theorem c174 : Certified [2918,2918,2666,2666,2666,2434,2284,1600,0] [3120,3120,2822,2822,2822,2822,2822,2822,2822] :=
+  parse_sound catalog_ok 18 11318572324550506812557126549803035364423731904882880906399867813727273461062751987942241019204869054988082737765856774215337891833143877829848277226849260588814739216774948181762472105900471559403248258373378614874021345201839735712381265256432322535440764379033873459572360491330583458242832624873498902740745380689711243028997321689562132484796368065295377156283543857355094126814785738623395638691765363683418755869376490233512109736255442717636744762496475410191071169198084834549642760873903176313225956598761016873815745241105273096459759301856365099958142014976086937832490546780955635369763384509638961520940775266881911919031105709874402136858674571971611772997363502388459746274286103479006665785856081555626087810422139776222000001577576833746422352179442824277759882989662389706711019140884960297297325714388335394022324580231612735418559243808659663357970716086701491755991013344565467991485113660603433862862869691591512552811421799517775419127507885817245942373425229497788791504998805211731580687021953276767583017342004286889863230369713847387217114006791985201220763862138247339829136976022606894446552729721802421182788741338559852720867129738298121271915721073978581448618999562816596567233857466180885228224265887754651457033164056286103773865510001161490222305106613483956990938011904540543143687819701232811224289231703774571990121767385241219863306145951782594523521476052122682421477570395045687252276167681784735420428510854498247751680408787597005119384861738705153588220960241142394920825976186537246028673999427309747948871376902782052662292065380695549169531098829058693557655632193529805791967493539843661720974541197700799256103278223399403114717353071690155751152816051960963083670157483436702426278882783262831170244028087761456287950625856860447793305968838623597384346039326806446001109296048614430880030084615536164771582964210900627770190299098407277804467090149965508667374262361461289195792444237202291592516570256774914291714103145718767238210810235143199847174459836911524020885627435427846401830337808905420283148980618029448615413478364355747772499172147125287358102761740705565074581042166619873042788181756923377653911431523423145457078115031425782640015948646503536998052065038990866 (by decide +kernel)
+
+private theorem c175 : Certified [2918,2918,2822,2666,2526,2434,1944,1600,0] [2998,2998,2880,2880,2880,2880,2880,2880,2880] :=
+  parse_sound catalog_ok 19 30513193310682795467640759876717443550771930462187286332959179454124453023708125233185481157882065161010018814749867859868303385957093226984272195643613561533278071512555680770952017823491202641434990186831322911422331744732434134492500978666109839704319789262129644015839486577279864129482997281918915328461083679260621766086965214422774231326297271668329332921919655302438350552983934120920882944493137427458502171374131541882852538284234697891997780751908321348120142390312079659441648887923157948065947990539569820095316997753620636856414716501123566808304055414054910063151204022294737281503808339909803967308597450304267229650696240148078895017103769561042837601024641058048778876041798489644005505620973945818369612860839227568516592815682046067914067413759411838255372040376375668544186657089937502051582109059299437568400402806948579798521659192369457433013265731270474860460906404999796799650024783534625795390638000834959642021354336694529128314 (by decide +kernel)
+
+private theorem c176 : Certified [2998,2918,2822,2666,2526,2434,1944,1600,0] [3120,3120,2880,2880,2880,2880,2210,2210,630] :=
+  parse_sound catalog_ok 1 9487 (by decide +kernel)
+
+private theorem c177 : Certified [2998,2918,2822,2666,2526,2434,1944,1600,630] [3120,3120,2880,2782,2782,2782,2086,2086,2086] :=
+  parse_sound catalog_ok 2 1538684494 (by decide +kernel)
+
+private theorem c178 : Certified [2998,2918,2822,2666,2526,2434,2086,1600,630] [3120,3120,2880,2782,2782,2782,2210,2210,1116] :=
+  parse_sound catalog_ok 3 464710807148089690 (by decide +kernel)
+
+private theorem c179 : Certified [2998,2918,2822,2666,2526,2434,2086,1600,1116] [3110,3110,2880,2782,2782,2782,2210,2210,2210] :=
+  parse_sound catalog_ok 20 489902466019435224138026737868552487451077692299315373275982934089126945909869608190807278810527129203924777231194018816684632262317468456423750494925447601196791374776458093410260892030648153926909386019223679025854434562436709085649469897557924439244146475593558908391618416674216420814152987668267722581850460935619947393066626432906414058920763056761304448246440486948963926897260449357796954539137123490806783476783369548625884641677106039287349028377709763196273281488405238091911976278786452536521262526917160142434085158049465630460861168181001519197746990539518869028754880467432883288395716343926440316449435673524610371338147617842881911593527630940115360152376589073781941199654491410509387894886704469101255560714717828436794996428971133442942838703434919348844722014955106199977099660058860726540205928588752818792167835128789034131553318041087709234908136619342603524784276044438347159550147378195372064091047818697090027201280826019336859011666977606509148887644033190017718458530308474721081008901482832757427511960924611337343173528546554988446202032143520120037410520582172446972156784530601452972230793864563717772868849049207630079538567517830987404169068948048075822638459897013479104062329720154288207135337377461715520631567880065341840812305300250770849853731011162183724215546999854150743233752066392367616050282488309045669073158205954252314495888436503273045774769189012189839139181894415284442367984274628587380041948705764483510216867631872078510957530783341552506331987235629459490652129944586830487459698012588889931659234389607931831019370055238173059220004691416153681972495499074481580884408011179487925003696086335280872954152788236973084162575505970159002078842340007407750975079386324181847149549257264619672418480160771196491066942064543177167724383054294672002501624512674151427809289494589273842082913592420219436213244162825770219621937117961859376724204300939021137728705682882 (by decide +kernel)
+
+private theorem c180 : Certified [3110,2918,2822,2666,2526,2434,2086,1600,1116] [3120,3120,2880,2782,2782,2782,2210,2210,2210] :=
+  parse_sound catalog_ok 16 2484677484499680564746319646093499726819487886890557568159999554300471770000334392308914206862539595062124620972881802087855769815939655155612148592531928575832046074223856559085044291176828360554921392489505085110638626485090588149929587718819970113164759742640643554088742912389089405814654757556138982194775019984436086834225830519982888684879668077541413839362214027293790881035128584319474826188141507014488870096076777071086241715939509244853685413596261793122712458566048299569401930027839811884865826151818796117002028898869394721359254870126887917197480122379623986883228511672652026598504057432957369075475436710415652645494900221770205351573827147379168715352389553568065781153768803308205488897859029023349305981219156890290039130678904823484775381513516340720429784178721505959747699357421877231341716722368848136599192873395845674579166399944858823429037926171599823785904013259882044475734631551884139556497800657584365446678147950004928452719793338628069014228671893198934804556852785844734300390670488440026682478625982067776840961179717330870627141848804570677967973949767793427389073095166115594623947571866160797832766637990175633092107609713252576269597121394465906623780584988661156786143764475747762448425330837724024879332954537159828268853917888565446424720799157354163142746154294353233359668257407787972698690601841909086541792978129023866478618384125912787147180442029222430734370364667964525731239473939340840672117503680154462025981857771881650140059595647500976717347424314875053503572681012972402668314324618553240296706646358 (by decide +kernel)
+
+private theorem c181 : Certified [2998,2918,2822,2782,2526,2434,1944,1600,630] [3120,3120,2856,2856,2856,2856,2210,2210,1142] :=
+  parse_sound catalog_ok 1 9207 (by decide +kernel)
+
+private theorem c182 : Certified [2998,2918,2822,2782,2526,2434,1944,1600,1142] [3120,3120,2856,2856,2856,2856,2210,1714,1714] :=
+  parse_sound catalog_ok 1 10103 (by decide +kernel)
+
+private theorem c183 : Certified [2998,2918,2822,2782,2526,2434,1944,1714,1142] [3110,3110,2856,2856,2666,2666,2210,2210,2210] :=
+  parse_sound catalog_ok 9 1736613511913664172849468034864233447019265155599689145132082979665945552547287620436057715974822555413399563648214514646288777714442890751307392 (by decide +kernel)
+
+private theorem c184 : Certified [2998,2918,2822,2782,2666,2434,1944,1714,1142] [3110,3110,2856,2856,2856,2856,2210,1846,1846] :=
+  parse_sound catalog_ok 17 9208454900944648120018450969939060428245445308568307441028252390147765233846439604667920817259516459429744958171931018742393943558820130747856393140284306786971344473896575205592754430983034960793087673820521105248883456308936857213210910164387026420555994839340602900815811819546740383800121826169888087586047315114916659575696383362411008383924322899585828110882677487016399364857537374431394239097351096276978148064905407746614636612344856167434659637900853208775648681591004564424411689736483414333390601024297723228698705672586538465584126257060288712901198526588516874876442500280959318902802426208536897721776913060430120373731025266334559576937612960667831753831883878605169945333426258011655100529474792655586384200540305146450833749425820668868334807206144955316764995999755355073727968831948256310041798718332089637033697249183934624015352977860432720413312746789069124193103255835710788089173485228328901021460185944820362327202896872561340417795715812148591951518207312106684081745507442322330787633764128039800220283155550330441013933241823413402704435669842837936914997683117918696418033094756373740710770518112300755270663473063205077763682263937361938430679386852986293974701072695863932127255558698926280081258402453525644635911362507404860910486508136384462324684057812539620952603464207468156310917737780437815844462075454722695434327253564503868778021538622042804350611981973464562892465270386488816825536103972764966964629500161886010068906707762298436831175276823793976341234652237089297557487885938640179160167088 (by decide +kernel)
+
+private theorem c185 : Certified [2998,2918,2822,2782,2666,2434,1944,1846,1142] [3110,3110,2856,2856,2856,2856,2210,2210,2210] :=
+  parse_sound catalog_ok 16 5717036621587493779455150043933831131654603745649078115161143742321326942588747213526623272468663081200750718639453007612882991770649341557627863340341209895411384877228017336907686662163246985007461883288889087781162043886506978614485516146416312129680095105200650280627682751095838167211938539310979814389203758793295695197541910100689357102863557800892298691445962772377183633007412552917975470306011054147773378542707635061775644844897065353090045265340084784044867449627794452909724478322044971233384086774605550249998711254281838653515946579486676822891419006939289655912157454814301231514923399957924743278277017144312566898933263452084746718044607239425650842588639838487636853328496946003083818889165163790066959848540016603297155674086752708068350535338909884486084188709643985430034957913032457469347610775081873269214015402691051873515991292524875052078195547904055242575562176358534851171102585508335647760864009280213928192052851319620908800633518312466974784774067389538523636890860874524444907423562910659810479273081664917656626276992754706 (by decide +kernel)
+
+private theorem c186 : Certified [3110,2918,2822,2782,2526,2434,1944,1714,1142] [3120,3120,2856,2856,2856,2856,2210,2210,2210] :=
+  parse_sound catalog_ok 16 154728795195587454078827323845898428862395513135922892350336112541064465961622606991345913003948846296832293897538183977727190924000899589959726483157679025371573688530079915312213691709464358727030521917005334295779149083889601986196067728332811225174423293731027655974831901814792885999865025780033149826154375220611339315642831998243411280716120735767368101967172731135570874658521871971048900048751792059566065050381671382731601695696017850525340728200946706175425235933538944437770160284102621026187494861930901978606945921880804579745933779561704512171801049956247636360811611687911852780372159687785233935342961052721214529983520399072934932146343575891689904249469616675525682879981819147453668728483922193184660708974239386891915900471139827994550182147525580149082156829339975210562404465638538275263933127628680012319718712185502179347879804806367277794019248420777087450126153972769926563448379836069654090011880642290546672763592109732461894499050253451506224790684973160941455407641530523364647830650495120716764708222656551566724634474874560525135261275893531067402374516203431086383565764942836573096493513678918134450849869586564714799887800657403099540955859585081557125295362587062485283484810775413876977770699052281482352300018610915907451836287570637915572709218344354237701237828385967874835205260197217605100667035320083220201108439657195563338787217973849584406141925899766909750170004763514625919307755406973475395562741443643707467350954756341057913652219634337387850599479618158997728969477614549038946846776686462149485323156637180549307359755907782122222876227811260809605211623996805725091389653897132898613519088499649370044512825732317268638468806072341641638151770147175151672812666550368537217909773254900 (by decide +kernel)
+
+private theorem c187 : Certified [2998,2918,2856,2782,2526,2434,1944,1600,630] [3120,3120,2880,2880,2666,2666,2210,2210,2210] :=
+  parse_sound catalog_ok 14 3391539996427680942858269342632590001183047701338069841521274827947746288234428291376057372543393738365302657117568633772321595514724394948624792504099363402752423693443589650963978039690960989758014149621990338139499212197205218808237604855728963431320632105332593135543335465444870044321935190113375064919688294078082952273985761461737184258449419951945432310284043466864362536187484427128022875230959608157664334344805169274130988750378933896128357392009631280023050223547857050893074544741620700959433107688157541113194378206822221613612681661699199286668630 (by decide +kernel)
+
+private theorem c188 : Certified [2998,2918,2856,2782,2666,2434,1944,1600,630] [3120,3120,2880,2880,2880,2880,2086,2086,2086] :=
+  parse_sound catalog_ok 20 2850215470391187526188086227158849259757729226658681738583996212761252828046190573165227565020991720750592374309879384643892549228487625058637460029182843830412455581831433457091618496581714149724722902415513738119439834416061725386201390986822180014543310730721865634867843390856741409638780475487778029145144633275128060367772728158097217325184098093104317292497704066256129087071139860198728163828496268930829944454438728868337268535627957168708603326463738010196547679024863910997147962565549571595370156856492837630852635703541860508693779727031338818259813585384894479465329572176976747891306457306029474006157247553904906675835589846111960339975522757014460914128542819638322353786144395970068750420372458003789665533283977095987066101848013614095460733063684520431327943162426982107087615376459995328359240441110986643293559615256029564463167971911088851446324177183790166234613484970725516941176618857528373847583525401778206811761771781710374060510909861461006421857800110772476526100304965001174700863641841402891258429541024176347133752667503011444333858538757761636003974676880172329465329048112854616566665397998400136953654498855664496394011381872830205071692279993102009593201240127263155488888855923845446240978876736389483523461194620806857115339283661181579799661605884046914552153947394149395393268703144215691417046337721371150173353288202293038052308705638545696059040060674293444654468010826253417606554750115895957421475355229035517697434245940352388183069089940929555781269570660339086687936551635365335873406601149632690445236522775465736818078516069976699007219209592311159271300728919081652076909952904228663599076530 (by decide +kernel)
+
+private theorem c189 : Certified [2998,2918,2856,2782,2666,2434,2086,1600,630] [3120,3120,2880,2880,2880,2880,2210,2210,2210] :=
+  parse_sound catalog_ok 18 443388834371227399150057858458948023497405240511155312662573019614123769120839211891430437668088067087488958579706484711611692991842177262839116147797318513224604871519729637435463887508933409272902079883454065350367824178975309088994125345651639109031408878526585410337197608461164584522334775953252665545698371833018064750540862568569485621813343283289072233024493439185623675487591199173415473667117206701624659017854221404671989956704884113209443565988816854494165604347348894265816680443967790920967571378915932209017512508467188999032067096609509626100431170357400844517288026996045576990024372291847469876656467235571139982774607746694620863759645967977848311247166520732105557220457282979620386447432165416719530765631970717343428101771016941504062849998294823139739432766440110362656543115530654672375505527042478845301895147008458222070969789047057940855099731105551380624772387574951622473909521562212301694770465290793599228920217438309842620552414543307959576004019462217398783768079398643178291202972945488792649185313701860860901378973465020233994241816265297315940339046735378689917001742984218560974123303118073174996541029816887625596436863806377163273763105346471803205441748554700480126562529198341060164674571982195883755745401034744437262176446250173621580582523169091434958717493917420979434556068619066836356414395698555939598106901018246375261525210578209376050121584141799528055332838295490082860547821752041578494018095098923179962371741095072355805730961089642784911097789294779306906156381438968208039290995054214483995693639081570519924414614986777897595653223933313378532843609362621846316893056643533028694995614785747939992820595639555839489661276594355827687839381824071077311603185773691598450967124917759732482835287886970010381298298670206900401239019524618304533391953612778443883903873490198388179881404487462804201209039118694462535731074267851048661989447662830363327141846048757736141324187162635789781660328178100728372168485516356734057194415826030 (by decide +kernel)
+
+private theorem c190 : Certified [2998,2918,2822,2666,2526,2434,2210,1600,0] [3120,3120,2880,2880,2880,2608,2608,2608,520] :=
+  parse_sound catalog_ok 1 10631 (by decide +kernel)
+
+private theorem c191 : Certified [2998,2918,2822,2666,2526,2434,2210,1600,520] [3120,3120,2880,2880,2880,2608,2608,1684,1684] :=
+  parse_sound catalog_ok 21 73659578108138209545891906195095176067822521638992744141594386868785902944799206160393981704452817519929568751201280505022322049002794849534472482879541650314378984760469536932065314579679370221222269076934183357052073786866666652633995638248419503608068281023065225051709349187726363386666293818000725010860830498229895267592997383830983114933456408753263811804216754815944788668202603037563883305288954263714598305454636959731111353602276120464557767982038696615505731588065188178416839378398599345019373100691664166234207391591340166914169459005219588540049474694874410973426759683904041855147254903067877638979074249333787541309809189141226233868116621526548069971791689770337544453625306124033006378165668833950772670941838567804027629939832351378959226314055499668524290455425028908814763172653549289824247692393975065833118595064948280560132798992480755953569959942432073981758272764265197879053545599814722307610960369122657639260518848868528177880341827368089085347621213568695858852155455240312052042141433022680 (by decide +kernel)
+
+private theorem c192 : Certified [2998,2918,2822,2666,2526,2434,2210,1684,520] [3120,3120,2880,2726,2726,2608,2608,2608,2608] :=
+  parse_sound catalog_ok 18 4708865190841825749548942743169815721553063278701151671816803578090861507029107211265331447123107309248540173085066794486863541658389326684357235605500490456227915337563180374893956957097151736972717998607328927990976500792325098966307028696073122877818396998744182991435805087139751570026813703140057802114992227042717907410094891209493202847252904181967691551833785950932513510237405799671828078090308833064561235040186455758110007025727773898068059808458798752273083451494042301825031667585134133486567447585848371076937444155735621247847649610613399814818424451172005341781838109380252731015525866895497290172804751904373561241028513226771454593261601507031638550062318481618992223551427245767033445522878051402174327585847579854345078212839144519916615079095149314013390288969271741534485284747071734668040732905330447159831066202083487021379636553517214638270359683416899190544865343679657936364227063653119604886455796593645558077092916212533922987735016332043707065627143027305056077886839330285174357350907413093689342591734857388718814379138306076369116044833869193592459292786998862187959253216801663040676936643361220552699994519245389071201399262963455995556219579570721289990907953450202990766180377943467291290365470104213105714936135508240798621716453167784621307682005111996717607289751181375434531857319139338728296651807138648682211979170964008291101298578090283052149016368722091959447603159773590588530061013673553037304592298847248621489641123720589072691411632286832219174081727912197471324457365905545151460048137613532639223084918358091364981208981563813897615583217226417442605968559159556071271118183737797263584654764179657552631604840218428709883813600735546536972147693399471759246759428540959389331365816054651571778186760451336218485916452450 (by decide +kernel)
+
+private theorem c193 : Certified [2998,2918,2822,2726,2526,2434,2210,1684,520] [3120,3120,2880,2880,2608,2608,2608,2608,2608] :=
+  parse_sound catalog_ok 17 86303399637846146151486726621059884726122616547207213774132580151149914025402123908042653561770636375099384511705010745471483361116674727058229209771471075777841430060282783264500631091499615887268958409263813477275142069416488102855041160506692791710384453054745507592207444838947416531875227850506190597166529154827496534744616443012656124840244869767195649848199599526533312182024318541785980840288720279450510497999828740161757858855585703262286474148260074746126574837739116478829321791876043276083284257258307681123906836248301632666500451702607964886594782488065428661060013774191686437734911910078844687412951400224839144350106237216302270637246558369348957619000532142013417891174141305270671580447026213953952270193102805658534058451679014506459106235458226754084666116861584438800861812683500033160761258158492272531628467942619946089987614802692128167251441039508942029191145163832620902510714846792002652723167123285362463925734072219822163141803406777738743151372005447641101186261131246223487439487030998869341171695863251866640459406414282418891083426679736347630286369650536385010007746313843140247068641681433555015396322836941156 (by decide +kernel)
+
+private theorem c194 : Certified [2998,2918,2822,2726,2608,2434,2210,1684,520] [3062,3062,2880,2880,2880,2608,2608,2608,2608] :=
+  parse_sound catalog_ok 19 1401836432157599696912700200870377710935982762839346248608377067427769268981115241560820368227579534385084362630961835568724318486083489451712162917024490013787036885172336736750157663996312275116858219908493081201517454552249947686883135413342860044664795788127959861744908265065173997218345599755536544938105394951027759520453863706858747138177714822378395165796750420244988502777449739006484694167229928294145411011949972756173819050249166958552380835641012686681474746796933150293919529949265784543215262219009742676914916022946996586470371550005055819551884519613174367355888203994651657672200722128149351968491723256984870409059286506780640068319993026830286795378805258041364573098751715441866208259908498962847177925191056221345479821750192790297112115024536193803645800060858771544678107411724308582940396576969451144475398468814597426866080418296642525336096381094422653574285685256627507128102291316063336298078395597088220188426012117767261677065254369022179199615831237011306393255691114272458190980618699911506487067227879914031324276124841413649603584207115562056100272498924863931180214215847773540844168024017329837488121009920415291632485267878433459988854854085050482701564604407035044849348894695300072750093525845374750620154695656256777485519870634658154646303267297517783198223673812097723937161198335882539417713228565263935830003167778881457761650228315283909426477198118865142193181776240102839606753021989573175029846780923870392565613420958554546657472019407858704072873276749324105797230274268879401508834037587214296254878494159856798629846199382069288044454382855306554247044327764509385399790176582345353075204366868055210512027344590719726864708969568147385643326991415503072392773279934298071200080185879222143017791142042037915222839594189966124436351392868478879952326288831626510963730273433576902615702457033439357228361376934419731751285629086599089781356567491647460884866695699756708845039326396394666318040 (by decide +kernel)
+
+private theorem c195 : Certified [3062,2918,2822,2726,2608,2434,2210,1684,520] [3120,3120,2880,2880,2880,2608,2608,2608,2608] :=
+  parse_sound catalog_ok 18 43304505263049945850185045878694380048615833602567788349931864862795735943101753721870972649505782037678334416103545927085467405094304672404876053793503141314931821468288414597436876973055487160011779245091710345670819728823940535689124130392349970243472796049167301261565010340533862866079397135154830945830322114687337257678076731634498115276023971936454719782554468722508565639346433456999975802192932921984932859497612674633034372715786479709991281703833074649368434875128100836091953500525832073616773931522227236551734956192500402357347004353719390794022088761485725256578950662874074308558835009864634043842320853204747338637580833841678933109836462533552213918318490734721620266715041888183724528899807702481604168145642911536168923653795744882567487532010018989678924015343592571214674037704537977818493811105921292200909396800015773883742057615976379497580342092629444548776871584451634588374730163890063223229616554084249632322112511367123641456108446568170569856540700564132121997693011633994047362884105559847875335528376889276351848702966957129878949883674561164426726941589294246871827349421074488030757701382711522643777573002228984888805093027546908147490380549425785658401652407528252947290105201309295607875817498448378783144854752248320306644204224787211952982096957582379425006536940039043824074745919013506152212494640827269603823598545575342444878692290623037768642901978867465574425637914592259694454455292660562062390780318267208628349827198238786059424841849701804308959022888422361613387798165225178005380477646509527150576502013632805234184104900952698619498736440172827008438668971259420025207689555864985786320985491823855675463454472568167302853783393980846479576 (by decide +kernel)
+
+private theorem c196 : Certified [2998,2918,2822,2666,2608,2608,2210,1600,0] [3120,3120,2880,2880,2880,2880,2880,2880,2880] :=
+  parse_sound catalog_ok 19 22025218292134565778493227131832477023382342657279995108842299646097216291628416021684510885108511575483147739935002429834109146289356485154192909159697448743963092647803334238349718196770767995602149973825895889005491800433922136841369392206641646378785393278918465305570279208746343864636030167053130545415002358731915697986297364691633107221828056842156285766960104753968114559214110520241895915593086124037670435850428796826609945731755885491431741095931874665796120689583725354109071502627184926469206548073107432533615103698126127173538102435234412403362629474912204756669111339336649116822470891091883953915047737111189936591833990485995064208883027645449111266868893758210489300362059371766201546439081181144518761452259869742663514116640986502795338057830542752739017109545102180212818195926569391279630463985337406237485539325523070261595762807809381412598724177843527999895800944164483425603978274514893991474448686802423169927581641968608186615463516432839103852815901315648980031906593820977532893015287666073567243769734261995767056562350525607066998686484219099197713469365265186040567733088115268358026877023686048384515960257271318182993808369031206617158763152367170452144253539891512319686076744116373044630250925114349620768495580407806310640798745326364567147347935487615817726049063669958423093356 (by decide +kernel)
+
+private theorem c197 : Certified [2918,2918,2880,2434,2284,2086,1738,1042,0] [3120,3120,3120,2842,2842,2842,2842,1578,1578] :=
+  parse_sound catalog_ok 1 11215 (by decide +kernel)
+
+private theorem c198 : Certified [2918,2918,2880,2434,2284,2086,1738,1578,0] [3120,3120,3120,2842,2842,2842,1894,1894,1894] :=
+  parse_sound catalog_ok 1 10191 (by decide +kernel)
+
+private theorem c199 : Certified [2918,2918,2880,2434,2284,2086,1894,1578,0] [3120,3120,3120,2666,2666,2666,2666,2666,1042] :=
+  parse_sound catalog_ok 2 1659161192 (by decide +kernel)
+
+private theorem c200 : Certified [2918,2918,2880,2434,2284,2086,1894,1578,1042] [3120,3120,3120,2666,2666,2666,2132,2132,2132] :=
+  parse_sound catalog_ok 1 9315 (by decide +kernel)
+
+private theorem c201 : Certified [2918,2918,2880,2434,2284,2132,2132,1578,1042] [3120,3120,3120,2666,2666,2666,2666,1810,1810] :=
+  parse_sound catalog_ok 1 9607 (by decide +kernel)
+
+private theorem c202 : Certified [2918,2918,2880,2434,2284,2132,2132,1810,1042] [3120,3120,3120,2666,2666,2264,2264,2264,2264] :=
+  parse_sound catalog_ok 1 9251 (by decide +kernel)
+
+private theorem c203 : Certified [2918,2918,2880,2434,2284,2264,2132,1810,1042] [3110,3110,3110,2666,2666,2666,2666,2666,1332] :=
+  parse_sound catalog_ok 1 10203 (by decide +kernel)
+
+private theorem c204 : Certified [2918,2918,2880,2434,2284,2264,2132,1810,1332] [3110,3110,3110,2666,2360,2360,2360,2360,2360] :=
+  parse_sound catalog_ok 1 10787 (by decide +kernel)
+
+private theorem c205 : Certified [2918,2918,2880,2434,2360,2264,2132,1810,1332] [3042,3042,3042,2666,2666,2666,2666,2666,2666] :=
+  parse_sound catalog_ok 19 51526093083855475602623750564770833507123437980034898862774907533836103216048470904433274170688425978089027840012047251774730993822094502377022282388603417274219051950490914470185870362392140473168876002078904591679423312999160770393459934964699690181865324275389788496985412473737158810292447248700508297371859530856885372471927820777117607325124854821228743990942789314482345827040121140939094709609148638262423288230887572626143929084560396233656895230092099246004800834028604203890930285904871752745597139973084344892837686954842819088929800138130358995522383494956207920731431719513220404423652259622038179473866286417914152705864834807735166667269085174080537028893502065707486975942951472593865922335962700 (by decide +kernel)
+
+private theorem c206 : Certified [3042,2918,2880,2434,2360,2264,2132,1810,1332] [3110,3110,3110,2666,2666,2666,2666,2666,2666] :=
+  parse_sound catalog_ok 18 24304041351156669065888294137910817531518321619121307564130410094817450616918640442718093867592679494881622487234846629305584211605615015850675807133080694416656900408600027735471063421521100862661212764206300612745534835554160371655512558510494060427465575708223327888325943884974431220575139115641025198616673407521549071131614980171541559247799789452742932072446313436411600804905926044301193725452405042715570074957757094213758256350201572755668669501056132912628022388326337443795440132705158801786476264332500266144098908859276745111804089757882069700988587569344720883009269733935099208111713138857351284364276274131197986734390758696396003193192236476156224957661896279398082399635420158148815100148409439112832504660033173166051154642539719981480823164592949570601798305129399831384408454390987634365306398737793429224637909572535652663796796942911088689299645816314953324353212145402477188151284776869645216404069310885959559300566300838633203589633177137940593446866925969537066900089286168044160170999608254432299338598627211316934293662964378026327499316360297045822317839862040651152323139037933074508323709279004790562174878316275844654079620899178469143468582670426805354755710477039541031745118942538188160634732758405356084635293130133172311865665452651015081991239421189029571462209477230201811609820882619046945024805758228371959913691374805214159840182973794692194898552929948676742809255562362728280681611125684671163063653392202999544324583435994975499195611143876461479529163656119155095533215579913414319217640751087328392068205384843765831585237325841823798818102733841326084977527769492362446804336978546880857546412799259288932409578894726148236079162827480250992565321526529234198798452129039112843336615940809668253649075829796947995197522951779911591109837502773105719544269923239338870469759906435615964069809937963216853385794529133974176321254266609207851357446263913597697888233577047462163836906992328807257986406724204003165544808185702849321690676535188036023631996366634877532623966303311365569490549338468657700579279774294943353763190530642585724166798259100470065034755449275576330700159634639849928042690913473072256310959954258655423617557769014888251469105739863202690096613810413836278396582941290496779185507444263583513776 (by decide +kernel)
+
+private theorem c207 : Certified [3110,2918,2880,2434,2284,2264,2132,1810,1042] [3120,3120,3120,2666,2666,2666,2666,2666,2666] :=
+  parse_sound catalog_ok 23 17885570053386068226325330183429455646471826287539222008362658059544870699389771512044866444952363651861922839087539858219257775211445261570586396725184733917243572204098000730679320526299990150037892906821513794285768976557440014774623703087225686994733813830417506179102987816489653643805791445003174709995466451020646947467181067690807932606207214127110111841015134082775126210930429184404459182640197575066935986574406054320935917956444938067660176052625372741490669421826628145568768805912530528975237039120692768830165132725539362851345182604303845518257473996955210906337110162621964903411631634812851337578732543591267432314758511852189969316265827197821091555089554819767590207694561664376974930031518589346327984610592321818580643394849643235461295535044145236137954882781062509859125330861346949532079257072172823473236408813852908125449250415524028210331577095422873570427214390146300323036575500375252689729498757731901534011785508719846935839246866904609647906219340857474860178991033485812208970900158282152821130822734841446633290269053762517573904674573506184072942718575771615809701372141264009290836498430550236795746553090106333807851674377066532776926627807919316093022396507757224901458099491032274555171084780375318943042511545468813961942849964973491182502961219010375760517304000932855038861999930869341338285719081871328015520334083443589009505920615842790151182635882189003682031048468146488424767270516890847661033649912613976374035248761924924112308583310380720005165710436139336269631484002216496759783524157381395765633801974612124172668707876979363072595716254895089952391681443441022860477590175979243753721038098714427086534096841481850311907845999463655155881495994072959980853018448990631287344235977482700281386325751791503726245577689894737221694244656292181141615314295311177316289564994221716541752768935487480254783817854802868216877460058358413725111469429927924196031682211617189917286254258209143826774785925063612821680939161725010101731631917842643502191133001756982700808833843978257924366338032862181174820106139472795944603591702881967784654634917656189145040412301931222204637803576580476861117860073880467642143406746066978759161628607908545092774116297251279201233695416437207744265896381712539244293115039021367341481248411167053135383452492268229992899884074430739927377579947359754641033986 (by decide +kernel)
+
+private theorem c208 : Certified [2918,2918,2880,2666,2284,2086,1894,1578,0] [3120,3120,3120,2842,2570,2570,2570,2570,1042] :=
+  parse_sound catalog_ok 1 8367 (by decide +kernel)
+
+private theorem c209 : Certified [2918,2918,2880,2666,2284,2086,1894,1578,1042] [3120,3120,3120,2842,2570,2570,2086,2086,2086] :=
+  parse_sound catalog_ok 1 11539 (by decide +kernel)
+
+private theorem c210 : Certified [2918,2918,2880,2666,2284,2086,2086,1578,1042] [3120,3120,3120,2842,2526,2526,2526,1894,1894] :=
+  parse_sound catalog_ok 1 9491 (by decide +kernel)
+
+private theorem c211 : Certified [2918,2918,2880,2666,2526,2086,2086,1578,1042] [3000,3000,3000,2842,2570,2570,2570,1894,1894] :=
+  parse_sound catalog_ok 1 11499 (by decide +kernel)
+
+private theorem c212 : Certified [3000,2918,2880,2666,2526,2086,2086,1578,1042] [3120,3120,3120,2842,2570,2570,2398,1894,1564] :=
+  parse_sound catalog_ok 1 10415 (by decide +kernel)
+
+private theorem c213 : Certified [3000,2918,2880,2666,2526,2086,2086,1578,1564] [3120,3120,3120,2842,2570,2570,2264,1894,1894] :=
+  parse_sound catalog_ok 16 1127784022391718063829733310997461305840906979993390621067613640851515276176601117468500136857894632323949838218645324130536821127727008783607570986641472058394692344516443954594928305623766812470787974102052393413240927274283142261686561625698103766846641072419316502329639402019606247695848024303846772835246127972865950810750582260481605834009546573219567158759084356111556981086273582146111412006642150037063235170245317717238707923551128264325400676373147123674969233581713021443696898963858397151764398101488133008480289449397054739389241549399418476719500384954302862632303298544267175166505081169542541152407526584377932301105338809021986034249774756956554245552545694747831467909921455268310088934070419825138122944071346541758018421545604715288044952999383586311161188947644001512366607310326101393211678565197218468285954098299864404555149148044826687229052622968717298421402893301981263433817252099949755805114202425434533130496105774100330225938571735737982258927860536183107449515326331744213251532689100939444287532099910822403431705677480181473381420351283846030110972637031325699697193887621356798202435167763169498918860690562310164643743005897485685244944243459533180478248167485481922539736810362386669573075830589658373023324880637617724058504326218673565970541839831862776212590727204108640253722327741579877753761712 (by decide +kernel)
+
+private theorem c214 : Certified [3000,2918,2880,2666,2526,2264,2264,1578,1564] [3120,3120,3120,2842,2570,2570,2398,1894,1894] :=
+  parse_sound catalog_ok 15 47316537016415214334229302536167806216156837719302663355054868604865160014112959487936877540748388283049666138442283750974599480505643769874493091249214479585773911420381053985392251498914254887100200296801794974730990291797838149653075083123815608339182116610000852460389201234110540839632719264682574105355184728559491347735344921659390788345470278447740323533062724244079994747054925634587743312936440455028599535821533018061051613375742733539282152907848524210577177845973974179023365528633471515943265979581138913261017893894804805623530524852359611999538289206172543728887744192684122152121320594174645395810403557259542723532098296676630677175114358864877975726814620672071831062233547095220477697910030381310471285792343919530730602647987677936177578341531898690914742390698013004706251863961945286515848415388496373511418660529165935512420053736912678812061809801577840176462009154291060887783827526628241847406180346689998272395847239943973691158958762907061938623628388854243402742809054502083973689776704402509919351906452409825857517194778239642570312692091882209819672427865530439614761147910906460186437710002125657459638108470110496240700629046477081394528765623189473865661885024732319916366800610290141987555623311648567735818643466602037926752162173152939559916935459135319257509921975806506866933953513810526867387465289327466206509261142 (by decide +kernel)
+
+private theorem c215 : Certified [3000,2918,2880,2666,2526,2398,2398,1578,1042] [3120,3120,3120,2842,2570,2570,2570,1894,1894] :=
+  parse_sound catalog_ok 11 484820752148505092878091109982228745610315431628319543111337324373407980174320445517700065246371719238424312298478580410152260781773827182539232055724271445303692827152378273284405888329020730143877482 (by decide +kernel)
+
+private theorem c216 : Certified [2918,2918,2880,2666,2284,2086,2086,1894,1042] [2998,2998,2998,2842,2570,2570,2570,2570,2570] :=
+  parse_sound catalog_ok 9 85683217956711309396929779963433711696402077270287234910505008785426475143066733931602 (by decide +kernel)
+
+private theorem c217 : Certified [2998,2918,2880,2666,2284,2086,2086,1894,1042] [3120,3120,3120,2842,2400,2400,2400,2400,1600] :=
+  parse_sound catalog_ok 1 10607 (by decide +kernel)
+
+private theorem c218 : Certified [2998,2918,2880,2666,2284,2086,2086,1894,1600] [3120,3120,3120,2842,2340,2340,2340,2340,2340] :=
+  parse_sound catalog_ok 10 25646259673573145274579020347978393737140335267301087728338392721177706689589418065700955813166 (by decide +kernel)
+
+private theorem c219 : Certified [2998,2918,2880,2666,2340,2086,2086,1894,1600] [3096,3096,3096,2842,2400,2400,2400,2400,2400] :=
+  parse_sound catalog_ok 15 7892680374327561328833684784935345133160977615102664250407277273295843005073776818978315588531842873868813023034185535273966847745816910015330774861972719353533745898914198885868581705390671374178038482965153656221571988199208915509992271595274215511208781706457706314026620289044652007957033111840791132023990149318251255911817883165031534021619742267059023944052281484638433937999034147396853532935360277546376708040342707389298537984772674998945681028359367552879791140024812944532677036860861003573440284399242056589381165652481814439460061656733449901382912964335498717411263717549516107030262337457174086365371662802639385250417802377131509556765250914834731485306425740025963627682337149361036456240437916848862819075203292451212035330161464506603335575233016025281385538082423059436027450764788285007111948648146444612860985363883736807034772541784812232758311788077986760426417224364927609363756751016246657342078622578150415812020941207555060437911962657963242626337845893668668910648570511373025988255782349802053356774847789743548 (by decide +kernel)
+
+private theorem c220 : Certified [3096,2918,2880,2666,2340,2086,2086,1894,1600] [3120,3120,3120,2842,2400,2400,2400,2400,2400] :=
+  parse_sound catalog_ok 20 52893621335477111104551552207176081792716883312513869083168634742239511009198095394470719126571271163008384840749007761182199860903972224412269752758178678315793350235265239571776417228217607364357684576138584827590617260221272346409984840102917928163908585409558103858902356679036934358414671338126910923717294653510641644578168628914759508780762583431271498903723261450819269059553343791241105274845314067293284755256387572858545831250201068393321103012548226227477059754285373692161678855325817417041854445728623070909116367831646659559182106661663147065976489746260985427840426849462791224340436100705331784718906419088562038074006935854496300164232710283662458766459949280330956900858799295753658470918074942468896253377944517663161394382817054919229177019490689883866818308978144297001585642588054921499100873675024691978844154720725019081409135811390953568195359492132293301522602976751944431317318820903322840065951705957801340939365451906040105185773687862944519203787608674549755436386240271451889856571039761305614722803695757647183315037724673515658579112035703921975421544045048159859599968954182119101992160152392437554630346558734160883439979648571803954450146494274755765683092751770355468813012188219294989746093443432044116238304138064511443595797045222594695538160932377237183839842750593507024030108045372099597565719470180436073148964384059288058898151042256139020805330923106779612148440906172652998125245927377606811166113173146548701239794368199332303359750627328277912795045283648445778197192037047709365829281466296731881293201339025785097321246808003229129832002869245246858651188189194479420496832476289657847561395226410668094615496284711481794966240306253667779305593081066080728734235162284106120425860838452715496845490120195486384300417452888 (by decide +kernel)
+
+private theorem c221 : Certified [2998,2918,2880,2666,2400,2086,2086,1894,1042] [3120,3120,3120,2842,2570,2142,2142,2142,2142] :=
+  parse_sound catalog_ok 2 1639103092 (by decide +kernel)
+
+private theorem c222 : Certified [2998,2918,2880,2666,2400,2142,2086,1894,1042] [3120,3120,3120,2842,2570,2570,2570,2086,1564] :=
+  parse_sound catalog_ok 5 21535676650075620217754298270810 (by decide +kernel)
+
+private theorem c223 : Certified [2998,2918,2880,2666,2400,2142,2086,1894,1564] [3046,3046,3046,2842,2570,2570,2570,2086,2086] :=
+  parse_sound catalog_ok 14 1952492285131299816892674212201584950300654894024597256770841126378567481403974400119765751240826276827963210177546097932782779378236603202747658530170036064453966684525506682386912808852118592723532019606152278951128363604747823422933085077159218420019095290327357724964695385849389725359841274210514350250339021047299594763075497252967521464933635176019925508334311206433496775288491935776286449058040424902920628822433988273161596469334 (by decide +kernel)
+
+private theorem c224 : Certified [3046,2918,2880,2666,2400,2142,2086,1894,1564] [3120,3120,3120,2842,2434,2434,2434,2086,2086] :=
+  parse_sound catalog_ok 15 16182406700052723395134553786296647965209899263003258556280435998695765749627112705110624904631732819095189647002333405468174702501549635459575912410141988506878118571968973134487459056290984716209486767759005672142668153956730471352456236399673013239588701617014143700696170754442657042127579513992590538967353095851113486197809561159030179909091558607925125175933177629432776470074067002640213451024652382222950195360038116787970065454165194639221191590331079083412887914 (by decide +kernel)
+
+private theorem c225 : Certified [3046,2918,2880,2666,2434,2142,2086,1894,1564] [3120,3120,3120,2842,2570,2264,2264,2086,2086] :=
+  parse_sound catalog_ok 18 11572486031481884907232058225435117844860615385122382511802202082605251399972753750115452269012926959428721910903680981555645970067145655979245990418001034755140676602247445276512159837658465269166548517633319175589012977699482743204432481301712208353361076704470962770750620531270340756518959106922289227246148149972371447861962246391436567640229046924948036882892556834008155322988513781599431081210085617098367392390090186158329146069840852172193398388444546800509990895675538700308639707489215428602714650814221348254451637656315022274903671596484740677579064285780803076711203069994354444177663601134976199921759400256265210120663671036913083846204195508775751835384381889910322414429769469436842415475270347990790963730720784879207903569212557044818 (by decide +kernel)
+
+private theorem c226 : Certified [3046,2918,2880,2666,2434,2264,2086,1894,1564] [3120,2998,2998,2842,2570,2570,2570,2086,2086] :=
+  parse_sound catalog_ok 13 234776637193503396719389609532956553473746732632688809222968764957837130815124043562540898246187963792156591895718524772063921254530805282753668222315422592699639947329670502904698829283920362455986286341762210115659842261743107842470583088528913704593053454655958278047648275754648221768017522043616841779658443026035160235250297999531656080314185994154431183107325009254154472483681103464542122227719250 (by decide +kernel)
+
+private theorem c227 : Certified [3046,2998,2880,2666,2434,2264,2086,1894,1564] [3110,3110,3110,2842,2570,2570,2180,2086,2086] :=
+  parse_sound catalog_ok 17 157191218099398183548777559278197825820413658280289081665079624880389572192196306534070693287425928137395209394615481865320227131863787668846372522360167219026395916671580898550266051099185405376223885676479887410045276751307371159905589816751132343788631324269599302313324465521568995339153207615230107239902934551537468583176759957067403363779517371139269798367169087239901138123332757628162457256457882132119134571131214261393449347027778470605512361534476477729616195105385519732706032048882462797820224129486796754599717717914571926942744111242592358118317460941315062924861187959250490593668984127538084919094764325557940503340111190586771164877621627869083190685571072595438666850984185376468733171792346728747332889003113491538 (by decide +kernel)
+
+private theorem c228 : Certified [3046,2998,2880,2666,2434,2264,2180,1894,1564] [3110,3110,3110,2842,2570,2570,2570,2086,2086] :=
+  parse_sound catalog_ok 16 6009721194590694280231318873497361594187954909721928287861108135265023062661295126541042176637500028852887413617637434864397181062157604726032484170554844626164956833772475118530405249207251666652742570964586782510335028082379567623656929513326116731777182505136367533612353384341541135668562132802235351476220052694129946273517038330392642008744937308279023802861720725647552125500068963052604511556726578832509992245438067059529444903227348536396828338254329328554295249253112048259089545788800131264365941241242566553580839720811711393380041149569712411821199633666166880608362960102028145090689051773829326589105960769133383041122496808640629669368720644868319400450688564984149320981968040417464353262539787562363471115207337444704496427328125501984028082732800149253529878636269309826770258495198010505085120605469839395906138065270604089475330136132137027623466800325431300412731838155194491174955507051068836006447242899752540391233507407259558349569798315262781322230233457104318524455483252344796862443917762738946985358691006917167204735303643581909241117290931098373542537034668334771590048062250228526992543067376424164684980117394668347215131650281082265449083637225801210453695314163583259316805863969714803867669584144521514615234951950238160974716166259719395171563366297933393023892989585822095689319522118121354247772462139773288294779783877020744035193083923596892046649213386251287486582254360745325364834060353424033017001434240816178711719758616398730104236190882624926931647924147047486906807038748943976155266996322678144134200170660439476371871321130131449385283990754793128750752661700454776433904244833494732431303641145911852546195397999815203283915191859637885512011327600823359140962151025979349706082436636860342614 (by decide +kernel)
+
+private theorem c229 : Certified [3110,2998,2880,2666,2434,2264,2086,1894,1564] [3120,3120,3120,2842,2570,2570,2570,2086,2086] :=
+  parse_sound catalog_ok 17 1215112378126490134542619676459447090342823300612139350561061725287315422698057776111952520387543200761608583217913821220906526274564913064342031928561268484030259340577798951454202144598944058589877872825852674662776979230290085488757613664136980769916391822756521761604260986235866782233965160944600342526300098437837490135621380377245295369945869712745742847441946292638209157138779140909489296844475259226127492073416319878605500606177642491114982001968142394982272884791713917685051297649929633646013758845547113360281843512008816986692534408098777777579632105515789493652341657109805386568276090177768912742406723773946401715083564904573309163878224105591700978781356188249127547021974183431883777974638695420871768484820503219751537068073924032339310601705875760394018495870077598928243735211841627123545727526083056248824086726575977194772759510745652467758327745898491129639834693690684692892297586288212801802847173925386017081968427387786563913229842201748051467976859986700033767904963914612357209812986477215045332541239648074355142917368064767007042572263507934027097466515728936498878016278925370357840112438896507534319896672965554638222773318914645729464614217773733229754568737152880950326337007469546062757942924506283598568047897897934028288125642689579158404755606328813127585723928675480094860458576381931242553250136817414764142238020059609514579802831811957399423453267448897575232651143749892941652124285741033744079890184544554301966285155896463826488953839824615983200353559611718550280410569499389735105494207358955131237247057479655388850737710371398257466132210548152986097956390885694745149469627480278684255789360814113268749614328735801070464514418488533577139806913697391348229472184468992927018102024642584538623170778947483379993939835993311428823265538566044629917831144876698900338866598241674110223785867298337891547260737456313574206044925282816380882990416340825442301297676360019042699093588253569670598696551388676440086421580583080279440805453632130842776436379569451609804905571981617738187407658440853117773902721886075209023604987618517334 (by decide +kernel)
+
+private theorem c230 : Certified [2998,2918,2880,2666,2400,2142,2086,2086,1042] [3096,3096,3096,2842,2570,2570,2570,2570,2570] :=
+  parse_sound catalog_ok 17 194729817247387410147214064644808655640345247003130896878290659056050213301008530521961932169994960595135984310901568284400061444476826814361626453095844610916617076329100098362100168333258353960987494582179089849914597845767917678465568477042631599526674140842708606401645596918288888027176780913596460988201949374767124857643299346278719752909300667731969306846502388575718755275191745494383018882870736524928354307917580129556389361620877900604262224420780253195524407908162003091060935201681830069813487443795654830634985675243088699073938128581200751246121689909466673823455474097090417846203693179870878450713117810694356230044286988809206329781697213091053352833615468093880109619063365699866262380820192250582499315670586132374069437083562502238034438324102581090559807116490980839652964851222951086879046524034151305680932282062014148489789244689843018257513408550149856475779044207458132790970302395491206941412790133509395013372652387936308600820568468525153222479075313569360773310048417275302244098159044741625475886386381519566127218631568805530731569039610763831488880506134424530050751316782936081993062781644490131620725809249025922900127772719232441609470152972820793392261027346010303722815886796726945585083375340475087875599634513280592345532359077877851605986936818244192527633057640823607543232670849743317755294813526721170214810260729286981394190935561327567154074837419909311758148466515939239605282087147821040808890050495000991555132375234235661537639641000159933359007691826082140695645944673662226077185119771618858618192140195963217971264042047091103216157661629244961870397004329230126610736458058673628388438169895603842527387981574874289990150783446660771912240265319921750126094523187822033733359790266000226272522579717480566909298020224052309200234470679572089486561601789831888075803350345369198290597212032628578764113952222205619227464108 (by decide +kernel)
+
+private theorem c231 : Certified [3096,2918,2880,2666,2400,2142,2086,2086,1042] [3120,3120,3120,2842,2570,2570,2570,2570,2570] :=
+  parse_sound catalog_ok 17 407099968384072826545997858159157141560262923353462945407238761688776644320416384693680616172700114086299019803066804335511548638066301383637840525520441974821013866450086976778973437703696787113121667143743816341840246165750614947676453677206747114504750359336238658274175077607044353187973559049541527771937542262957774337336321169812411998938448812907159624777860475784769444216048645529115281110947039720948629724106978216531856200228932101525199726759984482111132524115535825000816656255364782476548767077856856306700838292010031753567472136647252472390754254352812661556848990348873310583530187545342584180387900195749931917077363365421192872281226792413391596354390265131652839990604119343103409522081110997352922417388423235685687385605959028793387564662454547698739355712250389289597892100930481326114721898886066001197737459460310089235729863741104825365436413594342331116784323955846653327177181814791759979448640518851986461104035157241428608564428661237667009624727724087316663900822056206012897681418329819997056525057651444532981578050337135808723197069928186680877315198268900487117025738826663059431341336970281403327796403414245261147851800682792508815700124365715820912241838509554118418350625980508999042816339477867251014258505865839819018745989934652711498065424345349715150643114057049743363677588776195477064093111887790001581544577365495872413708306515167206459319059826518903273931381644015151406946183798209621291007773806 (by decide +kernel)
+
+private theorem c232 : Certified [2918,2918,2880,2666,2570,2086,1894,1578,0] [3120,3120,3120,2842,2842,2398,2398,2398,1042] :=
+  parse_sound catalog_ok 1 11759 (by decide +kernel)
+
+private theorem c233 : Certified [2918,2918,2880,2666,2570,2086,1894,1578,1042] [3076,3076,3076,2842,2842,2398,2398,1846,1846] :=
+  parse_sound catalog_ok 1 10711 (by decide +kernel)
+
+private theorem c234 : Certified [2918,2918,2880,2666,2570,2086,1894,1846,1042] [3076,3076,3076,2842,2842,2180,2180,2180,2180] :=
+  parse_sound catalog_ok 1 11503 (by decide +kernel)
+
+private theorem c235 : Certified [2918,2918,2880,2666,2570,2180,1894,1846,1042] [2998,2998,2998,2842,2842,2398,2398,2398,2398] :=
+  parse_sound catalog_ok 7 287371424785703147223248488137413452669093126230962008 (by decide +kernel)
+
+private theorem c236 : Certified [2998,2918,2880,2666,2570,2180,1894,1846,1042] [3076,3076,3076,2842,2842,2398,1998,1998,1998] :=
+  parse_sound catalog_ok 1 11191 (by decide +kernel)
+
+private theorem c237 : Certified [2998,2918,2880,2666,2570,2180,1998,1846,1042] [3076,3076,3076,2842,2842,2322,2322,2322,2322] :=
+  parse_sound catalog_ok 19 1940962134043472077864081801015938648573113736722472217966905763340979319547677119115560433551713598040985416469862709108045421954344759976099690250157360066093901639838645679285081592809921082847255099099727362953533582739658908153087364420549416554126788765034506038043785177271805307231547111874110468072709885223192214064786670059023037815213397865140179338420645075709766125025852152507900807518792385311662707364442484357400515690147574813381951549285987103745983351752008457777175316508981715967595615151915433955427432923280608093598764585926719848384485918775265742920340634503444850979718823281705503849599410475037142340749283395686063114196362936601830032615614141141849332068195700963336622733677180397999430000084671808416569153057252494454672318521004183404182332859633454670694074187063577471425061948559517391669685617496684506751936115102808720805306936796403146778059091526306998102882003204502283176815016941861098446178536271338610993638545557793203653000214925081449240510949416458051006987778573914930001373892687245627161510071254075029637219918788778441331316996035557482611223726671764065574238301543675927468839754546113700376121139134392144874382061235707733209773839092064891725966965419013135532329071534431472947114201113862851327216084259046565610509430927107120867394355359770483597003431865923569430254591715416280378418492632429445847866024102584341543251218790784361695914434801663260665391943258764878088312048909279954543489072822118331666461647488721242160233948951565857607627917811728286255089160174763238924961845925430180689323146519265185414575047266361984457527247574117054281382992116672147274253048974897582847212099160386082207599041134755896898648077520259472439285800253312817542602466315217218695620317100681158192475126959357678600636135012320881926591948803534505842612549756674576575592832214078009137507984021090236012286145172164681879694924875941609823195714106807133362262675214222808249227884152206241242932615915132 (by decide +kernel)
+
+private theorem c238 : Certified [2998,2918,2880,2666,2570,2322,1998,1846,1042] [3076,3076,3076,2842,2842,2398,2398,2398,2398] :=
+  parse_sound catalog_ok 16 1457297669939619914577773146548399474534243649076039569502093994347466258418409580561647786742541850173037797936839185494756874537065213107882243803455067716971708242904384258049293839205598350841681412205884774817808733494305471972111622497560147932282580476276427687742775027450262391572916970376223119079202582430183761425005228453015208484554129363521075067742977855356918701570916546280407003846279602447461754407401908706062723250979276409999021730490919388787665388887971348087411132145275386181803002975864949315760852283345076440284892732701834880002304493172625197769428294607431011229581774269539020140447735662707273339077693303541880700671711962692831008809621906699339759501650064907074694472305469434040473689962840552643421684979169876359095567963237003353722642495487227655811525432757355759903942049222716556441258616267559101947810773636288658348725823186340842326343864967016034778340318360059472694673377583695264092484237707575953102488798644780354414905341114366869959525956634300055628091480869109871453128660612681447525846225836524695468199882116293928835673810958180640204227601615621339134711491582599076717705256144951609461603921690362698019413807180510461718268332145522782314653119233492330158926 (by decide +kernel)
+
+private theorem c239 : Certified [3076,2918,2880,2666,2570,2086,1894,1578,1042] [3120,3120,3120,2842,2842,2142,2142,2142,2142] :=
+  parse_sound catalog_ok 2 1639103092 (by decide +kernel)
+
+private theorem c240 : Certified [3076,2918,2880,2666,2570,2142,1894,1578,1042] [3120,3120,3120,2842,2842,2398,2086,2086,1564] :=
+  parse_sound catalog_ok 1 9463 (by decide +kernel)
+
+private theorem c241 : Certified [3076,2918,2880,2666,2570,2142,1894,1578,1564] [3120,3120,3120,2782,2782,2398,2086,2086,2086] :=
+  parse_sound catalog_ok 3 493257215381501518 (by decide +kernel)
+
+private theorem c242 : Certified [3076,2918,2880,2782,2570,2142,1894,1578,1564] [3120,3120,3110,2842,2842,2398,1998,1998,1998] :=
+  parse_sound catalog_ok 1 11191 (by decide +kernel)
+
+private theorem c243 : Certified [3076,2918,2880,2782,2570,2142,1998,1578,1564] [3110,3110,3110,2842,2842,2398,2086,2086,2086] :=
+  parse_sound catalog_ok 17 3104363545846282498972650273538018197565436547678861519950391380427793193863334881293930079374666653320580477158977627519103052657644699079404867520990070090082717126882154890546095077298673871036367918240483205050435116147615957129447828743161284592503337177651093413906496698145957503938865723459785816084264157482315273776204370169741958756370220350647255930116525081257502273956808274374750452295903960870088452501644276576145782140181395481732028119724412902691451075251728245929291583184160648996250544360710886462917648674174550389310805772243921101273037842690585623089054147474271411826330662786878341459922979901717145705430292363679855586460988364369697903047841866492319703326574237867188897380466288995601994845765974662603075700234757418839302377698994224632933513702284209464732165221007139149648387163668179936188762577280490735009085598498060573713545689880974002171931440352374984806044014281694086974076166225702566600765870253734245862060099760335165740259672014048701387975708251588976968541849174561127033326629995129596098050671885855285810903968953807872953941710918321941587169578855507363716394353374325282555303755642649402481146905154998496818222194682737604951571851233223424073750120932216448618250039177779616450501037338922470935834058 (by decide +kernel)
+
+private theorem c244 : Certified [3110,2918,2880,2782,2570,2142,1998,1578,1564] [3120,3120,3110,2842,2842,2398,2086,2086,2086] :=
+  parse_sound catalog_ok 18 963620435243077748255795670829411374162517811597045568324552220718398770366448534248221764850943208977830537879632593544007184092418373614598963894025052589097951624752362341551495117962512869175378877550776486963560859630734419937071442646043151465699280108551421935482460621708415390587047061653994656893428411111694078794532674659714807780776158680553229864896475636567454976640012956448539155228909000598846183757493303952372689953720119646373713566097464404535460434787702138289160654432368643705205136532585067803335322981233604833226352416176814101886543014279083141373590666791148611034999434108985796948712554493573936856589253096325113120314966114978521256523732282032366973478158309761467937393598539408846231455446801070947911293024424410340881644386528241949361173664088720089655729497203443309390529374931440664807266935096074827884203983561702331850236179350846473261593308583100040140919952559623679147272585258386328339218587067293780291293262318132313147901345370967982567524712010424840134127058692419575421061037519253035460546427274118121883345089290040478823165439472660727093476209358073638392801309999092810321735526162227684720044703705334483358659624274642115710286624953526385831682625684115136719876487515186381060896529702960033481742034062183409746853674059409960035640947210152273526894069707336828758876240741447260585744230093286453963152172916797669064613697955610539622262594734492587277527352605007568661738449601964452404 (by decide +kernel)
+
+private theorem c245 : Certified [3110,3110,3110,2782,2570,2142,1894,1578,1564] [3120,3120,3120,2842,2842,2398,2086,2086,2086] :=
+  parse_sound catalog_ok 8 3552434074989811586351077617834871655509255092373322697886466610207365862280656574616518697631305687533427090132400575647270879818838926328122820170 (by decide +kernel)
+
+private theorem c246 : Certified [3076,2918,2880,2666,2570,2142,2086,1578,1042] [3120,3120,3120,2842,2842,2340,2340,1966,1966] :=
+  parse_sound catalog_ok 18 172795029384000122652639414002285500108015315813034442367638638671462904883007570857226118955556488716999012242210808524118239327632084383772724973315217894933114219377550056270314898937930409368457277849363314449684164778890646193352944106008422884919406451334318281597112235058008466827976924183290887448556809503878644751783558303628981412969795995347505220436830124021303761321477353646905141920665069051236064800689791227663606851881692878656417505155877666823634220288678944213540669613263313850289261384760733068598101821575903862774426517247330934271501335920903341776811167171193743773745130916064566422234072538745815870737698858384035258559096094200614400451085807003122033105855090585003205239587565418666040947664374426420495190560055001498510803484172835248429758520283268255710059771533767338578123892683436666649642319741384277187414545238723408309281279475442235792658950499767572725386765768085002354547481785317228428090635189768750461397485953271173616173957576803307626760676810272915253197708951150126265463357856347591593556990552160083562628044228231064759802055224352958353854436322729155693011386662503165439349485062322778406796656549328744877370453029366706883535289468372577367368360475748244708360515332795804249733507294111897294145463638675607092138503837217546221545895683890571406646548383152768618833594855450420787032347596853406323734266032946131734463523793540690563497426867213455119233240089696823395409083524381963411611750976114765957072004843486138276551930438106360638812447216425771319674087424616778535815038496870957190996859680207816937551602008858806918222796440192768011432644985906343430457671334796918369310746922444848539538144577354179190589363639423443218861760412014849154173676845258491254652909240528829506750687857604948304559319026897935197724401759750054427315778302950318665256758787914327012465130706098345726686354899169614454169419689104416008727428142893366691128053926690115554715488830154349759747581039936540361787570740968121293583929138630629627703366111676274371845674702136898813869692647776867142231892 (by decide +kernel)
+
+private theorem c247 : Certified [3076,2918,2880,2666,2570,2142,2086,1966,1042] [3120,3120,3120,2842,2842,2340,2340,2340,2340] :=
+  parse_sound catalog_ok 18 39622770040700358207395212723721035897363272510112905039640089382997034967114534951862452529235483524788028782585356332989745795679855304756610818427072937904352398335998126715856622518315281145794305220242732830334162053202949176340295093933986232517613085967714776074039055212701487106106474188107850840018676140706890193224035962289543726575393306710453920656747684457985095753225263790459400597950500441516158676064854605228656110307140002928445700129504163338138275332447961292107006184616412069579244229655403116381668721040240322857607506356535388414993471815201817638345774349892104293225865221232459570629088367950549037188504631382213008218682169601884527547424196636503704156673447131770737516182656751580161591740176807263057817700419860264943753971601576239021251953717883647675346474550729897885498054106561525770224868247634817996321678356521896094672379330527052681566919119498043043233757101749072736938474679113490722116980139604375454508398379803518037009236628142669025673223194709195219839428754188928314747566151053643311607630846647449059098888216857741111744048782743936933089586808923634965685572021720808814306866290338199285018156731546255900778463290622217759844199855415183675769647790474610675419246729787428046645960092621647055614184936851555204552815039798134601401056592052731825158692762241437212178831126308683815019942608447724723215484506011201569548966604267482498488738230534972 (by decide +kernel)
+
+private theorem c248 : Certified [3076,2918,2880,2666,2570,2340,2086,1578,1042] [3120,3120,3120,2842,2842,2398,2398,2398,2398] :=
+  parse_sound catalog_ok 18 1656609924618594549793967989322302800889883488046066838000208065424477544139909717768370388270722606869919702681279212192226526479073541959156384848063118964212990493653508514385966124792758559545178097163588210391569282175297866647100912544048042189186663752154445606890516186399012358287846482066517657339991054562663295641725161956200054114816635981921240752942307375546665887046547999261079453406331386349351678890277908078311293077309737096585075004122615830484320888955956539345860043900211125397417840077799380189171954267903756696794640635303219745995431672842127298541797698253214271267757334307110818197578510888545809277364757397600069288045349017809185430542601771113626484855903747399119573273175796797654451962103659517016320387551218862027178154410782384102430420460865049743247139325985289365719081110193795703449183207827242062209015654459079735375963252194490935403770093120003305896397731911931312838277399115456097066399536009470651257535493126230860273163792621663695586679929979670392007977426117583514534444924211819196655774642651455865165816642583646025679262041248033475364217039327390889482653270701483182695499139112681836486651783200352629309612216004649041819066375732075627795551610426045287097761981298332180190952788654203607533044604151869251797059428370887821839519156506400670763257849289556501748105767324059478025132209401406080584841074175755152466129452963065275941535312242081644358686963218710299048819561916999440865038880878584208199394234222739678560885494636351699123494172505977872881171762477346583193051582022623046589476580245010557200954709082304065668028449355565375807115043795046895540308621942044118463929849102170428218979910215074279103876142942570 (by decide +kernel)
+
+private theorem c249 : Certified [2918,2918,2880,2666,2570,2398,1894,1578,0] [3120,3120,3120,2782,2782,2782,2086,2086,2086] :=
+  parse_sound catalog_ok 2 1538684494 (by decide +kernel)
+
+private theorem c250 : Certified [2918,2918,2880,2782,2570,2398,1894,1578,0] [3120,3120,3120,2842,2842,2842,2086,2086,1042] :=
+  parse_sound catalog_ok 1 11935 (by decide +kernel)
+
+private theorem c251 : Certified [2918,2918,2880,2782,2570,2398,1894,1578,1042] [2998,2998,2998,2842,2842,2842,2086,2086,2086] :=
+  parse_sound catalog_ok 6 13584718705765449287785887086397923684871250 (by decide +kernel)
+
+private theorem c252 : Certified [2998,2918,2880,2782,2570,2398,1894,1578,1042] [3120,3120,3120,2842,2608,2608,2086,2086,2086] :=
+  parse_sound catalog_ok 1 11539 (by decide +kernel)
+
+private theorem c253 : Certified [2998,2918,2880,2782,2608,2398,1894,1578,1042] [3084,3084,3084,2842,2842,2842,2086,2086,2086] :=
+  parse_sound catalog_ok 22 690029615456212969417704247378066710244481227261093017897554996502511256303566218284329874329060566045526739382374085687275178639627540671671610095103567661700463752168350014490550639155847859326614970979405743185598770753424906625505750355560642462590183901919294890961473548790033824083398447988904852647119971294808988492606209310751042210958069604660825885357224353273571229802661431743672893687601484784494265782589631397300867290619224797797882197532758094044642352259209640442427338999538630998344523050837114864594451722850574177334742973568141058049056650560766924320540543666776153917093190272469585334829623649340297626608556035451584513827217405094991516956086888703903335962003191356516204587649528642576553301023145052281598579555727190876103547779457732798859399879176325206208266681256880987205990744407439684942031517488153827620854428110000327187841051407155932685345455571224229350066763807313432085245655342934565127200233483527067656068074463010561175354593364025893245696820500779937162663785331063973692362524616720009814652330083787982885260177967234537010688393378891491935931547091527430628126078336342038655992374750602032339692170260218747606513579711918222280590073337320287698728990502927335839875352823911770740031783569437273073949837636372678321290365607994647803709007037562463871801244278394974424357701550460828761531110511629771590558962441407592341927670319385132415482608464133252986912425586731603839709006971531558805516672055087079708965891994090198118596649776808954912577880677305502925080537593510724240902105755761037102469708653111585895324642780534330671197885913191271320226155091613973098313697727964009862798332964869501933055457059512541378859233319593864277777914815124753271347017102875244141755167495906745764916033391068950369710813458142828105398400676204356622152086627396763270053603413530797767667170441940414106856734982013611260387144483737396878640445976991586443908503694559912666489924400122208672019954328390710614198330013284242653724305591088749764014423523709299373252004204936327953842707292776922088757711988823286125435252673322312295626761091979474610151075792330916268255249443036405296631904025646415662167904655879960712031220985720013404602259862279853623881016303154751096851707691193231974510 (by decide +kernel)
+
+private theorem c254 : Certified [3084,2918,2880,2782,2608,2398,1894,1578,1042] [3120,3120,3120,2800,2800,2800,2086,2086,2086] :=
+  parse_sound catalog_ok 21 356110462426075139583216647447997240649223113077902215144354128605312512252741144529636782579220625425611080101751850652647633893268336981877586381868519629774361789398269092102011116508437981654126096761879902158253041337620257712076055923571495866696177019287373956885866853828397561619251820084430768678543198828831362389115246216592758792722527898911839984394496140598100284247636340703758763014454895029162042108437711534242732222022768336343938432068489773796661381097391233969719594171721104391422003766251073307378305417655010584220734620255107610174013175409673213270537099926972523378199991135133651901763930697214587723816425740138534824922977529311892160033368738778545065978564471390286051023003578173277202553410058984471262262697601560631221315565314978060377353730607427989988616317684109496731742834572071153393436177051803851179400158151060536439286462993181785288805392322111248479066801129213236397453205675393187673497833140679661617653206649391133391925717095118939238013145099026722712781074846589786332605820477448138715107416975489925318683968174069370665129160681700973116935668258891432032510268489283929000071815384870835324827996645854990000459775693880615293486402334048018191238281241253977277625366723019732522117674427186491291218031930724867280908639638200698838407400203598057791595380106535955011036017232366278478468754924784054342754671426731248944127914187437545763094484010622793290 (by decide +kernel)
+
+private theorem c255 : Certified [3084,2918,2880,2800,2608,2398,1894,1578,1042] [3120,3120,3120,2842,2842,2842,2086,2086,2086] :=
+  parse_sound catalog_ok 20 101856888805207531556212592635419306422252718007228016233292444062309907688296553384163097577511516057778285306191608806261041565279903693760055412758771468009090255098432237544336729370332201514180998087529153604109060540847061356465760619074788522453432063044807867835125816901086095694265698874801712113855345268358084582516238448627134666625235140260461258500352410319412482639087015242065878319260733270214822869015103817880350754506109027368995973476799209877800561300029096995302394939559745703436711676769781388542704778081158736329136461273196202402373598331224202507376085423539349578012632320304453035443995785547575052167106143041997860653326459149364313825930914156936073555176464856965575810614781729099912646881117973872593006122311066442791028629249471947614562388730529117219469190870387221453800332130520022908770983801961072779076088867995582616367605903641612113626310671755720328667874932375714228499202675600562175831616395571089002667282054627278872475088235665829325995456821888308599476895502568854493653344148755790375685985929069083856906462042822005437215866084426312439421693762762207757768107083369843255513228804392300311959862728894227564080001387862084737869977524617053151193454162815240549696265582471256044888526873173517439663208194511276370637174287978573562852533986793570810469774323336422535774667859067601961059104239007043766955066671361658493993479843108626375409645247215897884168509237574496126720487174633022443243355094810617956951731529175578455355505657526687396101290414706536727243407994909930825776003032944549000062004855642577758136373911671687719909418870557769315069300562662532172239153838548207830346568891327376061610538026322429823189631998979397049782681924663291788451830653682111142065636144453839395539044020831427543135527529370154268970780270093923729798451830884775094945055614753089675319936476075212976995705603141805107427988368627463279042843917661019091702515123020713235098923524229963231358295216126261917343824131052814107988800057633373226792614381186273126199670457773295548053614100421693077381383701226653763985817739821932892458415614310869544656535400304289485261916302985450516731468119812549034529282376490598829896038064273417478558495345408640898004638292918854355817873416102391007708339292235189870940010812014807698852977708802956 (by decide +kernel)
+
+private theorem c256 : Certified [2918,2918,2880,2666,2570,2398,2086,1578,0] [2998,2998,2998,2842,2842,2842,2842,2842,2842] :=
+  parse_sound catalog_ok 15 36937855326863453829712185204136925112607029046848429373980849709892957784509122394248509272682716555565813107698914295477824681608320250585803306203437793947048620232138467267659393236993748617089328391780352928247290497534507769008795138571578596395170202436188761666443250104425960108876133141276128939614827254316481626688842483114141925748714519253755526859665953967830416167255420065130974255411198247124942445662468350649965736569180004649235507705510486070929472750128818705586219460208208461398583679568161047079456237034823886497932733443267648771238549662020003246332917242478 (by decide +kernel)
+
+private theorem c257 : Certified [2998,2918,2880,2666,2570,2398,2086,1578,0] [3120,3120,3120,2842,2666,2666,2666,2666,532] :=
+  parse_sound catalog_ok 1 9167 (by decide +kernel)
+
+private theorem c258 : Certified [2998,2918,2880,2666,2570,2398,2086,1578,532] [3110,3110,3110,2842,2666,2666,2666,2666,2666] :=
+  parse_sound catalog_ok 19 3360601948502213464812929715507760199243226475733741717686477174093577360875564168106775051338307169378474038960196549712071914042947284178085419792744762662654295748889094422618714022954035802540812754309034517125302972790248062011642978140525916944063070394928272030480276063692211112593744617320515229095409800734316683717678768470020838197140588537470252093191750789238895854649852664065294930515370514565301488457210453318334718250119243633807802922549053292355321472721399348632613968002644181120731965548972562163926793468819856435430057508151886181909435505152543876251489586728817974532939126467685548254572188183815684184755290454825970318643819678126030227958299776692985777738674494194132447450860600269420113313046183010780061921259616472838220259329237973610815202738864014749655073134913556104174815411693939664952468170419478862718344809768724138062423827370475140413865666783592128527760153088324029254388923234079868532140611679060279718276125087457812777634103244913455870832759013935185713105527714346918342840278912914237360229637292740284873878967514109252063276644990275657899862991860543887846166963878470346857070324398440915318984554679642548807546777982298515305099048408891217470730632286622447557188997939847862226638911349784936102442119846540923807414843735992673494673243530905019893589339433531633331481321625833004608992928703862542919705740231062282161869878332195872886736663069745692372161165265019831015292212126011174669918938325921903955304062 (by decide +kernel)
+
+private theorem c259 : Certified [3110,2918,2880,2666,2570,2398,2086,1578,532] [3120,3120,3120,2842,2666,2666,2666,2666,2666] :=
+  parse_sound catalog_ok 17 878224238148724893349701793067151416990541820748664938922485658132867427706415890930629545475156120620286730723033738020598757769563664410745319611612252384159738445212848505403156442416095919532577151492929342806208234468767922846905500791907772817606137839817736086769878164240288998336889950664370583572665546091702100234742387893615478707660334924946762367429553917059553569186204168339251527974248028599294288860828166661433161493714568899300034055698591896661711816294615524201144306283186688422720134388466687234732931520188910559380722498906845178659775835497140096401717295213605467420148670454347074308832926739598662716278313131863434652836684891745574955696171345442551758768204946716236892959853258512849016702757628313464042571009008233934621110967725264667743071432609410367724071644523942414785966136477200911357381859026698720226457999317571119901841024728312119121317459769212381616009095534212088891255659679847141420384434547287976162516942020501728999718591393595600111405145430412841512518313457185144541145911517981019155004120095927268156886001331820750471743428064819675483036703474076118346652804115864297444706489689876476013202642283659791182735559452485391072754400926679174871753524134005714596237424800557758208594876569715489455998365960592943891477735452765560533618415762770951540592693679798132379765254910094258407404391195348254577943908399931219463547130195916736693989499832400413323342754635135298206531777656522849971297184819435504646289590725384593103283772255844650613415408170233463059754772210496511020984997647564631281842253726917628982368768880875938588725787986251619921894424314767926325885734318955680219714801315932109904945144300077411702033568518558883710743426222208576886705396838962784016278173981359839628029367745961310835594165964708 (by decide +kernel)
+
+private theorem c260 : Certified [2998,2918,2880,2666,2666,2398,2086,1578,0] [3096,3096,3096,2842,2842,2842,2322,2322,774] :=
+  parse_sound catalog_ok 2 1574812850 (by decide +kernel)
+
+private theorem c261 : Certified [2998,2918,2880,2666,2666,2398,2086,1578,774] [3076,3076,3076,2842,2842,2842,2322,1846,1846] :=
+  parse_sound catalog_ok 19 15188044692981582197200102559777785743737105111519015633390997066784077089171388363691577245421067393076199896628600522152602501557725863915936460081051858825997357525821759854021461981201703217831803935714990797348946722654799307427661679580199256389991447038432490710417001170763417757191425827190488277851648781871013181679770350486955121514172876392489036947703059302512370197839599837311123411766150828131762211929800274302206994722528465664800494952259703652484109288834474790120829639593111666734934364704272900844595373625094934558999506319699047360116361458523051480447347607048576126746898426201516732576297746546528526110361252900239731311941763356769367689011963725724413236844116574474066942328483977597569680503349257262291756797383470046088717720727237060850728934116676477261146537055520169738074393763980258853646216718406207750311313406381839826824101592257858726018470923653028642451650570361694301154369375640347902596655443184255698514961964454999278363738194079842695759179285385513778115987320102641198830221657308996439245058678716304380350835107301604360749503624100110828943531649617824358885347032274343950624649515954488333115655194293350015995873816125641474592106703717921956034306892600031476240824300823504508024861502453186833602225039129867845352410651821908359070144683361800469679359059320090344113063406793416863679933964572810626471514680644800021733293453048846351998333107532589220925061760923739419773990768716551648307994705752102982055496047363469897643199995168775051076294609506983189999925267504026838393051905390188044116093166409775055966167740051612408104293507404930083968182054846537872027552479223341455227967357251729919259651556494531305070001353545483236290666682083915004871712081905160703740313255516436373467029483940227409418972757361319106749320335037644855950883469446950953958736244226543468846568882535709593229624820983647738702 (by decide +kernel)
+
+private theorem c262 : Certified [2998,2918,2880,2666,2666,2398,2086,1846,774] [3076,3076,3076,2842,2842,2842,2322,2322,2322] :=
+  parse_sound catalog_ok 17 1151822805469424236254759768673387470678364047159707978544353921662862765415024108636543546482821357697616526770982471741598796673605968259417682325230912430677628744523915901952963137656938126600024615075889412843233849636445465491013351453131697829502785524061972148144335860856524580945355222563081564478732434246129350118248461370224408648897137800090771503816222027094852891008723442791378828825446716286860257867183003490845302106589992722320895968963577852561118858682711721482922226049785296367485091470012459705370676815887913157696088048205369454306191904199960543663173219652187201732369876419989563787441781362163006600673479593144807571469321603178055367838356006205943174470131351164695524161261024215956642467295843773461127279455715553947623606334483372613777817661869098655774393026153876746870789652046971803074799579624263523913553007030696054536436583156198328015678122960381584386275163127110433063500012099218961303996462410597411231317887844201323971863139052297307911851121279956954482588049643301826242217232758807718996784402505984623902316844741954138533297629447699324542194801385262915833011999254865895043241988374476752436946790378955340572159493636569937163588896288626373931692056464000577629351136963555716665883819688249634327679538428392699839473469734020095257017417089991358232504668805522003792926346786286006301717792694780207036018910701268246508303149706460794265792915685942436203467331860518875814436028908900841441993356069065405045449904571921517962273351465563837464436841339878587832524833015897206007484954313815322836294120285959751681884723361987151050003054613213880860872824844728550591403017177162161579865689962589738528538828971508423373199686990158942344964620810924628668640305040927680015205432778247723514303361559416875709129869179078608526903914491641209357857871405556142358496404192604875922727837120134 (by decide +kernel)
+
+private theorem c263 : Certified [3076,2918,2880,2666,2666,2398,2086,1578,774] [3096,3096,3096,2842,2842,2842,2322,2322,2322] :=
+  parse_sound catalog_ok 19 3216407170704238449090599662060267806824309564444688586712927447954581725289003030945160354076132989642142652546987617123851068645864530021349655757435619412347981793715601588610896062060082656953218957746998576286058418201130952146994474924306069002431135623177287003282245093513694308450831572175039999361390082403991349047673501474664866010805252208770559253346307728764779773980640708898865431965087776539293401953435826749284015451095317137251599283320396148442518408202654470929053784710199021640697606960742640256592563444517876566271499465887580686881306685568516940048120088205831267978549098093119360005034021692434168083606993925102012400579886959750357100637205140483773050964736501293616745543772430536923920147808463489824292123130226107736606295427876881620137610614787801844088679261234350031713790129527370697940127856222649085594083183245028760727866026773934724760710107151675183574746468941152191051225942998145033141403260957379635132920076530243308184018280260490500261258931784250695699105860486036008039222743733968525231312264124245650383015189137635513534589348227588576355020385923592794822298791938561476203589802433733213878150359373376189551250742428735026279166706643197425706739869497685639818273704449769590224742554436045173191601515469467052450929559769228233268720183197083919154533601892399434970007792051564403842500453090612321977462281452993331018210494733557674345515807790909073049929418346088411128463575540840508724806375890431827545640630343930254105897911550296058011396473705218312078563631718771432990036741228217084893245761393461937342514008813638672383455764095077858605677878380511181917024121601947334120631810760215383086826469993312804184832098800228830384762726349355927894039815745104989470355411505759378293118739883393883257054040450081876862476040987209278772995380571352867689482132662609186393742654752280277319586976130012256444024016484145471512702373149148619712243686381880 (by decide +kernel)
+
+private theorem c264 : Certified [2998,2918,2880,2666,2666,2398,2322,1578,0] [3096,3096,3096,2842,2842,2842,2842,2842,2842] :=
+  parse_sound catalog_ok 18 15266531970674824666389630616146682109967483144637297400979863037092578422169412556625097674256164036905727785927537721016301632157843582910191567687723597722477726003015489175054414892007036347001991958529227167355218018182719641712665091773684949337875930193446677241538002944468712685132917837482691937428831839298595534022243924438395499040462319871879638634861352432370926836506375299384227726774387495155203402376438718517550961543865511870594946500849539314917154637956588330244126651121941281525546161565801616336042687171067105460444545911698536509336594741988107867950914110216363096765099273824688467474235627692547416307666039014702442657990526997703242381341933351444418280738116901782074287384288175821187916869005481801508885900440286792298800418948966791690100182538424616042701582739294973130143316060910780622637005181503822593746932798667347177077317512077316305400875302388289638443254174050948982608018091716020726638158879476039305470940719882287438982695372989045573600637008835270373410167977314855963162387071192932774619149715372890050925174008894212511416101453468923694126297036723828915699828554209883331031628224559187109618081158254202749084859888481537016321061048778495541544427340301058504090038676212349947878626501201456042350117436765710761608088650507067992007813374535569869569391272652361787849542647385499666347226567763757302986371603551905494646340478574700 (by decide +kernel)
+
+private theorem c265 : Certified [3096,2918,2880,2666,2666,2398,2086,1578,0] [3120,3120,3120,2742,2742,2742,2742,2742,2742] :=
+  parse_sound catalog_ok 14 17755519266030653569968495604817628466700619236202626625534899002560816388091994578409216471177566200166177873640927029887177555673094611889577859719858605749867115127423231425758013479565307819320294409719614175235444421518126951680742497336476418688626517901542950988708439774987912500938416216858219077538765881081341758747580104517129949104507413852787165824698942730842990809112497693052228047128183384913623868137785988204055687487604492568451850178073730556995988186053781325253297992830890355657599176868728954233896980987207232967049478406552609177530824732 (by decide +kernel)
+
+private theorem c266 : Certified [3096,2918,2880,2742,2666,2398,2086,1578,0] [3120,3120,3120,2842,2842,2526,2526,2526,2526] :=
+  parse_sound catalog_ok 20 33704885281727151091556952586104842075190069719871114380057250269768087467917604702846386365233132087363819319247103000645228674429250637415701828801854772644502432470921775881222449504408343906177962126193009581914028060142123195678620325645718405365867790563382366373098315747261470825054768087765596403655979204333018904427716661043745559512798609563831993220597207823591165666361928521079020528181186032073791086866368208604229990131082814336159182017124632576159094484205009153517094572767628383157887046394698598718370803415311066093416633154625398101798433623706298558565223061994566829931547013834051105709580382264912406962189412319587026007411157347026919679953409332366270465078475847822599522021522573158564462735367044990785854406366061124286011310242225032745192250482391555548052680380012664629492244722832412542718778837714982101944554204847381006019239785495480533900331439994326370930435843390166003661764919552946969241066806686127999861453754487732061019532554974043437506424093766520935625876252295410489378914240939369900177313660802189494265557973714458324847169665617862074477024109442500375957336142954352282902673098913918450070813692147820480028365201147626111749629651134824401004279500927491868697028059800585006593889805578669671213937255397750000899895043626584699294905168295031340158726708287598187554486664163537754849121458349419050019972246488154625652087783637484597900584925504752056296341598279985149269337180791314780777732135151596191393305759418015494343979779017165517643688759008262224367985316 (by decide +kernel)
+
+private theorem c267 : Certified [3096,2918,2880,2742,2666,2526,2086,1578,0] [3120,3120,3120,2842,2842,2842,2842,2842,2842] :=
+  parse_sound catalog_ok 17 110272342491394166535182157971876187217498146144795035380111019020209968354859652979491923755112156215445704762207662061268085347270803188007747264581257302194913131022532971855213002863192368662362349243068310256709936796996052641245180344854400900687625862327968117803242496189228096547632166805981373303531410030018415249866732659888839143777544725766572300079370378905512184024077154408471781509312486424138202208960897302388363521079172649945503884480877307779593651979983013355209137212862409254644736096829174487736921327136425659444860661137946347766572879823931454163206326422427914889835785840202081715919875229414046606120055860502355304022468539430818575621050382712113127450568916738238366568978734392886454253589148001066943231702863461736744929877327363643704 (by decide +kernel)
+
+private theorem c268 : Certified [2918,2918,2880,2842,2284,2086,1738,1042,0] [3120,3120,3120,3120,2754,2754,2754,1572,1572] :=
+  parse_sound catalog_ok 1 9279 (by decide +kernel)
+
+private theorem c269 : Certified [2918,2918,2880,2842,2284,2086,1738,1572,0] [3120,3120,3120,3120,2754,2754,1894,1894,1894] :=
+  parse_sound catalog_ok 1 10191 (by decide +kernel)
+
+private theorem c270 : Certified [2918,2918,2880,2842,2284,2086,1894,1572,0] [3120,3120,3120,3120,2754,2398,2398,2398,1042] :=
+  parse_sound catalog_ok 1 11759 (by decide +kernel)
+
+private theorem c271 : Certified [2918,2918,2880,2842,2284,2086,1894,1572,1042] [3076,3076,3076,3076,2754,2398,2398,2398,2398] :=
+  parse_sound catalog_ok 22 120956327766736742259948365230937621593551694538128149177295393432212729527025140858809230839373286851997916111184787926924966744806875603871535793375876737295573007900362211407929072862216134999288085229071529558145906250373794203500016656139356589427751517838845200388034220986749749469593205238993921111408608768068982909330628648852120386256654971169121690323136143872817953152279222489390681703562879344582703341139725664710715637415431711518485695869517974687687872638058367000842120133491289384878906372367867451693829875500103776329840713500839033567448708900919455194379204186483357659410347005243829484037177935124318156362596997636899501497327101404392365959614674617362993085272871206149724114022679318073678415321167631082478765252368950701075485582489220566323690530915182844120974152211095828436041253869539679166152821540223334536874756659817808305416590963282020929650090052871895016363030773248906722219907508131285245448547255354040110110808332631235259842746980434072264471043668382246169912746084437789080351464925876141058963257410802012065796404392326421839339006829222603782541915889905160273451569195042011830972199418556079352596537410297255500076242512010510827028335779298224986299454213203917772446694358754480719817681888592378435683988317636024795737258564126360954994735721787151646739498162450415773978829455765163311722874170504817759592694049182021209170263027932598738253655390172813233071412247822090896852591252234946605711268876407243543124409911087542902760806614139072340574190217684909355024966320965969561169579212707076973055667970267209225407708919335803343691969934865290025886094496740266021721161540127404449472371913592192418281664268070279367032748425063072748569382786995667600608771717823212293172406505849118697335238189887272453981404204979884645583581510966658630131326549925711081618417570793000765229425453539929644470756528470111486257663160893346531061490339742499932000523228344213331031306345088020710411880859047965818262552268200046801193641978135701362985826426887672328852018831714379319343149322951539790366692548436190652339512645601478046126780660 (by decide +kernel)
+
+private theorem c272 : Certified [3076,2918,2880,2842,2284,2086,1894,1572,1042] [3120,3120,3120,3120,2754,2398,2086,2086,2086] :=
+  parse_sound catalog_ok 22 26860102146880355968458673866790899809508891688253758103194360822774385030732886941606072258212753525241886771800194882729521212739554950484112784052385189807586001603852613925460403763673959343407508549433863757439441626284546145264073946741478832685240893062125870696924860585501092547016632794641643388526484527007716169025766169977472606098856918576304481341260853306267828845109872890606141227734370132991968258036279201552813629063354948763524495783632292399342881244977736376501567661965266523516338954640111345793329103021805612361355373657743044790052326297066540549752420783937165386056024162008298467808103436174101234301664732054298815753839831330383535995617246082623381936382581310699186475724268337512121898264418258321282945889004871106984678881239233022415916310259821392206764279821102860822506122220714888961345397484278628873306481743602004662713573345010895428555576265413771648298604771746589102799970454289542268347587566956094340695654115713012469764471063066856880904792216516402538207368327269230810957955548089342744789346497484871129417959627979434800659950245873853590265399875486211367705389578535599878153177880925481906975315993497307041085255999157162491803043451694576851264787523492410283865124938725708184429218110014165495878362355023056371072638452310503420960627971097488665751833288991420394681599318039669444926129816432943112636358387180674974174232095135773926408572960142144186792565540291332108198885846048233490388713342010032660947027503637665764027473867022539605679681084864483326571292122633562659297545028903121097437131381280568831871506284666952600951448985813535309851813697588803473994075812358501948097646165152929346005728706452908550799965774204438323353292550416496557983230259330783839361680822851694663818704917277308239950559782036411578839329103378056236638163339083456061463239082873189256295082428866891407573288699760380111334778503029712050524381736872830759013304 (by decide +kernel)
+
+private theorem c273 : Certified [3076,2918,2880,2842,2284,2086,2086,1572,1042] [3120,3120,3120,3120,2526,2398,2398,2398,2398] :=
+  parse_sound catalog_ok 21 96558462042319262377156479055375223160662458530646203390397741411782001060767679921564427699830446696562001592292806781271785456683980208999902254777265326598253974747249988858200475708600338284297456125993813211570527710760011873727287132114684961884984635358075901587589907003663176258393736133468496368062034678518249431893328093877305823235406825774479826903035566286501581614865113744417569601357490658158492667908775279058978144739859734637003217664258561390802133053658153431687656765402008383754785010214750795824036066766920022463637057138569837445942417413518900957116489324328324368120137766797143594530645448129247071990675088036950632429362094361916113282600581225136962277063524096568351522353409363038630762680138895248703050160913184260483470857122203763712499595963627433375659919628644515737469566951925034976162592469710831445108868383387004594485900251918985323294484508101363365947730977056449212378322065668413308672518183236664755400196431731373481272841511330788664362930398443953141946861323999845897206128526566654271613993172609492098605898422441544476589554652692874993207059851966775618338000965526635852390378346323541740932041744867942160897898982289319502748439080879825677496441705118328104115105952203273832750916027972670951647423725788463715663757043265364627919422082846257748678518593261969470265645214071425526174311010642427965100890304642369969192708019418947855644633910782467287514769207583451584875477395043522641343842014749159849686404117236103514875017783627461827076492012504549798110123979957295685879202541343500570190290584685563253578914304513351533674985962270854916357876655030017116507820548202923320884408626698588081466533720515365690159309706583798436 (by decide +kernel)
+
+private theorem c274 : Certified [3076,2918,2880,2842,2526,2086,2086,1572,1042] [3120,3120,3120,3120,2754,2116,2116,2116,2116] :=
+  parse_sound catalog_ok 1 9023 (by decide +kernel)
+
+private theorem c275 : Certified [3076,2918,2880,2842,2526,2116,2086,1572,1042] [3120,3120,3120,3120,2754,2398,2398,2398,1262] :=
+  parse_sound catalog_ok 12 2153253244510862251994662382692540166047193729881066950672731224854761990006135929605035334243507006086049377694490605845217218414701748668007543395875575553231090592787855795282079081780979430268743013912364113867107362851691332227230101934712328342627539284877097026078972338164749366582477149100291388841793644853587288460996407820655500996361602188043269029180068 (by decide +kernel)
+
+private theorem c276 : Certified [3076,2918,2880,2842,2526,2116,2086,1572,1262] [3120,2998,2998,2998,2754,2398,2398,2398,2398] :=
+  parse_sound catalog_ok 14 3401061651684659908406653241655049786367137614880898916413061646865132694033272356982177280370121175190128800568674899468510235794475502684913575127276016417852715033895734187281798071033793823296929674374880591235580954544921951470690950178245710579379810604190857714610838762108246177305726179346776613178259452929946973147249802568191751519289913837210703747543328246392219420306705134834399264578103441812826096471876836910169154571726752934429973205353556520649861484434401718056685164720266922200598181337125932097437805153235304333485666733759971074142038 (by decide +kernel)
+
+private theorem c277 : Certified [3076,2998,2880,2842,2526,2116,2086,1572,1262] [3120,3120,3120,3120,2666,2398,2398,2398,2398] :=
+  parse_sound catalog_ok 16 1011369277378818336497139584037840116323704920751284044608743794306637643626073433515858796682880995665662316131619458902412036258135390549048635781156728849719872218755170569829332816926393008263891821149513801900901870341081507560886692113337036707439917326768106383649691027208579029458664582443774645573428876365149340958815400322290207245543544322600812441665797906066162002913038217789301083308120614402908742774583437563299282374151480359966209585277322148385895768695572627322630757491510711994631598471495005814720583816279240947847879187955669132043917578896712022687598809062555768610175676271027779118296064419005360660279800666874639534344334093332955399541343038912895170201943615484018671632820893379572444350771733088394955647478839110944881192808951530309640647944442339453994177983622664952123947090573177699851392746460149862782164783386473704677070261847791902038627536186490762603393060727756158810884111617992843600107527074351959532488383117260301383171760886192565124871733025737286143378636853133319571257375313716357156913442336560480030065300048700548065189849396899097434525654364363988539375886208375346917556585160344477136777315906002433965075093795859987607428229657378545271575526204523168155660302200856108646434343001601877562902569216334434228511421770046111875212383981654 (by decide +kernel)
+
+private theorem c278 : Certified [3076,2998,2880,2842,2666,2116,2086,1572,1262] [3120,3120,3120,3120,2754,2398,2398,2398,2398] :=
+  parse_sound catalog_ok 14 17649693309615751715611108369172260727717968800342025950316139774447276053778420150159470806760894417332550526346137954127832777403629443117140339629808248177704594962940770245734084891419603503650710586843133962402736320481157308277888683786209477694539733384148343155805067297023682396555278105811553974099267990284364494077491635626032999493254357802055263064952612889425123374567313490535101845890195945906082939554058790302560261969095296231703057705878703960319019296961520460555593021826644126088881155195190843991415932489714143903519468043714056493587171832852248394168421115727683399803838359893388088634653857004530120218347103107210057517764969637037670542134377058399013085301346330302925809277800313382885778007001176025297328924186208985618659302069281140254853038226200706641360944692870033995436819669346263114749952134747264126189622962120854921989509915069147664550548292412033078707182007806606744465914999789298301123817404956399466578864229930713056970245131096304192566595957503712465165893934142987527885143997740318108891018001240654348023423788953033248622063808062561577816351992645520402289349169734704805522648 (by decide +kernel)
+
+private theorem c279 : Certified [2918,2918,2880,2842,2398,2398,1894,1572,0] [3120,3120,3120,3120,2526,2526,2526,2526,2526] :=
+  parse_sound catalog_ok 16 396157598514173228948551211781764493455088128553623274374109775866076366108569304838417024967543305894492638342400932891831046455904189277804148322353377775021284554826390776708548011853162476339945281224673763455323553851550776545826491863636742700894873592734537408091854104030924491082048898811425167297662372813924798155807673940478235894002291350709578897367976795293757590232067337335799590102434409078664177240295111666971260315187570787811700114411103668454354479598399275365532944954317283957868615317860835154377307201221650535151678095291044 (by decide +kernel)
+
+private theorem c280 : Certified [2918,2918,2880,2842,2526,2398,1894,1572,0] [2998,2998,2998,2998,2754,2754,2754,2754,2754] :=
+  parse_sound catalog_ok 12 28578926615963620534616084655799316683104635371186099935556797007554766404994945424968478353162252121533808762789955301307699089579613816678496625769761011259120019589416596916701880414316789662786685426286 (by decide +kernel)
+
+private theorem c281 : Certified [2998,2918,2880,2842,2526,2398,1894,1572,0] [3096,3096,3096,3096,2754,2754,2754,2754,774] :=
+  parse_sound catalog_ok 7 3091252071367835275496903299555591688613279022698868588704174 (by decide +kernel)
+
+private theorem c282 : Certified [2998,2918,2880,2842,2526,2398,1894,1572,774] [3084,3084,3084,3084,2754,2754,2056,2056,2056] :=
+  parse_sound catalog_ok 15 288389697549285893869238545407605145528445930520611657535672731565983346566535990309118824770059663646125987603534322377735095026476200214653072173839676346841486415401626209839708875622378631918059718798397440806016170324344546995110292750274578299891498686751681658166657537608314540067956451885487718955157523881844692359445755341185353367161708334949711136383389373184548122023509866134088063425084310884815796886042420755092081778067607662 (by decide +kernel)
+
+private theorem c283 : Certified [2998,2918,2880,2842,2526,2398,2056,1572,774] [3084,3084,3084,3084,2754,2754,2754,2754,2754] :=
+  parse_sound catalog_ok 18 180200281881058703286915939963003472530251321855708044746101119060102927147866855061472768756656907707917481443163870165503040124618070029546656530134010550103731576448881673308114101251236128630370926856518709372892476268332617681621793795618139963939352404684714913190010098725754916048295235985371448142193452079903397166949733501421137841877756544537719572807115418717157512913761229450700324472079079674880340774131284647294567057587659557591064411859118578687367606585081681164436340007586558460654892411626449442063253769817006280716129297098119594682394734332238834524368181682575761583557948681250653648855878322488308803422597707485132106264623042568714192734783298535620307517352204995371886298884508897841972287513072860574791162657790095211210433394194998757426470476704061824706777479071322866340151676249000775007700170308774948160948909862266833903022624338178592401382146727932342264100658926956676847465644506295418806203484750605172450907918791828947275038911476302397548411534427804747949900833922164452830871232587670612411789731859493554277973294310499313563023247499941630892103868955697415517656204073861195756987192893038461588048928808834311972518293042865347466429747540510458051515133236074220743232008944411420203490214979780515121679200338757232798060489403787079900785514649946750621504730976368255376543366292180812797934274623520762645885732922207248559866369343643623318607937257245867827670421981464230193238578350424477546476219219806545805920353848061309594174817687136238777548293294243391848926210837027170372608304320236814010956678509293376504581463336832988348891508023216610517258632448799299783715716899916025423914518202775939284622761113225221352152531545013419547156692495676653369516297333584710523518579704121685634315773116501807253740513182261053313674635615185111924789399943125407091277064109452150532471117332952952482496884064912429813434255998190957507481850389656321177809114895727195877503679738068206346464413964995809933315129363659964369780704820920466910446576843079077062008895688622040531538741578536230729767772803643382119874 (by decide +kernel)
+
+private theorem c284 : Certified [3084,2918,2880,2842,2526,2398,1894,1572,774] [3096,3096,3096,3096,2754,2754,2754,2754,2754] :=
+  parse_sound catalog_ok 17 15804264012079593639650548811403661246500068415394243800212277099568605936664271753044174199959591451115594081709771161129718311033514861040641003440774664594562531278348433097513753289700644090504646355664236832458762472920015788082763676773358769592253736869664943299950984261807025635467737238966483745990839865589429024205280692891508632443881076261581479165321804049042961488371558677792231524159896441450507169077136725164797298049867709854505952933223865125868004795938957906205506901519979710115193455097476881340230409356377859992572407586906496103156326984534930208532297863371200688790186318876892818352133864835082346593550125097395684964434744615380144344346753661853100373049428100621758775810250632094058218159845972445612225867734663251863121106769316441173586959296220485152695152861599434732574498135287239746421185863681800904538072299057269791193462980460425903341211551010896803199304953388540449849659563061514236200123205957077679619792178451862104666481873284666877347099385202321944013781471719554760130 (by decide +kernel)
+
+private theorem c285 : Certified [3096,2918,2880,2842,2526,2398,1894,1572,0] [3120,3120,3120,3120,2608,2608,2608,2608,2608] :=
+  parse_sound catalog_ok 14 250472611231723472946773903772847454534498475953631640530306217925436164083469062710758115884395428781121685781096330557012301305639043905642277237906594923131888730156140173060813916390109364869683082386332168807136893588815463524532163071684227462699828010741253998182129977119360611182907693661628337242706663182382456647003363789792309975890944587397474 (by decide +kernel)
+
+private theorem c286 : Certified [3096,2918,2880,2842,2608,2398,1894,1572,0] [3120,3120,3120,3120,2754,2526,2526,2526,2526] :=
+  parse_sound catalog_ok 22 1022549264068911926428117399756159428937367627484101696246378532199994815768011489363885188345229484205285633995253838630129401291767852139398502839315011034770525741424793960334105112870574323595255677965119777635298188828935739546683465023808725501696850549134101412121486740184384439701024509418145230990246115923245084003345467138929584518434954370310671422441407042414499196042806297378413869626977327895677287513374361911887185440126050381341847400721978239949926421845445639898464282661326810125748153940585440585384876520249672861319516937176562454217570373300565487085638612096540387863533302621742282552089602111005593044318740974638079454144272755656147540298901039360358183589741793967919668418496354601355459267980100758014146560128044540696305318118509017027015716171140027377449474584008565999945727199269389251857307333422898288785803574710393953719767461536730667243271252973800688843080835305664022569079258659741759937965620695810707931555194596010361615994959813559890212992851123297023415560014040731551711774672744416742623800061048584630118095720606239427009668831379180546594542220509072854342478600736532248143213914072788433570637262395895845348671878140992149154978959757866895245816489027979045271785336778369882497596463695814836797510339451602099864873181273198097884936568806449539178402456057634064222575555433017887324026614243897927496746049951783167909725774612061868556903611624441178963664932404260291078635451129469703745509576883517078426717378258514423409566350304483342335924685000746234688950141845667400136087908862553022072783282833091193865299690775261644750418819052911392692393731378395676420438790553781833777014008199243962976468789386825295521361197974833698009370273436536113739741039690910461406685515174992823938014514860891605871900650738866307004363583149580479824622149148961726214291777047893291151767943808169202263775117359320424173622897837413039469492959713403144643795212867501118697869039816045914754045639288492644212116403370544310762871482292811943718127108995474542997121708952468584627631361499812 (by decide +kernel)
+
+private theorem c287 : Certified [3096,2918,2880,2842,2608,2526,1894,1572,0] [3120,3120,3120,3120,2754,2754,2754,2754,2754] :=
+  parse_sound catalog_ok 18 10896818060579835240000400680930820633449674483813947816281758381777112766027567023173089172680290249609572799880897996474053848717316473480315671936145668836304423224088798631026368515511283454305789041960662978554541044554581969684313976469270872284689264064393341129515290459820694457931633763579676425802224188385937916676937469353376071142371176328866460475971098972882711420390488333209660508844236267447316535624344149095174020424318204597621449826497274952408983491620452726952959491430079725863302072122208097787554469817877655598260685582582086918378353846346047121216655429007471889165782527215138961770377183604630150806597774352464815437246765886495025486254703570294577690227250281680932149146833086058095342978675687468261232857000394717140692071974602004227294955937979399476365124085056350985846311437353769358515130898814329974710470066326665924667452320526629314630828585847746678648927437272830293208843505033718885499811192494375140618584113706312550248348003272443251836759677250152795802666977970871641473846170427239344989165300106123068231806565939869922344907801285243651965096843123276423184135941376700044652428287177197922 (by decide +kernel)
+
+private theorem c288 : Certified [2918,2918,2880,2842,2754,2086,1738,1042,0] [3120,3120,3120,3120,3120,2608,2608,1564,1564] :=
+  parse_sound catalog_ok 1 10367 (by decide +kernel)
+
+private theorem c289 : Certified [2918,2918,2880,2842,2754,2086,1738,1564,0] [3120,3120,3120,3120,3120,2398,2398,2398,1042] :=
+  parse_sound catalog_ok 1 11759 (by decide +kernel)
+
+private theorem c290 : Certified [2918,2918,2880,2842,2754,2086,1738,1564,1042] [2998,2998,2998,2998,2998,2398,2398,2398,2398] :=
+  parse_sound catalog_ok 4 139894663658555100706041688 (by decide +kernel)
+
+private theorem c291 : Certified [2998,2918,2880,2842,2754,2086,1738,1564,1042] [3076,3076,3076,3076,3076,2398,2398,2398,2398] :=
+  parse_sound catalog_ok 16 436419558599951268919172357689069242003510110201571921093653575672636721646459009123202251625074450632678606374184893923073767883731133871694012140467851761209048776094498571842751756853897501788930341940158328279851355232580378837773854193053603312527710859709838457092782984131742404350457282836632524133682519092927024713451878915210501712046180939726123997193763098775694244376118229611997227799806531345108413096314277387137346088494296980829515315217828602507509124110462590 (by decide +kernel)
+
+private theorem c292 : Certified [3076,2918,2880,2842,2754,2086,1738,1564,1042] [3120,3120,3120,3120,3120,2398,1894,1894,1894] :=
+  parse_sound catalog_ok 8 131109530308037593727008394224425142263687189208935195676679455836448742622 (by decide +kernel)
+
+private theorem c293 : Certified [3076,2918,2880,2842,2754,2086,1894,1564,1042] [3120,2998,2998,2998,2998,2398,2398,2398,2398] :=
+  parse_sound catalog_ok 10 23338641966160246422430248854181946365750999447032445202608453430282427272279456961379799419960466807947451478500463730464460942695013555280794693746027265642302697302 (by decide +kernel)
+
+private theorem c294 : Certified [3076,2998,2880,2842,2754,2086,1894,1564,1042] [3120,3120,3120,3120,3120,2398,2086,2086,1498] :=
+  parse_sound catalog_ok 4 10487396314361248897260127820 (by decide +kernel)
+
+private theorem c295 : Certified [3076,2998,2880,2842,2754,2086,1894,1564,1498] [3120,3120,3120,3120,3120,2398,1966,1966,1966] :=
+  parse_sound catalog_ok 12 1945087124505669762425416718695771517597104962905124221508677888324639665162865952470634919515365110314944370446615214454332344710772030577434704238861989452739436554982912242502694892278081399348414739191913408060125936224943110204818232528128593122921820 (by decide +kernel)
+
+private theorem c296 : Certified [3076,2998,2880,2842,2754,2086,1966,1564,1498] [3120,3120,3120,3120,3120,2398,2086,2086,2086] :=
+  parse_sound catalog_ok 18 4016239611662794074240942823118054990565943289093504695408494311467645055499073791937919271224063782496380843893368815520957557794845214646350555384120973746299638644480598199325032941425381255875886438107865582416603580455047797312329365911705021480733742585599038426369264384743042468871267045632415861493162099356126639965870815253067664222857761576564003573376659257944148236857781989537779268024213600440219261682731534607796610602008439156214407552213070615617575241438197958001303743067521059815422064865970471907049478357565219502547006160897773518725951109293883289558492666848830840928860459525816410497885687090473288725526728238692024570690659007008591814189380260016049097202863264166990365914292834262166256655701893919372088725348803641084561696626328332781125927391133338350263048636248919493717532151245553643126645112877483796110830818680267358719700193287279247438511491420568697533516846018964867174385816399979512771652262238963905186591768336435780136391866177759933709686817181800731381568131225874881693449244623625747175087213142476495633260026581375337641716894510773273721309799959459686478386205698541841230556612381327929223930373786822566840942213881726059794761557257310316919986604321632088300805981118431869378748470725777864856031307358804655106106120662259911242408358700514177506766679968442791051519987868967776186887713791922377029867678107265990170107002170838959834500045965179075688723162119357619885227715032947584246714421932941124727012222579529406138498636276367759182414602429772126533270652322246097871277051107910387720114601022173270732546951339108578642063323093054921243022009283607830284971265810095084358931468978137725140292779590886785734484139823500868044569280884536278503329612924378652921968187984465984164031446190998579889104511167646187326676232284379099209349508988500053134005433744894797838094953788167373318540048319009216218161154267773672684280674756541866744839826630139114541980278558643352845996075665472188419069470559714186639405355340844796363981241633059545617906361041320906746335190134653195046995141107988773244858842799206974663157497453648 (by decide +kernel)
+
+private theorem c297 : Certified [3076,2998,2880,2842,2754,2086,2086,1564,1042] [3120,3120,3120,3120,3120,2398,2398,2398,2398] :=
+  parse_sound catalog_ok 17 109077753191720691178320752601031770471539568453952015284083247294362887066919729502157783413815057244058897222566464657825900407304169189784295220760844421018542214461578345771538614803182111854603171814097445133593024862170860056583875219056901715954783521386126942676010322744269620766124970998832203351803725742241085048167848967679441039992939404320311433716871465293527536844388416906542875169934969503180501385578461568388037700595736557885094378542491503469013810558418779007551374459833369036188324017540396083060984362195479654516910435185556167258559305311789769191373784178490446040306151753461557046685162811316653877135347488330398986421175043567507595516916309680050476647293667435401031564361654198703089581735032143602422173651710119631807723483251912984419477958533988322430571253687617088665788379863239305975418624778890142784957166370308586642815721754258049111453681050414588167146001172672621252045226725855628493186049649579922324376902526346009613385453682002825973522308038539180083808843714140734887551124133095471005171756481573015134647878669249930810933890601429058691857297187214252305875464570695923647738021078892060441959883037726150854162806768720744746239820463370693742 (by decide +kernel)
+
+private theorem c298 : Certified [2918,2918,2880,2842,2754,2398,1738,1564,0] [2998,2998,2998,2998,2998,2608,2608,2608,2608] :=
+  parse_sound catalog_ok 6 142481449092050667596696509600565054892676859785712 (by decide +kernel)
+
+private theorem c299 : Certified [2998,2918,2880,2842,2754,2398,1738,1564,0] [3096,3096,3096,3096,3096,2608,2608,2608,2608] :=
+  parse_sound catalog_ok 18 18118148063257655335273904090296193384561893772466090194305988571760182361015595475045285028800542518853283524262708216892675618148312405912159238949749222329245068513367257040584296275829774477200451493027729322648414095126578492302553466485109224697182948584586944033874920012468101332193687879089170114936342740152507581324942018953623194010932406433870030187492417904044691253415392637925832412344920447506157484124157791402662797058853794133127435766238619263825909543914921085772747502702558850953307616724358168039479233399397896320748505800993942938978570588543432983235421962691107545172960220844343381234818110455399213807264528866513372201529080477148718990284251937286610635261352793333762039101380326130460745258611638050938841760209432023577111082991140587590978032344590233179298259909812401252923413389142708569250232043949157056279589072145814617106619224004444368870687055934062374254254362953145635800441959668404347071256620551539122648385363380205286103181495966340016565325040797779980088342861562737674370340523245121674009252461849570735867236055878 (by decide +kernel)
+
+private theorem c300 : Certified [3096,2918,2880,2842,2754,2398,1738,1564,0] [3120,3120,3120,3120,3120,2608,2608,2608,2608] :=
+  parse_sound catalog_ok 20 990008889728028973753597219190910604864490443829057040316612344529102375528463110133164371048252424436538149543958558343310954521954137524677115721447182651111126041784883326697488927369556266445379608844073085556944906739086686886352474587082036469847622773985430140918184738057191439783950072345835369603861951084408869271230027107521004034510342512335507893020996961934956166882659649580201840394426687312212364806239573656358990008532259889972965513494612067517557629842001812029077663714864069083127791246299954246771518684656948723529497760673771763826779383862602648832523737806886721102039548340871722922494706842904424341597642086577610118329583090038947538748222513388697444910085595287354254657177136407500709645396492836646432702483468032477610179771511230723784704947933226400963800748769142152205850395428619295807030415858320316463246396369346187689021045816963225420224150363254003595552419363797110007943810092441190663953074281822288797009084976534675485269727093228016995222873296240918283412131513269692105779548524457329598546799987034304090807534349976901698737314235558163216870453322899396806690966890308707429981339598326763454272644600719994077251754161778840205393062323102687433511617189760763665509007998850877487091644598191793616321337136188830305127316305252847982702555979998218271481625219304123149419143211063291707447902077766772663632484978914978470813735773801510914024048028363494552968917662890242108613377592499655107614952539862939479344929971705551468741525932374892874082 (by decide +kernel)
+
+private theorem c301 : Certified [2918,2918,2880,2842,2754,2608,1738,1042,0] [3084,3084,3084,3084,3084,3084,3084,3084,3084] :=
+  parse_sound catalog_ok 20 20676208034693816467225791381316658042720502389864474841967119958827379292577678143405318301273877699894853967124720020932502531918109014770452518659607607967222720048358139077624512957804581002342205751973387127408545838829054697502563880866634952758996426144854245413332177567954301948876181587712489594279987934751353336045376039980521915832299850912487261375480910631070215888190515179354272453169965220037782859224895261292848717060362054747655727679949657218331225450976026324557192760781680132209967648188609202733635367825640927118609869220889037469280354264370149918061429002122575507251660587972944199693148289918668813620133530245360284812145152060671001353931641923753019120226079490966744042559779409516302895879840504922148888355559575673063257556662904033873030155870084406088522361924138279239357045796804458598848861675818970862120266332586916131021322323614897808900537505649996937229210971643550723338961354735211052719476725849861678390511842349745591225185799580573299016711815603626565155142681075075495962752162947893182880623470308530744464042887559975450286174530811427077664650954482235024101389128478823348665052110031827539863768269698789250635065291799273786775717955569686403480835167089342515807119672191434307875581532756486268958205253741932241553152308635211606714597108090332965152339996334080724596839657048507845497567499175695083311685957021927699512939602377436102173533809275014168315016706185652106963089686687661072664299533488516139256908932346698069540136711592839045674469244176449708033693573783391551383788039959254701695434808237792138998337592 (by decide +kernel)
+
+private theorem c302 : Certified [3084,2918,2880,2842,2754,2608,1738,1042,0] [3120,3120,3120,3120,3120,3120,3120,3120,3120] :=
+  parse_sound catalog_ok 20 4563502590895172893208536689732929205281898551730336403941786252952529368621069891054881504927419987907870449503353709275371979294368035189151637609484696440531155330194231826642976019051569735391713784290081458409090597429138558251245451270009742111118688164947913961086823293928626020769800594997938875131589237069422469160446357679593225288957795225247890594718363064799431068360170791029667861307889752199226284147832014538569072543116564432257449927476406583446037461746000718384152903151460362915348419711199453687746398677207282712503287547402023167454292593724549809039168428479813692352400419943477008178814853476302223066740736611102402501202810675950597900065643193536240080704447770783945605626081578943484950245141238681683903473401883315945895724001340074268482988814037494362008045950709902136521851834437639807279277997808481385434458559460395197729364948807290007668260836335947081260834114708569892546137376007441376826692682960810994842833103181120183917944484953946721285910256099535347789127451950538332018025253183746153287328408328791736163272658016491069604252857382231173264554136090022094754351745868908216918334784694103064598940112097752858995953418038315126119372320707209962624676065818877710274683547390089943732992999472698836650363274 (by decide +kernel)
+
+private theorem tree_pass : Certified startLo startHi :=
+  (divideBox 1 2608 c0
+  (divideBox 2 2526 c1
+  (divideBox 3 2434 c2
+  (divideBox 4 2284 c3
+  (divideBox 5 2086 c4
+  (divideBox 6 1738 c5
+  (divideBox 7 1042 c6
+  (divideBox 1 2918 (divideBox 7 1620 c7
+  (divideBox 6 1944 c8
+  (divideBox 2 2666 c9
+  (divideBox 3 2608 (divideBox 8 1564 c10
+  (divideBox 5 2264 c11
+  (divideBox 0 3054 c12
+  (divideBox 6 2132 c13
+  (divideBox 7 1846 c14
+  (divideBox 4 2360 c15
+  (divideBox 7 2086 c16
+  (divideBox 1 2768 c17
+  (divideBox 5 2352 c18
+  c19)))))))))
+  (divideBox 4 2526 (divideBox 8 1262 c20
+  (divideBox 7 1894 c21
+  (divideBox 6 2086 c22
+  (divideBox 4 2398 c23
+  (divideBox 1 2822 c24
+  (divideBox 5 2180 c25
+  (divideBox 5 2340 c26
+  (divideBox 0 3000 c27
+  c28))))))))
+  (divideBox 5 2434 (divideBox 8 1042 c29
+  (divideBox 5 2180 c30
+  (divideBox 7 1738 c31
+  (divideBox 1 2790 c32
+  (divideBox 6 2142 (divideBox 8 1714 c33
+  c34)
+  (divideBox 5 2340 c35
+  (divideBox 0 3000 (divideBox 8 1500 c36
+  (divideBox 7 2000 c37
+  (divideBox 5 2398 c38
+  (divideBox 0 2926 c39
+  (divideBox 0 2998 c40
+  c41)))))
+  (divideBox 3 2856 (divideBox 8 1468 c42
+  (divideBox 1 2878 c43
+  (divideBox 7 1958 c44
+  (divideBox 2 2768 c45
+  (divideBox 1 2896 c46
+  c47)))))
+  c48))))))))
+  (divideBox 1 2790 c49
+  (divideBox 2 2822 (divideBox 6 2116 c50
+  (divideBox 8 630 c51
+  (divideBox 7 1764 c52
+  (divideBox 6 2284 (divideBox 8 1170 c53
+  (divideBox 2 2800 (divideBox 4 2768 c54
+  c55)
+  (divideBox 0 2958 c56
+  (divideBox 7 1882 c57
+  (divideBox 1 2856 c58
+  c59)))))
+  (divideBox 3 2666 c60
+  (divideBox 0 3000 (divideBox 4 2666 c61
+  (divideBox 5 2500 c62
+  (divideBox 8 1000 c63
+  (divideBox 2 2726 c64
+  c65))))
+  (divideBox 2 2768 c66
+  (divideBox 1 2856 c67
+  c68))))))))
+  (divideBox 0 2998 c69
+  (divideBox 6 2340 (divideBox 3 2908 (divideBox 8 1170 c70
+  (divideBox 7 1756 c71
+  (divideBox 3 2782 (divideBox 6 2086 c72
+  (divideBox 3 2716 c73
+  (divideBox 1 2880 c74
+  c75)))
+  (divideBox 6 1966 c76
+  (divideBox 5 2570 c77
+  c78)))))
+  c79)
+  (divideBox 5 2608 (divideBox 8 520 c80
+  (divideBox 1 2856 c81
+  c82))
+  c83)))))))))))
+  (divideBox 2 2880 (divideBox 7 1600 c84
+  (divideBox 6 1944 c85
+  (divideBox 2 2666 c86
+  (divideBox 3 2666 (divideBox 8 1066 c87
+  (divideBox 5 2264 c88
+  (divideBox 6 2132 c89
+  (divideBox 7 1810 c90
+  (divideBox 4 2360 c91
+  (divideBox 0 3110 (divideBox 8 1332 c92
+  (divideBox 0 3042 c93
+  (divideBox 6 2222 c94
+  (divideBox 3 2526 c95
+  (divideBox 6 2482 (divideBox 8 1776 c96
+  c97)
+  c98)))))
+  (divideBox 7 2056 c99
+  (divideBox 3 2526 c100
+  (divideBox 5 2398 c101
+  c102)))))))))
+  (divideBox 4 2526 (divideBox 8 1262 c103
+  (divideBox 7 1894 c104
+  (divideBox 6 2086 c105
+  (divideBox 5 2180 c106
+  (divideBox 4 2398 c107
+  (divideBox 0 3062 (divideBox 8 1530 c108
+  (divideBox 0 2998 c109
+  (divideBox 7 2042 c110
+  (divideBox 0 3046 c111
+  (divideBox 5 2222 c112
+  (divideBox 4 2460 c113
+  (divideBox 6 2222 c114
+  c115)))))))
+  (divideBox 7 2086 (divideBox 8 1564 c116
+  (divideBox 4 2434 c117
+  (divideBox 2 2768 c118
+  (divideBox 8 1684 c119
+  (divideBox 5 2222 c120
+  (divideBox 4 2482 c121
+  (divideBox 1 2946 c122
+  (divideBox 2 2822 c123
+  c124))))))))
+  (divideBox 2 2846 (divideBox 5 2398 c125
+  c126)
+  c127))))))))
+  (divideBox 5 2434 (divideBox 8 1042 c128
+  (divideBox 5 2180 c129
+  (divideBox 2 2822 (divideBox 6 2116 c130
+  (divideBox 7 1764 c131
+  (divideBox 5 2284 c132
+  (divideBox 8 1498 c133
+  (divideBox 0 3000 c134
+  (divideBox 4 2742 (divideBox 7 1998 c135
+  (divideBox 2 2768 c136
+  c137))
+  c138))))))
+  (divideBox 0 3076 (divideBox 7 1846 c139
+  (divideBox 8 1230 c140
+  (divideBox 5 2322 c141
+  (divideBox 0 2998 c142
+  (divideBox 0 3062 (divideBox 6 2042 c143
+  (divideBox 7 2042 (divideBox 8 1530 c144
+  (divideBox 4 2552 c145
+  (divideBox 0 3054 c146
+  c147)))
+  c148))
+  c149)))))
+  (divideBox 7 1684 c150
+  (divideBox 2 2878 (divideBox 8 1440 c151
+  (divideBox 6 1998 c152
+  (divideBox 5 2284 (divideBox 7 1920 c153
+  (divideBox 2 2856 c154
+  c155))
+  (divideBox 3 2782 (divideBox 6 2086 c156
+  (divideBox 7 1920 c157
+  c158))
+  c159))))
+  (divideBox 5 2264 c160
+  (divideBox 3 2782 c161
+  c162))))))))
+  (divideBox 2 2822 (divideBox 6 2116 c163
+  (divideBox 6 2284 (divideBox 8 1142 c164
+  (divideBox 7 1714 c165
+  (divideBox 7 1882 c166
+  (divideBox 2 2726 c167
+  (divideBox 4 2666 c168
+  c169)))))
+  (divideBox 4 2666 (divideBox 8 704 c170
+  (divideBox 7 1764 c171
+  (divideBox 0 3000 c172
+  c173)))
+  c174)))
+  (divideBox 0 2998 c175
+  (divideBox 6 2210 (divideBox 8 630 c176
+  (divideBox 3 2782 (divideBox 6 2086 c177
+  (divideBox 8 1116 c178
+  (divideBox 0 3110 c179
+  c180)))
+  (divideBox 2 2856 (divideBox 8 1142 c181
+  (divideBox 7 1714 c182
+  (divideBox 0 3110 (divideBox 4 2666 c183
+  (divideBox 7 1846 c184
+  c185))
+  c186)))
+  (divideBox 4 2666 c187
+  (divideBox 6 2086 c188
+  c189)))))
+  (divideBox 5 2608 (divideBox 8 520 c190
+  (divideBox 7 1684 c191
+  (divideBox 3 2726 c192
+  (divideBox 4 2608 c193
+  (divideBox 0 3062 c194
+  c195)))))
+  c196))))))))))
+  (divideBox 3 2842 (divideBox 7 1578 c197
+  (divideBox 6 1894 c198
+  (divideBox 3 2666 (divideBox 8 1042 c199
+  (divideBox 6 2132 c200
+  (divideBox 7 1810 c201
+  (divideBox 5 2264 c202
+  (divideBox 0 3110 (divideBox 8 1332 c203
+  (divideBox 4 2360 c204
+  (divideBox 0 3042 c205
+  c206)))
+  c207)))))
+  (divideBox 4 2570 (divideBox 8 1042 c208
+  (divideBox 6 2086 c209
+  (divideBox 7 1894 (divideBox 4 2526 c210
+  (divideBox 0 3000 c211
+  (divideBox 6 2398 (divideBox 8 1564 c212
+  (divideBox 6 2264 c213
+  c214))
+  c215)))
+  (divideBox 0 2998 c216
+  (divideBox 4 2400 (divideBox 8 1600 c217
+  (divideBox 4 2340 c218
+  (divideBox 0 3096 c219
+  c220)))
+  (divideBox 5 2142 c221
+  (divideBox 7 2086 (divideBox 8 1564 c222
+  (divideBox 0 3046 c223
+  (divideBox 4 2434 c224
+  (divideBox 5 2264 c225
+  (divideBox 1 2998 c226
+  (divideBox 0 3110 (divideBox 6 2180 c227
+  c228)
+  c229))))))
+  (divideBox 0 3096 c230
+  c231))))))))
+  (divideBox 5 2398 (divideBox 8 1042 c232
+  (divideBox 0 3076 (divideBox 7 1846 c233
+  (divideBox 5 2180 c234
+  (divideBox 0 2998 c235
+  (divideBox 6 1998 c236
+  (divideBox 5 2322 c237
+  c238)))))
+  (divideBox 5 2142 c239
+  (divideBox 6 2086 (divideBox 8 1564 c240
+  (divideBox 3 2782 c241
+  (divideBox 2 3110 (divideBox 6 1998 c242
+  (divideBox 0 3110 c243
+  c244))
+  c245)))
+  (divideBox 5 2340 (divideBox 7 1966 c246
+  c247)
+  c248)))))
+  (divideBox 6 2086 (divideBox 3 2782 c249
+  (divideBox 8 1042 c250
+  (divideBox 0 2998 c251
+  (divideBox 4 2608 c252
+  (divideBox 0 3084 c253
+  (divideBox 3 2800 c254
+  c255))))))
+  (divideBox 0 2998 c256
+  (divideBox 4 2666 (divideBox 8 532 c257
+  (divideBox 0 3110 c258
+  c259))
+  (divideBox 0 3096 (divideBox 6 2322 (divideBox 8 774 c260
+  (divideBox 0 3076 (divideBox 7 1846 c261
+  c262)
+  c263))
+  c264)
+  (divideBox 3 2742 c265
+  (divideBox 5 2526 c266
+  c267)))))))))))
+  (divideBox 4 2754 (divideBox 7 1572 c268
+  (divideBox 6 1894 c269
+  (divideBox 5 2398 (divideBox 8 1042 c270
+  (divideBox 0 3076 c271
+  (divideBox 6 2086 c272
+  (divideBox 4 2526 c273
+  (divideBox 5 2116 c274
+  (divideBox 8 1262 c275
+  (divideBox 1 2998 c276
+  (divideBox 4 2666 c277
+  c278))))))))
+  (divideBox 4 2526 c279
+  (divideBox 0 2998 c280
+  (divideBox 0 3096 (divideBox 8 774 c281
+  (divideBox 0 3084 (divideBox 6 2056 c282
+  c283)
+  c284))
+  (divideBox 4 2608 c285
+  (divideBox 5 2526 c286
+  c287))))))))
+  (divideBox 5 2608 (divideBox 7 1564 c288
+  (divideBox 5 2398 (divideBox 8 1042 c289
+  (divideBox 0 2998 c290
+  (divideBox 0 3076 c291
+  (divideBox 6 1894 c292
+  (divideBox 1 2998 c293
+  (divideBox 6 2086 (divideBox 8 1498 c294
+  (divideBox 6 1966 c295
+  c296))
+  c297))))))
+  (divideBox 0 2998 c298
+  (divideBox 0 3096 c299
+  c300))))
+  (divideBox 0 3084 c301
+  c302)))))))))))))
+
+theorem solution :
+    Covered (fun r : List ℚ => (r.map fun x => 1 / x).sum ≤ ((13 : ℕ) : ℚ) / ((15 : ℕ) : ℚ) + (r.map fun x => 1 / x).getD 1 0 / 2 → RatSchedulable r)
+    ⟨9, 13, 15, true⟩
+    [(⟨3, 25, true⟩, ⟨13, 100, false⟩), (⟨0, 1, true⟩, ⟨1, 5, false⟩), (⟨0, 1, true⟩, ⟨1, 5, false⟩), (⟨0, 1, true⟩, ⟨1, 5, false⟩), (⟨0, 1, true⟩, ⟨1, 5, false⟩), (⟨0, 1, true⟩, ⟨1, 5, false⟩), (⟨0, 1, true⟩, ⟨1, 5, false⟩), (⟨0, 1, true⟩, ⟨1, 5, false⟩), (⟨0, 1, true⟩, ⟨1, 5, false⟩)] := finish tree_pass

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_d5.Thm_PositivityTheory_Exh_pr_app
 -- name    : PositivityTheory.Exh.pr_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:43:00.168827+00:00
 -- url     : https://prove2.me/theorems/a2d52210-cadc-586f-acdf-84194b575680

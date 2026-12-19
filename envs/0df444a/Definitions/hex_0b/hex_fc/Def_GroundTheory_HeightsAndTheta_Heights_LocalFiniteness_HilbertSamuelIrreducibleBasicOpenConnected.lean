@@ -1,0 +1,51 @@
+-- Prove2me | Definitions.hex_0b.hex_fc.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_HilbertSamuelIrreducibleBasicOpenConnected
+-- name    : GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_HilbertSamuelIrreducibleBasicOpenConnected
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-12-19T01:49:04.934504+00:00
+-- url     : https://prove2.me/theorems/0bfc7b9f-d2e2-5f6b-b036-c1c6480b2be7
+-- title:
+--   Hilbert Samuel Irreducible Basic Open Connected
+-- statement:
+--   Definitions and structural lemmas for Hilbert Samuel Irreducible Basic Open Connected, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/LocalFiniteness/HilbertSamuelIrreducibleBasicOpenConnected.lean
+
+import Definitions.hex_67.hex_9c.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_HilbertSamuelGrowthOffHypersurfacePolynomial
+import Definitions.hex_a4.hex_7b.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_FieldNumbersLocalIntegralClosureFinite
+import Definitions.hex_78.hex_fa.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_HilbertSamuelUnbranchedPartConnected
+import Definitions.hex_cd.hex_3d.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_PHeightRecR
+import Definitions.hex_90.hex_8e.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_POrbitDivVertical
+import Definitions.hex_5b.hex_60.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_Assembly
+import Definitions.hex_ae.hex_f7.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCutOffTube
+import Definitions.hex_b5.hex_e0.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PConeLocalLength
+import Definitions.hex_df.hex_d5.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PDegZeroLocFrac
+import Definitions.hex_7a.hex_8e.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PFibreFinite
+import Definitions.hex_0e.hex_b2.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PLocalizedQuotientLength
+import Definitions.hex_de.hex_c9.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PSemilocalFiniteRank
+import Definitions.hex_e5.hex_b4.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase
+import Definitions.hex_c2.hex_59.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_IrreducibleConnected_PIrreducibleBasicOpenConnected
+import Definitions.hex_1f.hex_ed.Def_GroundTheory_HeightsAndTheta_Heights_IntegralModels_PSpreadStep
+import Definitions.hex_55.hex_cd.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_AssemblyBundles
+import Definitions.hex_8a.hex_09.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_ZeroLeDivCycle
+import Theorems.hex_5f.hex_8b.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_ConeLocalLength_proof_35f32fadaed3
+import Theorems.hex_4a.hex_b9.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_DegZeroLocFrac_proof_52da8c49b8a4
+import Theorems.hex_52.hex_7e.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_FibreFinite_proof_e5ac3cafe5ef
+import Theorems.hex_3f.hex_b9.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_LocalizedQuotientLength_proof_b6d8f9da3bbc
+import Theorems.hex_45.hex_65.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_SemilocalFiniteRank_proof_9f2f42e18824
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+theorem GroundTheory.Heights₂.Heights.AutoClose.FieldNumbers_ConeLocalLength.{u} : GroundTheory.Heights₂.Heights.FieldNumbers.ConeLocalLength.Statement.{u} :=
+  @GroundTheory.Heights₂.Heights.FieldNumbers.ConeLocalLength.proof.{u} GroundTheory.Heights₂.Heights.FieldNumbers.LocalizedQuotientLength.proof GroundTheory.Heights₂.Heights.AutoClose.FieldNumbers_ConeLocalFlat
+theorem GroundTheory.Heights₂.Heights.AutoClose.FieldNumbers_SemilocalFiniteRank.{u} : GroundTheory.Heights₂.Heights.FieldNumbers.SemilocalFiniteRank.Statement.{u} :=
+  @GroundTheory.Heights₂.Heights.FieldNumbers.SemilocalFiniteRank.proof.{u} GroundTheory.Heights₂.Heights.FieldNumbers.FibreFinite.proof GroundTheory.Heights₂.Heights.AutoClose.FieldNumbers_SemilocalFinite GroundTheory.Heights₂.Heights.FieldNumbers.DegZeroLocFrac.proof
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a1.Thm_GlobalTheory_CompanionTheory_FineProd_jmL_prodIrr
 -- name    : GlobalTheory.CompanionTheory.FineProd.jmL_prodIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:15:41.968758+00:00
 -- url     : https://prove2.me/theorems/63a1f9bd-67a1-57f1-8650-e3f8a98238ea

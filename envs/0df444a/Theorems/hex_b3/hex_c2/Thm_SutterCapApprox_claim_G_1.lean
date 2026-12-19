@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c2.Thm_SutterCapApprox_claim_G_1
 -- name    : SutterCapApprox.claim_G_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:38:04.691105+00:00
 -- url     : https://prove2.me/theorems/b3c2244a-69b1-53f3-b5ce-439f0c2bcb70

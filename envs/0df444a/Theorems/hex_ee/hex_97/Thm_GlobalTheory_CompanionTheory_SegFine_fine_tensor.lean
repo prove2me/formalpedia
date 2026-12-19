@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_97.Thm_GlobalTheory_CompanionTheory_SegFine_fine_tensor
 -- name    : GlobalTheory.CompanionTheory.SegFine.fine_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:32:53.02997+00:00
 -- url     : https://prove2.me/theorems/ee979520-ffb5-5bcd-a3e1-97fdd5adc87d

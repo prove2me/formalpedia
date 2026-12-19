@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e0.Thm_GlobalTheory_T_reverse_ordered_product_has_socle
 -- name    : GlobalTheory.T.reverse_ordered_product_has_socle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:32:13.87298+00:00
 -- url     : https://prove2.me/theorems/7be09119-24d3-552c-af77-39ec81f984c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_a2.Thm_GlobalTheory_CompanionTheory_SegZRep_fineJacZ_step
 -- name    : GlobalTheory.CompanionTheory.SegZRep.fineJacZ_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:34:41.128478+00:00
 -- url     : https://prove2.me/theorems/2ca2c7fc-25a6-5e4b-9c87-ef4a99dd6311

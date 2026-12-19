@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_6a.Thm_GlobalTheory_T_galoisRep_descends_at_real_places
 -- name    : GlobalTheory.T.galoisRep_descends_at_real_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:18:00.494485+00:00
 -- url     : https://prove2.me/theorems/286aa7a6-800e-5bb1-893b-a0e3e3cbc891

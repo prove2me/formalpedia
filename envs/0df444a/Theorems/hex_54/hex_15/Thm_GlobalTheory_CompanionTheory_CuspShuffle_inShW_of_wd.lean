@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_15.Thm_GlobalTheory_CompanionTheory_CuspShuffle_inShW_of_wd
 -- name    : GlobalTheory.CompanionTheory.CuspShuffle.inShW_of_wd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:35.240701+00:00
 -- url     : https://prove2.me/theorems/541500d0-483c-526b-9696-00b1188a9272

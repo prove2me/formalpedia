@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_11.Thm_GroundTheory_PAdicHodge_ACris_exists_phiB_eq_of_galB_sub_eq
 -- name    : GroundTheory.PAdicHodge.ACris.exists_phiB_eq_of_galB_sub_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:09:18.203572+00:00
 -- url     : https://prove2.me/theorems/d8115e3f-b7c5-524e-95a5-336809f8dd4e

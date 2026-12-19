@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_9e.Thm_AsymptoticSpectra_lemma9_10_explicit_point
 -- name    : AsymptoticSpectra.lemma9_10_explicit_point
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-17T18:25:51.782676+00:00
 -- url     : https://prove2.me/theorems/7b9ecac8-a9c4-50a3-96d3-25e8a5d1ff7d

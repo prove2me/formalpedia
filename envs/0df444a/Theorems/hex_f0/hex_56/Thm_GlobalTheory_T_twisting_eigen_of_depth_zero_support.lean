@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_56.Thm_GlobalTheory_T_twisting_eigen_of_depth_zero_support
 -- name    : GlobalTheory.T.twisting_eigen_of_depth_zero_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T15:44:10.008371+00:00
 -- url     : https://prove2.me/theorems/f056a4f6-4e48-510a-9dd2-57e754df5053

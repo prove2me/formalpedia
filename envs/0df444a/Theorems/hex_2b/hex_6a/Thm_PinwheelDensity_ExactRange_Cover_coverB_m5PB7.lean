@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_6a.Thm_PinwheelDensity_ExactRange_Cover_coverB_m5PB7
 -- name    : PinwheelDensity.ExactRange.Cover.coverB_m5PB7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-28T21:43:17.062524+00:00
 -- url     : https://prove2.me/theorems/2b6a2b73-9045-5b11-813c-1433128e047b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_4a.Thm_GlobalTheory_T_nonGalois_downLift_nonvanishing
 -- name    : GlobalTheory.T.nonGalois_downLift_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:13:50.661661+00:00
 -- url     : https://prove2.me/theorems/dc4ab076-3ef6-5e54-a405-32db28af84e3

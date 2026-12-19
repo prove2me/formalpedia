@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_dd.Thm_GlobalTheory_FormDict_RecTLaws_recSpeh_recT
 -- name    : GlobalTheory.FormDict.RecTLaws.recSpeh_recT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:31:21.687158+00:00
 -- url     : https://prove2.me/theorems/37ddeae3-df8b-56b2-a0df-2e6bd41907fe

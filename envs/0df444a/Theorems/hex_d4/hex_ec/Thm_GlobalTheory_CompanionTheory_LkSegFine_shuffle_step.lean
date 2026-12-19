@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ec.Thm_GlobalTheory_CompanionTheory_LkSegFine_shuffle_step
 -- name    : GlobalTheory.CompanionTheory.LkSegFine.shuffle_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:20:42.955845+00:00
 -- url     : https://prove2.me/theorems/d4eca217-84bc-5509-8520-0c8318ae2dff

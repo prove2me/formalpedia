@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for MultidimBFM.theorem_5_11_v3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-19T00:08:52.065432+00:00
 -- url     : https://prove2.me/submissions/8d41cad0-4414-4243-8851-487baebabe6f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_2e.hex_d0.Def_CompDesignBFM_IsXOS

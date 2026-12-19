@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a8.Thm_GlobalTheory_T_prv_twenty_five_of_blochKato_tateDuality_eulerChar
 -- name    : GlobalTheory.T.prv_twenty_five_of_blochKato_tateDuality_eulerChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:09:41.495913+00:00
 -- url     : https://prove2.me/theorems/78a84efb-ba81-59f1-8075-19187ac1d699

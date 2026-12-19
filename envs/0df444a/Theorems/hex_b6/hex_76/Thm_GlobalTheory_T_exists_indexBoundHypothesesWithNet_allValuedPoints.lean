@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_76.Thm_GlobalTheory_T_exists_indexBoundHypothesesWithNet_allValuedPoints
 -- name    : GlobalTheory.T.exists_indexBoundHypothesesWithNet_allValuedPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:34:35.980439+00:00
 -- url     : https://prove2.me/theorems/b6761255-3076-523f-b1d8-e54c197cf135

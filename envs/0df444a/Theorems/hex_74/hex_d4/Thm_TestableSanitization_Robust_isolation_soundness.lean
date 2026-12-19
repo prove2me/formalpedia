@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_d4.Thm_TestableSanitization_Robust_isolation_soundness
 -- name    : TestableSanitization.Robust.isolation_soundness
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:53:39.944484+00:00
 -- url     : https://prove2.me/theorems/74d44fc6-d864-41d2-a19c-06d973103c31

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_8f.Thm_CompanionTheory_Exh_standardCosocle_of
 -- name    : CompanionTheory.Exh.standardCosocle_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:56:34.397478+00:00
 -- url     : https://prove2.me/theorems/3f8f8e31-b1d8-58b9-87b2-df97917c8b0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_40.Thm_DeliberationMatching_theorem_4_1
 -- name    : DeliberationMatching.theorem_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:31:53.794042+00:00
 -- url     : https://prove2.me/theorems/6c40f7e5-4223-5540-bdda-99d5fcc51ff8

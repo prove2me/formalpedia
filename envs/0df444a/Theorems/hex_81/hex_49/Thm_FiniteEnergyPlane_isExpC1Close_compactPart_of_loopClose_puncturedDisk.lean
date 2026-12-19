@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_49.Thm_FiniteEnergyPlane_isExpC1Close_compactPart_of_loopClose_puncturedDisk
 -- name    : FiniteEnergyPlane.isExpC1Close_compactPart_of_loopClose_puncturedDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-13T22:28:08.20697+00:00
 -- url     : https://prove2.me/theorems/8149a077-c2df-59f8-86c3-a8e8517dc200

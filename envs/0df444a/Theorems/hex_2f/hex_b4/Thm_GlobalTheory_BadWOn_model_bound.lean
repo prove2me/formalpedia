@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b4.Thm_GlobalTheory_BadWOn_model_bound
 -- name    : GlobalTheory.BadWOn.model_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:56:12.898157+00:00
 -- url     : https://prove2.me/theorems/2fb4cf55-2e81-5bfb-9848-6b796c257551

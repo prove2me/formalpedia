@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_fc.Thm_BorsukRetracts_isANR_union
 -- name    : BorsukRetracts.isANR_union
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-18T13:24:08.817485+00:00
 -- url     : https://prove2.me/theorems/c1fca51f-7c7f-5c84-9f89-19e8c9f9dec0

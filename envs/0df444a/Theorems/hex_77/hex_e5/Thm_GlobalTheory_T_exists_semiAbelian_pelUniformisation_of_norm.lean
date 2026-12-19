@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e5.Thm_GlobalTheory_T_exists_semiAbelian_pelUniformisation_of_norm
 -- name    : GlobalTheory.T.exists_semiAbelian_pelUniformisation_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T04:56:46.152622+00:00
 -- url     : https://prove2.me/theorems/77e555c7-be5b-5221-8a9c-018103d7252a

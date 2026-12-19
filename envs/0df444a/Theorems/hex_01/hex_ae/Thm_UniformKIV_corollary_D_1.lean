@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ae.Thm_UniformKIV_corollary_D_1
 -- name    : UniformKIV.corollary_D_1
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:26:10.410686+00:00
 -- url     : https://prove2.me/theorems/01aec801-e742-5490-8758-671d29fc2189

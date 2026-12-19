@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_e8.Thm_GlobalTheory_T_reciprocity_kernel_of_artin
 -- name    : GlobalTheory.T.reciprocity_kernel_of_artin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T18:21:43.682072+00:00
 -- url     : https://prove2.me/theorems/b5e83cee-c31f-5136-8685-3598561d3c4d

@@ -3401,15 +3401,15 @@
 {"parent": "GlobalTheory.T.exists_holomorphicFrames_same_periodCoordinates", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsHolomorphicFramesSamePeriodCoordinatesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_holomorphicFrames_same_periodCoordinates", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsHolomorphicFramesSamePeriodCoordinates", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_holomorphicFrames_same_periodCoordinates", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ExistsGenericComponentPointsOffMeagre", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.InterpCheck.model", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_IsIntegralCc", "via": ["statement"]}
-{"parent": "GlobalTheory.InterpCheck.model", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FirstMinimumBoundedBelow", "via": ["statement"]}
-{"parent": "GlobalTheory.InterpCheck.model", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfH", "via": ["statement"]}
-{"parent": "GlobalTheory.InterpCheck.model", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_EtaStatementHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.InterpCheck.model", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["statement"]}
-{"parent": "GlobalTheory.InterpCheck.model", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_ExistsLtMulOfLt", "via": ["statement"]}
-{"parent": "GlobalTheory.InterpCheck.model", "child": "Development_AbelianVarietyTheory_Counterexamples_UpperHalfSurvey_SumPnormMonAll", "via": ["statement"]}
-{"parent": "GlobalTheory.InterpCheck.model", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_KronHolPsiInterpInterpC", "via": ["statement"]}
-{"parent": "GlobalTheory.InterpCheck.model", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_RhGradStatementPfB", "via": ["statement"]}
+{"parent": "GlobalTheory.InterpCheck.model", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_IsIntegralCc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InterpCheck.model", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FirstMinimumBoundedBelow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InterpCheck.model", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfH", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InterpCheck.model", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_EtaStatementHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InterpCheck.model", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InterpCheck.model", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_ExistsLtMulOfLt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InterpCheck.model", "child": "Development_AbelianVarietyTheory_Counterexamples_UpperHalfSurvey_SumPnormMonAll", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InterpCheck.model", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_KronHolPsiInterpInterpC", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InterpCheck.model", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_RhGradStatementPfB", "via": ["solution", "statement"]}
 {"parent": "PiPower.pi_other_digit_density", "child": "PiBaseB_Approximation", "via": ["solution", "statement"]}
 {"parent": "PiPower.pi_other_digit_density", "child": "PiPower_DigitChanges", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TrEll.RatClasses.hasCls_of_mapsCls", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EventuallyUnitaryTorusOrbitalClassTrivialLocalStatement", "via": ["solution", "statement"]}
@@ -42240,7 +42240,7 @@
 {"parent": "GlobalTheory.T.exists_adelic_correction_level_character", "child": "Formalism_LocalToGlobal_HermitianForms_TiedStep", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_adelic_correction_level_character", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_SelfDualAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_adelic_correction_level_character", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsAdelicCorrectionLevelCharacter", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Shares.exists_inBasis_shares_inContain", "child": "GlobalTheory.ArcPull.IsFibreIso.base", "via": ["statement"]}
+{"parent": "GlobalTheory.Shares.exists_inBasis_shares_inContain", "child": "GlobalTheory.ArcPull.IsFibreIso.base", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Shares.exists_inBasis_shares_inContain", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_NonemptyHeightOneSpectrumRingOfIntegers", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Shares.exists_inBasis_shares_inContain", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ShareRhoROfAnFacts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Shares.exists_inBasis_shares_inContain", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_LiftIndexPowFourLeDegree", "via": ["solution", "statement"]}
@@ -46256,14 +46256,14 @@
 {"parent": "GlobalTheory.SumHecke.cut_exists", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsInvariantForm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SumHecke.cut_exists", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SumHecke.cut_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.V.Af.CuspFin.eigenFinite_of", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_IsArchSmoothOfContDiffChart", "via": ["statement"]}
-{"parent": "UpperTheory.V.Af.CuspFin.eigenFinite_of", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_CuspidalFiniteness_ExistsZalgOfCenterU", "via": ["statement"]}
-{"parent": "UpperTheory.V.Af.CuspFin.eigenFinite_of", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_MapCenterEnvelopingProductGLMemCapelliAlgebra", "via": ["statement"]}
-{"parent": "UpperTheory.V.Af.CuspFin.eigenFinite_of", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SiegelHeights_SiegelHeight", "via": ["statement"]}
-{"parent": "UpperTheory.V.Af.CuspFin.eigenFinite_of", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_ModerateGrowthTotallyRealModelOfModerateGrowth", "via": ["statement"]}
-{"parent": "UpperTheory.V.Af.CuspFin.eigenFinite_of", "child": "GroundTheory_AutomorphicForms_UnitaryAdmissible_CuspFinite", "via": ["statement"]}
-{"parent": "UpperTheory.V.Af.CuspFin.eigenFinite_of", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_IsKFiniteTotallyRealModelOfIsKFinite", "via": ["statement"]}
-{"parent": "UpperTheory.V.Af.CuspFin.eigenFinite_of", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_ConstantTermEqZeroOfIsCuspidal", "via": ["statement"]}
+{"parent": "UpperTheory.V.Af.CuspFin.eigenFinite_of", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_IsArchSmoothOfContDiffChart", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Af.CuspFin.eigenFinite_of", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_CuspidalFiniteness_ExistsZalgOfCenterU", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Af.CuspFin.eigenFinite_of", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_MapCenterEnvelopingProductGLMemCapelliAlgebra", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Af.CuspFin.eigenFinite_of", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SiegelHeights_SiegelHeight", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Af.CuspFin.eigenFinite_of", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_ModerateGrowthTotallyRealModelOfModerateGrowth", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Af.CuspFin.eigenFinite_of", "child": "GroundTheory_AutomorphicForms_UnitaryAdmissible_CuspFinite", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Af.CuspFin.eigenFinite_of", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_IsKFiniteTotallyRealModelOfIsKFinite", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Af.CuspFin.eigenFinite_of", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_ConstantTermEqZeroOfIsCuspidal", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OmL.om_perp", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_ScalarFramePfA", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OmL.om_perp", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FStarOmPart", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OmL.om_perp", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FStarOmLocPf", "via": ["solution", "statement"]}
@@ -59374,7 +59374,7 @@
 {"parent": "GroundTheory_ProfiniteCohomology_ClassFormations_SubsingletonCohomologyTopOfThreeLeInt", "child": "P2M_UpperTheory_Reformulated_B_CyclicSubtraction_apply_eq_of_cycSub_eq_zero__fe379387d69c", "via": ["statement"]}
 {"parent": "GlobalTheory.T.expStar_of_low_terms_removed", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PowMulMemLatIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.expStar_of_low_terms_removed", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ExpStar", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.expStar_of_low_terms_removed", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.T.expStar_of_low_terms_removed", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.expStar_of_low_terms_removed", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.expStar_of_low_terms_removed", "child": "Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.expStar_of_low_terms_removed", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_HTBasis", "via": ["solution", "statement"]}

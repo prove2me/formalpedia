@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_cf.Thm_DatasetValuationPMI_posterior_pmi_identity
 -- name    : DatasetValuationPMI.posterior_pmi_identity
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T18:05:28.522774+00:00
 -- url     : https://prove2.me/theorems/8dcfa5ab-d084-5ac2-b36e-78b86f7afb89

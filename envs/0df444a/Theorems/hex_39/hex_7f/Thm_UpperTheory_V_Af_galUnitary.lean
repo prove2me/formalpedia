@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7f.Thm_UpperTheory_V_Af_galUnitary
 -- name    : UpperTheory.V.Af.galUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T16:35:36.278339+00:00
 -- url     : https://prove2.me/theorems/397f9963-969a-51f7-8a5a-346b409e2723

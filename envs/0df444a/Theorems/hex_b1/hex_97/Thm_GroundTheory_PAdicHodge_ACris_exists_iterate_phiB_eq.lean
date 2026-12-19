@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_97.Thm_GroundTheory_PAdicHodge_ACris_exists_iterate_phiB_eq
 -- name    : GroundTheory.PAdicHodge.ACris.exists_iterate_phiB_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:31:59.629209+00:00
 -- url     : https://prove2.me/theorems/b1971055-e89e-5458-857a-829ddb85a7d4

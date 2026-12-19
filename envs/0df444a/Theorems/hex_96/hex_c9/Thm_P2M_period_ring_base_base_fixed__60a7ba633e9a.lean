@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c9.Thm_P2M_period_ring_base_base_fixed__60a7ba633e9a
 -- name    : P2M_period_ring_base_base_fixed__60a7ba633e9a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T23:33:50.286952+00:00
 -- url     : https://prove2.me/theorems/96c91d5c-e9e4-5815-8ae1-11d957e86170

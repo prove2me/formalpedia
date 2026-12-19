@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_c9.Thm_DeliberationMatching_distortion_lower_bound_three
 -- name    : DeliberationMatching.distortion_lower_bound_three
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-18T17:31:51.670496+00:00
 -- url     : https://prove2.me/theorems/16c90aac-3113-5414-94af-5c583ad68c9e

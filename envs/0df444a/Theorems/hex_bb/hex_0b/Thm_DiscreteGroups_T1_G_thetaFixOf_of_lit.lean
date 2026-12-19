@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_0b.Thm_DiscreteGroups_T1_G_thetaFixOf_of_lit
 -- name    : DiscreteGroups.T1.G.thetaFixOf_of_lit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T11:50:18.48825+00:00
 -- url     : https://prove2.me/theorems/bb0b171c-904b-506d-96f8-1de04c202366

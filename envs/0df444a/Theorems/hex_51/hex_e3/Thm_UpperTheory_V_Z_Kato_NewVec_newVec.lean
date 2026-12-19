@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e3.Thm_UpperTheory_V_Z_Kato_NewVec_newVec
 -- name    : UpperTheory.V.Z.Kato.NewVec.newVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T18:53:02.953652+00:00
 -- url     : https://prove2.me/theorems/51e39928-f77b-5ca0-97ad-535ad981e05e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_5e.Thm_GlobalTheory_TopBridge_twistedLatticeCohomology_theoremTOP
 -- name    : GlobalTheory.TopBridge.twistedLatticeCohomology_theoremTOP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:29:31.273951+00:00
 -- url     : https://prove2.me/theorems/695ea1bd-087d-5857-83ee-a6fba1e6cd27

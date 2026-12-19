@@ -1,0 +1,94 @@
+-- Prove2me | solution 1 for GlobalTheory.RowEx.exists_extension_field_of_join
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-19T07:54:04.752693+00:00
+-- url     : https://prove2.me/submissions/19407aa8-9908-4b36-9551-1e74b6ce5593
+
+import Definitions.hex_53.hex_bf.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_DiscreteSpectrumResidualClassification
+import Definitions.hex_b6.hex_b7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExplicitFieldOfThetaHypotheses
+import Definitions.hex_cb.hex_fc.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_BernsteinUnitaryProductIrreducible
+import Definitions.hex_1e.hex_57.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TwistedGridExistenceOfIdentity
+import Definitions.hex_54.hex_70.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TwistedLinearBound
+import Definitions.hex_8e.hex_0c.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_ThetaPairLiftCuspidalOfHypotheses
+import Definitions.hex_bd.hex_0b.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TwistedBaseExistence
+import Definitions.hex_a7.hex_bf.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TwistedConstantExistence
+import Definitions.hex_5f.hex_83.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_RowSumOfHyp
+import Definitions.hex_3e.hex_05.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TwistedDictionaryEventuallyLarge
+import Definitions.hex_4f.hex_c9.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_TwistRatioMemNumberField
+import Definitions.hex_52.hex_90.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_BottomFieldIsNumberField
+import Definitions.hex_7c.hex_b6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExplicitFieldOfThetaHypothesesStatement
+import Definitions.hex_26.hex_38.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_LocalTypeDictionary_ThetaLiftExtensionFieldExists
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_1c.hex_18.Thm_Formalism_MainNotions_Lnk_Mod_hm
+import Theorems.hex_1a.hex_5b.Thm_GlobalTheory_DictFree_twisted_dictionary_eventually_large
+import Theorems.hex_ed.hex_d6.Thm_GlobalTheory_FiltrationEquivalenceRelation_IsPr_hw
+import Theorems.hex_de.hex_3c.Thm_GlobalTheory_HeckeStrip_completedLBoundedInStrips
+import Theorems.hex_f0.hex_54.Thm_GlobalTheory_Mem_Col2_ColIn_Ok_hm
+import Theorems.hex_2b.hex_46.Thm_GlobalTheory_NFJetProof_nfJet_holds
+import Theorems.hex_08.hex_a7.Thm_GlobalTheory_NormSum_inp_all
+import Theorems.hex_a4.hex_ac.Thm_GlobalTheory_PairLift_thetaPairLift_cuspidal_of_hypotheses
+import Theorems.hex_ca.hex_63.Thm_GlobalTheory_Published_HeckeTateFunctionalEquation_abs
+import Theorems.hex_d4.hex_5d.Thm_GlobalTheory_RowClaim_rowSum_of_hypotheses_alt
+import Theorems.hex_42.hex_e8.Thm_GlobalTheory_RowEx_CarryGrid_carryG
+import Theorems.hex_87.hex_c5.Thm_GlobalTheory_RowEx_Carry_flippedTensorsTransferToGrid_proof
+import Theorems.hex_50.hex_9f.Thm_GlobalTheory_RowEx_Jet_trJet_of_trFlip
+import Theorems.hex_48.hex_a5.Thm_GlobalTheory_RowEx_PhaseCarry_trPhase_of_trFlip
+import Theorems.hex_ef.hex_76.Thm_GlobalTheory_RowEx_RatioField_twistRatio_mem_numberField
+import Theorems.hex_3e.hex_7c.Thm_GlobalTheory_RowEx_bottomField_isNumberField
+import Theorems.hex_fd.hex_5b.Thm_GlobalTheory_RowEx_carryS
+import Theorems.hex_ac.hex_a1.Thm_GlobalTheory_RowEx_carryW_of_weil
+import Theorems.hex_9c.hex_45.Thm_GlobalTheory_RowEx_exField_of_keyFin_exKey
+import Theorems.hex_f1.hex_0d.Thm_GlobalTheory_RowEx_exKey_of
+import Theorems.hex_d5.hex_09.Thm_GlobalTheory_RowEx_keyFin_holds
+import Theorems.hex_0d.hex_e7.Thm_GlobalTheory_RowEx_nfAll_of
+import Theorems.hex_a8.hex_f5.Thm_GlobalTheory_RowEx_nfChars
+import Theorems.hex_3d.hex_c4.Thm_GlobalTheory_RowEx_nfPhase_of_sumOKK
+import Theorems.hex_6a.hex_7d.Thm_GlobalTheory_RowEx_nfRoot
+import Theorems.hex_c1.hex_3a.Thm_GlobalTheory_RowEx_trBot_holds
+import Theorems.hex_84.hex_f2.Thm_GlobalTheory_RowEx_trEasy
+import Theorems.hex_ea.hex_4a.Thm_GlobalTheory_RowEx_twisted_base_existence
+import Theorems.hex_1c.hex_fc.Thm_GlobalTheory_RowEx_twisted_constant_existence
+import Theorems.hex_c8.hex_4d.Thm_GlobalTheory_RowEx_twisted_grid_existence_of_identity
+import Theorems.hex_4f.hex_e1.Thm_GlobalTheory_RowEx_twisted_linear_bound
+import Theorems.hex_e6.hex_61.Thm_GlobalTheory_SW_KernSum_Tame_abs
+import Theorems.hex_d5.hex_58.Thm_GlobalTheory_SqTop_fieldDat
+import Theorems.hex_47.hex_78.Thm_GlobalTheory_SqTop_lNe_of_functionalEquation
+import Theorems.hex_18.hex_1b.Thm_GlobalTheory_ToricTransport_toricRatioConjugates_of_transport
+import Theorems.hex_d3.hex_a2.Thm_GlobalTheory_weilRepresentationUnitaryPair
+import Theorems.hex_98.hex_41.Thm_UpperTheory_Reformulated_B_Gr23_abs
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Datum Formalism.IndefR.Links Formalism.L2.DIV
+open IsDedekindDomain NumberField GlobalTheory.ChiGrid GlobalTheory.FunObj GlobalTheory.RowTest GlobalTheory.RowClaim
+open Formalism.L2.Host (HChar)
+open GlobalTheory.IndefiniteRowSideFullHecke.UnitCharTriangle (Tri)
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.RowEx
+open GlobalTheory GlobalTheory.RowEx
+namespace GlobalTheory.RowEx
+theorem _root_.solution : GlobalTheory.Published.HoweDualityReal → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching → _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.Mem.LiteralAutomorphy.JoinOut → GlobalTheory.Published.HeckeTateFunctionalEquation → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.SquareSt.WeilConvergence → GlobalTheory.SquareSt.LocalMatching → GlobalTheory.SquareSt.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.LevelPlusSubgroup.FunctionalsSeparate → ExField :=
+  fun hw hm P hJ ht K WC LM TA FS =>
+    exField_of_keyFin_exKey keyFin_holds
+      (exKey_of (_root_.GlobalTheory.RowEx.twisted_grid_existence_of_identity P)
+        (isEx_of_separates FS (_root_.GlobalTheory.RowEx.twisted_linear_bound P (_root_.GlobalTheory.PairLift.thetaPairLift_cuspidal_of_hypotheses P)) (_root_.GlobalTheory.RowEx.twisted_base_existence P (_root_.GlobalTheory.RowEx.twisted_constant_existence hw hm P K WC LM TA)))
+        (nfAll_of GlobalTheory.RowEx.nfChars nfRoot (GlobalTheory.RowEx.nfPhase_of_sumOKK (_root_.GlobalTheory.RowClaim.rowSum_of_hypotheses_alt P))
+          (GlobalTheory.NFJetProof.nfJet_holds (_root_.GlobalTheory.RowClaim.rowSum_of_hypotheses_alt P) GlobalTheory.NormSum.inp_all (_root_.GlobalTheory.DictFree.twisted_dictionary_eventually_large P GlobalTheory.NormSum.inp_all))
+          (_root_.GlobalTheory.RowEx.RatioField.twistRatio_mem_numberField P
+            (GlobalTheory.ToricTransport.toricRatioConjugates_of_transport
+              hJ.2.2.1)
+            GlobalTheory.SqTop.fieldDat
+            (GlobalTheory.SqTop.lNe_of_functionalEquation (GlobalTheory.Published.HeckeTateFunctionalEquation.abs ht) GlobalTheory.HeckeStrip.completedLBoundedInStrips
+              GlobalTheory.SqTop.fieldDat))
+          (_root_.GlobalTheory.RowEx.bottomField_isNumberField P GlobalTheory.NormSum.inp_all))
+        CarryGrid.carryG (GlobalTheory.RowEx.carryW_of_weil P.weilRepresentationUnitaryPair) GlobalTheory.RowEx.carryS trEasy
+        (PhaseCarry.trPhase_of_trFlip GlobalTheory.RowEx.Carry.flippedTensorsTransferToGrid_proof) (Jet.trJet_of_trFlip GlobalTheory.RowEx.Carry.flippedTensorsTransferToGrid_proof) GlobalTheory.RowEx.trBot_holds)
+end GlobalTheory.RowEx

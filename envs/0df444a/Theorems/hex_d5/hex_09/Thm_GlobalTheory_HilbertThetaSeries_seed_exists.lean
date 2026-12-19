@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_09.Thm_GlobalTheory_HilbertThetaSeries_seed_exists
 -- name    : GlobalTheory.HilbertThetaSeries.seed_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T17:52:48.118849+00:00
 -- url     : https://prove2.me/theorems/d5093f80-94ce-51bc-93be-5219e64b6b72

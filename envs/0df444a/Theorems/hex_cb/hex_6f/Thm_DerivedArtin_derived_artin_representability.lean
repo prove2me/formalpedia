@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_6f.Thm_DerivedArtin_derived_artin_representability
 -- name    : DerivedArtin.derived_artin_representability
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-17T22:34:34.726277+00:00
 -- url     : https://prove2.me/theorems/cb6f8e32-1fcc-58ae-9114-a11adbcf79c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_4f.Thm_GlobalTheory_T_sum_size_finite_away_infinite
 -- name    : GlobalTheory.T.sum_size_finite_away_infinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T04:40:31.069648+00:00
 -- url     : https://prove2.me/theorems/0a4fdfb0-4320-53e8-82f5-cabfb51dea8c

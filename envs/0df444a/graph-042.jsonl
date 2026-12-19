@@ -7236,7 +7236,7 @@
 {"parent": "QIndInf.recovery_step_bound", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
 {"parent": "QIndInf.recovery_step_bound", "child": "WildeQIT_partialTrace", "via": ["statement"]}
 {"parent": "QIndInf.recovery_step_bound", "child": "WildeQIT_traceDist", "via": ["statement"]}
-{"parent": "QIndInf.reference_domination", "child": "QIndInf_refState", "via": ["statement"]}
+{"parent": "QIndInf.reference_domination", "child": "QIndInf_refState", "via": ["solution", "statement"]}
 {"parent": "QIndInf.relEntropy_le_log_of_le_smul", "child": "QAlgorithms_Papers_Independent_Dependency50_P21", "via": ["statement"]}
 {"parent": "QIndInf.relEntropy_le_log_of_le_smul", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
 {"parent": "QIndInf.target_marginal_eq", "child": "QIndInf_target", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a9.Thm_SutterCapApprox_claim_F_3
 -- name    : SutterCapApprox.claim_F_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:37:10.282502+00:00
 -- url     : https://prove2.me/theorems/3ea961fc-bf88-5b60-8a8a-a509b6da7718

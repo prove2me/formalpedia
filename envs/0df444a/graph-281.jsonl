@@ -29789,25 +29789,25 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2760", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k1924", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k3195", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsIrreducibleSecondFactorOfIrreducibleProductStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RecProdRecSatakeLL", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalLanglandsSpehProduct", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TwistRecCompatible", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_EpsilonFactorRecCompatible", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_CuspReadGIffCuspReadT", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BaseChangeDefiniteOfCmDatumRecLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BaseChangeDefiniteGeneralOfOld", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BzfinHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_GoodToralTwistStable", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHasSatakeOfUnrT", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EquivOfISupRange", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ToralOfIsSphericalLocProd", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_DivisibleGroupTowerCompatibility", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CuspidalOfLocalLanglands", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WeilDeligneCharpolyTwistSpecial", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SpehShapeIffOfDiscreteSpectrum", "via": ["statement"]}
+{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsIrreducibleSecondFactorOfIrreducibleProductStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RecProdRecSatakeLL", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalLanglandsSpehProduct", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TwistRecCompatible", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_EpsilonFactorRecCompatible", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_CuspReadGIffCuspReadT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BaseChangeDefiniteOfCmDatumRecLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BaseChangeDefiniteGeneralOfOld", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BzfinHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_GoodToralTwistStable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHasSatakeOfUnrT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EquivOfISupRange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ToralOfIsSphericalLocProd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_DivisibleGroupTowerCompatibility", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CuspidalOfLocalLanglands", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WeilDeligneCharpolyTwistSpecial", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SpehShapeIffOfDiscreteSpectrum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LabRange", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingOnPreimageIntegralOfFiniteModelMapStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}

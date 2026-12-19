@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_16.Thm_PositivityTheory_Rg_BcB_F_FX_candFin_of_jEigFin
 -- name    : PositivityTheory.Rg.BcB.F.FX.candFin_of_jEigFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T01:03:24.924457+00:00
 -- url     : https://prove2.me/theorems/3e160fe4-9bae-5fd2-a711-bbd6214e114e

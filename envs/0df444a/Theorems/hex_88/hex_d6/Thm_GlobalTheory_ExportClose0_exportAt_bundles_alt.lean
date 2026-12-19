@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d6.Thm_GlobalTheory_ExportClose0_exportAt_bundles_alt
 -- name    : GlobalTheory.ExportClose0.exportAt_bundles_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T19:06:08.653463+00:00
 -- url     : https://prove2.me/theorems/88d601fb-28c1-596a-9b5f-eafb08d691b7

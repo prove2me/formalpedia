@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a1.Thm_CrystallineSemistableComparison_HT_h1_lift_shift
 -- name    : CrystallineSemistableComparison.HT.h1_lift_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:22:42.928371+00:00
 -- url     : https://prove2.me/theorems/5ca104a1-44ec-5f90-8c4f-79aba8720d31

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_62.Thm_GlobalTheory_ExpTie_parOf_large_at_pts
 -- name    : GlobalTheory.ExpTie.parOf_large_at_pts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:06:06.980485+00:00
 -- url     : https://prove2.me/theorems/17626f06-7fc0-5303-8def-7cf96058dec1

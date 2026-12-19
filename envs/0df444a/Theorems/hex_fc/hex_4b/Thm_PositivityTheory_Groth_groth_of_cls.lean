@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_4b.Thm_PositivityTheory_Groth_groth_of_cls
 -- name    : PositivityTheory.Groth.groth_of_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T11:04:32.289889+00:00
 -- url     : https://prove2.me/theorems/fc4b498e-8a95-5c69-8606-8ff35780ccc8

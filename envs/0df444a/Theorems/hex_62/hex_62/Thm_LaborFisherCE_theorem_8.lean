@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_62.Thm_LaborFisherCE_theorem_8
 -- name    : LaborFisherCE.theorem_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:44:32.621406+00:00
 -- url     : https://prove2.me/theorems/6262917c-4472-5fa9-9afc-38820921c398

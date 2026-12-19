@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a1.Thm_GlobalTheory_VertObj_top_sub_le
 -- name    : GlobalTheory.VertObj.top_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T07:18:38.549111+00:00
 -- url     : https://prove2.me/theorems/52a19e57-71e4-5736-994c-77497d12b7f5

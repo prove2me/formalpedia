@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_52.Thm_GlobalTheory_T_flat_model_numerator_bound
 -- name    : GlobalTheory.T.flat_model_numerator_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T07:35:39.055184+00:00
 -- url     : https://prove2.me/theorems/60521dff-2fc8-5aae-ae5b-28737450acd0

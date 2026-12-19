@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_da.Thm_PositivityTheory_Groth_groth_of_steps
 -- name    : PositivityTheory.Groth.groth_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T11:03:11.426346+00:00
 -- url     : https://prove2.me/theorems/10dad8b6-dcba-5a2d-a5f1-7d7ecd5650bf

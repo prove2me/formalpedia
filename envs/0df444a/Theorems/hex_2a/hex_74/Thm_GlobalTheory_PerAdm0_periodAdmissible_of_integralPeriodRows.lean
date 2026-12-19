@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_74.Thm_GlobalTheory_PerAdm0_periodAdmissible_of_integralPeriodRows
 -- name    : GlobalTheory.PerAdm0.periodAdmissible_of_integralPeriodRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:35:28.119482+00:00
 -- url     : https://prove2.me/theorems/2a7454ec-25c4-5cb0-bde6-7312c5bc5bcf

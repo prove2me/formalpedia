@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_8f.Thm_PositivityTheory_AdelicQuotientData_jacquetShalika
 -- name    : PositivityTheory.AdelicQuotientData.jacquetShalika
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-18T12:12:16.696935+00:00
 -- url     : https://prove2.me/theorems/e98fda34-58ce-56ea-8837-ad0b748a918d

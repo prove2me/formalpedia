@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_6d.Thm_UpperTheory_Gal_Seam_isCrys_of_isAdmP
 -- name    : UpperTheory.Gal.Seam.isCrys_of_isAdmP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:39:41.283726+00:00
 -- url     : https://prove2.me/theorems/8a6d9c48-327c-59a0-81f8-6358bd53c6b1

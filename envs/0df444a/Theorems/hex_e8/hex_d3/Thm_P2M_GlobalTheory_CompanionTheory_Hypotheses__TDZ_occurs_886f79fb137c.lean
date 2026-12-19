@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d3.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TDZ_occurs_886f79fb137c
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TDZ_occurs_886f79fb137c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:16:52.968984+00:00
 -- url     : https://prove2.me/theorems/e8d37b7d-8d35-572f-80a8-45380540362a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_de.Thm_GlobalTheory_Mem_LiteralAutomorphy_evLgG_gridA_of_join
 -- name    : GlobalTheory.Mem.LiteralAutomorphy.evLgG_gridA_of_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T12:25:16.791739+00:00
 -- url     : https://prove2.me/theorems/dfde8f01-5bd7-5e41-8812-6212ec8b6350

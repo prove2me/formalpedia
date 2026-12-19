@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_df.Thm_GlobalTheory_Fam_miStar_row
 -- name    : GlobalTheory.Fam.miStar_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-18T09:13:35.48606+00:00
 -- url     : https://prove2.me/theorems/80df2a2f-4566-5a24-9f5b-7b379b645751

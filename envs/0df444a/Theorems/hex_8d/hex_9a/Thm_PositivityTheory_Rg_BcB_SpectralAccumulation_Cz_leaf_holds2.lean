@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_9a.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_leaf_holds2
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.leaf_holds2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:34:12.472302+00:00
 -- url     : https://prove2.me/theorems/8d9adbd6-b6fa-54dc-967c-681b6bd1c686

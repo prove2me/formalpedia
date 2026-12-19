@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a2.Thm_P2M_UpperTheory_V_Z_Desc_V0_numJE__e42c003c519f
 -- name    : P2M_UpperTheory_V_Z_Desc_V0_numJE__e42c003c519f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T18:07:45.944434+00:00
 -- url     : https://prove2.me/theorems/73a28336-0546-5f3b-a5b5-a158124ddf87

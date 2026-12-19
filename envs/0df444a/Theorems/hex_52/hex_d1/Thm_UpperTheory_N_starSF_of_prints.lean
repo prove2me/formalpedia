@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d1.Thm_UpperTheory_N_starSF_of_prints
 -- name    : UpperTheory.N.starSF_of_prints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:34:49.222485+00:00
 -- url     : https://prove2.me/theorems/52d130ff-575d-543a-9341-9894e8a48fb0

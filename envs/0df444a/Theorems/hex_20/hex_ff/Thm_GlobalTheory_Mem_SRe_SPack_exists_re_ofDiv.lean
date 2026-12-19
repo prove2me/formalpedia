@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ff.Thm_GlobalTheory_Mem_SRe_SPack_exists_re_ofDiv
 -- name    : GlobalTheory.Mem.SRe.SPack.exists_re_ofDiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:49:23.017682+00:00
 -- url     : https://prove2.me/theorems/20ff0a46-b4b4-5c5e-942d-a26f5291c794

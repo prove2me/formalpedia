@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_13.Thm_GlobalTheory_Fam_BaseLevel_pairDataBaseTupleLevel_eq_classLevel_of_stdF
 -- name    : GlobalTheory.Fam.BaseLevel.pairDataBaseTupleLevel_eq_classLevel_of_stdF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:25.667661+00:00
 -- url     : https://prove2.me/theorems/98138197-b588-528d-9825-f3b60fe52440

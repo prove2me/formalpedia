@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c8.Thm_CompanionTheory_Groth_class_product_irreducible_fold
 -- name    : CompanionTheory.Groth.class_product_irreducible_fold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:31:39.541517+00:00
 -- url     : https://prove2.me/theorems/f6c8d144-9035-5c3e-92a3-dbbc09b3804c

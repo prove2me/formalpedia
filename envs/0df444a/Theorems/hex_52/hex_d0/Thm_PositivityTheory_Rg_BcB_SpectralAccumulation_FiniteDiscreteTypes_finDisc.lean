@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d0.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_FiniteDiscreteTypes_finDisc
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.FiniteDiscreteTypes.finDisc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:41:33.684653+00:00
 -- url     : https://prove2.me/theorems/52d0eacc-3151-53a6-b579-2973904ea36e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_7a.Thm_GlobalTheory_T_loweredWeight_interpolation_at_points
 -- name    : GlobalTheory.T.loweredWeight_interpolation_at_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:05:41.715402+00:00
 -- url     : https://prove2.me/theorems/047a47e0-38b6-5129-8509-576ba41c52a8

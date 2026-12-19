@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_38.Thm_PositivityTheory_Rg_Rs_SatakeVectors_eventually_satV
 -- name    : PositivityTheory.Rg.Rs.SatakeVectors.eventually_satV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:33.776716+00:00
 -- url     : https://prove2.me/theorems/b73891cf-3658-58a2-b6ac-0d2653c6fda4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b2.Thm_UpperTheory_V_Sd_adelise
 -- name    : UpperTheory.V.Sd.adelise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T18:51:33.07377+00:00
 -- url     : https://prove2.me/theorems/95b2214d-8183-50b4-95f0-5d696feb6f37

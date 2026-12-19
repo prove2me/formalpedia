@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_3e.Thm_GeneralizedRamanujan_satake_n2
 -- name    : GeneralizedRamanujan.satake_n2
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-15T17:45:58.392256+00:00
 -- url     : https://prove2.me/theorems/b63eac8c-9d04-52ce-affb-9c57d96b7919

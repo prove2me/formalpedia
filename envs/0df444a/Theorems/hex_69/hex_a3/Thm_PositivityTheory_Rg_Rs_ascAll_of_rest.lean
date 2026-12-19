@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a3.Thm_PositivityTheory_Rg_Rs_ascAll_of_rest
 -- name    : PositivityTheory.Rg.Rs.ascAll_of_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:34:30.473472+00:00
 -- url     : https://prove2.me/theorems/69a306da-895f-5e2f-839f-78e1d47b07fd

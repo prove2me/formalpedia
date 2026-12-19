@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_44.Thm_GlobalTheory_T_cuspFormBasisShares_definite_liftIndex
 -- name    : GlobalTheory.T.cuspFormBasisShares_definite_liftIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:07:45.061099+00:00
 -- url     : https://prove2.me/theorems/c94467f9-1bc9-5422-a125-6fb5e1a0bb7a

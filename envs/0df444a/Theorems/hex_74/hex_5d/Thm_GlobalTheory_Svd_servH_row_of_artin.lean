@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_5d.Thm_GlobalTheory_Svd_servH_row_of_artin
 -- name    : GlobalTheory.Svd.servH_row_of_artin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T17:04:28.911189+00:00
 -- url     : https://prove2.me/theorems/745dd0b1-f53f-59c7-bb53-308c2472b93c

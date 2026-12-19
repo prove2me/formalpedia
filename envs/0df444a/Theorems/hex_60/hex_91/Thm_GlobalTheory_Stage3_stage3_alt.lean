@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_91.Thm_GlobalTheory_Stage3_stage3_alt
 -- name    : GlobalTheory.Stage3.stage3_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-18T03:20:49.664562+00:00
 -- url     : https://prove2.me/theorems/60911772-2cf0-52cd-9b4b-4bc0b292af5d

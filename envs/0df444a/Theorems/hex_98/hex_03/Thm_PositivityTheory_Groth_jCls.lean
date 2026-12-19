@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_03.Thm_PositivityTheory_Groth_jCls
 -- name    : PositivityTheory.Groth.jCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:06:11.876643+00:00
 -- url     : https://prove2.me/theorems/9803578a-4ff3-5450-a2fe-f611eb4f9218

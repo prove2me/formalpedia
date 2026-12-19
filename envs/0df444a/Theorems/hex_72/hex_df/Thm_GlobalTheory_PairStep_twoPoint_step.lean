@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_df.Thm_GlobalTheory_PairStep_twoPoint_step
 -- name    : GlobalTheory.PairStep.twoPoint_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-18T02:46:25.08099+00:00
 -- url     : https://prove2.me/theorems/72dff94a-84ac-5bde-baac-602decfded43

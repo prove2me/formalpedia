@@ -1,0 +1,52 @@
+-- Prove2me | solution 1 for GlobalTheory.BigOn.ontoX_of_twist_shares_exp_alt
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-19T07:26:49.454304+00:00
+-- url     : https://prove2.me/submissions/3c7e98a8-1650-4109-bdd8-0b42a63e3809
+
+import Definitions.hex_31.hex_15.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OntoXOfTwistSharesExp
+import Definitions.hex_68.hex_78.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered
+import Definitions.hex_c3.hex_24.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_ExportSt
+import Definitions.hex_e8.hex_a9.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_PageStStatement
+import Definitions.hex_a8.hex_8d.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_GeoStOfPageStStatement
+import Definitions.hex_78.hex_c2.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_OntoPathStatement
+import Definitions.hex_3e.hex_c0.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_ExistsRunsAtStatement
+import Definitions.hex_29.hex_1f.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_ExtremalVectorsSplitPartStatement
+import Definitions.hex_f8.hex_bc.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_RankAtPlacesRecStatement
+import Definitions.hex_5b.hex_e3.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_MaxStStatement
+import Definitions.hex_77.hex_d1.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CompareOffOwnAtRunsStatement
+import Definitions.hex_45.hex_28.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_OntoXOfTwistSharesExp
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_74.hex_6c.Thm_Formalism_FourierDecayAlt_P_MAx2_R2_hT
+import Theorems.hex_a2.hex_00.Thm_GlobalTheory_T_bigOn_comparison_at_twisted_places
+import Theorems.hex_36.hex_ff.Thm_GlobalTheory_T_onto_x_of_all_estimates
+import Theorems.hex_80.hex_e9.Thm_GlobalTheory_T_rank_at_twisted_places_of_max_geo
+import Theorems.hex_d6.hex_a0.Thm_P2M_GlobalTheory_T_geoSt_of_pageSt__6c5a0412a0ec
+import Theorems.hex_0c.hex_b4.Thm_P2M_GlobalTheory_T_maximum_estimate_statement__ece5770c5752
+import Theorems.hex_98.hex_0e.Thm_P2M_GlobalTheory_T_page_estimate_statement__157bae02a6e7
+import Theorems.hex_c7.hex_4e.Thm_P2M_GlobalTheory_T_rational_estimate_statement__9d3d8a1dd1bd
+import Theorems.hex_de.hex_4f.Thm_P2M_GlobalTheory_T_runs_estimate_statement__61e03e7507b6
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option synthInstance.maxHeartbeats 200000
+set_option autoImplicit false
+open NumberField IsDedekindDomain
+open Formalism.BasicNotions Formalism.MainNotions Formalism.L2.Pj Formalism.L2.DIV Formalism.L2.Indef Formalism.L2.Indef.Tree Formalism.IndefR Formalism.IndefR.Links Formalism.IndefR.Cx Formalism.IndefR.FWT
+open GlobalTheory.BigTop GlobalTheory.BigOn GlobalTheory.OntoChain GlobalTheory.RealIndexBound GlobalTheory.OnTies
+open GlobalTheory GlobalTheory.BigOn
+namespace GlobalTheory.BigOn
+theorem _root_.solution : _root_.GlobalTheory.BigOn.ExportedStatement → _root_.GlobalTheory.BigOn.TwistStatement' → _root_.GlobalTheory.BigOn.ShareStatement → _root_.GlobalTheory.BigOn.BadPlacesStatement → _root_.GlobalTheory.BigOn.ExponentStatement → _root_.GlobalTheory.BigOn.SurjectiveOntoX := by
+  intro _ hT hS hB hE
+  have hP : _root_.GlobalTheory.BigOn.PageStatement := _root_.GlobalTheory.T.page_estimate_statement'
+  have hG : _root_.GlobalTheory.BigOn.GeometricStatement' := _root_.GlobalTheory.T.geoSt_of_pageSt' hP
+  exact _root_.GlobalTheory.T.onto_x_of_all_estimates _root_.GlobalTheory.T.runs_estimate_statement' _root_.GlobalTheory.T.rational_estimate_statement' hG (_root_.GlobalTheory.T.rank_at_twisted_places_of_max_geo _root_.GlobalTheory.T.maximum_estimate_statement' hG _root_.GlobalTheory.T.bigOn_comparison_at_twisted_places) hT hS hB hE hP
+end GlobalTheory.BigOn

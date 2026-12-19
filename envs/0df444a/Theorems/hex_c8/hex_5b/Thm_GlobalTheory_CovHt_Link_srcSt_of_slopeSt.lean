@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_5b.Thm_GlobalTheory_CovHt_Link_srcSt_of_slopeSt
 -- name    : GlobalTheory.CovHt.Link.srcSt_of_slopeSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-18T07:45:26.068892+00:00
 -- url     : https://prove2.me/theorems/c85b6071-3eda-5f27-b434-bea53b1f8033

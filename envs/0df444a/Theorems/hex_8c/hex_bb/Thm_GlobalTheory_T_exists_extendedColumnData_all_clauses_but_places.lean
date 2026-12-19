@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_bb.Thm_GlobalTheory_T_exists_extendedColumnData_all_clauses_but_places
 -- name    : GlobalTheory.T.exists_extendedColumnData_all_clauses_but_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-19T00:03:25.62007+00:00
 -- url     : https://prove2.me/theorems/8cbb7d8d-956d-55e6-a029-14ca5ece1ada

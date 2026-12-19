@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_c0.Thm_GlobalTheory_Fam_BaseLevel_Top_of_args
 -- name    : GlobalTheory.Fam.BaseLevel.Top_of_args
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:41:20.778478+00:00
 -- url     : https://prove2.me/theorems/adc0f87d-202e-596e-95a4-f24eb75e3e39

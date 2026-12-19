@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_b6.Thm_IndependentInfoPricing_Main_orthant_relaxation
 -- name    : IndependentInfoPricing.Main.orthant_relaxation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:34:39.99167+00:00
 -- url     : https://prove2.me/theorems/d2b64147-0052-437c-b4ae-ab66d22e867e

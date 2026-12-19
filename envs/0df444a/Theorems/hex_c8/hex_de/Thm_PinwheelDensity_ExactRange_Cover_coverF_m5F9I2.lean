@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_de.Thm_PinwheelDensity_ExactRange_Cover_coverF_m5F9I2
 -- name    : PinwheelDensity.ExactRange.Cover.coverF_m5F9I2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-28T18:27:28.600837+00:00
 -- url     : https://prove2.me/theorems/c8de29f0-b0b6-5e15-a2c9-e8dea5ce755e

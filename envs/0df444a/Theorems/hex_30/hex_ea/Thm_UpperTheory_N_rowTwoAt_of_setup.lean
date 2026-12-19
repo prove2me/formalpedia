@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ea.Thm_UpperTheory_N_rowTwoAt_of_setup
 -- name    : UpperTheory.N.rowTwoAt_of_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:16:30.289652+00:00
 -- url     : https://prove2.me/theorems/30ea8aa0-7a95-5a3b-ae2c-6ced93ee7b88

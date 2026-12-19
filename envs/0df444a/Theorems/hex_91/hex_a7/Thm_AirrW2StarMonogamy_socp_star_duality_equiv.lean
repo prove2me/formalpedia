@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a7.Thm_AirrW2StarMonogamy_socp_star_duality_equiv
 -- name    : AirrW2StarMonogamy.socp_star_duality_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-18T18:43:39.224484+00:00
 -- url     : https://prove2.me/theorems/91a7c517-12b5-5b6a-8d97-301aa40e1da5
